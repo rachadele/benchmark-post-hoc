@@ -4,7 +4,8 @@
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/compare_paper_counts.py
 Paper numbers are hand-curated in results/paper_counts/paper_reported_counts.tsv (read from the PDFs by the
 laptop Zotero session; see the source column). Disk counts come from
-results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, summed over all non-empty samples (labeled or not).
+results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, summed over all non-empty samples (labeled or not). labeled_paper_comparable sums labeled cells over
+the samples the paper covers (PAPER_SUBSET), counting empty-matrix samples' author labels too.
 Writes results/paper_counts/paper_vs_disk.tsv and manifest.json.
 """
 import os, json, hashlib, datetime, subprocess
@@ -14,6 +15,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f"{ROOT}/results/paper_counts"
 PAPER = f"{OUT}/paper_reported_counts.tsv"
 DISK = f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv"
+SPLIT = f"{ROOT}/results/paper_counts/split_sample_composition.tsv"  # from scripts/split_composition.py
+# samples comparable to the paper's count (all labeled samples, empty-matrix ones included, unless listed here)
+PAPER_SUBSET = {"GSE124952": ("age", "!=", "3 weeks")}  # paper covers adults only; Gemma adds 3 P21 samples
 
 def sha(p):
     return hashlib.sha256(open(p, "rb").read()).hexdigest()
@@ -24,13 +28,22 @@ d = d[~d["matrix_empty"]]
 disk = d.groupby("study").agg(disk_samples=("sample_id", "size"), disk_samples_with_labels=("n_labeled", lambda x: int((x > 0).sum())),
                               disk_barcodes=("n_cells", "sum"), disk_labeled=("n_labeled", "sum")).reset_index()
 m = paper[["study", "paper", "paper_final_cells", "paper_scope"]].merge(disk, on="study", how="left")
+sp = pd.read_csv(SPLIT, sep="\t", dtype=str).astype({"n_labeled": float})
+def comparable(st):
+    t = sp[sp["study"] == st]
+    if st in PAPER_SUBSET:
+        col, op, val = PAPER_SUBSET[st]
+        t = t[(t[col] != val) if op == "!=" else (t[col] == val)]
+    return int(t["n_labeled"].sum())
+m["labeled_paper_comparable"] = m["study"].map(comparable)
+m["comparable_over_paper"] = m["labeled_paper_comparable"] / m["paper_final_cells"]
 m["labeled_minus_paper"] = m["disk_labeled"] - m["paper_final_cells"]
 m["labeled_over_paper"] = m["disk_labeled"] / m["paper_final_cells"]
 m.to_csv(f"{OUT}/paper_vs_disk.tsv", sep="\t", index=False)
 
 git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True).stdout.strip()
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"),
-           "inputs": {PAPER: sha(PAPER), DISK: sha(DISK)}, "git_commit": git("rev-parse", "HEAD"),
+           "inputs": {PAPER: sha(PAPER), DISK: sha(DISK), SPLIT: sha(SPLIT)}, "git_commit": git("rev-parse", "HEAD"),
            "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__)))},
           open(f"{OUT}/manifest.json", "w"), indent=1)
 print(m.drop(columns=["paper_scope"]).to_string(index=False))
