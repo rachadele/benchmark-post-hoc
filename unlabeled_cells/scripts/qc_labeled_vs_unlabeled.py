@@ -100,10 +100,9 @@ for xi, st in zip(xs, ratio.index):
     r = b.loc[b["study"] == st, "ratio"].values
     ax.scatter(xi + np.random.default_rng(0).uniform(-0.18, 0.18, len(r)), r, s=22, color="black", zorder=3,
                label="sample" if xi == 0 else None)
-    ax.text(xi, ratio.loc[st, "ratio"] * 1.15, f"{ratio.loc[st, 'ratio']:.2f}", ha="center", fontsize=11)
 ax.axhline(1, color="grey", lw=1, ls=":")
 ax.set_yscale("log"); ax.set_ylabel("unlabeled cells per labeled cell")
-ax.set_xticks(xs); ax.set_xticklabels(ratio.index, rotation=35, ha="right", fontsize=12)
+ax.set_xticks(xs); ax.set_xticklabels([f"{st}\n{v:.2f}" for st, v in ratio["ratio"].items()], fontsize=11)
 ax.set_title("Unlabeled:labeled cell ratio per study (samples with author labels)", fontsize=13)
 ax.legend(frameon=False, fontsize=11); ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(f"{FIG}/unlabeled_ratio_by_study.png", dpi=200); plt.close(fig)
