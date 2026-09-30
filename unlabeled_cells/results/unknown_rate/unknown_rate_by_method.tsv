@@ -1,0 +1,7 @@
+method	group	queries	n_cells	n_unknown	frac_unknown
+scvi_knn	labeled	68	27116	30	0.0011063578698923145
+scvi_knn	author_unlabeled	68	36792	122	0.0033159382474450966
+scvi_rf	labeled	68	27116	3282	0.12103555096621921
+scvi_rf	author_unlabeled	68	36792	14781	0.40174494455316373
+seurat	labeled	68	27116	28	0.0010326006785661601
+seurat	author_unlabeled	68	36792	551	0.014976081756903674

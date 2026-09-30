@@ -40,6 +40,7 @@ Masks and predicted cell types come from `sc-annotation-pipeline-rachel-dev/resu
 3. `COMPARE_PAPER_COUNTS` (`bin/compare_paper_counts.py`, needs 1, 2 and `assets/paper_reported_counts.tsv`): paper-reported vs on-disk counts
 4. `UNANNOTATED_CELLS` (`bin/unannotated_cells.py`, needs `qc_counts/`): questions 1 to 3
 5. `THRESHOLD_SWEEP` (`bin/threshold_sweep.py`): question 5
+6. `UNKNOWN_RATE` (`bin/unknown_rate.py`, reads the eval-pipeline cutoff test output set by `params.unknown_rate_results`): share of labeled and unlabeled cells the probability cutoff calls unknown
 
 The one-off GSE199460.2 label fix is in `oneoff/gse199460/` (see its README) and is not part of the workflow.
 
@@ -95,6 +96,12 @@ flowchart TB
 `figures/threshold_sweep.png` (question 5) has one panel per study. Each line is a rule, and each point is one setting (an nmads or floor value, listed in `results/threshold_sweep/threshold_sweep.tsv`). The x axis shows the fraction of annotated cells masked and the y axis the fraction of unannotated cells masked. The best settings sit top left, and the dotted diagonal marks masking at random. The star marks the UMI and gene part of the current mask (two-sided, nmads 5). Mito, the genes-vs-counts band and scrublet are left out, so the full mask catches somewhat more. GSE199460.2 now uses the full GEO author labels. Samples with no labels or an empty matrix are left out.
 
 `figures/unlabeled_ratio_by_study.png` shows unlabeled cells per labeled cell for each study, on a log scale. Bars give the study's pooled ratio, which also appears under each study name, and dots give single samples. Only samples with author labels and a non-empty matrix count, which matches what goes into the eval-pipeline cutoff test. The dotted line marks one unlabeled cell per labeled cell.
+
+`figures/unknown_rate_by_method.png` shows the share of cells called "unknown" at the cutoff the eval pipeline ran with (0.25), pooled over all queries, for author-labeled (green) and author-unlabeled (orange) cells. A cutoff works when orange is high and green is low. scvi_knn and seurat call almost no cells unknown (unlabeled 0.3% and 1.5%, labeled 0.1%), while scvi_rf calls 40.2% of unlabeled cells unknown at the price of 12.1% of labeled cells (`results/unknown_rate/unknown_rate_by_method.tsv`).
+
+`figures/unknown_rate_by_study.png` has one panel per method and splits the same rates by study (`results/unknown_rate/unknown_rate_by_study.tsv`). scvi_rf separates the groups in every study, most in GSE247339.1, GSE247339.2 and GSE214244.1, but it also loses the most labeled cells in the two GSE247339 studies.
+
+`figures/unknown_rate_roc.png` moves the cutoff from 0 to 1 and plots the unlabeled cells called unknown (y, caught) against the labeled cells called unknown (x, lost), one curve per method, computed from the per-cell confidence (`results/unknown_rate/cutoff_sweep.tsv`). A curve closer to the top left separates the groups better, and the dotted diagonal is calling cells unknown at random. Stars mark cutoff 0.25. The methods' confidences have different scales, so this compares them at equal labeled loss. The curves are close, with scvi_rf highest at losses above about 15%. At a labeled loss of 1% or less, seurat catches the most unlabeled cells (9.6%, vs 2.9% for scvi_rf and 1.7% for scvi_knn; `results/unknown_rate/matched_labeled_rate.tsv`).
 
 ## Findings on thresholds
 
