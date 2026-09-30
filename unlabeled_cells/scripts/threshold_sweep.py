@@ -11,9 +11,8 @@ Works from the raw Gemma mex matrices, so it needs no pipeline output. Rules swe
 Mito, the genes-vs-counts band and scrublet are left out: they need gene symbols or extra compute and
 target other failure modes.
 
-Scored samples: non-empty matrix and at least one author label. GSE199460.2 is included but flagged:
-its author file covers only a vascular subset, so its unannotated cells are not QC rejects
-(see docs/mouse_study_qc_from_papers.md).
+Scored samples: non-empty matrix and at least one author label. GSE199460.2 uses the barcode-matched GEO
+author labels (27,920 CD31 ECs; see scripts/apply_gse199460_fix.py).
 For each study and rule: caught = unannotated cells masked / all unannotated; lost = annotated cells
 masked / all annotated. Outputs: results/threshold_sweep/threshold_sweep.tsv, manifest.json,
 figures/threshold_sweep.png.
@@ -26,7 +25,7 @@ import matplotlib.pyplot as plt
 
 G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
-CAVEAT = {"GSE199460.2": "author labels cover a vascular subset only"}  # plotted, but not QC-driven
+CAVEAT = {}  # per-study notes shown in panel titles
 NMADS = [0.5, 1, 1.5, 2, 2.5, 3, 4, 5]
 UMI_FLOORS = [100, 200, 300, 500, 750, 1000, 1500, 2000, 3000]
 GENE_FLOORS = [50, 100, 200, 300, 500, 750, 1000, 1500]
