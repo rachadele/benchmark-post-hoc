@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which QC threshold masks the author-unannotated cells while keeping the annotated ones?
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/threshold_sweep.py
+Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/threshold_sweep.py
 Works from the raw Gemma mex matrices, so it needs no pipeline output. Rules swept, each applied per sample:
   mad_nmads      pipeline-style two-sided MAD outlier on log1p UMIs OR log1p genes (qc_utils.is_outlier),
                  at a range of nmads (the pipeline uses 5 for both)
@@ -12,12 +12,12 @@ Mito, the genes-vs-counts band and scrublet are left out: they need gene symbols
 target other failure modes.
 
 Scored samples: non-empty matrix and at least one author label. GSE199460.2 uses the barcode-matched GEO
-author labels (27,920 CD31 ECs; see scripts/gse199460_fix/2_apply_fix.py).
+author labels (27,920 CD31 ECs; see scripts/gse199460_apply_fix.py).
 For each study and rule: caught = unannotated cells masked / all unannotated; lost = annotated cells
 masked / all annotated. Outputs: results/threshold_sweep/threshold_sweep.tsv, manifest.json,
 figures/threshold_sweep.png.
 """
-import glob, os, subprocess, json, hashlib, datetime
+import argparse, glob, os, subprocess, json, hashlib, datetime
 import scipy.io, pandas as pd, numpy as np
 from scipy.stats import median_abs_deviation
 import matplotlib; matplotlib.use("Agg")
@@ -31,9 +31,14 @@ UMI_FLOORS = [100, 200, 300, 500, 750, 1000, 1500, 2000, 3000]
 GENE_FLOORS = [50, 100, 200, 300, 500, 750, 1000, 1500]
 PIPELINE_NMADS = 5
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = f"{ROOT}/results/threshold_sweep"  # tables + manifest
-FIG = f"{ROOT}/figures"
+ap = argparse.ArgumentParser()
+ap.add_argument("--outdir", default=f"{ROOT}/results/threshold_sweep", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/figures")
+args = ap.parse_args()
+OUT = args.outdir
+FIG = args.figdir
 os.makedirs(OUT, exist_ok=True)
+os.makedirs(FIG, exist_ok=True)
 
 def sha(p):
     h = hashlib.sha256()

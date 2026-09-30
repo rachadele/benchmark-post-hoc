@@ -1,5 +1,5 @@
-work/
-.nextflow*
-*.log
-__pycache__/
 CLAUDE.md
+*.log
+.nextflow*
+__pycache__/
+work/

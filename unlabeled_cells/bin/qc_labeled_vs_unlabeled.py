@@ -1,14 +1,14 @@
 #!/usr/bin/env python
 """Are author-unlabeled cells low quality? Compare UMI and detected-gene counts of labeled vs unlabeled cells.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/qc_labeled_vs_unlabeled.py
+Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/qc_labeled_vs_unlabeled.py
 Reads the raw Gemma mex matrices (genes x cells) and the author CTA files. A cell is labeled if its
 (sample_id, cell_id) appears in the author file. Writes per-sample percentiles (10/50/90) to
 qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_study.tsv, per-study
 unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.tsv and .png, the figure
 qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/qc_labeled_vs_unlabeled/, figures to figures/.
 """
-import glob, os, subprocess, json, hashlib, datetime
+import argparse, glob, os, subprocess, json, hashlib, datetime
 import scipy.io, pandas as pd, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.ticker
@@ -18,8 +18,14 @@ G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_auth
 GENES = "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/gemma_genes.tsv"  # ENSEMBL -> symbol, as in the pipeline
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = f"{ROOT}/results/qc_labeled_vs_unlabeled"  # tables + manifest
-FIG = f"{ROOT}/figures"
+ap = argparse.ArgumentParser()
+ap.add_argument("--outdir", default=f"{ROOT}/results/qc_labeled_vs_unlabeled", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/figures")
+args = ap.parse_args()
+OUT = args.outdir
+FIG = args.figdir
+os.makedirs(OUT, exist_ok=True)
+os.makedirs(FIG, exist_ok=True)
 
 def sha(p):
     h = hashlib.sha256()

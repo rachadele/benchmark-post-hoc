@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Author-unannotated cells in the mouse benchmarking studies: how many are QC-masked, and what the pipeline predicts them to be.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/unannotated_cells.py
+Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/unannotated_cells.py
 Universe of cells per study = barcodes in the Gemma mex folders (sample_id = folder prefix before '_').
 The author file lists annotated cells only, so a cell is unannotated if it is absent from the file
 or has an empty/NA/unknown label. Masks and predicted cell types come from the same pipeline results dir;
@@ -14,7 +14,7 @@ Outputs (tables + manifest in results/unannotated/, figures in figures/):
   unannotated_masked.png (q1), masked_unannotated.png (q3), unannotated_predicted/unannotated_predicted_<level>.png (q2)
   manifest.json                       sha256 of every input, git commit, data version, timestamp
 """
-import glob, os, subprocess, gzip, json, hashlib, datetime
+import argparse, glob, os, subprocess, gzip, json, hashlib, datetime
 import pandas as pd, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -22,13 +22,20 @@ import matplotlib.pyplot as plt
 R = "/space/grp/rschwartz/rschwartz"
 G = f"{R}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 PIPE = f"{R}/sc-annotation-pipeline-rachel-dev/results"
-QCC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "qc_counts")  # local QC flags, used when no pipeline mask
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 LEVELS = ["family", "class", "subclass"]
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = f"{ROOT}/results/unannotated"  # tables + manifest
-FIG = f"{ROOT}/figures"
+ap = argparse.ArgumentParser()
+ap.add_argument("--outdir", default=f"{ROOT}/results/unannotated", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/figures")
+ap.add_argument("--qc-counts", default=f"{ROOT}/qc_counts", help="local QC flags, used when a study has no pipeline mask")
+args = ap.parse_args()
+OUT = args.outdir
+FIG = args.figdir
+os.makedirs(OUT, exist_ok=True)
+os.makedirs(FIG, exist_ok=True)
+QCC = args.qc_counts
 os.makedirs(f"{FIG}/unannotated_predicted", exist_ok=True)
 KEY = ["sample_id", "cell_id"]
 C_MASK, C_UNMASK = "#d95f02", "#8c8c8c"

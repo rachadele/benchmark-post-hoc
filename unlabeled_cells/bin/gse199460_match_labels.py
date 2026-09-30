@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Match the GEO author cell annotations for GSE199460 (CD31-enriched ECs) to Gemma's GSE199460.2 barcodes.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/gse199460_fix/1_match_labels.py
+Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/gse199460_match_labels.py
 Input: external/GSE199460/GSE199460_cell_annotation.meta_data.cd31_selection.csv.gz, downloaded from
 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE199nnn/GSE199460/suppl/ (Seurat meta.data; row names are
 <sample>_<barcode>). The file names its fifth sample "EAE3", but the only remaining CD31 EAE library is
@@ -16,14 +16,19 @@ Writes to results/gse199460/:
   cross_match.tsv                     barcodes of each GEO sample found in each Gemma sample (sample swap check)
   manifest.json
 """
-import os, glob, gzip, json, hashlib, datetime, subprocess
+import argparse, os, glob, gzip, json, hashlib, datetime, subprocess
 import pandas as pd
 
 G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 STUDY = "GSE199460.2"
-ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-GEO = f"{ROOT}/external/GSE199460/GSE199460_cell_annotation.meta_data.cd31_selection.csv.gz"
-OUT = f"{ROOT}/results/gse199460"
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ap = argparse.ArgumentParser()
+ap.add_argument("--outdir", default=f"{ROOT}/results/gse199460", help="tables + manifest")
+ap.add_argument("--geo", default=f"{ROOT}/external/GSE199460/GSE199460_cell_annotation.meta_data.cd31_selection.csv.gz")
+args = ap.parse_args()
+OUT = args.outdir
+os.makedirs(OUT, exist_ok=True)
+GEO = args.geo
 SAMPLE_ALIAS = {"EAE3": "EAE2"}  # GEO file's fifth CD31 sample; see docstring
 os.makedirs(OUT, exist_ok=True)
 

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which samples (region, time point, treatment, genotype) does each Gemma split hold, and how many labeled cells each?
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/split_composition.py
+Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/split_composition.py
 Joins Gemma's standardized sample metadata with per-sample labeled/unlabeled counts from
 results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, so split contents can be matched to the
 per-region or per-sample counts in the papers (docs/mouse_study_qc_from_papers.md).
@@ -9,15 +9,20 @@ Also adds, for GSE247339, labeled cells per sample in the Gemma CTA saved before
 Writes results/paper_counts/split_sample_composition.tsv (one row per sample),
 split_group_counts.tsv (labeled cells per study x region x time point) and split_manifest.json.
 """
-import os, json, hashlib, datetime, subprocess
+import argparse, os, json, hashlib, datetime, subprocess
 import pandas as pd
 
 G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 KEEP = ["region", "BioSource", "age", "time point", "treatment", "genotype", "disease", "cell type"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = f"{ROOT}/results/paper_counts"
-QC = f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv"
+ap = argparse.ArgumentParser()
+ap.add_argument("--outdir", default=f"{ROOT}/results/paper_counts", help="tables + manifest")
+ap.add_argument("--qc", default=f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
+args = ap.parse_args()
+OUT = args.outdir
+os.makedirs(OUT, exist_ok=True)
+QC = args.qc
 # Gemma CTA files saved before the GSE247339 author ground truth replaced them on 2026-09-02
 BACKUP = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments"
 
