@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-09-30T13:28:12",
- "git_commit": "c984ae4a11c3197795c3a3dda223000d2ffeb79e",
+ "timestamp": "2026-09-30T13:35:25",
+ "git_commit": "24d76e41a236729f31d7e96365d68c6681f396be",
  "script_uncommitted_changes": false,
  "data_version": {
   "results_dir": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25",
