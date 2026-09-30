@@ -102,7 +102,7 @@ for xi, st in zip(xs, ratio.index):
                label="sample" if xi == 0 else None)
 ax.axhline(1, color="grey", lw=1, ls=":")
 ax.set_yscale("log"); ax.set_ylabel("unlabeled cells per labeled cell")
-ax.set_xticks(xs); ax.set_xticklabels([f"{st}\n{v:.2f}" for st, v in ratio["ratio"].items()], fontsize=11)
+ax.set_xticks(xs); ax.set_xticklabels([f"{st}\n{v:.2f}" for st, v in ratio["ratio"].items()], fontsize=11, rotation=35, ha="right")
 ax.set_title("Unlabeled:labeled cell ratio per study (samples with author labels)", fontsize=13)
 ax.legend(frameon=False, fontsize=11); ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(f"{FIG}/unlabeled_ratio_by_study.png", dpi=200); plt.close(fig)
