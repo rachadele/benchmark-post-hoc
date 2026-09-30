@@ -11,6 +11,7 @@ qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha
 import glob, os, subprocess, json, hashlib, datetime
 import scipy.io, pandas as pd, numpy as np
 import matplotlib; matplotlib.use("Agg")
+import matplotlib.ticker
 import matplotlib.pyplot as plt
 
 G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
@@ -102,6 +103,7 @@ for xi, st in zip(xs, ratio.index):
                label="sample" if xi == 0 else None)
 ax.axhline(1, color="grey", lw=1, ls=":")
 ax.set_yscale("log"); ax.set_ylabel("unlabeled cells per labeled cell")
+ax.yaxis.set_major_formatter(matplotlib.ticker.FuncFormatter(lambda v, _: f"{v:g}"))  # 0.1, 1, 10 rather than 10^n
 ax.set_xticks(xs); ax.set_xticklabels([f"{st}\n{v:.2f}" for st, v in ratio["ratio"].items()], fontsize=11, rotation=35, ha="right")
 ax.set_title("Unlabeled:labeled cell ratio per study (samples with author labels)", fontsize=13)
 ax.legend(frameon=False, fontsize=11); ax.spines[["top", "right"]].set_visible(False)
