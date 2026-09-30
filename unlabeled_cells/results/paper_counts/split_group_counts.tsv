@@ -1,0 +1,29 @@
+study	region	time point	treatment	genotype	samples	labeled	barcodes
+GSE124952			cocaine		1	1265	1611
+GSE124952			saline		1	3784	5079
+GSE124952	core of nucleus accumbens				3	10532	11992
+GSE124952	core of nucleus accumbens		cocaine		5	10813	13281
+GSE124952	core of nucleus accumbens		saline		5	7265	9652
+GSE181021.2	prefrontal cortex				2	5303	12417
+GSE181021.2	prefrontal cortex		Setd1a CRISPR-Cas9		2	3694	9332
+GSE185454	hippocampus (DG)		HDACi - CFC		2	7603	9615
+GSE185454	hippocampus (DG)		HDACi - Context		1	0	6116
+GSE185454	hippocampus (DG)		Veh - CFC		2	7178	9206
+GSE185454	hippocampus (DG)		Veh - Context		1	0	5386
+GSE199460.2	brain				5	283	40969
+GSE214244.1	entorhinal cortex			AppNL-G-F/NL-G-F	2	23965	32849
+GSE214244.1	entorhinal cortex			wild type genotype	2	16804	25201
+GSE247339.1	Ammon's horn	21d	T4		2	5382	22000
+GSE247339.1	Ammon's horn	21d	TBI		4	15064	42003
+GSE247339.1	Ammon's horn	21d	sham		3	1746	28315
+GSE247339.1	Ammon's horn	24h	T4		3	6555	18476
+GSE247339.1	Ammon's horn	24h	TBI		3	6657	15123
+GSE247339.1	Ammon's horn	7d	T4		3	6214	18375
+GSE247339.1	Ammon's horn	7d	TBI		3	7021	31314
+GSE247339.2	cerebral cortex	21d	T4		2	5435	13522
+GSE247339.2	cerebral cortex	21d	TBI		3	10283	20457
+GSE247339.2	cerebral cortex	21d	sham		3	3534	32141
+GSE247339.2	cerebral cortex	24h	T4		3	6824	17064
+GSE247339.2	cerebral cortex	24h	TBI		3	6115	16052
+GSE247339.2	cerebral cortex	7d	T4		3	4808	16415
+GSE247339.2	cerebral cortex	7d	TBI		3	7753	25217
