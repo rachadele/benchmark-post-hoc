@@ -11,6 +11,7 @@ Writes to results/gse199460/:
   GSE199460.2.celltypes.from_geo.tsv  labels in Gemma CTA format (sample_id, cell_id, cell_type), matched cells only
   match_per_sample.tsv                per sample: GEO cells, matched to Gemma barcodes, unmatched, Gemma barcodes,
                                       current Gemma labels, and agreement with the current labels
+  cross_match.tsv                     barcodes of each GEO sample found in each Gemma sample (sample swap check)
   manifest.json
 """
 import os, glob, gzip, json, hashlib, datetime, subprocess
@@ -63,6 +64,15 @@ per = per.merge(mex.groupby("sample_id").size().rename("gemma_barcodes").reset_i
 per = per.merge(cur.groupby("sample_id").size().rename("gemma_labels_current").reset_index(), on="sample_id", how="left")
 per.to_csv(f"{OUT}/match_per_sample.tsv", sep="\t", index=False)
 
+# cross-match: barcodes of each GEO sample found in each Gemma sample (detects sample swaps; chance overlap
+# between two 10x libraries is ~1% of cells)
+gemma_names = dict(zip(meta["sample_id"], meta["sample_name"]))
+x = geo[["geo_prefix", "cell_id"]].merge(mex[["sample_id", "cell_id"]], on="cell_id")
+x["gemma_sample"] = x["sample_id"].map(gemma_names) + " (" + x["sample_id"] + ")"
+cross = pd.crosstab(x["geo_prefix"], x["gemma_sample"])
+cross.insert(0, "geo_cells", geo.groupby("geo_prefix").size())
+cross.to_csv(f"{OUT}/cross_match.tsv", sep="\t")
+
 git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True).stdout.strip()
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "inputs": inputs,
            "sample_alias": SAMPLE_ALIAS, "data_version": os.path.basename(G),
@@ -70,4 +80,4 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "git_commit": git("rev-parse", "HEAD"),
            "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__)))},
           open(f"{OUT}/manifest.json", "w"), indent=1)
-print(per.to_string(index=False))
+print(per.to_string(index=False)); print(cross.to_string())
