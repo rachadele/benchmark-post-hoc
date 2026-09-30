@@ -64,10 +64,21 @@ process THRESHOLD_SWEEP {
     "${params.python} ${projectDir}/bin/threshold_sweep.py --outdir . --figdir ."
 }
 
+process UNKNOWN_RATE {
+    // eval-pipeline cutoff test: share of labeled vs author-unlabeled cells called "unknown", by method and study
+    publishDir "${params.outdir}/results/unknown_rate", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/unknown_rate.py --outdir . --figdir . --results ${params.unknown_rate_results}"
+}
+
 workflow {
     qc = QC_LABELED_VS_UNLABELED()
     split = SPLIT_COMPOSITION(qc.qc)
     COMPARE_PAPER_COUNTS(qc.qc, split.split, file(params.paper))
     UNANNOTATED_CELLS(file(params.qc_counts))
     THRESHOLD_SWEEP()
+    UNKNOWN_RATE()
 }
