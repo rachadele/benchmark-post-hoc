@@ -1,12 +1,9 @@
 {
- "timestamp": "2026-09-30T09:10:13",
- "caveats": {
-  "GSE199460.2": "author labels cover a vascular subset only"
- },
+ "timestamp": "2026-09-30T11:28:49",
+ "caveats": {},
  "skipped_samples": [
   "GSE185454/1010396: no author labels",
   "GSE185454/1010398: no author labels",
-  "GSE199460.2/1161380: no author labels",
   "GSE214244.1/1161367: empty matrix",
   "GSE247339.1/1051940: no author labels",
   "GSE247339.1/1051947: no author labels",
@@ -63,11 +60,13 @@
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010395_GSM5615604/barcodes.tsv.gz": "ecc8d78cbf103208b47dcb953838682bf1e57ae1472a327e3d7a5e663b127f18",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010397_GSM5615605/matrix.mtx.gz": "8b67d1ff09acf45a397c861b3fe6f0580aa14f0a2723663cecfcee6e0a4f01b4",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010397_GSM5615605/barcodes.tsv.gz": "e056994e2672299d579a2f0847a7f2991a35b5e0f32dad06a28397e5cbce5d0c",
-  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "aa9a46be230963d336667f9a88b83968fc867579b9296ed754d312c9f424ac8b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "5d4319755da6d52053cdf1acf69f9b7dae2471bc0d81601adb2af56a1b4952d2",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161378_EAE1_CD31/matrix.mtx.gz": "3cd51aac9d19a5bf1e9dc3a2d2ca8ed01eadb430fc7621f520bdcbc960da3514",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161378_EAE1_CD31/barcodes.tsv.gz": "8599cb681e6da0131eabf5c825bed3e5cadca9c15612f47067bc9647a34558ca",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161379_CTL2_CD31/matrix.mtx.gz": "771213fdc3a12910259b5f6b21d62ecd9c6a74b08e650279fcb60baf0676ebbc",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161379_CTL2_CD31/barcodes.tsv.gz": "7b84ee760de16bd400f124677a859e411cd85c5f9225bfb1ce537fbffd5636fa",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161380_EAE2_CD31/matrix.mtx.gz": "9280c335eaed54eba434f2a0b068214a53c5592bacdbf53b97366f539d011ef8",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161380_EAE2_CD31/barcodes.tsv.gz": "2329e900e37f849d3dc181ffe9a6a74e1799ea8ca482c05fc9cc25aeeaa831e8",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161381_CTL3_CD31/matrix.mtx.gz": "7c77fbafdb3d47122d40a710acca617b7f5a2743a8ef2a44a32232aae236d837",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161381_CTL3_CD31/barcodes.tsv.gz": "c5fd3bd34c7957a25fd6357f266c7255f04fc4069b51f0d716cac0d449a2cbd9",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/matrix.mtx.gz": "2bdf5e5cbae3f2c71ae7915e141eafd6bfa15a7b615e1fe2ba17bccb243ad7ed",
@@ -156,7 +155,7 @@
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051980_GSM7887386/matrix.mtx.gz": "7ba9102b27eb82b59223936ae86180fb32fa14d6f0d8b28fadf3d231bf9724f6",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051980_GSM7887386/barcodes.tsv.gz": "0b3dffba370573ca912fa656f10112f5a9f5a5b9f4afc59027e5e7ca21227695"
  },
- "git_commit": "e0c741d8637594aec7796ab36c1ebadb414cfec6",
+ "git_commit": "b14eb2cdd80e912c5b5530e8a5d0a84b4a2f160f",
  "script_uncommitted_changes": false,
  "data_version": "study_names_mouse.txt_author_true_process_samples_true"
 }
