@@ -1,6 +1,6 @@
 # Reported cell counts and QC, seven mouse studies
 
-Read from the paper PDFs in Zotero collection UHSIQ3MT (main text only, no supplements, no web). "–" means not stated. Disk labeled counts come from `results/paper_counts/paper_vs_disk.tsv`, and split contents (region, age, condition) from `results/paper_counts/split_group_counts.tsv`.
+Read from the paper PDFs in Zotero collection UHSIQ3MT (main text only; the supplements are not in Zotero; no web). "–" means not stated. Disk labeled counts come from `results/paper_counts/paper_vs_disk.tsv`, and split contents (region, age, condition) from `results/paper_counts/split_group_counts.tsv`.
 
 | Study | Paper | Final cells (paper) | Labeled on disk | Paper and Gemma match? | Min genes | Max genes | Min UMIs | Max mito | Doublets | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Read from the paper PDFs in Zotero collection UHSIQ3MT (main text only, no suppl
 | GSE181021.2 | Chen 2022, Sci Adv | 8,997 PFC (5,303 WT, 3,694 Setd1a+/-) | 8,997 | Yes, exact | 800 | – | none | 10% | – | .2 = PFC; cites GSE181027 |
 | GSE185454 | Burns 2022, PNAS | 15,339 nuclei | 14,781 | Close (disk −4%) | – | – | – | – | DoubletFinder | Unlabeled samples are the Context groups (Gemma metadata) |
 | GSE199460.2 | Fournier 2023, Neurol Neuroimmunol Neuroinflamm | 28,573 ECs, CD31-enriched, 5 samples | 283 | No (disk ~1%) | 750 | 5,500 | – | 25% | – | Labels are EC-only |
-| GSE214244.1 | Gaunt 2023, J Neuroinflammation | 83,332 nuclei, 8 samples (EC and DCN) | 30,113 | Plausible: .1 = entorhinal cortex, 40,769 labeled (49% of the EC+DCN total) | – | – | – | 5% | DoubletFinder v2.0.3 | One EC sample has an all-zero matrix in Gemma |
-| GSE247339.1/.2 | Zhang 2024, BBA Mol Basis Dis | 133,523 across 54 samples (both splits) | 48,639 / 44,752 | Unclear: .1 = hippocampus, .2 = cortex. Gemma has sham at 21d only (41 samples vs 54) | 200 | 3,000 | 300 | 15% | – | Drop-seq; per-sample counts in Suppl Fig S1 (requested) |
+| GSE214244.1 | Gaunt 2023, J Neuroinflammation | 83,332 nuclei, 8 samples (EC and DCN) | 30,113 | Plausible: .1 = entorhinal cortex, 40,769 labeled (49% of the EC+DCN total) | – | – | – | 5% | DoubletFinder v2.0.3 | One EC sample has an all-zero matrix in Gemma. EC vs DCN split not given (Fig S3 not available) |
+| GSE247339.1/.2 | Zhang 2024, BBA Mol Basis Dis | 133,523 across 54 samples (both splits) | 48,639 / 44,752 | No: .1 = hippocampus, .2 = cortex, together 70% of the paper. Gemma lacks sham at 24h and 7d (12 samples), so it has 41 samples vs 54 | 200 | 3,000 | 300 | 15% | – | Drop-seq. Paper has sham at all timepoints. Suppl Fig S1 not available |
 
 The paper gene minimums line up with the floors that separate unlabeled cells in `results/threshold_sweep/`: 200 for GSE247339 and 800 for GSE181021 (750 in the sweep).
