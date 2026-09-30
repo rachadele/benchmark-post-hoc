@@ -45,7 +45,7 @@ Rerun `unannotated_cells.py` when new masks land in `qc_counts/` or in the pipel
 
 `figures/masked_unannotated.png` (question 3) shows one bar per study with its masked cells split into unannotated (orange) and annotated (green). Labels give both counts and the unannotated share.
 
-`figures/unannotated_predicted_<level>.png` (question 2) has one panel per study with pipeline predictions. Each bar is a predicted cell type at that level (family, class or subclass), split into masked and unmasked unannotated cells. Labels give the count, the share of all unannotated cells, and the masked share within the type.
+`figures/unannotated_predicted/unannotated_predicted_<level>.png` (question 2) has one panel per study with pipeline predictions. Each bar is a predicted cell type at that level (family, class or subclass), split into masked and unmasked unannotated cells. Labels give the count, the share of all unannotated cells, and the masked share within the type.
 
 `figures/qc_labeled_vs_unlabeled.png` (question 4) compares per-cell UMIs and detected genes of labeled and unlabeled cells per study. It is described in `docs/UNLABELED_CELLS_QC.md`.
 

@@ -11,7 +11,7 @@ Outputs (tables + manifest in results/unannotated/, figures in figures/):
   unannotated_masked_counts.tsv       per study: unannotated cells masked vs unmasked (question 1);
                                       masked cells unannotated vs annotated (question 3)
   unannotated_predicted_celltypes.tsv per study, level, predicted type, mask status: cell counts (question 2)
-  unannotated_masked.png (q1), masked_unannotated.png (q3), unannotated_predicted_<level>.png (q2)
+  unannotated_masked.png (q1), masked_unannotated.png (q3), unannotated_predicted/unannotated_predicted_<level>.png (q2)
   manifest.json                       sha256 of every input, git commit, data version, timestamp
 """
 import glob, os, subprocess, gzip, json, hashlib, datetime
@@ -29,6 +29,7 @@ UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlab
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f"{ROOT}/results/unannotated"  # tables + manifest
 FIG = f"{ROOT}/figures"
+os.makedirs(f"{FIG}/unannotated_predicted", exist_ok=True)
 KEY = ["sample_id", "cell_id"]
 C_MASK, C_UNMASK = "#d95f02", "#8c8c8c"
 
@@ -192,6 +193,6 @@ for l in LEVELS:
         ax.set_xlim(0, w["total"].max() * 1.8); ax.set_xlabel("unannotated cells")
         ax.set_title(f"{s}: predicted {l} of {n:,} unannotated cells", fontsize=10)
         ax.legend(frameon=False, fontsize=8, loc="lower right"); ax.spines[["top", "right"]].set_visible(False)
-    fig.tight_layout(); fig.savefig(f"{FIG}/unannotated_predicted_{l}.png", dpi=200); plt.close(fig)
+    fig.tight_layout(); fig.savefig(f"{FIG}/unannotated_predicted/unannotated_predicted_{l}.png", dpi=200); plt.close(fig)
 
 print(counts.T.to_string())
