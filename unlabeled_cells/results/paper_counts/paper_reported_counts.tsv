@@ -1,5 +1,5 @@
 study	paper	paper_final_cells	paper_scope	min_genes	max_genes	min_umis	max_mito_pct	doublets	source
-GSE124952	Bhattacherjee 2019	24822	all samples (11,886 saline + 12,936 cocaine)	800 non-neuronal / 1500 neuronal	4766 (99th pct)		10	manual check	laptop Zotero session, collection UHSIQ3MT; /Users/Rachel/Documents/pavlab/mouse_study_qc_from_papers.md
+GSE124952	Bhattacherjee 2019	24822	all samples (11,886 saline + 12,936 cocaine)	800 non-neuronal / 1500 neuronal	4766 (99th pct)		10	manual check	docs/mouse_study_qc_from_papers.md (Zotero collection UHSIQ3MT)
 GSE181021.2	Chen 2022	8997	PFC (5,303 WT + 3,694 Setd1a+/-); striatum 14,690 separate	800			10	not stated	same
 GSE185454	Burns 2022	15339	all groups, n=2 per group	not stated			not stated	DoubletFinder	same
 GSE199460.2	Fournier 2023	28573	CD31-enriched EC set, 5 samples (whole brain 26,821 separate)	750	5500		25	not stated	same
