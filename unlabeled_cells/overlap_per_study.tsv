@@ -1,0 +1,8 @@
+study	n_mex_cells	n_mex_dup_keys	n_author_rows	n_author_rows_empty_label	n_author_annotated_unique	n_annotated_not_in_mex	n_unannotated_mex	frac_unannotated_mex	mask_file	n_mask_rows	n_mask_dup_keys	n_mex_not_in_mask	n_mask_not_in_mex	n_matched	masked_unannotated	masked_annotated	unmasked_unannotated	unmasked_annotated	n_masked	n_unannotated	frac_unannotated_masked	frac_masked_unannotated	frac_all_masked	odds_ratio	fisher_p
+GSE124952	41615	0	33659	0	33659	0	7956	0.1911810645200048	/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/results/mus_musculus_subsample_ref_500_2026-09-29_17-58-45/GSE124952/qc/GSE124952_mask.tsv	41615.0	0.0	0.0	0.0	41615.0	1133.0	1053.0	6823.0	32606.0	2186.0	7956.0	0.1424082453494218	0.5182982616651418	0.05252913612879971	5.1419007744182395	8.703754755228598e-275
+GSE181021.2	21749	0	8997	0	8997	0	12752	0.5863258080831303	MISSING																
+GSE185454	30323	0	14781	0	14781	0	15542	0.5125482307159582	MISSING																
+GSE199460.2	40969	0	283	0	283	0	40686	0.9930923381093022	MISSING																
+GSE214244.1	58050	0	40769	0	40769	0	17281	0.2976916451335056	MISSING																
+GSE247339.1	175606	0	48639	0	48639	0	126967	0.7230219924148378	MISSING																
+GSE247339.2	140868	0	44752	369	44383	0	96485	0.684931993071528	MISSING																
