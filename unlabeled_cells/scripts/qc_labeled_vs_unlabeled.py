@@ -4,7 +4,8 @@
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/qc_labeled_vs_unlabeled.py
 Reads the raw Gemma mex matrices (genes x cells) and the author CTA files. A cell is labeled if its
 (sample_id, cell_id) appears in the author file. Writes per-sample percentiles (10/50/90) to
-qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_study.tsv, the figure
+qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_study.tsv, per-study
+unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.tsv, the figure
 qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/qc_labeled_vs_unlabeled/, figures to figures/.
 """
 import glob, os, subprocess, json, hashlib, datetime
@@ -81,6 +82,15 @@ summ = df[~df["matrix_empty"]].groupby("study", sort=False).agg(
     resid_median_unlabeled=("genes_counts_resid_unlabeled_p50", "median"))
 summ["frac_labeled"] = summ["labeled"] / summ["cells"]
 summ.to_csv(f"{OUT}/qc_labeled_vs_unlabeled_by_study.tsv", sep="\t")
+
+# unlabeled:labeled ratio per study, over samples that go into the benchmark (non-empty matrix, >=1 author label).
+# Used to build the augmented eval-pipeline queries at each study's native ratio.
+b = df[~df["matrix_empty"] & (df["n_labeled"] > 0)].assign(ratio=lambda x: x["n_unlabeled"] / x["n_labeled"])
+ratio = b.groupby("study", sort=False).agg(samples=("sample_id", "size"), labeled=("n_labeled", "sum"),
+                                           unlabeled=("n_unlabeled", "sum"), sample_ratio_min=("ratio", "min"),
+                                           sample_ratio_max=("ratio", "max"))
+ratio.insert(3, "ratio", ratio["unlabeled"] / ratio["labeled"])
+ratio.to_csv(f"{OUT}/unlabeled_ratio_by_study.tsv", sep="\t")
 print(summ.round(2).to_string())
 
 # figure: per-cell QC metrics used by the pipeline mask, labeled vs unlabeled, per study
