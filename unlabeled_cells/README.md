@@ -59,6 +59,10 @@ A floor on detected genes separates unannotated from annotated cells in four of 
 
 The gene counts in `results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv` explain the split. Unannotated cells in GSE247339 have a median of 44 to 83 detected genes, and those in GSE181021.2 and GSE214244.1 have about 600 and 780, all well below the annotated medians. In GSE124952 and GSE185454, unannotated cells have medians of 1,566 and 1,938 genes and overlap heavily with annotated cells, so any floor that keeps the annotated cells also keeps them. Counts alone don't explain why the authors dropped these cells. Doublet removal or excluded clusters are likely reasons, and in GSE199460.2 the author labels cover only vascular cells. The current mask (two-sided MAD, nmads 5) catches almost none of the unannotated cells in any study.
 
+## Paper-reported cell counts
+
+`scripts/compare_paper_counts.py` compares the labeled cells on disk with the final counts in each paper (`results/paper_counts/paper_reported_counts.tsv`, read from the PDFs; output `results/paper_counts/paper_vs_disk.tsv`). GSE181021.2 matches exactly (8,997, the PFC cells). GSE185454 is within 4% (14,781 vs 15,339). GSE124952 has more labeled cells than the paper reports (33,659 vs 24,822). GSE199460.2's 283 labels cover only a sliver of the paper's 28,573 endothelial cells. The paper counts for GSE214244 and GSE247339 span both Gemma splits (83,332 over 8 samples, 133,523 over 54 samples), so each split holds roughly a third to a half of them. The paper thresholds match the sweep: GSE247339 used a 200-gene minimum and GSE181021 an 800-gene minimum, close to the 200 and 750 floors that separated the cells in `results/threshold_sweep/`.
+
 ## Status
 
 Current numbers are in `results/unannotated/unannotated_masked_counts.tsv`. All seven studies have QC masks: GSE124952 from the pipeline, and the other six from `qc_counts/`. Only GSE124952 has predicted cell types. GSE199460.2 has author labels for only a vascular subset, so report it separately.
