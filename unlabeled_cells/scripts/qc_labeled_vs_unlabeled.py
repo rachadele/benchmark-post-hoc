@@ -5,7 +5,7 @@ Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/qc_labeled_vs_u
 Reads the raw Gemma mex matrices (genes x cells) and the author CTA files. A cell is labeled if its
 (sample_id, cell_id) appears in the author file. Writes per-sample percentiles (10/50/90) to
 qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_study.tsv, per-study
-unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.tsv, the figure
+unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.tsv and .png, the figure
 qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/qc_labeled_vs_unlabeled/, figures to figures/.
 """
 import glob, os, subprocess, json, hashlib, datetime
@@ -91,6 +91,22 @@ ratio = b.groupby("study", sort=False).agg(samples=("sample_id", "size"), labele
                                            sample_ratio_max=("ratio", "max"))
 ratio.insert(3, "ratio", ratio["unlabeled"] / ratio["labeled"])
 ratio.to_csv(f"{OUT}/unlabeled_ratio_by_study.tsv", sep="\t")
+
+# figure: unlabeled:labeled ratio per study (bar) with one dot per sample, log scale
+fig, ax = plt.subplots(figsize=(9, 5.5))
+xs = np.arange(len(ratio))
+ax.bar(xs, ratio["ratio"], color="#d95f02", alpha=0.6, width=0.6, label="study (pooled over samples)")
+for xi, st in zip(xs, ratio.index):
+    r = b.loc[b["study"] == st, "ratio"].values
+    ax.scatter(xi + np.random.default_rng(0).uniform(-0.18, 0.18, len(r)), r, s=22, color="black", zorder=3,
+               label="sample" if xi == 0 else None)
+    ax.text(xi, ratio.loc[st, "ratio"] * 1.15, f"{ratio.loc[st, 'ratio']:.2f}", ha="center", fontsize=11)
+ax.axhline(1, color="grey", lw=1, ls=":")
+ax.set_yscale("log"); ax.set_ylabel("unlabeled cells per labeled cell")
+ax.set_xticks(xs); ax.set_xticklabels(ratio.index, rotation=35, ha="right", fontsize=12)
+ax.set_title("Unlabeled:labeled cell ratio per study (samples with author labels)", fontsize=13)
+ax.legend(frameon=False, fontsize=11); ax.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(f"{FIG}/unlabeled_ratio_by_study.png", dpi=200); plt.close(fig)
 print(summ.round(2).to_string())
 
 # figure: per-cell QC metrics used by the pipeline mask, labeled vs unlabeled, per study
