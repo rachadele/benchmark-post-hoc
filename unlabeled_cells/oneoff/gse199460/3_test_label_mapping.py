@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Check that every GSE199460.2 author label maps through the eval pipeline's relabel and aggregation steps.
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/gse199460_test_label_mapping.py
+Run (one-off, not part of main.nf): /home/rschwartz/anaconda3/envs/scanpyenv/bin/python oneoff/gse199460/3_test_label_mapping.py
 Uses the eval pipeline's own bin/utils.py relabel() and aggregate_labels() (census-map-fixes worktree), the
 query relabel table that params.mm.json points at (primary checkout meta/relabel_mus_musculus/), and each
 census map (relabel_r) in turn. Mirrors process_query.py: relabel on cell_type -> subclass, fail on NaN
@@ -20,7 +20,7 @@ H5 = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_aut
 RELABEL_Q = f"{NEP}/meta/relabel_mus_musculus/GSE199460.2_relabel.tsv"  # params.mm.json relabel_q (both branches)
 CENSUS_MAPS = {"census-map-fixes": f"{WT}/meta/census_map_mouse_author.tsv", "primary": f"{NEP}/meta/census_map_mouse_author.tsv"}
 REF_KEYS = ["subclass", "class", "family", "global"]
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/gse199460", help="tables + manifest")
 args = ap.parse_args()

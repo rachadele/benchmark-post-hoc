@@ -1,11 +1,11 @@
 #!/usr/bin/env python
 """Apply the barcode-matched GEO author labels to the local GSE199460.2 benchmark inputs and rebuild its h5ads.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/gse199460_apply_fix.py
+Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python oneoff/gse199460/2_apply_fix.py
 Local fix only (Gemma itself: PavlidisLab/GemmaCuration#651). Steps, in the get_gemma_data.nf outdir:
   1. back up cell_type_assignments/GSE199460.2.celltypes.tsv, metadata_standardized/GSE199460.2/ and
      h5ad/GSE199460.2/ to get_gemma_data.nf/GSE199460.2_pre_geo_fix_backup_<date>/ (refuses if it exists)
-  2. write the CTA from results/gse199460/GSE199460.2.celltypes.from_geo.tsv (bin/gse199460_match_labels.py)
+  2. write the CTA from results/gse199460/GSE199460.2.celltypes.from_geo.tsv (oneoff/gse199460/1_match_labels.py)
   3. swap disease/BioSource for 1161378 and 1161382, whose control/EAE condition is swapped in Gemma
      (author CTL1 = 1161378 "EAE1_CD31", author EAE1 = 1161382 "CTL1_CD31"). Sample names are left as in Gemma.
   4. remove the old h5ads and rebuild with get_gemma_data.nf/bin/regenerate_h5ads_from_local_cta.sh
@@ -20,7 +20,7 @@ GD = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf"
 OUTDIR = f"{GD}/study_names_mouse.txt_author_true_process_samples_true"
 STUDY = "GSE199460.2"
 SWAP = ("1161378", "1161382")  # condition swapped in Gemma
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 NEW_CTA = f"{ROOT}/results/gse199460/{STUDY}.celltypes.from_geo.tsv"
 BACKUP = f"{GD}/{STUDY}_pre_geo_fix_backup_{datetime.date.today():%Y%m%d}"
 

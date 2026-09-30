@@ -12,3 +12,15 @@ Read from the paper PDFs in Zotero collection UHSIQ3MT (main text only; the supp
 | GSE247339.1/.2 | Zhang 2024, BBA Mol Basis Dis | 133,523 across 54 samples (both splits) | 48,639 / 44,752 | Can't compare: the paper pools both tissues, and its 12 sham 24h/7d samples are in GSE180862 (Arneson 2022), not GSE247339 | 200 | 3,000 | 300 | 15% | – | Drop-seq. .1 = hippocampus, .2 = cortex. Sham 24h/7d are reused from GSE180862 (GSM5473764-69, 80-87), so GSE247339 holds 41 of 54 samples. Sham 21d rep2/rep3 in each tissue were mixed up in GEO; the corrected ground truth (2026-09-02) leaves them unlabeled, and our analyses exclude them |
 
 The paper gene minimums line up with the floors that separate unlabeled cells in `results/threshold_sweep/`: 200 for GSE247339 and 800 for GSE181021 (750 in the sweep).
+
+## How this document was made (not fully reproducible)
+
+This table was not produced by code in this repo, and it cannot be regenerated from it.
+
+- **Paper numbers**: on 2026-09-30, a separate Claude Code session on Rachel's laptop (reached over Remote Control) read the main-text PDFs from local Zotero storage, collection UHSIQ3MT, using `pdftotext`. It wrote `/Users/Rachel/Documents/pavlab/mouse_study_qc_from_papers.md` on the laptop. That file was copied here word for word (commit 5b7a9da) and later condensed into this table by hand. The PDFs are not in this repo, and no script records the extraction. Numbers were read by an LLM from PDF text, not parsed.
+- **Supplements**: not read. None of the supplements are in Zotero, so per-sample counts that exist only in supplements (Gaunt Fig S3, Zhang Suppl Fig S1, Bhattacherjee Suppl Fig 1) are missing.
+- **GEO lookups**: the laptop session checked the GEO sample lists for GSE124952, GSE247339, GSE214244, GSE199460 and GSE181021/GSE181027 (a few text-view queries). On the server, subagents found the GSE180862 sham samples and the GSE199460 annotation files. These lookups were not scripted.
+- **Disk-side numbers** (labeled counts, split contents, paper vs disk) come from `main.nf` outputs: `results/paper_counts/paper_vs_disk.tsv` and `split_group_counts.tsv`. `assets/paper_reported_counts.tsv` holds the paper numbers used there, transcribed from this table.
+
+To check a value, open the cited paper section. Treat this table as curated notes, not a pipeline output.
+

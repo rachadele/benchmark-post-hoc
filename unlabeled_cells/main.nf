@@ -1,9 +1,9 @@
 #!/usr/bin/env nextflow
 // Regenerates every table and figure in this repo, in dependency order.
-// Usage: nextflow run main.nf [-profile slurm] [--check_gse199460 true]
+// Usage: nextflow run main.nf [-profile slurm]
 // Inputs (absolute paths inside bin/ scripts): get_gemma_data.nf mouse outdir (mex, author CTAs, sample
 // metadata), sc-annotation-pipeline QC masks, qc_counts/ local QC flags, assets/paper_reported_counts.tsv.
-// The one-time GSE199460.2 fix (scripts/gse199460_apply_fix.py) rewrites shared inputs and is NOT part of this.
+// The one-off GSE199460.2 label fix lives in oneoff/gse199460/ and is NOT part of this workflow.
 nextflow.enable.dsl = 2
 
 process QC_LABELED_VS_UNLABELED {
@@ -64,34 +64,10 @@ process THRESHOLD_SWEEP {
     "${params.python} ${projectDir}/bin/threshold_sweep.py --outdir . --figdir ."
 }
 
-process GSE199460_MATCH_LABELS {
-    // match the GEO author labels to Gemma barcodes by barcode overlap
-    publishDir "${params.outdir}/results/gse199460", mode: 'copy'
-    input:
-    path geo
-    output:
-    path '*'
-    script:
-    "${params.python} ${projectDir}/bin/gse199460_match_labels.py --outdir . --geo ${geo}"
-}
-
-process GSE199460_TEST_LABEL_MAPPING {
-    // every GSE199460.2 label must map through the eval pipeline's relabel + census map at every level
-    publishDir "${params.outdir}/results/gse199460", mode: 'copy'
-    output:
-    path '*'
-    script:
-    "${params.python} ${projectDir}/bin/gse199460_test_label_mapping.py --outdir ."
-}
-
 workflow {
     qc = QC_LABELED_VS_UNLABELED()
     split = SPLIT_COMPOSITION(qc.qc)
     COMPARE_PAPER_COUNTS(qc.qc, split.split, file(params.paper))
     UNANNOTATED_CELLS(file(params.qc_counts))
     THRESHOLD_SWEEP()
-    if (params.check_gse199460) {
-        GSE199460_MATCH_LABELS(file(params.geo_gse199460))
-        GSE199460_TEST_LABEL_MAPPING()
-    }
 }
