@@ -13,7 +13,7 @@ import pandas as pd
 
 G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
-KEEP = ["region", "BioSource", "time point", "treatment", "genotype", "disease", "cell type"]
+KEEP = ["region", "BioSource", "age", "time point", "treatment", "genotype", "disease", "cell type"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = f"{ROOT}/results/paper_counts"
 QC = f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv"
@@ -36,7 +36,7 @@ cols = ["study", "sample_id", "sample_name"] + [c for c in KEEP if c in df.colum
 df = df[cols].sort_values(["study", "sample_name"])
 df.to_csv(f"{OUT}/split_sample_composition.tsv", sep="\t", index=False)
 
-grp = [c for c in ["region", "time point", "treatment", "genotype"] if c in df.columns]
+grp = [c for c in ["region", "age", "time point", "treatment", "genotype"] if c in df.columns]
 g = df.fillna({c: "" for c in grp}).groupby(["study"] + grp, dropna=False).agg(
     samples=("sample_id", "size"), labeled=("n_labeled", "sum"), barcodes=("n_cells", "sum")).reset_index()
 g = g.loc[:, [c for c in g.columns if not (g[c] == "").all()]]
