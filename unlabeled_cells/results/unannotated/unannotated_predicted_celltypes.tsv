@@ -1,0 +1,72 @@
+study	level	cell_type	mask_status	n_cells
+GSE124952	family	GABAergic interneuron	masked	48
+GSE124952	family	GABAergic interneuron	unmasked	555
+GSE124952	family	astrocyte	masked	68
+GSE124952	family	astrocyte	unmasked	105
+GSE124952	family	brain vascular cell	masked	32
+GSE124952	family	brain vascular cell	unmasked	512
+GSE124952	family	central nervous system macrophage	masked	10
+GSE124952	family	central nervous system macrophage	unmasked	95
+GSE124952	family	glutamatergic neuron	masked	964
+GSE124952	family	glutamatergic neuron	unmasked	5179
+GSE124952	family	oligodendrocyte	masked	11
+GSE124952	family	oligodendrocyte	unmasked	377
+GSE124952	class	Cajal-Retzius cell	unmasked	6
+GSE124952	class	L2/3-6 intratelencephalic projecting glutamatergic neuron	masked	912
+GSE124952	class	L2/3-6 intratelencephalic projecting glutamatergic neuron	unmasked	3666
+GSE124952	class	VIP GABAergic interneuron	unmasked	8
+GSE124952	class	astrocyte	masked	68
+GSE124952	class	astrocyte	unmasked	105
+GSE124952	class	brain vascular cell	masked	32
+GSE124952	class	brain vascular cell	unmasked	512
+GSE124952	class	deep layer non-IT	masked	25
+GSE124952	class	deep layer non-IT	unmasked	669
+GSE124952	class	hippocampal neuron	masked	27
+GSE124952	class	hippocampal neuron	unmasked	838
+GSE124952	class	lamp5 GABAergic cortical interneuron	masked	40
+GSE124952	class	lamp5 GABAergic cortical interneuron	unmasked	386
+GSE124952	class	microglial cell	masked	10
+GSE124952	class	microglial cell	unmasked	95
+GSE124952	class	oligodendrocyte	masked	11
+GSE124952	class	oligodendrocyte	unmasked	377
+GSE124952	class	pvalb GABAergic cortical interneuron	masked	5
+GSE124952	class	pvalb GABAergic cortical interneuron	unmasked	53
+GSE124952	class	sncg GABAergic cortical interneuron	masked	2
+GSE124952	class	sncg GABAergic cortical interneuron	unmasked	49
+GSE124952	class	sst GABAergic cortical interneuron	masked	1
+GSE124952	class	sst GABAergic cortical interneuron	unmasked	59
+GSE124952	subclass	CA1-prosubiculum hippocampal neuron	masked	11
+GSE124952	subclass	CA1-prosubiculum hippocampal neuron	unmasked	448
+GSE124952	subclass	Cajal-Retzius cell	unmasked	6
+GSE124952	subclass	L2/3-6 intratelencephalic projecting glutamatergic neuron	masked	912
+GSE124952	subclass	L2/3-6 intratelencephalic projecting glutamatergic neuron	unmasked	3666
+GSE124952	subclass	L5 extratelencephalic projecting glutamatergic cortical neuron	unmasked	4
+GSE124952	subclass	L6b glutamatergic cortical neuron	masked	4
+GSE124952	subclass	L6b glutamatergic cortical neuron	unmasked	57
+GSE124952	subclass	VIP GABAergic interneuron	unmasked	8
+GSE124952	subclass	astrocyte	masked	68
+GSE124952	subclass	astrocyte	unmasked	105
+GSE124952	subclass	corticothalamic-projecting glutamatergic cortical neuron	masked	21
+GSE124952	subclass	corticothalamic-projecting glutamatergic cortical neuron	unmasked	607
+GSE124952	subclass	dentate gyrus neuron	masked	15
+GSE124952	subclass	dentate gyrus neuron	unmasked	314
+GSE124952	subclass	endothelial cell	masked	30
+GSE124952	subclass	endothelial cell	unmasked	473
+GSE124952	subclass	lamp5 GABAergic cortical interneuron	masked	40
+GSE124952	subclass	lamp5 GABAergic cortical interneuron	unmasked	386
+GSE124952	subclass	microglial cell	masked	10
+GSE124952	subclass	microglial cell	unmasked	95
+GSE124952	subclass	near-projecting glutamatergic cortical neuron	unmasked	1
+GSE124952	subclass	oligodendrocyte	masked	11
+GSE124952	subclass	oligodendrocyte	unmasked	377
+GSE124952	subclass	pvalb GABAergic cortical interneuron	masked	5
+GSE124952	subclass	pvalb GABAergic cortical interneuron	unmasked	53
+GSE124952	subclass	smooth muscle cell	unmasked	27
+GSE124952	subclass	sncg GABAergic cortical interneuron	masked	2
+GSE124952	subclass	sncg GABAergic cortical interneuron	unmasked	49
+GSE124952	subclass	sst GABAergic cortical interneuron	masked	1
+GSE124952	subclass	sst GABAergic cortical interneuron	unmasked	59
+GSE124952	subclass	subiculum-prosubiculum hippocampal neuron	masked	1
+GSE124952	subclass	subiculum-prosubiculum hippocampal neuron	unmasked	76
+GSE124952	subclass	vascular leptomeningeal cell	masked	2
+GSE124952	subclass	vascular leptomeningeal cell	unmasked	12
