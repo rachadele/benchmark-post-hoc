@@ -1,0 +1,18 @@
+{
+ "timestamp": "2026-09-30T11:04:12",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline/meta/relabel_mus_musculus/GSE199460.2_relabel.tsv": "9052b6475e50966d5261f84c7f5dc0156f0db98d2ada20ed6c7202d85e580d4f",
+  "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes/meta/census_map_mouse_author.tsv": "ab4eab7f3b6657c570c9713421e30c83caf712971cee924d912f8f141aa27a9d",
+  "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline/meta/census_map_mouse_author.tsv": "4e377c8f02a614970dd4858df7e28dc5c1bcf70359f4712304aa51945339922b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161378_EAE1_CD31.h5ad": "956288162aed96866e42f23e409e1ed8c55bda68fc2fdc63d101b205c4cc15a5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161379_CTL2_CD31.h5ad": "fa712ae95fec77995ee709213ed352312df76bcbfcb98402f7b0eac1958d7c9f",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161380_EAE2_CD31.h5ad": "1983445b1882d32bb86b6cfe4c1d0d7a82a5b404d5b181bb8acb9544d27f6fb1",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161381_CTL3_CD31.h5ad": "df4c24de91f39c0292f83a8a25d9ba9496d8573a425e6b14ca576ceb89471957",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161382_CTL1_CD31.h5ad": "5da967a4bad80406d25aa71ec84019600635b4ce89d50e895c5c0de8d948a2cd"
+ },
+ "passed": true,
+ "utils_from": "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes/bin/utils.py",
+ "utils_sha256": "f65b36295979f26b87ec425c27205ea2b117df71feeb853e6ccfcdbb7b412f90",
+ "git_commit": "7077740de99a84edbc9dc388b427d0bf2f3a0c7d",
+ "script_uncommitted_changes": false
+}
