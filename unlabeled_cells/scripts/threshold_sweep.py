@@ -13,7 +13,7 @@ target other failure modes.
 
 Scored samples: non-empty matrix and at least one author label. GSE199460.2 is included but flagged:
 its author file covers only a vascular subset, so its unannotated cells are not QC rejects
-(see docs/UNLABELED_CELLS_QC.md).
+(see docs/mouse_study_qc_from_papers.md).
 For each study and rule: caught = unannotated cells masked / all unannotated; lost = annotated cells
 masked / all annotated. Outputs: results/threshold_sweep/threshold_sweep.tsv, manifest.json,
 figures/threshold_sweep.png.
