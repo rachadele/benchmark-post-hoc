@@ -5,12 +5,14 @@ Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/match_gse199460
 Input: external/GSE199460/GSE199460_cell_annotation.meta_data.cd31_selection.csv.gz, downloaded from
 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE199nnn/GSE199460/suppl/ (Seurat meta.data; row names are
 <sample>_<barcode>). The file names its fifth sample "EAE3", but the only remaining CD31 EAE library is
-EAE2_CD31 (GSM5973623), so EAE3 is mapped to EAE2_CD31 (see SAMPLE_ALIAS).
-Gemma samples are matched by sample_name "<prefix>_CD31" from the standardized sample metadata.
+EAE2_CD31 (GSM5973623).
+Samples are matched by barcodes, not names: each GEO sample goes to the Gemma sample holding most of its
+barcodes. Name-based matching ("<prefix>_CD31") is wrong for 4 of 5 samples (the names are swapped between the
+author file and Gemma/GEO), and it is what produced Gemma's current 283 labels, which are chance barcode collisions.
 Writes to results/gse199460/:
   GSE199460.2.celltypes.from_geo.tsv  labels in Gemma CTA format (sample_id, cell_id, cell_type), matched cells only
-  match_per_sample.tsv                per sample: GEO cells, matched to Gemma barcodes, unmatched, Gemma barcodes,
-                                      current Gemma labels, and agreement with the current labels
+  match_per_sample.tsv                per GEO sample: author condition, name-based vs barcode-based Gemma sample,
+                                      cells matched, current Gemma labels overlapping
   cross_match.tsv                     barcodes of each GEO sample found in each Gemma sample (sample swap check)
   manifest.json
 """
@@ -32,11 +34,10 @@ inputs = {GEO: sha(GEO)}
 geo = pd.read_csv(GEO, index_col=0)
 geo["geo_prefix"] = geo.index.str.split("_").str[0]
 geo["cell_id"] = geo.index.str.split("_", n=1).str[1]
-geo["sample_name"] = geo["geo_prefix"].replace(SAMPLE_ALIAS) + "_CD31"
+geo["sample_name_by_name"] = geo["geo_prefix"].replace(SAMPLE_ALIAS) + "_CD31"  # naive name-based mapping
 
 mp = f"{G}/metadata_standardized/{STUDY}/{STUDY}_sample_meta_std.tsv"; inputs[mp] = sha(mp)
 meta = pd.read_csv(mp, sep="\t", dtype=str)[["sample_id", "sample_name"]]
-geo = geo.merge(meta, on="sample_name", how="left")
 
 # Gemma barcodes per sample
 bcs = []
@@ -47,6 +48,13 @@ for d in sorted(glob.glob(f"{G}/mex/{STUDY}/*/")):
         bcs += [(sid, l.strip()) for l in f if l.strip()]
 mex = pd.DataFrame(bcs, columns=["sample_id", "cell_id"]).assign(in_gemma=True)
 
+# map each GEO sample to the Gemma sample holding most of its barcodes (names disagree for 4 of 5 samples)
+ov = geo[["geo_prefix", "cell_id"]].merge(mex[["sample_id", "cell_id"]], on="cell_id").groupby(["geo_prefix", "sample_id"]).size()
+best = ov.groupby(level=0).idxmax().map(lambda t: t[1])
+geo["sample_id"] = geo["geo_prefix"].map(best)
+geo = geo.merge(meta, on="sample_id", how="left")
+geo["name_swapped"] = geo["sample_name"] != geo["sample_name_by_name"]
+
 cp = f"{G}/cell_type_assignments/{STUDY}.celltypes.tsv"; inputs[cp] = sha(cp)
 cur = pd.read_csv(cp, sep="\t", dtype=str)[["sample_id", "cell_id", "cell_type"]].rename(columns={"cell_type": "gemma_label"})
 
@@ -55,16 +63,15 @@ m["in_gemma"] = m["in_gemma"].eq(True)
 m.loc[m["in_gemma"], ["sample_id", "cell_id", "cell_types"]].rename(columns={"cell_types": "cell_type"}) \
     .to_csv(f"{OUT}/{STUDY}.celltypes.from_geo.tsv", sep="\t", index=False)
 
-per = m.groupby(["geo_prefix", "sample_name", "sample_id"], dropna=False).agg(
+per = m.groupby(["geo_prefix", "condition", "sample_name_by_name", "sample_name", "sample_id", "name_swapped"], dropna=False).agg(
     geo_cells=("cell_id", "size"), matched=("in_gemma", "sum"),
-    gemma_labeled_overlap=("gemma_label", lambda x: int(x.notna().sum())),
-    labels_agree=("gemma_label", lambda x: int((x == m.loc[x.index, "cell_types"]).sum()))).reset_index()
+    gemma_labeled_overlap=("gemma_label", lambda x: int(x.notna().sum()))).reset_index()
 per["unmatched"] = per["geo_cells"] - per["matched"]
 per = per.merge(mex.groupby("sample_id").size().rename("gemma_barcodes").reset_index(), on="sample_id", how="left")
 per = per.merge(cur.groupby("sample_id").size().rename("gemma_labels_current").reset_index(), on="sample_id", how="left")
 per.to_csv(f"{OUT}/match_per_sample.tsv", sep="\t", index=False)
 
-# cross-match: barcodes of each GEO sample found in each Gemma sample (detects sample swaps; chance overlap
+# cross-match table: barcodes of each GEO sample found in each Gemma sample (detects sample swaps; chance overlap
 # between two 10x libraries is ~1% of cells)
 gemma_names = dict(zip(meta["sample_id"], meta["sample_name"]))
 x = geo[["geo_prefix", "cell_id"]].merge(mex[["sample_id", "cell_id"]], on="cell_id")
