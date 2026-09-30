@@ -7,7 +7,8 @@ query and reference: *.unlabeled_unknown_rate.<cutoff>.tsv.gz (n_unknown per gro
 *.unlabeled_cells.<cutoff>.tsv.gz (per-cell confidence). Groups are "labeled" (author-labeled) and
 "author_unlabeled". Writes unknown_rate_by_method.tsv, unknown_rate_by_study.tsv, cutoff_sweep.tsv
 (unknown fraction of each group at every cutoff, from the per-cell confidence), matched_labeled_rate.tsv
-(unlabeled cells caught when at most 1% and 5% of labeled cells are lost, per method), the figures
+(unlabeled cells caught when at most 1% and 5% of labeled cells are lost, per method), youden_cutoff.tsv (the cutoff
+maximising caught minus lost, per method), the figures
 unknown_rate_by_method.png, unknown_rate_by_study.png and unknown_rate_roc.png, and input sha256s, git commit and
 data version to manifest.json. Tables and manifest go to results/unknown_rate/, figures to figures/.
 """
@@ -105,6 +106,17 @@ for m in METHODS:
 matched = pd.DataFrame(rows)
 matched.to_csv(f"{OUT}/matched_labeled_rate.tsv", sep="\t", index=False)
 
+# table 5: Youden's J per method, the cutoff that maximises caught - lost (the ROC knee)
+rows = []
+for m in METHODS:
+    w = sweep[sweep["method"] == m].pivot(index="cutoff", columns="group", values="frac_unknown")
+    j = w["author_unlabeled"] - w["labeled"]
+    c = j.idxmax()
+    rows.append({"method": m, "youden_cutoff": c, "youden_j": j.loc[c], "frac_labeled_unknown": w.loc[c, "labeled"],
+                 "frac_unlabeled_unknown": w.loc[c, "author_unlabeled"]})
+youden = pd.DataFrame(rows)
+youden.to_csv(f"{OUT}/youden_cutoff.tsv", sep="\t", index=False)
+
 # figure 1: pooled unknown fraction per method, at the cutoff the pipeline ran with
 plt.rcParams.update({"font.size": 14})
 fig, ax = plt.subplots(figsize=(8, 5.5))
@@ -140,14 +152,19 @@ for m in METHODS:
     ax.plot(w_["labeled"], w_["author_unlabeled"], color=MCOLORS[m], lw=2.5, label=m)
     at = w_.loc[CUTOFF]
     ax.scatter([at["labeled"]], [at["author_unlabeled"]], marker="*", s=260, color=MCOLORS[m], edgecolor="black", zorder=3)
+    yj = youden.set_index("method").loc[m]
+    ax.scatter([yj["frac_labeled_unknown"]], [yj["frac_unlabeled_unknown"]], marker="o", s=110, color=MCOLORS[m],
+               edgecolor="black", zorder=3)
+    ax.annotate(f"{yj['youden_cutoff']:.2f}", (yj["frac_labeled_unknown"], yj["frac_unlabeled_unknown"]),
+                xytext=(8, -14), textcoords="offset points", fontsize=12, color=MCOLORS[m])
 ax.plot([0, 1], [0, 1], ls=":", color="grey")
 ax.set_xlabel("fraction of labeled cells called unknown (lost)")
 ax.set_ylabel("fraction of unlabeled cells called unknown (caught)")
-ax.set_title("Caught vs lost as the cutoff rises (star: cutoff run)")
+ax.set_title("Caught vs lost as the cutoff rises\n(star: cutoff run; circle: Youden's J cutoff)")
 ax.legend(frameon=False, loc="lower right"); ax.spines[["top", "right"]].set_visible(False)
 fig.tight_layout(); fig.savefig(f"{FIG}/unknown_rate_roc.png", dpi=200); plt.close(fig)
 
-print(by_method.round(4).to_string()); print(matched.round(4).to_string())
+print(by_method.round(4).to_string()); print(matched.round(4).to_string()); print(youden.round(4).to_string())
 
 # provenance: code from git (this repo and the eval-pipeline branch that produced the inputs), inputs by sha256
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()
