@@ -1,0 +1,56 @@
+{
+ "timestamp": "2026-09-30T10:59:39",
+ "backup": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE199460.2_pre_geo_fix_backup_20260930",
+ "old": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "aa9a46be230963d336667f9a88b83968fc867579b9296ed754d312c9f424ac8b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE199460.2/GSE199460.2_sample_meta_std.tsv": "9d8aa8fa8f61ad549388396263cb6d952613adb9ed9068702e8c2e092f026828"
+ },
+ "new_cta_source": {
+  "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/gse199460/GSE199460.2.celltypes.from_geo.tsv": "7c54f934276dbb48d3aafec3a442a2503049f77bd65d5e214ad9351623547e4c"
+ },
+ "regenerate_returncode": 0,
+ "h5ads": {
+  "1161378": {
+   "file": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161378_EAE1_CD31.h5ad",
+   "n_obs": 4457,
+   "expected": 4457,
+   "sha256": "956288162aed96866e42f23e409e1ed8c55bda68fc2fdc63d101b205c4cc15a5",
+   "disease": "No disease"
+  },
+  "1161381": {
+   "file": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161381_CTL3_CD31.h5ad",
+   "n_obs": 8949,
+   "expected": 8949,
+   "sha256": "df4c24de91f39c0292f83a8a25d9ba9496d8573a425e6b14ca576ceb89471957",
+   "disease": "No disease"
+  },
+  "1161379": {
+   "file": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161379_CTL2_CD31.h5ad",
+   "n_obs": 7342,
+   "expected": 7342,
+   "sha256": "fa712ae95fec77995ee709213ed352312df76bcbfcb98402f7b0eac1958d7c9f",
+   "disease": "No disease"
+  },
+  "1161380": {
+   "file": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161380_EAE2_CD31.h5ad",
+   "n_obs": 3320,
+   "expected": 3320,
+   "sha256": "1983445b1882d32bb86b6cfe4c1d0d7a82a5b404d5b181bb8acb9544d27f6fb1",
+   "disease": "Peak of the disease"
+  },
+  "1161382": {
+   "file": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE199460.2/GSE199460.2_1161382_CTL1_CD31.h5ad",
+   "n_obs": 3852,
+   "expected": 3852,
+   "sha256": "5da967a4bad80406d25aa71ec84019600635b4ce89d50e895c5c0de8d948a2cd",
+   "disease": "Peak of the disease"
+  }
+ },
+ "all_counts_match": true,
+ "new": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "5d4319755da6d52053cdf1acf69f9b7dae2471bc0d81601adb2af56a1b4952d2",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE199460.2/GSE199460.2_sample_meta_std.tsv": "834aa52723b7d6a9d4ae5d208ef0d553f4d6c0e34e5258798ec72c0463bf8c7e"
+ },
+ "git_commit": "8d26cf6c4feece24e39a848f2e9703c2bd32b4d0",
+ "script_uncommitted_changes": false
+}
