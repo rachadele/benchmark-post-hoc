@@ -1,10 +1,11 @@
 %%{init: {"flowchart": {"defaultRenderer": "elk"}}}%%
 flowchart LR
-    G[(Gemma)] --> GD[get_gemma_data.nf] --> MEX["mex + author CTAs<br/>+ sample metadata"]
+    G[(Gemma)] --> GD[get_gemma_data.nf] --> MEX["mex + author CTAs + sample metadata<br/>mouse: 7 studies, human: 4 studies"]
     FIX["GSE199460.2 label fix<br/>gemma-curation-agents/runs/"] -.-> MEX
-    MEX --> QCJ[qc_counts_local.py<br/>sc-annotation QC logic, SLURM] --> QCC[(qc_counts/<br/>QC masks, all 7 studies)]
+    MEX --> QCJ[qc_counts_local.py<br/>sc-annotation QC logic, SLURM] --> QCC[(qc_counts/organism/<br/>QC masks)]
     PDF[paper PDFs + GEO<br/>laptop Claude session] -.-> PAP[(assets/paper_reported_counts.tsv)]
 
+    MEX --> LC[LABEL_COVERAGE]
     MEX --> QC[QC_LABELED_VS_UNLABELED]
     QC --> SPL[SPLIT_COMPOSITION] --> CMP[COMPARE_PAPER_COUNTS]
     PAP --> CMP
@@ -14,11 +15,11 @@ flowchart LR
 
     QC --> RATIO[(unlabeled ratios)] -.-> EXT["unlabeled-cutoff-eval repo<br/>classifier cutoff analyses"]
 
-    QC & SPL & CMP & UN & TH --> RQ[("results/")]
+    LC & QC & SPL & CMP & UN & TH --> RQ[("results/organism/")]
 
     classDef up fill:#dbeafe,stroke:#2563eb
     classDef mid fill:#dcfce7,stroke:#16a34a
     classDef down fill:#fef3c7,stroke:#d97706
     class G,GD,MEX,FIX,QCJ,QCC,PDF,PAP,RATIO,EXT up
-    class QC,SPL,CMP,UN,TH mid
+    class LC,QC,SPL,CMP,UN,TH mid
     class RQ down

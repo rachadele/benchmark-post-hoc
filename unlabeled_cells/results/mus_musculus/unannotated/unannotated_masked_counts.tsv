@@ -1,8 +1,8 @@
 study	n_cells	n_unannotated	mask_source	n_unannotated_not_in_mask	unannotated_masked	unannotated_unmasked	frac_unannotated_masked	n_masked	masked_annotated	frac_masked_unannotated
-GSE124952	41615	7956	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE124952_cell_flags.tsv.gz	0	1133	6823	0.1424082453494218	2186	1053	0.5182982616651418
-GSE181021.2	21749	12752	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE181021.2_cell_flags.tsv.gz	0	879	11873	0.06893036386449185	1421	542	0.6185784658691063
-GSE185454	30323	15542	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE185454_cell_flags.tsv.gz	0	1233	14309	0.07933341912237807	1660	427	0.7427710843373494
-GSE199460.2	40969	13049	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE199460.2_cell_flags.tsv.gz	0	1141	11908	0.0874396505479347	1308	167	0.8723241590214067
-GSE214244.1	45247	15134	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE214244.1_cell_flags.tsv.gz	0	754	14380	0.04982159376238932	888	134	0.8490990990990991
-GSE247339.1	175606	126967	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE247339.1_cell_flags.tsv.gz	0	4795	122172	0.03776571865130309	6061	1266	0.7911235769674971
-GSE247339.2	140868	96485	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE247339.2_cell_flags.tsv.gz	0	3897	92588	0.04038969788049956	3939	42	0.9893373952779894
+GSE124952	41615	7956	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE124952_cell_flags.tsv.gz	0	1133	6823	0.1424082453494218	2186	1053	0.5182982616651418
+GSE181021.2	21749	12752	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE181021.2_cell_flags.tsv.gz	0	879	11873	0.06893036386449185	1421	542	0.6185784658691063
+GSE185454	30323	15542	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE185454_cell_flags.tsv.gz	0	1233	14309	0.07933341912237807	1660	427	0.7427710843373494
+GSE199460.2	40969	13049	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE199460.2_cell_flags.tsv.gz	0	1141	11908	0.0874396505479347	1308	167	0.8723241590214067
+GSE214244.1	45247	15134	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE214244.1_cell_flags.tsv.gz	0	754	14380	0.04982159376238932	888	134	0.8490990990990991
+GSE247339.1	175606	126967	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE247339.1_cell_flags.tsv.gz	0	4795	122172	0.03776571865130309	6061	1266	0.7911235769674971
+GSE247339.2	140868	96485	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE247339.2_cell_flags.tsv.gz	0	3897	92588	0.04038969788049956	3939	42	0.9893373952779894

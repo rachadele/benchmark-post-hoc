@@ -1,5 +1,5 @@
 {
- "timestamp": "2026-10-01T11:14:59",
+ "timestamp": "2026-10-01T12:05:57",
  "unannotated_values_counted": [
   "",
   "na",
@@ -30,7 +30,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE124952/483969_GSM3559981/barcodes.tsv.gz": "e12a8152b09541bf2290cb6a851dfce45c4e8ce95802d532dab6577838a7969c",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE124952/483970_GSM3559991/barcodes.tsv.gz": "676b88132396832365edfcb08c866441e751dd7127d7651ddac2b4b427b323d2",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE124952.celltypes.tsv": "5485523c8a5dc2fb56795dea0d62beb318bd32683acfe04ca691a3b8d130cbc4",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE124952_cell_flags.tsv.gz": "101e25d92abaf5ec5e49c6cb215d139ebdb0b684c78d21d5a5fc78bf2deb3445"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE124952_cell_flags.tsv.gz": "101e25d92abaf5ec5e49c6cb215d139ebdb0b684c78d21d5a5fc78bf2deb3445"
   },
   "GSE181021.2": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE181021.2/1051985_GSM5482103/barcodes.tsv.gz": "0bb9851738df3ff55a892facf21eac34dc6213a8db5a5866b4a7337d2461a59b",
@@ -38,7 +38,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE181021.2/1051987_GSM5482104/barcodes.tsv.gz": "75c78e072f1864e56bcff0b229ca6fae6aed514ed0b13b49f3e93f53b350a84e",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE181021.2/1051988_GSM5482102/barcodes.tsv.gz": "45f2ceadd0b8785922dd0aac7e61f0575949ef3484ec2c220fd1aff7a9ca1884",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE181021.2.celltypes.tsv": "42255dfb0188406047733ab60acefcc80069ba8217f5ff33d34b4c771cb9018b",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE181021.2_cell_flags.tsv.gz": "4c3f6c74e76d6651dc4a71031247cd9ebdcf192733819923d5f050819a833176"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE181021.2_cell_flags.tsv.gz": "4c3f6c74e76d6651dc4a71031247cd9ebdcf192733819923d5f050819a833176"
   },
   "GSE185454": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010393_GSM5615603/barcodes.tsv.gz": "980a6637c331e7daf0a849bc8af597a25a0fb790f0d5f7a643b209306b2f5511",
@@ -48,7 +48,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010397_GSM5615605/barcodes.tsv.gz": "e056994e2672299d579a2f0847a7f2991a35b5e0f32dad06a28397e5cbce5d0c",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010398_GSM5917221/barcodes.tsv.gz": "ccdb34b8bd634c2f6198dc73b87fb812d908bb1b892a6e7f868d6f9b59870a91",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE185454.celltypes.tsv": "7ebf7e0a86d2a0427bb65fcb48aa45f2dc94518b4bff27d57cf1fb19e536f919",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE185454_cell_flags.tsv.gz": "3f67417943a6a099a563b19bf5cedad08e0cd0a4171663ba89fa1d5ee2595d1c"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE185454_cell_flags.tsv.gz": "3f67417943a6a099a563b19bf5cedad08e0cd0a4171663ba89fa1d5ee2595d1c"
   },
   "GSE199460.2": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161378_EAE1_CD31/barcodes.tsv.gz": "8599cb681e6da0131eabf5c825bed3e5cadca9c15612f47067bc9647a34558ca",
@@ -57,7 +57,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161381_CTL3_CD31/barcodes.tsv.gz": "c5fd3bd34c7957a25fd6357f266c7255f04fc4069b51f0d716cac0d449a2cbd9",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/barcodes.tsv.gz": "5651c111d126891a2c13145ec15e7827385940b1ff1dd69b4aac02bc7bd2a17c",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "5d4319755da6d52053cdf1acf69f9b7dae2471bc0d81601adb2af56a1b4952d2",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE199460.2_cell_flags.tsv.gz": "9042f784bd47fad2908a3818dc81155464ead9fe8c1c3766576aa7f9683c8e80"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE199460.2_cell_flags.tsv.gz": "9042f784bd47fad2908a3818dc81155464ead9fe8c1c3766576aa7f9683c8e80"
   },
   "GSE214244.1": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/barcodes.tsv.gz": "3128e332aa4d419a3395dd4e474c741a17b1b2efe7b9c834525ec822d5d6b425",
@@ -65,7 +65,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/barcodes.tsv.gz": "9b0c147012f1e11ce148221c4c665f331d8f9b0e00ee20c2f1b48272e87c411e",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161367_EC.APP.2/barcodes.tsv.gz": "90f3b31779f73223cf781a1348bc860ffe0f15a4d2527508c805bcdd544702f6",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE214244.1.celltypes.tsv": "631eebe75b97e6f13b2ab4a3f92a8a3649ac6472cbff26cdaa039dd54746caf7",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE214244.1_cell_flags.tsv.gz": "573b0f9cbd2d9e4e43c67280398b75ff895a3c1b309a803e57cc06a9a2ebbcd8"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE214244.1_cell_flags.tsv.gz": "573b0f9cbd2d9e4e43c67280398b75ff895a3c1b309a803e57cc06a9a2ebbcd8"
   },
   "GSE247339.1": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.1/1051940_GSM7887410/barcodes.tsv.gz": "793748a8ef1a3943605d063cb64e24a8ac142c7c65715929cdb3157f63acde3f",
@@ -90,7 +90,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.1/1051959_GSM7887389/barcodes.tsv.gz": "a56de036da2182490cb51cfee0019b82d9379610789864880fdfdfc86aa8e674",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.1/1051960_GSM7887398/barcodes.tsv.gz": "aeb4eeb7f4bea8942d3889f95f0141ed7b4d4fe1e8a87da59fcecde903c18a1f",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE247339.1.celltypes.tsv": "3e48d7d86cdb6e322075da06c5387e3328003f471b7ae58d14a5c3cf897ac4f2",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE247339.1_cell_flags.tsv.gz": "5ff16dde64619668d9630f1f679a14cfade7acb925979e49ede0549b79ce638b"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE247339.1_cell_flags.tsv.gz": "5ff16dde64619668d9630f1f679a14cfade7acb925979e49ede0549b79ce638b"
   },
   "GSE247339.2": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051961_GSM7887385/barcodes.tsv.gz": "88d2c8f071f53891abec4c9ef590730f826eaa8d2fa6776ae803b87e06e73bcf",
@@ -114,13 +114,13 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051979_GSM7887401/barcodes.tsv.gz": "e7eee6c2d27181de43bdca370aced3e411138b27d4cc409ec921dc3d99d2c38e",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051980_GSM7887386/barcodes.tsv.gz": "0b3dffba370573ca912fa656f10112f5a9f5a5b9f4afc59027e5e7ca21227695",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE247339.2.celltypes.tsv": "5abc7da5a3482c013541e4177e1db6f97a3041cf839d3a4acb6eeb4132be00c9",
-   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE247339.2_cell_flags.tsv.gz": "13545568e4d0fe09ec2601d57834075d6eecdfae088133d02279a69772622a24"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/mus_musculus/GSE247339.2_cell_flags.tsv.gz": "13545568e4d0fe09ec2601d57834075d6eecdfae088133d02279a69772622a24"
   }
  },
  "empty_matrix_samples_skipped": [
   "GSE214244.1/1161367"
  ],
- "git_commit": "1ca9124c73a5209e20599527dd10da96b4c94b85",
+ "git_commit": "800b1c81ed0a92834dd52321103d953be9a09e08",
  "script_uncommitted_changes": false,
  "data_version": "study_names_mouse.txt_author_true_process_samples_true"
 }
