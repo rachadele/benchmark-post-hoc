@@ -7,7 +7,7 @@ cutoff, rebuilt from the mouse cutoff 0 run). Counts are pooled over all queries
 F1 = 2 tp / (n_true + n_pred), the share of its labeled cells called unknown, and the share of author-unlabeled
 cells whose top prediction is that subclass that are called unknown. Subclasses with fewer than --min-cells labeled
 cells are left out of the grid figure. Writes cutoff_tradeoff_by_celltype.tsv, cutoff_tradeoff_by_celltype.png and manifest.json
-(input sha256s, git commit, data version), plus cutoff_tradeoff_all_celltypes.png (every subclass in one figure) and one figure per subclass that has labeled cells,
+(input sha256s, git commit, data version), plus one figure per subclass that has labeled cells,
 figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/cutoff_tradeoff_by_celltype/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
@@ -73,24 +73,6 @@ for i, meth in enumerate(METHODS):
 h, l_ = axes[0, 0].get_legend_handles_labels()
 fig.legend(h, l_, frameon=False, fontsize=11, loc="lower center", ncol=min(len(l_), 9))
 fig.tight_layout(rect=(0, 0.09, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_tradeoff_by_celltype.png", dpi=200); plt.close(fig)
-# one figure with every subclass: colour = subclass, line type = F1 (solid), labeled unknown (dashed), unlabeled unknown (dotted)
-from matplotlib.lines import Line2D
-all_labels = sorted(has_labeled, key=lambda l: (cmap.get(l, l), l))
-acol = {l: tab(i % 20) for i, l in enumerate(all_labels)}
-styles = [("f1", "-", "F1"), ("frac_labeled_unknown", "--", "labeled called unknown"), ("frac_unlabeled_unknown", ":", "unlabeled called unknown")]
-fig, axes = plt.subplots(1, 3, figsize=(18, 6.5), sharey=True)
-for ax, meth in zip(axes, METHODS):
-    for l in all_labels:
-        g = tall[(tall["method"] == meth) & (tall["label"] == l)]
-        for c, ls, _ in styles:
-            ax.plot(g["cutoff"], g[c], color=acol[l], ls=ls, lw=1.8)
-    ax.set_title(meth); ax.set_xlabel("probability cutoff"); ax.set_xlim(0, tall["cutoff"].max()); ax.set_ylim(0, 1)
-    ax.spines[["top", "right"]].set_visible(False)
-axes[0].set_ylabel("score or fraction of cells")
-hs = [Line2D([], [], color="black", ls=ls, lw=2.5) for _, ls, _ in styles] + [Line2D([], [], color=acol[l], lw=3) for l in all_labels]
-fig.legend(hs, [n for _, _, n in styles] + all_labels, frameon=False, fontsize=11, loc="lower center", ncol=9)
-fig.tight_layout(rect=(0, 0.13, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_tradeoff_all_celltypes.png", dpi=200); plt.close(fig)
-
 # one figure per subclass: F1, labeled unknown and unlabeled unknown for that subclass, a panel per method
 os.makedirs(f"{args.figdir}/cutoff_tradeoff_by_celltype", exist_ok=True)
 for l in sorted(has_labeled):
