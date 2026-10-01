@@ -1,11 +1,10 @@
-All four read output of the eval-pipeline cutoff test (branch `unlabeled-cells-cutoff` in `nextflow_eval_pipeline-worktrees/census-map-fixes`). That test adds each sample's unlabeled cells, at its native ratio, to the mouse benchmark queries.
+All three read output of the eval-pipeline cutoff test (branch `unlabeled-cells-cutoff` in `nextflow_eval_pipeline-worktrees/census-map-fixes`). That test adds each sample's unlabeled cells, at its native ratio, to the mouse benchmark queries.
 
 | Analysis | Script / process | Built from | Question |
 |---|---|---|---|
 | `unknown_rate/` | `bin/unknown_rate.py` / `UNKNOWN_RATE` | The cutoff 0.25 run: `/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25` (`params.unknown_rate_results`) | What share of labeled and unlabeled cells does the cutoff call unknown, and how does that change with the cutoff? |
 | `cutoff_tradeoff/` | `bin/cutoff_tradeoff.py` / `CUTOFF_TRADEOFF` | The cutoff 0 run re-scored at every cutoff: `.../ratio_native/ref_500/cutoff_0/rebuilt_cutoffs` (`params.rebuilt_cutoffs`, made by the eval repo's `scripts/rebuild_cutoff_metrics.py`) | How do F1 and the unknown rates trade off as the cutoff rises? |
 | `cutoff_tradeoff_by_celltype/` | `bin/cutoff_tradeoff_by_celltype.py` / `CUTOFF_TRADEOFF_BY_CELLTYPE` | The same rebuilt cutoff 0 run | The same, per subclass |
-| `cutoff_pareto_by_celltype/` | `bin/cutoff_pareto_by_celltype.py` / `CUTOFF_PARETO_BY_CELLTYPE` | `cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv` | Where does the cutoff pay off for each subclass? |
 
 ## Figures
 
@@ -17,4 +16,3 @@ All four read output of the eval-pipeline cutoff test (branch `unlabeled-cells-c
 
 `cutoff_tradeoff_by_celltype/figures/cutoff_tradeoff_by_celltype.png` splits that trade-off by subclass (at least 500 labeled cells). Rows are methods. Columns are each subclass's F1, the fraction of its labeled cells called unknown, and the fraction of unlabeled cells predicted as that subclass that are called unknown, and each column has its own y axis label. `per_subclass/<subclass>.png` repeats `cutoff_tradeoff.png` for one subclass at a time.
 
-`cutoff_pareto_by_celltype/figures/cutoff_pareto_by_celltype.png` plots caught minus lost against the cutoff per subclass, and `cutoff_roc_by_celltype.png` plots caught against lost. Stars mark the peak of the gap (`best_cutoff_by_celltype.tsv`).
