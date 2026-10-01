@@ -20,3 +20,9 @@ def add_organism_args(ap):
 def resolve(args):
     o = ORGANISMS[args.organism]
     return args.gemma_dir or o["gemma_dir"], args.studies or o["studies"]
+
+
+if __name__ == "__main__":  # used by main.nf: print gemma dir and studies for an organism
+    import sys
+    o = ORGANISMS[sys.argv[1]]
+    print(o["gemma_dir"]); print(" ".join(o["studies"]))

@@ -6,8 +6,8 @@ per sample MAD outliers on umi, genes, mito, a counts vs genes line, and scruble
 when a cell is an outlier in any category, as in process_QC.write_mask_file. Cell keys follow the pipeline:
 sample_id is the mex folder name up to the first underscore, cell_id is the barcode.
 
-Run: python qc_counts_local.py STUDY [STUDY ...] [--gemma-dir <get_gemma_data outdir>] [--outdir qc_counts/<organism>]
-(in the scanpyenv container on SLURM: srun --mem=64G -c 8 singularity exec -B /space,/scratch <scanpyenv img> python qc_counts_local.py ...)
+Run: part of main.nf (QC_COUNTS, one SLURM job per study in the scanpyenv container, cached in qc_counts/<organism>/).
+Standalone: singularity exec -B /space,/scratch <scanpyenv img> python bin/qc_counts_local.py STUDY [STUDY ...] [--gemma-dir <dir>] [--outdir <dir>]
 """
 import gzip
 import hashlib
@@ -102,7 +102,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("studies", nargs="+")
     ap.add_argument("--gemma-dir", default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true")
-    ap.add_argument("--outdir", default=str(Path(__file__).parent / "mus_musculus"))
+    ap.add_argument("--outdir", default=str(Path(__file__).resolve().parent.parent / "qc_counts" / "mus_musculus"))
     a_ = ap.parse_args()
     MEX, OUT = Path(a_.gemma_dir) / "mex", Path(a_.outdir)
     OUT.mkdir(parents=True, exist_ok=True)

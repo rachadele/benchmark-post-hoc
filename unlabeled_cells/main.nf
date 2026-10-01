@@ -7,6 +7,27 @@
 // The one-off GSE199460.2 label fix lives in /space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460 and is NOT part of this workflow.
 nextflow.enable.dsl = 2
 
+// gemma dir and study set for the organism come from bin/studies.py
+def org = ["${params.python}", "${projectDir}/bin/studies.py", params.organism].execute().text.readLines()
+gemma_dir = org[0]
+studies = org[1].tokenize(' ')
+
+process QC_COUNTS {
+    // the sc-annotation pipeline's QC (bin/qc_utils.py: per-sample MAD flags + scrublet) on one study's raw mex folders.
+    // storeDir caches: a study is only recomputed if its flags are missing from qc_counts/<organism>/
+    tag "${study}"
+    storeDir "${params.qc_counts}/${params.organism}"
+    container params.scanpy_container
+    input:
+    val study
+    output:
+    path "${study}_cell_flags.tsv.gz", emit: flags
+    path "${study}_qc_counts_per_sample.tsv"
+    path "${study}_manifest.json"
+    script:
+    "python ${projectDir}/bin/qc_counts_local.py ${study} --gemma-dir ${gemma_dir} --outdir ."
+}
+
 process QC_LABELED_VS_UNLABELED {
     // QC metrics of labeled vs unlabeled cells and unlabeled:labeled ratios (reads raw mex; slowest step)
     publishDir "${params.outdir}/results/${params.organism}/qc_labeled_vs_unlabeled", mode: 'copy', pattern: '*.{tsv,json}'
@@ -48,11 +69,11 @@ process UNANNOTATED_CELLS {
     publishDir "${params.outdir}/results/${params.organism}/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
     publishDir "${params.outdir}/results/${params.organism}/unannotated/figures", mode: 'copy', pattern: '*.png'
     input:
-    path qc_counts
+    path flags  // <study>_cell_flags.tsv.gz from QC_COUNTS
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/unannotated_cells.py --outdir . --figdir . --organism ${params.organism} --qc-counts ${qc_counts}"
+    "${params.python} ${projectDir}/bin/unannotated_cells.py --outdir . --figdir . --organism ${params.organism} --qc-counts ${params.qc_counts}/${params.organism}"
 }
 
 process THRESHOLD_SWEEP {
@@ -81,6 +102,7 @@ workflow {
         split = SPLIT_COMPOSITION(qc.qc)
         COMPARE_PAPER_COUNTS(qc.qc, split.split, file(params.paper))
     }
-    UNANNOTATED_CELLS(file("${params.qc_counts}/${params.organism}"))
+    flags = QC_COUNTS(Channel.fromList(studies)).flags.collect()
+    UNANNOTATED_CELLS(flags)
     THRESHOLD_SWEEP()
 }
