@@ -14,20 +14,23 @@ Outputs (tables + manifest in results/unannotated/, figures in <outdir>/figures/
   manifest.json                       sha256 of every input, git commit, data version, timestamp
 """
 import argparse, glob, os, subprocess, gzip, json, hashlib, datetime
+from studies import add_organism_args, resolve
 import pandas as pd, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-R = "/space/grp/rschwartz/rschwartz"
-G = f"{R}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
-STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/unannotated", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/results/unannotated/figures")
-ap.add_argument("--qc-counts", default=f"{ROOT}/qc_counts", help="local QC flags (qc_counts_local.py output)")
+ap.add_argument("--outdir", help="tables + manifest (default: results/<organism>/unannotated)")
+ap.add_argument("--figdir", help="default: <outdir>/figures")
+ap.add_argument("--qc-counts", help="local QC flags from qc_counts_local.py (default: qc_counts/<organism>)")
+add_organism_args(ap)
 args = ap.parse_args()
+G, STUDIES = resolve(args)
+args.outdir = args.outdir or f"{ROOT}/results/{args.organism}/unannotated"
+if hasattr(args, "figdir"): args.figdir = args.figdir or f"{args.outdir}/figures"
+if hasattr(args, "qc_counts"): args.qc_counts = args.qc_counts or f"{ROOT}/qc_counts/{args.organism}"
 OUT = args.outdir
 FIG = args.figdir
 os.makedirs(OUT, exist_ok=True)

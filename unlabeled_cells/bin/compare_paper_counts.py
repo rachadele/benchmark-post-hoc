@@ -13,10 +13,10 @@ import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/paper_counts", help="tables + manifest")
+ap.add_argument("--outdir", default=f"{ROOT}/results/mus_musculus/paper_counts", help="tables + manifest")
 ap.add_argument("--paper", default=f"{ROOT}/assets/paper_reported_counts.tsv", help="hand-curated from the paper PDFs")
-ap.add_argument("--qc", default=f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
-ap.add_argument("--split", default=f"{ROOT}/results/paper_counts/split_sample_composition.tsv", help="from split_composition.py")
+ap.add_argument("--qc", default=f"{ROOT}/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
+ap.add_argument("--split", default=f"{ROOT}/results/mus_musculus/paper_counts/split_sample_composition.tsv", help="from split_composition.py")
 args = ap.parse_args()
 OUT = args.outdir
 os.makedirs(OUT, exist_ok=True)

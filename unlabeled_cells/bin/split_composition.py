@@ -17,8 +17,8 @@ STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1"
 KEEP = ["region", "BioSource", "age", "time point", "treatment", "genotype", "disease", "cell type"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/paper_counts", help="tables + manifest")
-ap.add_argument("--qc", default=f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
+ap.add_argument("--outdir", default=f"{ROOT}/results/mus_musculus/paper_counts", help="tables + manifest")
+ap.add_argument("--qc", default=f"{ROOT}/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
 args = ap.parse_args()
 OUT = args.outdir
 os.makedirs(OUT, exist_ok=True)

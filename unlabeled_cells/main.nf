@@ -1,6 +1,7 @@
 #!/usr/bin/env nextflow
 // Regenerates every table and figure in this repo, in dependency order.
-// Usage: nextflow run main.nf [-profile slurm]
+// Usage: nextflow run main.nf [--organism mus_musculus|homo_sapiens] [-profile slurm]
+// Study sets per organism are in bin/studies.py.
 // Inputs (absolute paths inside bin/ scripts): get_gemma_data.nf mouse outdir (mex, author CTAs, sample
 // metadata), sc-annotation-pipeline QC masks, qc_counts/ local QC flags, assets/paper_reported_counts.tsv.
 // The one-off GSE199460.2 label fix lives in /space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460 and is NOT part of this workflow.
@@ -8,18 +9,18 @@ nextflow.enable.dsl = 2
 
 process QC_LABELED_VS_UNLABELED {
     // QC metrics of labeled vs unlabeled cells and unlabeled:labeled ratios (reads raw mex; slowest step)
-    publishDir "${params.outdir}/results/qc_labeled_vs_unlabeled", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/qc_labeled_vs_unlabeled/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/${params.organism}/qc_labeled_vs_unlabeled", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/${params.organism}/qc_labeled_vs_unlabeled/figures", mode: 'copy', pattern: '*.png'
     output:
     path 'qc_labeled_vs_unlabeled.tsv', emit: qc
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/qc_labeled_vs_unlabeled.py --outdir . --figdir ."
+    "${params.python} ${projectDir}/bin/qc_labeled_vs_unlabeled.py --outdir . --figdir . --organism ${params.organism}"
 }
 
 process SPLIT_COMPOSITION {
     // region, age and condition of each Gemma split's samples, with labeled counts
-    publishDir "${params.outdir}/results/paper_counts", mode: 'copy'
+    publishDir "${params.outdir}/results/${params.organism}/paper_counts", mode: 'copy'
     input:
     path qc
     output:
@@ -31,7 +32,7 @@ process SPLIT_COMPOSITION {
 
 process COMPARE_PAPER_COUNTS {
     // paper-reported final cell counts vs labeled cells on disk
-    publishDir "${params.outdir}/results/paper_counts", mode: 'copy'
+    publishDir "${params.outdir}/results/${params.organism}/paper_counts", mode: 'copy'
     input:
     path qc
     path split
@@ -44,30 +45,42 @@ process COMPARE_PAPER_COUNTS {
 
 process UNANNOTATED_CELLS {
     // unannotated cells masked vs not, and masked cells' annotation status (masks from qc_counts/)
-    publishDir "${params.outdir}/results/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/unannotated/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/${params.organism}/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/${params.organism}/unannotated/figures", mode: 'copy', pattern: '*.png'
     input:
     path qc_counts
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/unannotated_cells.py --outdir . --figdir . --qc-counts ${qc_counts}"
+    "${params.python} ${projectDir}/bin/unannotated_cells.py --outdir . --figdir . --organism ${params.organism} --qc-counts ${qc_counts}"
 }
 
 process THRESHOLD_SWEEP {
     // question 5: nmads and fixed UMI/gene floors, unannotated caught vs annotated lost
-    publishDir "${params.outdir}/results/threshold_sweep", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/threshold_sweep/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/${params.organism}/threshold_sweep", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/${params.organism}/threshold_sweep/figures", mode: 'copy', pattern: '*.png'
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/threshold_sweep.py --outdir . --figdir ."
+    "${params.python} ${projectDir}/bin/threshold_sweep.py --outdir . --figdir . --organism ${params.organism}"
+}
+
+process LABEL_COVERAGE {
+    // cheap screen: share of Gemma barcodes with an author label, every study in the organism's Gemma outdir
+    publishDir "${params.outdir}/results/${params.organism}/label_coverage", mode: 'copy'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/label_coverage.py --outdir . --organism ${params.organism}"
 }
 
 workflow {
+    LABEL_COVERAGE()
     qc = QC_LABELED_VS_UNLABELED()
-    split = SPLIT_COMPOSITION(qc.qc)
-    COMPARE_PAPER_COUNTS(qc.qc, split.split, file(params.paper))
-    UNANNOTATED_CELLS(file(params.qc_counts))
+    if (params.organism == 'mus_musculus') {  // paper counts and split metadata are curated for mouse only
+        split = SPLIT_COMPOSITION(qc.qc)
+        COMPARE_PAPER_COUNTS(qc.qc, split.split, file(params.paper))
+    }
+    UNANNOTATED_CELLS(file("${params.qc_counts}/${params.organism}"))
     THRESHOLD_SWEEP()
 }

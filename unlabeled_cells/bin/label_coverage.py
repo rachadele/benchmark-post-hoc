@@ -1,22 +1,25 @@
 #!/usr/bin/env python
 """How many Gemma barcodes per study carry an author label? Cheap screen (barcodes + CTA only, no matrices).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/label_coverage.py --gemma-dir <get_gemma_data outdir> --outdir <dir>
-Default gemma dir is the human benchmark inputs (all_homo_sapiens_samples), used to pick human studies for the
-unannotated-cell analyses. A cell is labeled if its (sample_id, cell_id) appears in the author CTA with a
+Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/label_coverage.py --organism <org>
+Screens every study in the organism's get_gemma_data outdir; the human screen picked the human study set in
+bin/studies.py. A cell is labeled if its (sample_id, cell_id) appears in the author CTA with a
 non-empty, non-"unknown" label. Writes label_coverage_by_sample.tsv, label_coverage_by_study.tsv and manifest.json.
 """
 import argparse, glob, gzip, os, json, hashlib, datetime, subprocess
 import pandas as pd
+from studies import ORGANISMS
 
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--gemma-dir", default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples")
+ap.add_argument("--organism", default="homo_sapiens", choices=sorted(ORGANISMS))
+ap.add_argument("--gemma-dir", help="default: the organism's get_gemma_data outdir (bin/studies.py)")
 ap.add_argument("--studies", nargs="*", help="default: every study with a mex folder")
-ap.add_argument("--outdir", default=f"{ROOT}/results/homo_sapiens/label_coverage")
+ap.add_argument("--outdir", help="default: results/<organism>/label_coverage")
 args = ap.parse_args()
-G = args.gemma_dir
+G = args.gemma_dir or ORGANISMS[args.organism]["gemma_dir"]
+args.outdir = args.outdir or f"{ROOT}/results/{args.organism}/label_coverage"
 os.makedirs(args.outdir, exist_ok=True)
 
 def sha(p):

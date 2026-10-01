@@ -9,19 +9,23 @@ unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.ts
 qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/qc_labeled_vs_unlabeled/, figures to <outdir>/figures/.
 """
 import argparse, glob, os, subprocess, json, hashlib, datetime
+from studies import add_organism_args, resolve
 import scipy.io, pandas as pd, numpy as np
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.ticker
 import matplotlib.pyplot as plt
 
-G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 GENES = "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/gemma_genes.tsv"  # ENSEMBL -> symbol, as in the pipeline
-STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/qc_labeled_vs_unlabeled", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/results/qc_labeled_vs_unlabeled/figures")
+ap.add_argument("--outdir", help="tables + manifest (default: results/<organism>/qc_labeled_vs_unlabeled)")
+ap.add_argument("--figdir", help="default: <outdir>/figures")
+add_organism_args(ap)
 args = ap.parse_args()
+G, STUDIES = resolve(args)
+args.outdir = args.outdir or f"{ROOT}/results/{args.organism}/qc_labeled_vs_unlabeled"
+if hasattr(args, "figdir"): args.figdir = args.figdir or f"{args.outdir}/figures"
+if hasattr(args, "qc_counts"): args.qc_counts = args.qc_counts or f"{ROOT}/qc_counts/{args.organism}"
 OUT = args.outdir
 FIG = args.figdir
 os.makedirs(OUT, exist_ok=True)
