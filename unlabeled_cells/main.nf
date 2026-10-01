@@ -4,15 +4,6 @@
 // Usage: nextflow run main.nf [-profile slurm]
 nextflow.enable.dsl = 2
 
-process UNKNOWN_RATE {
-    // eval-pipeline cutoff test: share of labeled vs author-unlabeled cells called "unknown", by method and study
-    publishDir "${params.outdir}/results/unknown_rate", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/unknown_rate/figures", mode: 'copy', pattern: '*.png'
-    output:
-    path '*'
-    script:
-    "${params.python} ${projectDir}/bin/unknown_rate.py --outdir . --figdir . --results ${params.unknown_rate_results}"
-}
 process CUTOFF_TRADEOFF {
     // macro F1 and unknown rates against the probability cutoff, rebuilt from the mouse cutoff 0 run
     publishDir "${params.outdir}/results/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
@@ -38,11 +29,10 @@ process CONFIDENCE_DISTRIBUTION {
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/confidence_distribution.py --outdir . --figdir . --results ${params.unknown_rate_results}"
+    "${params.python} ${projectDir}/bin/confidence_distribution.py --outdir . --figdir . --results ${params.per_cell_results}"
 }
 
 workflow {
-    UNKNOWN_RATE()
     CUTOFF_TRADEOFF()
     CUTOFF_TRADEOFF_BY_CELLTYPE()
     CONFIDENCE_DISTRIBUTION()
