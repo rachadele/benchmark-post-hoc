@@ -87,7 +87,7 @@ process CUTOFF_TRADEOFF {
 process CUTOFF_TRADEOFF_BY_CELLTYPE {
     // the same trade-off per subclass
     publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '{*.png,cutoff_tradeoff_by_celltype}'
     output:
     path '*'
     script:
