@@ -94,6 +94,18 @@ process CUTOFF_TRADEOFF_BY_CELLTYPE {
     "${params.python} ${projectDir}/bin/cutoff_tradeoff_by_celltype.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs}"
 }
 
+process CUTOFF_PARETO_BY_CELLTYPE {
+    // best cutoff per subclass: where unlabeled cells caught minus labeled cells lost peaks
+    publishDir "${params.outdir}/results/cutoff_pareto_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    input:
+    path done
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/cutoff_pareto_by_celltype.py --outdir . --figdir . --table ${params.outdir}/results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv"
+}
+
 workflow {
     qc = QC_LABELED_VS_UNLABELED()
     split = SPLIT_COMPOSITION(qc.qc)
@@ -102,5 +114,5 @@ workflow {
     THRESHOLD_SWEEP()
     UNKNOWN_RATE()
     CUTOFF_TRADEOFF()
-    CUTOFF_TRADEOFF_BY_CELLTYPE()
+    CUTOFF_PARETO_BY_CELLTYPE(CUTOFF_TRADEOFF_BY_CELLTYPE().collect())
 }
