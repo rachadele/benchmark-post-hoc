@@ -1,15 +1,15 @@
 {
- "timestamp": "2026-10-01T10:49:48",
- "git_commit": "f82b754d4e72d349f34eb428bc15beeb69fe10b0",
+ "timestamp": "2026-10-01T11:02:28",
+ "git_commit": "097bf697116c0d8024dbb88a1c4bb69b838cd487",
  "script_uncommitted_changes": false,
  "data_version": {
-  "table": "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv",
+  "table": "cutoff_tradeoff_by_celltype.tsv",
   "min_cells": 500,
   "eval_branch": "unlabeled-cells-cutoff",
-  "eval_commit": "46bcea5248ff6619df18f9c98f3af6812ebca486"
+  "eval_commit": "67ae6f5d3bcdd4bfe1b982b02fd318a2666aa81b"
  },
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv": "a2e2d01f1114c236a302e2fa2070e0d01ff450161f2e1472d4dd62a7507c921a",
+  "cutoff_tradeoff_by_celltype.tsv": "a2e2d01f1114c236a302e2fa2070e0d01ff450161f2e1472d4dd62a7507c921a",
   "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes/meta/census_map_mouse_author.tsv": "ab4eab7f3b6657c570c9713421e30c83caf712971cee924d912f8f141aa27a9d"
  }
 }
