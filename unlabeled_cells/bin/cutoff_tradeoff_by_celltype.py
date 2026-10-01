@@ -6,8 +6,9 @@ Reads rebuilt_per_label.tsv from the eval-pipeline's scripts/rebuild_cutoff_metr
 cutoff, rebuilt from the mouse cutoff 0 run). Counts are pooled over all queries of a method, then per subclass:
 F1 = 2 tp / (n_true + n_pred), the share of its labeled cells called unknown, and the share of author-unlabeled
 cells whose top prediction is that subclass that are called unknown. Subclasses with fewer than --min-cells labeled
-cells are left out. Writes cutoff_tradeoff_by_celltype.tsv, cutoff_tradeoff_by_celltype.png and manifest.json
-(input sha256s, git commit, data version). Tables and manifest go to results/cutoff_tradeoff_by_celltype/, the figure to figures/.
+cells are left out of the grid figure. Writes cutoff_tradeoff_by_celltype.tsv, cutoff_tradeoff_by_celltype.png and manifest.json
+(input sha256s, git commit, data version), plus one figure per subclass that has labeled cells,
+figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/cutoff_tradeoff_by_celltype/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
@@ -40,13 +41,14 @@ pp = f"{args.rebuilt}/rebuilt_per_label.tsv"
 d = pd.read_csv(pp, sep="\t")
 n_at0 = d[(d["cutoff"] == 0) & (d["method"] == METHODS[0])].groupby("label")["n_true"].sum()
 keep = n_at0[n_at0 >= args.min_cells].index
-d = d[d["label"].isin(keep)]
+has_labeled = n_at0[n_at0 > 0].index
 t = d.groupby(["method", "label", "cutoff"], as_index=False)[
     ["n_true", "n_pred", "tp", "n_true_unknown", "n_unlabeled_pred", "n_unlabeled_pred_unknown"]].sum()
 t["f1"] = 2 * t["tp"] / (t["n_true"] + t["n_pred"]).replace(0, np.nan)
 t["frac_labeled_unknown"] = t["n_true_unknown"] / t["n_true"].replace(0, np.nan)
 t["frac_unlabeled_unknown"] = t["n_unlabeled_pred_unknown"] / t["n_unlabeled_pred"].replace(0, np.nan)
 t.to_csv(f"{args.outdir}/cutoff_tradeoff_by_celltype.tsv", sep="\t", index=False)
+tall, t = t, t[t["label"].isin(keep)]
 
 # colour each subclass by its class (the next level up in the census map)
 cmap = pd.read_csv(MAP, sep="\t").drop_duplicates("subclass").set_index("subclass")["class"]
@@ -71,6 +73,23 @@ for i, meth in enumerate(METHODS):
 h, l_ = axes[0, 0].get_legend_handles_labels()
 fig.legend(h, l_, frameon=False, fontsize=11, loc="lower center", ncol=min(len(l_), 9))
 fig.tight_layout(rect=(0, 0.09, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_tradeoff_by_celltype.png", dpi=200); plt.close(fig)
+# one figure per subclass: F1, labeled unknown and unlabeled unknown for that subclass, a panel per method
+os.makedirs(f"{args.figdir}/cutoff_tradeoff_by_celltype", exist_ok=True)
+for l in sorted(has_labeled):
+    fig, axes = plt.subplots(1, 3, figsize=(18, 5.5), sharey=True)
+    for ax, meth in zip(axes, METHODS):
+        g = tall[(tall["method"] == meth) & (tall["label"] == l)]
+        ax.plot(g["cutoff"], g["f1"], color="#1b9e77", lw=2.5, label=f"F1, {l}")
+        ax.plot(g["cutoff"], g["frac_labeled_unknown"], color="#1b9e77", lw=2.5, ls="--", label="labeled called unknown")
+        ax.plot(g["cutoff"], g["frac_unlabeled_unknown"], color="#d95f02", lw=2.5, label="unlabeled called unknown")
+        ax.set_title(meth); ax.set_xlabel("probability cutoff"); ax.set_xlim(0, g["cutoff"].max()); ax.set_ylim(0, 1)
+        ax.spines[["top", "right"]].set_visible(False)
+    axes[0].set_ylabel("score or fraction of cells")
+    h, l_ = axes[0].get_legend_handles_labels()
+    fig.legend(h, l_, frameon=False, fontsize=13, loc="lower center", ncol=3)
+    fig.suptitle(l, fontsize=16)
+    fig.tight_layout(rect=(0, 0.07, 1, 1))
+    fig.savefig(f"{args.figdir}/cutoff_tradeoff_by_celltype/{l.replace('/', '_').replace(' ', '_')}.png", dpi=200); plt.close(fig)
 print(len(labels), "subclasses:", ", ".join(labels))
 
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()
