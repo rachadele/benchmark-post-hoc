@@ -55,8 +55,8 @@ tab = plt.get_cmap("tab20")
 col = {l: tab(i % 20) for i, l in enumerate(labels)}
 
 plt.rcParams.update({"font.size": 13})
-cols = [("f1", "F1 of the cell type"), ("frac_labeled_unknown", "labeled cells of the type called unknown"),
-        ("frac_unlabeled_unknown", "unlabeled cells predicted as the type called unknown")]
+cols = [("f1", "F1"), ("frac_labeled_unknown", "labeled called unknown"),
+        ("frac_unlabeled_unknown", "unlabeled called unknown")]
 fig, axes = plt.subplots(len(METHODS), 3, figsize=(18, 13), sharex=True, sharey=True)
 for i, meth in enumerate(METHODS):
     for j, (c, title) in enumerate(cols):
