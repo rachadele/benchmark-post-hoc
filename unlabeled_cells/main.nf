@@ -27,6 +27,7 @@ process CUTOFF_TRADEOFF_BY_CELLTYPE {
     publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
     publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype/figures", mode: 'copy', pattern: '{*.png,per_subclass}'
     output:
+    path 'cutoff_tradeoff_by_celltype.tsv', emit: table
     path '*'
     script:
     "${params.python} ${projectDir}/bin/cutoff_tradeoff_by_celltype.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs}"
@@ -36,15 +37,15 @@ process CUTOFF_PARETO_BY_CELLTYPE {
     publishDir "${params.outdir}/results/cutoff_pareto_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
     publishDir "${params.outdir}/results/cutoff_pareto_by_celltype/figures", mode: 'copy', pattern: '*.png'
     input:
-    path done
+    path table  // only the per-subclass table, so upstream manifests are not staged and overwritten
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/cutoff_pareto_by_celltype.py --outdir . --figdir . --table ${params.outdir}/results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv"
+    "${params.python} ${projectDir}/bin/cutoff_pareto_by_celltype.py --outdir . --figdir . --table ${table}"
 }
 
 workflow {
     UNKNOWN_RATE()
     CUTOFF_TRADEOFF()
-    CUTOFF_PARETO_BY_CELLTYPE(CUTOFF_TRADEOFF_BY_CELLTYPE().collect())
+    CUTOFF_PARETO_BY_CELLTYPE(CUTOFF_TRADEOFF_BY_CELLTYPE().table)
 }
