@@ -6,7 +6,8 @@ per sample MAD outliers on umi, genes, mito, a counts vs genes line, and scruble
 when a cell is an outlier in any category, as in process_QC.write_mask_file. Cell keys follow the pipeline:
 sample_id is the mex folder name up to the first underscore, cell_id is the barcode.
 
-Run: python qc_counts_local.py STUDY [STUDY ...]   (writes into this directory)
+Run: python qc_counts_local.py STUDY [STUDY ...] [--gemma-dir <get_gemma_data outdir>] [--outdir qc_counts/<organism>]
+(in the scanpyenv container on SLURM: srun --mem=64G -c 8 singularity exec -B /space,/scratch <scanpyenv img> python qc_counts_local.py ...)
 """
 import gzip
 import hashlib
@@ -26,10 +27,10 @@ PIPE = Path("/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev")
 sys.path.insert(0, str(PIPE / "bin"))
 from qc_utils import get_qc_metrics  # noqa: E402
 
-MEX = Path("/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex")
+MEX = None  # set from --gemma-dir in __main__
 GENES = PIPE / "assets/gemma_genes.tsv"
 NMADS = {"mito": 20, "umi": 5, "genes": 5, "counts": 5}  # nextflow.config default
-OUT = Path(__file__).parent
+OUT = None  # set from --outdir in __main__
 FLAGS = ["counts_outlier", "mito_outlier", "umi_outlier", "genes_outlier", "predicted_doublet"]
 
 
@@ -97,9 +98,17 @@ def run_study(study, gene_mapping):
 
 
 if __name__ == "__main__":
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("studies", nargs="+")
+    ap.add_argument("--gemma-dir", default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true")
+    ap.add_argument("--outdir", default=str(Path(__file__).parent / "mus_musculus"))
+    a_ = ap.parse_args()
+    MEX, OUT = Path(a_.gemma_dir) / "mex", Path(a_.outdir)
+    OUT.mkdir(parents=True, exist_ok=True)
     gene_mapping = pd.read_csv(GENES, sep=None, engine="python", header=0).dropna(subset=["ENSEMBL_ID", "OFFICIAL_SYMBOL"])
     gene_mapping = gene_mapping.drop_duplicates(subset="ENSEMBL_ID").set_index("ENSEMBL_ID")
-    for study in sys.argv[1:]:
+    for study in a_.studies:
         per_sample, man = run_study(study, gene_mapping)
         per_sample.to_csv(OUT / f"{study}_qc_counts_per_sample.tsv", sep="\t", index=False)
         man.update(generated_at_utc=datetime.now(timezone.utc).isoformat(), nmads=NMADS,
