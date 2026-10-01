@@ -74,6 +74,26 @@ process UNKNOWN_RATE {
     "${params.python} ${projectDir}/bin/unknown_rate.py --outdir . --figdir . --results ${params.unknown_rate_results}"
 }
 
+process CUTOFF_TRADEOFF {
+    // macro F1 and unknown rates against the probability cutoff, rebuilt from the mouse cutoff 0 run
+    publishDir "${params.outdir}/results/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/cutoff_tradeoff.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs}"
+}
+
+process CUTOFF_TRADEOFF_BY_CELLTYPE {
+    // the same trade-off per subclass
+    publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/cutoff_tradeoff_by_celltype.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs}"
+}
+
 workflow {
     qc = QC_LABELED_VS_UNLABELED()
     split = SPLIT_COMPOSITION(qc.qc)
@@ -81,4 +101,6 @@ workflow {
     UNANNOTATED_CELLS(file(params.qc_counts))
     THRESHOLD_SWEEP()
     UNKNOWN_RATE()
+    CUTOFF_TRADEOFF()
+    CUTOFF_TRADEOFF_BY_CELLTYPE()
 }
