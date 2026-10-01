@@ -31,9 +31,19 @@ process CUTOFF_TRADEOFF_BY_CELLTYPE {
     script:
     "${params.python} ${projectDir}/bin/cutoff_tradeoff_by_celltype.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs}"
 }
+process CONFIDENCE_DISTRIBUTION {
+    // confidence of labeled vs author-unlabeled cells: can any cutoff separate them?
+    publishDir "${params.outdir}/results/confidence_distribution", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/confidence_distribution/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/confidence_distribution.py --outdir . --figdir . --results ${params.unknown_rate_results}"
+}
 
 workflow {
     UNKNOWN_RATE()
     CUTOFF_TRADEOFF()
     CUTOFF_TRADEOFF_BY_CELLTYPE()
+    CONFIDENCE_DISTRIBUTION()
 }
