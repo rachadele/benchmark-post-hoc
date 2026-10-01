@@ -1,5 +1,5 @@
 {
- "timestamp": "2026-10-01T10:54:28",
+ "timestamp": "2026-10-01T11:14:59",
  "unannotated_values_counted": [
   "",
   "na",
@@ -30,10 +30,7 @@
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE124952/483969_GSM3559981/barcodes.tsv.gz": "e12a8152b09541bf2290cb6a851dfce45c4e8ce95802d532dab6577838a7969c",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE124952/483970_GSM3559991/barcodes.tsv.gz": "676b88132396832365edfcb08c866441e751dd7127d7651ddac2b4b427b323d2",
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE124952.celltypes.tsv": "5485523c8a5dc2fb56795dea0d62beb318bd32683acfe04ca691a3b8d130cbc4",
-   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/results/mus_musculus_subsample_ref_500_2026-09-29_17-58-45/GSE124952/qc/GSE124952_mask.tsv": "9c3a38cfca0a0cf41b484e18d2226b20bf8d5aa1ea7f07c63885aa83d8b90e1c",
-   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/results/mus_musculus_subsample_ref_500_2026-09-29_17-58-45/GSE124952/predicted_celltypes/GSE124952_family_cell_type.tsv": "71d6b53e13892955975988c393a5a6646e8007db71d3e590962ed1ad1afc8cf6",
-   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/results/mus_musculus_subsample_ref_500_2026-09-29_17-58-45/GSE124952/predicted_celltypes/GSE124952_class_cell_type.tsv": "5d1540aa61bf148b54a5867213516bd06f45ee951a689ea77ca175aee2bec938",
-   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/results/mus_musculus_subsample_ref_500_2026-09-29_17-58-45/GSE124952/predicted_celltypes/GSE124952_subclass_cell_type.tsv": "48d92386af485ded838e18d8d930fb03ea0317638638263e5c16c4956a69e06e"
+   "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/qc_counts/GSE124952_cell_flags.tsv.gz": "101e25d92abaf5ec5e49c6cb215d139ebdb0b684c78d21d5a5fc78bf2deb3445"
   },
   "GSE181021.2": {
    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE181021.2/1051985_GSM5482103/barcodes.tsv.gz": "0bb9851738df3ff55a892facf21eac34dc6213a8db5a5866b4a7337d2461a59b",
@@ -123,7 +120,7 @@
  "empty_matrix_samples_skipped": [
   "GSE214244.1/1161367"
  ],
- "git_commit": "da5b194abbe2c8eee0aeecf6a46d2c63a4e33280",
+ "git_commit": "1ca9124c73a5209e20599527dd10da96b4c94b85",
  "script_uncommitted_changes": false,
  "data_version": "study_names_mouse.txt_author_true_process_samples_true"
 }
