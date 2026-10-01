@@ -3,9 +3,11 @@
 
 Run: standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/cutoff_tradeoff_by_celltype.py
 Reads rebuilt_per_label.tsv from the eval-pipeline's scripts/rebuild_cutoff_metrics.py (subclass counts per query and
-cutoff, rebuilt from the mouse cutoff 0 run). Counts are pooled over all queries of a method, then per subclass:
-F1 = 2 tp / (n_true + n_pred), the share of its labeled cells called unknown, and the share of author-unlabeled
-cells whose top prediction is that subclass that are called unknown. Subclasses with fewer than --min-cells labeled
+cutoff, rebuilt from the mouse cutoff 0 run) and rebuilt_label_metrics.tsv.gz (the pipeline's per-query,
+per-label F1, precision and recall; NaN when the label has no true cells in the query or no reference support).
+F1, precision and recall are the mean over queries of the per-query value with NaN skipped, as the pipeline scores
+them. The unknown rates stay pooled counts over all queries of a method: the share of the subclass's labeled cells
+called unknown, and the share of author-unlabeled cells whose top prediction is that subclass that are called unknown. Subclasses with fewer than --min-cells labeled
 cells are left out of the grid figure. Writes cutoff_tradeoff_by_celltype.tsv, cutoff_tradeoff_by_celltype.png and manifest.json
 (input sha256s, git commit, data version), plus one figure per subclass that has labeled cells,
 figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/cutoff_tradeoff_by_celltype/, the figure to figures/.
@@ -44,7 +46,12 @@ keep = n_at0[n_at0 >= args.min_cells].index
 has_labeled = n_at0[n_at0 > 0].index
 t = d.groupby(["method", "label", "cutoff"], as_index=False)[
     ["n_true", "n_pred", "tp", "n_true_unknown", "n_unlabeled_pred", "n_unlabeled_pred_unknown"]].sum()
-t["f1"] = 2 * t["tp"] / (t["n_true"] + t["n_pred"]).replace(0, np.nan)
+lp = f"{args.rebuilt}/rebuilt_label_metrics.tsv.gz"
+lm = pd.read_csv(lp, sep="\t")
+lm = lm[lm["key"] == "subclass"].rename(columns={"f1_score": "f1"})
+# mean over queries, NaN skipped (groupby mean), matching utils.evaluate_sample_predictions
+pm = lm.groupby(["method", "label", "cutoff"], as_index=False)[["f1", "precision", "recall"]].mean()
+t = t.merge(pm, how="left", on=["method", "label", "cutoff"])
 t["frac_labeled_unknown"] = t["n_true_unknown"] / t["n_true"].replace(0, np.nan)
 t["frac_unlabeled_unknown"] = t["n_unlabeled_pred_unknown"] / t["n_unlabeled_pred"].replace(0, np.nan)
 t.to_csv(f"{args.outdir}/cutoff_tradeoff_by_celltype.tsv", sep="\t", index=False)
@@ -102,5 +109,5 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"),
            "script_uncommitted_changes": bool(git(ROOT, "status", "--porcelain", "--", os.path.abspath(__file__))),
            "data_version": {"rebuilt_dir": args.rebuilt, "eval_branch": git(EVAL_REPO, "rev-parse", "--abbrev-ref", "HEAD"),
                             "eval_commit": git(EVAL_REPO, "rev-parse", "HEAD"), "min_cells": args.min_cells},
-           "inputs": {pp: sha(pp), MAP: sha(MAP), f"{args.rebuilt}/manifest.json": sha(f"{args.rebuilt}/manifest.json")}},
+           "inputs": {pp: sha(pp), lp: sha(lp), MAP: sha(MAP), f"{args.rebuilt}/manifest.json": sha(f"{args.rebuilt}/manifest.json")}},
           open(f"{args.outdir}/manifest.json", "w"), indent=1)
