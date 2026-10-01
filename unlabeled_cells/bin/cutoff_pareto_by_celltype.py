@@ -41,6 +41,11 @@ n0 = t[(t["cutoff"] == 0) & (t["method"] == METHODS[0])].set_index("label")["n_t
 keep = n0[n0 >= args.min_cells].index
 t = t[t["label"].isin(keep)].copy()
 t["gap"] = t["frac_unlabeled_unknown"] - t["frac_labeled_unknown"]
+# a method that never predicts a subclass for an unlabeled cell has no "caught" rate for it: leave the pair out
+missing = t[t["gap"].isna()].groupby(["method", "label"]).size().reset_index()[["method", "label"]]
+t = t.merge(missing.assign(skip=True), how="left", on=["method", "label"])
+t = t[t["skip"].isna()].drop(columns="skip")
+print("left out (no unlabeled cell predicted as the subclass):", missing.values.tolist())
 
 best = []
 for (m, l), g in t.groupby(["method", "label"]):
@@ -64,6 +69,7 @@ for i, meth in enumerate(METHODS):
     ax_roc.plot([0, 1], [0, 1], ls=":", color="grey")
     for l in labels:
         g = t[(t["method"] == meth) & (t["label"] == l)].sort_values("cutoff")
+        if g.empty: continue
         b = best[(best["method"] == meth) & (best["label"] == l)].iloc[0]
         ax_roc.plot(g["frac_labeled_unknown"], g["frac_unlabeled_unknown"], color=col[l], lw=1.8, label=l)
         ax_roc.scatter(b["frac_labeled_unknown"], b["frac_unlabeled_unknown"], color=col[l], marker="*", s=170, edgecolor="black", zorder=3)
