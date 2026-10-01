@@ -43,9 +43,19 @@ process CUTOFF_PARETO_BY_CELLTYPE {
     script:
     "${params.python} ${projectDir}/bin/cutoff_pareto_by_celltype.py --outdir . --figdir . --table ${table}"
 }
+process CUTOFF_UNKNOWN_CLASS_F1 {
+    // cutoff choice when author-unlabeled cells count as a true "unknown" class
+    publishDir "${params.outdir}/results/cutoff_unknown_class_f1", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/cutoff_unknown_class_f1/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/cutoff_unknown_class_f1.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs}"
+}
 
 workflow {
     UNKNOWN_RATE()
     CUTOFF_TRADEOFF()
     CUTOFF_PARETO_BY_CELLTYPE(CUTOFF_TRADEOFF_BY_CELLTYPE().table)
+    CUTOFF_UNKNOWN_CLASS_F1()
 }
