@@ -7,7 +7,7 @@ written by bin/cutoff_tradeoff_by_celltype.py). For each method and subclass, "c
 cells predicted as that subclass that are called unknown, "lost" the share of its labeled cells called unknown, and
 the gap (Youden's J) is caught minus lost. The best cutoff is where the gap peaks (the first such cutoff on ties).
 Subclasses with fewer than --min-cells labeled cells are left out. Writes best_cutoff_by_celltype.tsv (best cutoff,
-caught, lost, gap and F1 there, with F1 at cutoff 0 for comparison), cutoff_pareto_by_celltype.png and manifest.json
+caught, lost, gap and F1 there, with F1 at cutoff 0 for comparison), cutoff_pareto_by_celltype.png (gap vs cutoff), cutoff_roc_by_celltype.png (caught vs lost) and manifest.json
 (input sha256s, git commit, data version). Tables and manifest go to results/cutoff_pareto_by_celltype/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
@@ -62,28 +62,39 @@ labels = sorted(keep, key=lambda l: (cmap.get(l, l), l))
 tab = plt.get_cmap("tab20")
 col = {l: tab(i % 20) for i, l in enumerate(labels)}
 
-plt.rcParams.update({"font.size": 13})
-fig, axes = plt.subplots(len(METHODS), 2, figsize=(12, 13), sharex="col", sharey="col")
-for i, meth in enumerate(METHODS):
-    ax_roc, ax_gap = axes[i]
-    ax_roc.plot([0, 1], [0, 1], ls=":", color="grey")
+plt.rcParams.update({"font.size": 14})
+# figure 1: gap vs cutoff, a panel per method, same x axis (cutoff) as the other cutoff figures; star = peak
+fig, axes = plt.subplots(1, 3, figsize=(18, 6), sharey=True)
+for ax, meth in zip(axes, METHODS):
     for l in labels:
         g = t[(t["method"] == meth) & (t["label"] == l)].sort_values("cutoff")
         if g.empty: continue
         b = best[(best["method"] == meth) & (best["label"] == l)].iloc[0]
-        ax_roc.plot(g["frac_labeled_unknown"], g["frac_unlabeled_unknown"], color=col[l], lw=1.8, label=l)
-        ax_roc.scatter(b["frac_labeled_unknown"], b["frac_unlabeled_unknown"], color=col[l], marker="*", s=170, edgecolor="black", zorder=3)
-        ax_gap.plot(g["cutoff"], g["gap"], color=col[l], lw=1.8)
-        ax_gap.scatter(b["best_cutoff"], b["gap"], color=col[l], marker="*", s=170, edgecolor="black", zorder=3)
-    for ax in (ax_roc, ax_gap): ax.spines[["top", "right"]].set_visible(False)
-    ax_gap.axhline(0, color="grey", lw=0.8, ls=":")
-    ax_roc.set_ylabel(f"{meth}\nunlabeled called unknown (caught)")
-    ax_gap.set_ylabel("caught minus lost")
-axes[0, 0].set_title("caught vs lost as the cutoff rises"); axes[0, 1].set_title("gap between caught and lost")
-axes[-1, 0].set_xlabel("labeled called unknown (lost)"); axes[-1, 1].set_xlabel("probability cutoff")
-h, l_ = axes[0, 0].get_legend_handles_labels()
-fig.legend(h, l_, frameon=False, fontsize=12, loc="lower center", ncol=5)
-fig.tight_layout(rect=(0, 0.07, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_pareto_by_celltype.png", dpi=200); plt.close(fig)
+        ax.plot(g["cutoff"], g["gap"], color=col[l], lw=2.2, label=l)
+        ax.scatter(b["best_cutoff"], b["gap"], color=col[l], marker="*", s=220, edgecolor="black", zorder=3)
+    ax.axhline(0, color="grey", lw=0.8, ls=":")
+    ax.set_title(meth); ax.set_xlabel("probability cutoff"); ax.set_xlim(0, t["cutoff"].max())
+    ax.spines[["top", "right"]].set_visible(False)
+axes[0].set_ylabel("unlabeled caught minus labeled lost")
+h, l_ = axes[0].get_legend_handles_labels()
+fig.legend(h, l_, frameon=False, fontsize=13, loc="lower center", ncol=6)
+fig.tight_layout(rect=(0, 0.08, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_pareto_by_celltype.png", dpi=200); plt.close(fig)
+
+# figure 2: caught vs lost as the cutoff rises (each curve starts at the origin and ends top right); star = peak of the gap
+fig, axes = plt.subplots(1, 3, figsize=(18, 6.5), sharex=True, sharey=True)
+for ax, meth in zip(axes, METHODS):
+    ax.plot([0, 1], [0, 1], ls=":", color="grey")
+    for l in labels:
+        g = t[(t["method"] == meth) & (t["label"] == l)].sort_values("cutoff")
+        if g.empty: continue
+        b = best[(best["method"] == meth) & (best["label"] == l)].iloc[0]
+        ax.plot(g["frac_labeled_unknown"], g["frac_unlabeled_unknown"], color=col[l], lw=2.2, label=l)
+        ax.scatter(b["frac_labeled_unknown"], b["frac_unlabeled_unknown"], color=col[l], marker="*", s=220, edgecolor="black", zorder=3)
+    ax.set_title(meth); ax.set_xlabel("labeled called unknown (lost)"); ax.set_xlim(0, 1); ax.set_ylim(0, 1.02)
+    ax.spines[["top", "right"]].set_visible(False)
+axes[0].set_ylabel("unlabeled called unknown (caught)")
+fig.legend(h, l_, frameon=False, fontsize=13, loc="lower center", ncol=6)
+fig.tight_layout(rect=(0, 0.08, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_roc_by_celltype.png", dpi=200); plt.close(fig)
 print(best.round(3).to_string())
 
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()
