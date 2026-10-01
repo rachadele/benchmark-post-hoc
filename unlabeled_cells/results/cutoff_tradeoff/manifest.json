@@ -1,0 +1,16 @@
+{
+ "timestamp": "2026-10-01T10:54:16",
+ "git_commit": "da5b194abbe2c8eee0aeecf6a46d2c63a4e33280",
+ "script_uncommitted_changes": false,
+ "data_version": {
+  "rebuilt_dir": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs",
+  "eval_branch": "unlabeled-cells-cutoff",
+  "eval_commit": "46bcea5248ff6619df18f9c98f3af6812ebca486",
+  "key": "subclass"
+ },
+ "inputs": {
+  "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs/rebuilt_metrics.tsv": "13e8d8cefd884417c09269f2277f336b8599762fead4e260a331693e1f752e8c",
+  "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs/rebuilt_unlabeled_unknown.tsv": "4b12c89bb23fc172ff0ddde359b5d8c448ca250c2a8209717f593b0f531ad0a0",
+  "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs/manifest.json": "d92b13cbffd2f1b35828f53bf564756d34b2758ccf8fa12e3516595b83659564"
+ }
+}
