@@ -56,8 +56,9 @@ for ax, meth in zip(axes, METHODS):
     ax.set_title(meth); ax.set_xlabel("probability cutoff"); ax.set_xlim(0, d["cutoff"].max())
     ax.spines[["top", "right"]].set_visible(False)
 axes[0].set_ylim(0, 1); axes[0].set_ylabel("score or fraction of cells")
-axes[0].legend(frameon=False, fontsize=12, loc="center right")
-fig.tight_layout(); fig.savefig(f"{args.figdir}/cutoff_tradeoff.png", dpi=200); plt.close(fig)
+h, l = axes[0].get_legend_handles_labels()
+fig.legend(h, l, frameon=False, fontsize=13, loc="lower center", ncol=3)
+fig.tight_layout(rect=(0, 0.07, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_tradeoff.png", dpi=200); plt.close(fig)
 print(t.round(3).to_string())
 
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()
