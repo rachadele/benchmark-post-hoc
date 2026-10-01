@@ -3,7 +3,7 @@
 // Usage: nextflow run main.nf [-profile slurm]
 // Inputs (absolute paths inside bin/ scripts): get_gemma_data.nf mouse outdir (mex, author CTAs, sample
 // metadata), sc-annotation-pipeline QC masks, qc_counts/ local QC flags, assets/paper_reported_counts.tsv.
-// The one-off GSE199460.2 label fix lives in oneoff/gse199460/ and is NOT part of this workflow.
+// The one-off GSE199460.2 label fix lives in /space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460 and is NOT part of this workflow.
 nextflow.enable.dsl = 2
 
 process QC_LABELED_VS_UNLABELED {

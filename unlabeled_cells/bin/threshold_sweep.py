@@ -12,7 +12,7 @@ Mito, the genes-vs-counts band and scrublet are left out: they need gene symbols
 target other failure modes.
 
 Scored samples: non-empty matrix and at least one author label. GSE199460.2 uses the barcode-matched GEO
-author labels (27,920 CD31 ECs; see scripts/gse199460_apply_fix.py).
+author labels (27,920 CD31 ECs; see /space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460).
 For each study and rule: caught = unannotated cells masked / all unannotated; lost = annotated cells
 masked / all annotated. Outputs: results/threshold_sweep/threshold_sweep.tsv, manifest.json,
 figures/threshold_sweep.png.
