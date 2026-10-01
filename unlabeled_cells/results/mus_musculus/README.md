@@ -3,7 +3,7 @@
 | Analysis | Script / process | Built from | Question |
 |---|---|---|---|
 | `qc_labeled_vs_unlabeled/` | `bin/qc_labeled_vs_unlabeled.py` / `QC_LABELED_VS_UNLABELED` | Gemma mex matrices and author CTAs in `get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/` | Are unlabeled cells lower quality? What is the unlabeled:labeled ratio per study? |
-| `unannotated/` | `bin/unannotated_cells.py` / `UNANNOTATED_CELLS` | The same, plus QC masks for all seven studies from `qc_counts/mus_musculus/` | How many unannotated cells does the QC mask catch? How many masked cells are unannotated? |
+| `unannotated/` | `bin/unannotated_cells.py` / `UNANNOTATED_CELLS` | The same, plus QC masks for all seven studies from `qc_counts/` (QC_COUNTS) | How many unannotated cells does the QC mask catch? How many masked cells are unannotated? |
 | `threshold_sweep/` | `bin/threshold_sweep.py` / `THRESHOLD_SWEEP` | Gemma mex matrices and author CTAs | Which nmads or UMI/gene floor masks unannotated cells while keeping labeled ones? |
 | `paper_counts/` | `bin/split_composition.py`, `bin/compare_paper_counts.py` / `SPLIT_COMPOSITION`, `COMPARE_PAPER_COUNTS` | `qc_labeled_vs_unlabeled/`, Gemma sample metadata, and `assets/paper_reported_counts.tsv` (hand-curated, see `docs/`) | Do the labeled counts on disk match the papers' final counts? |
 

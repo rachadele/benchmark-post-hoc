@@ -4,8 +4,8 @@
 Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/unannotated_cells.py
 Universe of cells per study = barcodes in the Gemma mex folders (sample_id = folder prefix before '_').
 The author file lists annotated cells only, so a cell is unannotated if it is absent from the file
-or has an empty/NA/unknown label. Masks come from qc_counts/<study>_cell_flags.tsv.gz for every study
-(qc_counts/qc_counts_local.py, the sc-annotation pipeline's QC logic run on the mex folders).
+or has an empty/NA/unknown label. Masks come from results/<organism>/qc_counts/<study>_cell_flags.tsv.gz for every study
+(QC_COUNTS / bin/qc_counts_local.py, the sc-annotation pipeline's QC logic run on the mex folders).
 
 Outputs (tables + manifest in results/unannotated/, figures in <outdir>/figures/):
   unannotated_masked_counts.tsv       per study: unannotated cells masked vs unmasked (question 1);
@@ -24,13 +24,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", help="tables + manifest (default: results/<organism>/unannotated)")
 ap.add_argument("--figdir", help="default: <outdir>/figures")
-ap.add_argument("--qc-counts", help="local QC flags from qc_counts_local.py (default: qc_counts/<organism>)")
+ap.add_argument("--qc-counts", help="local QC flags from qc_counts_local.py (default: results/<organism>/qc_counts)")
 add_organism_args(ap)
 args = ap.parse_args()
 G, STUDIES = resolve(args)
 args.outdir = args.outdir or f"{ROOT}/results/{args.organism}/unannotated"
 if hasattr(args, "figdir"): args.figdir = args.figdir or f"{args.outdir}/figures"
-if hasattr(args, "qc_counts"): args.qc_counts = args.qc_counts or f"{ROOT}/qc_counts/{args.organism}"
+if hasattr(args, "qc_counts"): args.qc_counts = args.qc_counts or f"{ROOT}/results/{args.organism}/qc_counts"
 OUT = args.outdir
 FIG = args.figdir
 os.makedirs(OUT, exist_ok=True)

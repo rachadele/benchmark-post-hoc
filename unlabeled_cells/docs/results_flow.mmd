@@ -2,7 +2,7 @@
 flowchart LR
     G[(Gemma)] --> GD[get_gemma_data.nf] --> MEX["mex + author CTAs + sample metadata<br/>mouse: 7 studies, human: 4 studies"]
     FIX["GSE199460.2 label fix<br/>gemma-curation-agents/runs/"] -.-> MEX
-    MEX --> QCJ[qc_counts_local.py<br/>sc-annotation QC logic, SLURM] --> QCC[(qc_counts/organism/<br/>QC masks)]
+    MEX --> QCJ[QC_COUNTS<br/>sc-annotation QC logic, SLURM] --> QCC[(results/organism/qc_counts/<br/>QC masks)]
     PDF[paper PDFs + GEO<br/>laptop Claude session] -.-> PAP[(assets/paper_reported_counts.tsv)]
 
     MEX --> LC[LABEL_COVERAGE]

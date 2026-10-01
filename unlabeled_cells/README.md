@@ -8,11 +8,11 @@ Blue boxes are inputs made elsewhere, green boxes are `main.nf` processes (one s
 
 ## Results
 
-Results live in `results/<organism>/<analysis>/`, all built from raw Gemma counts (get_gemma_data mex), author labels and QC masks from `qc_counts/<organism>/`. The analyses are `label_coverage/` (share of barcodes with labels), `qc_labeled_vs_unlabeled/` (quality of unlabeled cells), `unannotated/` (QC mask overlap), `threshold_sweep/` and, for mouse only, `paper_counts/`. Each folder holds its tables, a `figures/` folder and a `manifest.json` (input sha256s, git commit, data version). Study sets are in `bin/studies.py`: the seven mouse benchmark studies, and the four human benchmark studies with unlabeled barcodes. `results/mus_musculus/README.md` has the inputs per analysis and the figure captions.
+Results live in `results/<organism>/<analysis>/`, all built from raw Gemma counts (get_gemma_data mex), author labels and QC masks from `results/<organism>/qc_counts/` (QC_COUNTS). The analyses are `qc_counts/` (QC masks), `label_coverage/` (share of barcodes with labels), `qc_labeled_vs_unlabeled/` (quality of unlabeled cells), `unannotated/` (QC mask overlap), `threshold_sweep/` and, for mouse only, `paper_counts/`. Each folder holds its tables, a `figures/` folder and a `manifest.json` (input sha256s, git commit, data version). Study sets are in `bin/studies.py`: the seven mouse benchmark studies, and the four human benchmark studies with unlabeled barcodes. `results/mus_musculus/README.md` has the inputs per analysis and the figure captions.
 
 ## Run
 
-`nextflow run main.nf --organism mus_musculus` or `--organism homo_sapiens` (add `-profile slurm` for SLURM). Commit `bin/` first, then commit `results/`. `qc_counts/<organism>/` comes from a separate SLURM job (`qc_counts/qc_counts_local.py`; the command is in its docstring). The paper numbers in `assets/` and `docs/mouse_study_qc_from_papers.md` are curated by hand (see `docs/paper_extraction_provenance.md`). The GSE199460.2 label fix lives in `/space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460`.
+`nextflow run main.nf --organism mus_musculus` or `--organism homo_sapiens` (add `-profile slurm` for SLURM). Commit `bin/` first, then commit `results/`. QC_COUNTS runs each study as a SLURM job in the scanpyenv container; its outputs in `results/<organism>/qc_counts/` are cached, so a study reruns only if they are missing. The paper numbers in `assets/` and `docs/mouse_study_qc_from_papers.md` are curated by hand (see `docs/paper_extraction_provenance.md`). The GSE199460.2 label fix lives in `/space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460`.
 
 ## Findings (mouse)
 

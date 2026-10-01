@@ -14,9 +14,9 @@ studies = org[1].tokenize(' ')
 
 process QC_COUNTS {
     // the sc-annotation pipeline's QC (bin/qc_utils.py: per-sample MAD flags + scrublet) on one study's raw mex folders.
-    // storeDir caches: a study is only recomputed if its flags are missing from qc_counts/<organism>/
+    // storeDir publishes and caches: a study is only recomputed if its outputs are missing from results/<organism>/qc_counts/
     tag "${study}"
-    storeDir "${params.qc_counts}/${params.organism}"
+    storeDir "${params.outdir}/results/${params.organism}/qc_counts"
     container params.scanpy_container
     input:
     val study
@@ -69,7 +69,7 @@ process COMPARE_PAPER_COUNTS {
 }
 
 process UNANNOTATED_CELLS {
-    // unannotated cells masked vs not, and masked cells' annotation status (masks from qc_counts/)
+    // unannotated cells masked vs not, and masked cells' annotation status (masks from QC_COUNTS)
     publishDir "${params.outdir}/results/${params.organism}/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
     publishDir "${params.outdir}/results/${params.organism}/unannotated/figures", mode: 'copy', pattern: '*.png'
     input:
@@ -77,7 +77,7 @@ process UNANNOTATED_CELLS {
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/unannotated_cells.py --outdir . --figdir . --organism ${params.organism} --qc-counts ${params.qc_counts}/${params.organism}"
+    "${params.python} ${projectDir}/bin/unannotated_cells.py --outdir . --figdir . --organism ${params.organism} --qc-counts ${params.outdir}/results/${params.organism}/qc_counts"
 }
 
 process THRESHOLD_SWEEP {
