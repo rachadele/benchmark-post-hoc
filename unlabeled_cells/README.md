@@ -1,106 +1,21 @@
 # mask-annotation-overlap
 
-This repo asks what to do with the cells the authors left unannotated in the seven mouse benchmarking studies. Most of them are cells the authors filtered out before labeling. We test whether the sc-annotation pipeline's QC mask or the classifiers' probability cutoff can catch them without losing labeled cells.
+What to do with the cells the authors left unannotated in the seven mouse benchmarking studies? Most are cells the authors filtered out. We test whether the sc-annotation QC mask, a QC floor or the classifiers' probability cutoff catches them without losing labeled cells.
 
-## Where each result comes from
+![results flow](docs/results_flow.svg)
 
-Results are grouped by the data they are built from. Each analysis folder under `results/` has its tables, a `manifest.json` (input sha256s, the git commit of the code, data version, timestamp) and a `figures/` folder. Every analysis has one script in `bin/` and one process in `main.nf`.
+Blue boxes are inputs made elsewhere, green boxes are `main.nf` processes (one script each in `bin/`), and yellow boxes are result sets. Dotted arrows were made by hand or by another agent. The source is `docs/results_flow.mmd`; re-render it with `npx @mermaid-js/mermaid-cli -i docs/results_flow.mmd -o docs/results_flow.svg -b white`.
 
-### `results/gemma_qc/`: raw Gemma counts, author labels and QC masks
+## Results
 
-| Analysis | Script / process | Built from | Question |
-|---|---|---|---|
-| `qc_labeled_vs_unlabeled/` | `bin/qc_labeled_vs_unlabeled.py` / `QC_LABELED_VS_UNLABELED` | Gemma mex matrices and author CTAs in `get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/` | Are unlabeled cells lower quality? What is the unlabeled:labeled ratio per study? |
-| `unannotated/` | `bin/unannotated_cells.py` / `UNANNOTATED_CELLS` | The same, plus QC masks: GSE124952 from `sc-annotation-pipeline-rachel-dev/results/`, the other six from `qc_counts/` | How many unannotated cells does the QC mask catch? How many masked cells are unannotated? What cell types are they predicted to be? |
-| `threshold_sweep/` | `bin/threshold_sweep.py` / `THRESHOLD_SWEEP` | Gemma mex matrices and author CTAs | Which nmads or UMI/gene floor masks unannotated cells while keeping labeled ones? |
-| `paper_counts/` | `bin/split_composition.py`, `bin/compare_paper_counts.py` / `SPLIT_COMPOSITION`, `COMPARE_PAPER_COUNTS` | `qc_labeled_vs_unlabeled/`, Gemma sample metadata, and `assets/paper_reported_counts.tsv` (hand-curated, see `docs/`) | Do the labeled counts on disk match the papers' final counts? |
+- `results/gemma_qc/`: built from raw Gemma counts, author labels and QC masks (quality of unlabeled cells, QC mask overlap, threshold sweep, paper counts). See its README.
+- `results/eval_cutoff/`: built from eval-pipeline runs that include the unlabeled cells (unknown rates, cutoff trade-offs). See its README.
 
-### `results/eval_cutoff/`: eval-pipeline runs that include the unlabeled cells
+Each analysis folder holds its tables, a `figures/` folder and a `manifest.json` (input sha256s, git commit, data version).
 
-All four read output of the eval-pipeline cutoff test (branch `unlabeled-cells-cutoff` in `nextflow_eval_pipeline-worktrees/census-map-fixes`). That test adds each sample's unlabeled cells, at its native ratio, to the mouse benchmark queries.
+## Run
 
-| Analysis | Script / process | Built from | Question |
-|---|---|---|---|
-| `unknown_rate/` | `bin/unknown_rate.py` / `UNKNOWN_RATE` | The cutoff 0.25 run: `/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25` (`params.unknown_rate_results`) | What share of labeled and unlabeled cells does the cutoff call unknown, and how does that change with the cutoff? |
-| `cutoff_tradeoff/` | `bin/cutoff_tradeoff.py` / `CUTOFF_TRADEOFF` | The cutoff 0 run re-scored at every cutoff: `.../ratio_native/ref_500/cutoff_0/rebuilt_cutoffs` (`params.rebuilt_cutoffs`, made by the eval repo's `scripts/rebuild_cutoff_metrics.py`) | How do F1 and the unknown rates trade off as the cutoff rises? |
-| `cutoff_tradeoff_by_celltype/` | `bin/cutoff_tradeoff_by_celltype.py` / `CUTOFF_TRADEOFF_BY_CELLTYPE` | The same rebuilt cutoff 0 run | The same, per subclass |
-| `cutoff_pareto_by_celltype/` | `bin/cutoff_pareto_by_celltype.py` / `CUTOFF_PARETO_BY_CELLTYPE` | `cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv` | Where does the cutoff pay off for each subclass? |
-
-## Other folders
-
-| Path | Contents |
-|---|---|
-| `main.nf`, `nextflow.config` | The workflow. `nextflow run main.nf` regenerates everything under `results/` |
-| `bin/` | One script per process. Each also runs on its own with default paths (see its docstring) |
-| `assets/paper_reported_counts.tsv` | Final cell counts hand-curated from the paper PDFs |
-| `docs/mouse_study_qc_from_papers.md` | Per-paper cell counts and QC thresholds. These are curated notes, not pipeline output; `docs/paper_extraction_provenance.md` records how they were made |
-| `docs/dag_nextflow.mmd` | Process DAG generated by Nextflow |
-| `qc_counts/` | Local QC masks for the six studies without pipeline QC output. Made by `qc_counts/qc_counts_local.py`, which uses the same logic as the pipeline's `qc_utils.py` and runs on SLURM in the scanpyenv container, outside `main.nf` |
-| `run/` | Launch script for the six-study sc-annotation-pipeline run. It was killed after classification, before QC. Its predicted cell types are in `sc-annotation-pipeline-rachel-dev/results/mus_musculus_subsample_ref_500_2026-09-29_18-48-48/` but are not used yet |
-
-The one-off GSE199460.2 label fix lives in `/space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460` (PavlidisLab/GemmaCuration#651).
-
-## Definitions
-
-The cell universe is the barcodes in the Gemma `mex` folders, keyed by sample id (the folder prefix before the underscore) and barcode. A cell is unannotated (unlabeled) if it is absent from the author CTA or labeled empty, NA or "unknown". Samples with an all-zero matrix (GSE214244.1 sample 1161367) or no author labels at all are left out of ratios, the sweep and the eval test. The QC mask flags per-sample MAD outliers on mito, UMIs, genes and the genes-vs-counts fit (nmads 20, 5, 5 and 5), plus scrublet doublets.
-
-## Reproduce
-
-`nextflow run main.nf` (add `-profile slurm` for SLURM). Commit `bin/` first, so every manifest records a real commit. Commit `results/` afterwards.
-
-```mermaid
-flowchart TB
-    subgraph gq[gemma_qc inputs]
-        mex([get_gemma_data.nf mouse outdir:<br/>mex, author CTAs, sample metadata])
-        pipe([sc-annotation-pipeline results:<br/>GSE124952 QC mask + predictions])
-        qcc([qc_counts/ local QC flags])
-        paper([assets/paper_reported_counts.tsv])
-    end
-    subgraph ec[eval_cutoff inputs]
-        c25([eval cutoff 0.25 run, unlabeled_qc/])
-        c0([eval cutoff 0 run, rebuilt_cutoffs/])
-    end
-    qcjob[/qc_counts_local.py, SLURM/] -.-> qcc
-    laptop[/laptop Claude session: paper PDFs + GEO/] -.-> paper
-    fix[/GSE199460.2 label fix, gemma-curation-agents/runs/] -.-> mex
-    evalp[/eval pipeline, branch unlabeled-cells-cutoff/] -.-> c25
-    evalp -.-> c0
-
-    mex --> QC[QC_LABELED_VS_UNLABELED] --> SPLIT[SPLIT_COMPOSITION] --> CMP[COMPARE_PAPER_COUNTS]
-    QC --> CMP
-    paper --> CMP
-    mex --> UN[UNANNOTATED_CELLS]
-    pipe --> UN
-    qcc --> UN
-    mex --> TH[THRESHOLD_SWEEP]
-    c25 --> UR[UNKNOWN_RATE]
-    c0 --> CT[CUTOFF_TRADEOFF]
-    c0 --> CTC[CUTOFF_TRADEOFF_BY_CELLTYPE] --> CP[CUTOFF_PARETO_BY_CELLTYPE]
-```
-
-Solid arrows are `main.nf`. Dashed arrows are made outside it.
-
-## Figures: gemma_qc
-
-`gemma_qc/qc_labeled_vs_unlabeled/figures/qc_labeled_vs_unlabeled.png` compares labeled (green) and unlabeled (orange) cells per study on UMIs, detected genes, % mito and the residual from the genes-vs-counts fit. Boxes span the 25th to 75th percentiles and whiskers the 5th to 95th. Unlabeled cells have fewer UMIs and genes in every study except GSE199460.2. The gap is largest in GSE247339, where the median unlabeled cell has under 130 UMIs. Mito is higher in unlabeled cells only in GSE247339 (`qc_labeled_vs_unlabeled_by_study.tsv`).
-
-`gemma_qc/qc_labeled_vs_unlabeled/figures/unlabeled_ratio_by_study.png` shows unlabeled cells per labeled cell for each study, on a log scale. Bars give the pooled ratio, which also appears under each study name, and dots give single samples. These ratios set how many unlabeled cells the eval test adds (`unlabeled_ratio_by_study.tsv`).
-
-`gemma_qc/unannotated/figures/unannotated_masked.png` gives one bar per study, with its unannotated cells split into masked (orange) and unmasked (grey). `masked_unannotated.png` splits the masked cells into unannotated (orange) and annotated (green). `predicted/unannotated_predicted_<level>.png` shows the predicted cell types of unannotated cells, split by mask status. Only GSE124952 has predictions there.
-
-`gemma_qc/threshold_sweep/figures/threshold_sweep.png` has one panel per study and one line per rule, with one point per nmads or floor value. The x axis is the fraction of annotated cells masked and the y axis the fraction of unannotated cells masked, so the best settings sit top left. The star marks the UMI and gene part of the current mask.
-
-## Figures: eval_cutoff
-
-`eval_cutoff/unknown_rate/figures/unknown_rate_by_method.png` shows the share of cells called unknown at cutoff 0.25, pooled over queries, for labeled (green) and unlabeled (orange) cells. scvi_knn and seurat call almost no cells unknown (unlabeled 0.3% and 1.5%, labeled 0.1%), while scvi_rf calls 40.2% of unlabeled and 12.1% of labeled cells unknown (`unknown_rate_by_method.tsv`). `unknown_rate_by_study.png` splits the same rates by study.
-
-`eval_cutoff/unknown_rate/figures/unknown_rate_roc.png` moves the cutoff from 0 to 1, re-applying it to each cell's saved top-class probability, and plots the true positive rate (unlabeled called unknown, y) against the false positive rate (labeled called unknown, x). Stars mark cutoff 0.25 and circles mark Youden's J. At a labeled loss of 5%, the cutoffs are 0.41 (scvi_knn), 0.19 (scvi_rf) and 0.49 (seurat), and they catch 13%, 14% and 29% of unlabeled cells (`matched_labeled_rate.tsv`). Youden's J weights a lost labeled cell the same as a caught unlabeled one, so its cutoffs lose 33 to 41% of labeled cells (`youden_cutoff.tsv`).
-
-`eval_cutoff/cutoff_tradeoff/figures/cutoff_tradeoff.png` has one panel per method, with the cutoff from 0 to 0.95 on the x axis. The solid green line is mean macro subclass F1 of labeled cells, the dashed green line the labeled cells called unknown, and orange the unlabeled cells called unknown. At cutoff 0.5, seurat keeps macro F1 at 0.808 (0.825 at cutoff 0) while calling 30.0% of unlabeled and 5.2% of labeled cells unknown (`cutoff_tradeoff.tsv`).
-
-`eval_cutoff/cutoff_tradeoff_by_celltype/figures/cutoff_tradeoff_by_celltype.png` splits that trade-off by subclass (at least 500 labeled cells). Rows are methods. Columns are each subclass's F1, the fraction of its labeled cells called unknown, and the fraction of unlabeled cells predicted as that subclass that are called unknown, and each column has its own y axis label. `per_subclass/<subclass>.png` repeats `cutoff_tradeoff.png` for one subclass at a time.
-
-`eval_cutoff/cutoff_pareto_by_celltype/figures/cutoff_pareto_by_celltype.png` plots caught minus lost against the cutoff per subclass, and `cutoff_roc_by_celltype.png` plots caught against lost. Stars mark the peak of the gap (`best_cutoff_by_celltype.tsv`).
+`nextflow run main.nf` (add `-profile slurm` for SLURM). Commit `bin/` first, then commit `results/`. `qc_counts/` comes from a separate SLURM job (`qc_counts/qc_counts_local.py`). The paper numbers in `assets/` and `docs/mouse_study_qc_from_papers.md` are curated by hand (see `docs/paper_extraction_provenance.md`). The GSE199460.2 label fix lives in `/space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460`.
 
 ## Findings
 
@@ -108,3 +23,4 @@ Solid arrows are `main.nf`. Dashed arrows are made outside it.
 - The current QC mask (two-sided MAD, nmads 5) catches 3% to 14% of unannotated cells.
 - A gene floor separates unannotated cells in four queries: 200 genes for GSE247339.1/.2, and about 750 for GSE181021.2 and GSE214244.1 (`gemma_qc/threshold_sweep/`). These match the papers' own minimums (200 and 800). In GSE124952, GSE185454 and GSE199460.2 the unannotated cells look like labeled cells in quality, and no floor separates them. A 200-gene floor is safe for every study.
 - The classifier cutoff catches unannotated cells in every study, but costs labeled cells. Seurat keeps F1 best as the cutoff rises (`eval_cutoff/`).
+

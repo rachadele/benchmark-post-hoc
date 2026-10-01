@@ -1,0 +1,30 @@
+%%{init: {"flowchart": {"defaultRenderer": "elk"}}}%%
+flowchart LR
+    G[(Gemma)] --> GD[get_gemma_data.nf] --> MEX["mex + author CTAs<br/>+ sample metadata"]
+    FIX["GSE199460.2 label fix<br/>gemma-curation-agents/runs/"] -.-> MEX
+    MEX --> SCA[sc-annotation-pipeline<br/>GSE124952 mask + predictions]
+    MEX --> QCJ[qc_counts_local.py<br/>SLURM] --> QCC[(qc_counts/)]
+    PDF[paper PDFs + GEO<br/>laptop Claude session] -.-> PAP[(assets/paper_reported_counts.tsv)]
+
+    MEX --> QC[QC_LABELED_VS_UNLABELED]
+    QC --> SPL[SPLIT_COMPOSITION] --> CMP[COMPARE_PAPER_COUNTS]
+    PAP --> CMP
+    MEX --> UN[UNANNOTATED_CELLS]
+    SCA --> UN
+    QCC --> UN
+    MEX --> TH[THRESHOLD_SWEEP]
+
+    QC --> RATIO[(unlabeled ratios)] --> NEP["nextflow_eval_pipeline<br/>branch unlabeled-cells-cutoff"]
+    NEP --> C25[(cutoff 0.25 run)] --> UR[UNKNOWN_RATE]
+    NEP --> C0[(cutoff 0 run, rebuilt)] --> CT[CUTOFF_TRADEOFF]
+    C0 --> CTC[CUTOFF_TRADEOFF_BY_CELLTYPE] --> CP[CUTOFF_PARETO_BY_CELLTYPE]
+
+    QC & SPL & CMP & UN & TH --> RQ[("results/gemma_qc/")]
+    UR & CT & CTC & CP --> RE[("results/eval_cutoff/")]
+
+    classDef up fill:#dbeafe,stroke:#2563eb
+    classDef mid fill:#dcfce7,stroke:#16a34a
+    classDef down fill:#fef3c7,stroke:#d97706
+    class G,GD,MEX,FIX,SCA,QCJ,QCC,PDF,PAP,NEP,C25,C0,RATIO up
+    class QC,SPL,CMP,UN,TH,UR,CT,CTC,CP mid
+    class RQ,RE down
