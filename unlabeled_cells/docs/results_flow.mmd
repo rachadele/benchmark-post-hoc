@@ -2,15 +2,13 @@
 flowchart LR
     G[(Gemma)] --> GD[get_gemma_data.nf] --> MEX["mex + author CTAs<br/>+ sample metadata"]
     FIX["GSE199460.2 label fix<br/>gemma-curation-agents/runs/"] -.-> MEX
-    MEX --> SCA[sc-annotation-pipeline<br/>GSE124952 mask + predictions]
-    MEX --> QCJ[qc_counts_local.py<br/>SLURM] --> QCC[(qc_counts/)]
+    MEX --> QCJ[qc_counts_local.py<br/>sc-annotation QC logic, SLURM] --> QCC[(qc_counts/<br/>QC masks, all 7 studies)]
     PDF[paper PDFs + GEO<br/>laptop Claude session] -.-> PAP[(assets/paper_reported_counts.tsv)]
 
     MEX --> QC[QC_LABELED_VS_UNLABELED]
     QC --> SPL[SPLIT_COMPOSITION] --> CMP[COMPARE_PAPER_COUNTS]
     PAP --> CMP
     MEX --> UN[UNANNOTATED_CELLS]
-    SCA --> UN
     QCC --> UN
     MEX --> TH[THRESHOLD_SWEEP]
 
@@ -21,6 +19,6 @@ flowchart LR
     classDef up fill:#dbeafe,stroke:#2563eb
     classDef mid fill:#dcfce7,stroke:#16a34a
     classDef down fill:#fef3c7,stroke:#d97706
-    class G,GD,MEX,FIX,SCA,QCJ,QCC,PDF,PAP,RATIO,EXT up
+    class G,GD,MEX,FIX,QCJ,QCC,PDF,PAP,RATIO,EXT up
     class QC,SPL,CMP,UN,TH mid
     class RQ down

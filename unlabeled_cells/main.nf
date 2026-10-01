@@ -43,9 +43,9 @@ process COMPARE_PAPER_COUNTS {
 }
 
 process UNANNOTATED_CELLS {
-    // questions 1-3: unannotated cells masked vs not, masked cells' annotation status, predicted cell types
+    // unannotated cells masked vs not, and masked cells' annotation status (masks from qc_counts/)
     publishDir "${params.outdir}/results/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/unannotated/figures", mode: 'copy', pattern: '{*.png,predicted}'
+    publishDir "${params.outdir}/results/unannotated/figures", mode: 'copy', pattern: '*.png'
     input:
     path qc_counts
     output:
