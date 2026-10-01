@@ -7,7 +7,7 @@ The author file lists annotated cells only, so a cell is unannotated if it is ab
 or has an empty/NA/unknown label. Masks and predicted cell types come from the same pipeline results dir;
 when a study has no pipeline output, the mask comes from qc_counts/<study>_cell_flags.tsv.gz (no predictions).
 
-Outputs (tables + manifest in results/gemma_qc/unannotated/, figures in <outdir>/figures/):
+Outputs (tables + manifest in results/unannotated/, figures in <outdir>/figures/):
   unannotated_masked_counts.tsv       per study: unannotated cells masked vs unmasked (question 1);
                                       masked cells unannotated vs annotated (question 3)
   unannotated_predicted_celltypes.tsv per study, level, predicted type, mask status: cell counts (question 2)
@@ -27,8 +27,8 @@ LEVELS = ["family", "class", "subclass"]
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/gemma_qc/unannotated", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/results/gemma_qc/unannotated/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/unannotated", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/results/unannotated/figures")
 ap.add_argument("--qc-counts", default=f"{ROOT}/qc_counts", help="local QC flags, used when a study has no pipeline mask")
 args = ap.parse_args()
 OUT = args.outdir

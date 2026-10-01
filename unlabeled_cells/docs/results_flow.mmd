@@ -14,17 +14,13 @@ flowchart LR
     QCC --> UN
     MEX --> TH[THRESHOLD_SWEEP]
 
-    QC --> RATIO[(unlabeled ratios)] --> NEP["nextflow_eval_pipeline<br/>branch unlabeled-cells-cutoff"]
-    NEP --> C25[(cutoff 0.25 run)] --> UR[UNKNOWN_RATE]
-    NEP --> C0[(cutoff 0 run, rebuilt)] --> CT[CUTOFF_TRADEOFF]
-    C0 --> CTC[CUTOFF_TRADEOFF_BY_CELLTYPE] --> CP[CUTOFF_PARETO_BY_CELLTYPE]
+    QC --> RATIO[(unlabeled ratios)] -.-> EXT["unlabeled-cutoff-eval repo<br/>classifier cutoff analyses"]
 
-    QC & SPL & CMP & UN & TH --> RQ[("results/gemma_qc/")]
-    UR & CT & CTC & CP --> RE[("results/eval_cutoff/")]
+    QC & SPL & CMP & UN & TH --> RQ[("results/")]
 
     classDef up fill:#dbeafe,stroke:#2563eb
     classDef mid fill:#dcfce7,stroke:#16a34a
     classDef down fill:#fef3c7,stroke:#d97706
-    class G,GD,MEX,FIX,SCA,QCJ,QCC,PDF,PAP,NEP,C25,C0,RATIO up
-    class QC,SPL,CMP,UN,TH,UR,CT,CTC,CP mid
-    class RQ,RE down
+    class G,GD,MEX,FIX,SCA,QCJ,QCC,PDF,PAP,RATIO,EXT up
+    class QC,SPL,CMP,UN,TH mid
+    class RQ down

@@ -4,19 +4,19 @@
 Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/compare_paper_counts.py
 Paper numbers are hand-curated in assets/paper_reported_counts.tsv (read from the PDFs by the
 laptop Zotero session; see the source column). Disk counts come from
-results/gemma_qc/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, summed over all non-empty samples (labeled or not). labeled_paper_comparable sums labeled cells over
+results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, summed over all non-empty samples (labeled or not). labeled_paper_comparable sums labeled cells over
 the samples the paper covers (PAPER_SUBSET), counting empty-matrix samples' author labels too.
-Writes results/gemma_qc/paper_counts/paper_vs_disk.tsv and manifest.json.
+Writes results/paper_counts/paper_vs_disk.tsv and manifest.json.
 """
 import argparse, os, json, hashlib, datetime, subprocess
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/gemma_qc/paper_counts", help="tables + manifest")
+ap.add_argument("--outdir", default=f"{ROOT}/results/paper_counts", help="tables + manifest")
 ap.add_argument("--paper", default=f"{ROOT}/assets/paper_reported_counts.tsv", help="hand-curated from the paper PDFs")
-ap.add_argument("--qc", default=f"{ROOT}/results/gemma_qc/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
-ap.add_argument("--split", default=f"{ROOT}/results/gemma_qc/paper_counts/split_sample_composition.tsv", help="from split_composition.py")
+ap.add_argument("--qc", default=f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
+ap.add_argument("--split", default=f"{ROOT}/results/paper_counts/split_sample_composition.tsv", help="from split_composition.py")
 args = ap.parse_args()
 OUT = args.outdir
 os.makedirs(OUT, exist_ok=True)

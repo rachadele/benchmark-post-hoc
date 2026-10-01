@@ -1,4 +1,4 @@
-# gemma_qc: built from raw Gemma counts, author labels and QC masks
+# Results: built from raw Gemma counts, author labels and QC masks
 
 | Analysis | Script / process | Built from | Question |
 |---|---|---|---|

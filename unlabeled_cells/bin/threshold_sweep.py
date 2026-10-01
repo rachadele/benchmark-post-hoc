@@ -14,7 +14,7 @@ target other failure modes.
 Scored samples: non-empty matrix and at least one author label. GSE199460.2 uses the barcode-matched GEO
 author labels (27,920 CD31 ECs; see /space/grp/rschwartz/rschwartz/gemma-curation-agents/runs/GemmaCuration-651_GSE199460).
 For each study and rule: caught = unannotated cells masked / all unannotated; lost = annotated cells
-masked / all annotated. Outputs: results/gemma_qc/threshold_sweep/threshold_sweep.tsv, manifest.json,
+masked / all annotated. Outputs: results/threshold_sweep/threshold_sweep.tsv, manifest.json,
 figures/threshold_sweep.png.
 """
 import argparse, glob, os, subprocess, json, hashlib, datetime
@@ -32,8 +32,8 @@ GENE_FLOORS = [50, 100, 200, 300, 500, 750, 1000, 1500]
 PIPELINE_NMADS = 5
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/gemma_qc/threshold_sweep", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/results/gemma_qc/threshold_sweep/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/threshold_sweep", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/results/threshold_sweep/figures")
 args = ap.parse_args()
 OUT = args.outdir
 FIG = args.figdir
