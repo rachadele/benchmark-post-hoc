@@ -9,7 +9,9 @@ quartiles of confidence, the Kolmogorov-Smirnov distance D between the two distr
 a random unlabeled cell has lower confidence than a random labeled cell (0.5 = indistinguishable, 1 = unlabeled cells
 always lower). A cutoff can only separate the groups to the degree that AUC exceeds 0.5. Writes confidence_distribution.tsv
 (per method and study, plus a pooled "all" row per method), confidence_ecdf.png (empirical CDF of confidence per method and
-study) and manifest.json (input sha256s, git commit, data version) to results/confidence_distribution/, figure to figures/.
+study), confidence_roc.tsv (fraction of labeled and of unlabeled cells with confidence <= each cutoff, 0 to 1 in steps
+of 0.01, per method, pooled over studies; the pipeline calls a cell unknown when confidence <= cutoff), confidence_roc.png
+(unlabeled cells caught against labeled cells lost as the cutoff rises, one curve per method) and manifest.json (input sha256s, git commit, data version) to results/confidence_distribution/, figure to figures/.
 """
 import argparse, glob, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
@@ -21,6 +23,7 @@ RESULTS = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unl
 EVAL_REPO = "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes"
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 COLORS = {"labeled": "#1b9e77", "author_unlabeled": "#d95f02"}
+MCOLORS = {"scvi_knn": "#1b9e77", "scvi_rf": "#d95f02", "seurat": "#7570b3"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--results", default=RESULTS, help="eval-pipeline cutoff dir holding {scvi_knn,scvi_rf,seurat}/")
@@ -85,6 +88,32 @@ for i, m in enumerate(METHODS):
 h, l_ = axes[0, 0].get_legend_handles_labels()
 fig.legend(h, l_, frameon=False, loc="lower center", ncol=2)
 fig.tight_layout(rect=(0, 0.04, 1, 1)); fig.savefig(f"{args.figdir}/confidence_ecdf.png", dpi=200); plt.close(fig)
+
+# ROC: unlabeled cells caught vs labeled cells lost as the cutoff rises, pooled over studies
+grid = np.round(np.arange(0, 1.0001, 0.01), 2)
+roc = []
+for m in METHODS:
+    for g in ["labeled", "author_unlabeled"]:
+        c = np.sort(cells.loc[(cells["method"] == m) & (cells["group"] == g), "confidence"].values)
+        roc.append(pd.DataFrame({"method": m, "group": g, "cutoff": grid, "n_cells": len(c),
+                                 "frac_unknown": np.searchsorted(c, grid, side="right") / len(c)}))
+roc = pd.concat(roc).pivot(index=["method", "cutoff"], columns="group", values="frac_unknown").reset_index()
+roc = roc.rename(columns={"labeled": "frac_labeled_unknown", "author_unlabeled": "frac_unlabeled_unknown"})
+roc.to_csv(f"{args.outdir}/confidence_roc.tsv", sep="\t", index=False)
+fig, ax = plt.subplots(figsize=(7.5, 7))
+for m in METHODS:
+    r = roc[roc["method"] == m]
+    ax.plot(r["frac_labeled_unknown"], r["frac_unlabeled_unknown"], color=MCOLORS[m], lw=2.5, label=m)
+    for c in (0.25, 0.5, 0.75):
+        t = r[np.isclose(r["cutoff"], c)].iloc[0]
+        ax.scatter([t["frac_labeled_unknown"]], [t["frac_unlabeled_unknown"]], s=60, color=MCOLORS[m], edgecolor="black", zorder=3)
+        ax.annotate(f"{c:g}", (t["frac_labeled_unknown"], t["frac_unlabeled_unknown"]), xytext=(6, -12), textcoords="offset points", fontsize=10, color=MCOLORS[m])
+ax.plot([0, 1], [0, 1], ls=":", color="grey")
+ax.set_xlabel("fraction of labeled cells called unknown (lost)")
+ax.set_ylabel("fraction of unlabeled cells called unknown (caught)")
+ax.set_title("Caught vs lost as the cutoff rises\n(dots: cutoffs 0.25, 0.5, 0.75)")
+ax.legend(frameon=False, loc="lower right"); ax.spines[["top", "right"]].set_visible(False)
+fig.tight_layout(); fig.savefig(f"{args.figdir}/confidence_roc.png", dpi=200); plt.close(fig)
 
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "git_commit": git(ROOT, "rev-parse", "HEAD"),
