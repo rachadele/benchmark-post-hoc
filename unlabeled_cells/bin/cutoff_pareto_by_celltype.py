@@ -2,13 +2,13 @@
 """Best cutoff per cell type: unlabeled cells caught vs labeled cells lost, and where the gap between them peaks.
 
 Run: standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/cutoff_pareto_by_celltype.py
-Reads results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv (pooled per method, subclass and cutoff;
+Reads results/eval_cutoff/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv (pooled per method, subclass and cutoff;
 written by bin/cutoff_tradeoff_by_celltype.py). For each method and subclass, "caught" is the share of unlabeled
 cells predicted as that subclass that are called unknown, "lost" the share of its labeled cells called unknown, and
 the gap (Youden's J) is caught minus lost. The best cutoff is where the gap peaks (the first such cutoff on ties).
 Subclasses with fewer than --min-cells labeled cells are left out. Writes best_cutoff_by_celltype.tsv (best cutoff,
 caught, lost, gap and F1 there, with F1 at cutoff 0 for comparison), cutoff_pareto_by_celltype.png (gap vs cutoff), cutoff_roc_by_celltype.png (caught vs lost) and manifest.json
-(input sha256s, git commit, data version). Tables and manifest go to results/cutoff_pareto_by_celltype/, the figure to figures/.
+(input sha256s, git commit, data version). Tables and manifest go to results/eval_cutoff/cutoff_pareto_by_celltype/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
@@ -20,10 +20,10 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EVAL_REPO = "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes"
 MAP = f"{EVAL_REPO}/meta/census_map_mouse_author.tsv"
 ap = argparse.ArgumentParser()
-ap.add_argument("--table", default=f"{ROOT}/results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv")
+ap.add_argument("--table", default=f"{ROOT}/results/eval_cutoff/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv")
 ap.add_argument("--min-cells", type=int, default=500, help="smallest labeled count (all queries pooled) to plot a subclass")
-ap.add_argument("--outdir", default=f"{ROOT}/results/cutoff_pareto_by_celltype")
-ap.add_argument("--figdir", default=f"{ROOT}/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/eval_cutoff/cutoff_pareto_by_celltype")
+ap.add_argument("--figdir", default=f"{ROOT}/results/eval_cutoff/cutoff_pareto_by_celltype/figures")
 args = ap.parse_args()
 os.makedirs(args.outdir, exist_ok=True)
 os.makedirs(args.figdir, exist_ok=True)

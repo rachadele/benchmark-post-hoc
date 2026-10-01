@@ -3,10 +3,10 @@
 
 Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/split_composition.py
 Joins Gemma's standardized sample metadata with per-sample labeled/unlabeled counts from
-results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, so split contents can be matched to the
+results/gemma_qc/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, so split contents can be matched to the
 per-region or per-sample counts in the papers (docs/mouse_study_qc_from_papers.md).
 Also adds, for GSE247339, labeled cells per sample in the Gemma CTA saved before the 2026-09-02 ground-truth swap.
-Writes results/paper_counts/split_sample_composition.tsv (one row per sample),
+Writes results/gemma_qc/paper_counts/split_sample_composition.tsv (one row per sample),
 split_group_counts.tsv (labeled cells per study x region x time point) and split_manifest.json.
 """
 import argparse, os, json, hashlib, datetime, subprocess
@@ -17,8 +17,8 @@ STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1"
 KEEP = ["region", "BioSource", "age", "time point", "treatment", "genotype", "disease", "cell type"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/paper_counts", help="tables + manifest")
-ap.add_argument("--qc", default=f"{ROOT}/results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
+ap.add_argument("--outdir", default=f"{ROOT}/results/gemma_qc/paper_counts", help="tables + manifest")
+ap.add_argument("--qc", default=f"{ROOT}/results/gemma_qc/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv", help="from qc_labeled_vs_unlabeled.py")
 args = ap.parse_args()
 OUT = args.outdir
 os.makedirs(OUT, exist_ok=True)

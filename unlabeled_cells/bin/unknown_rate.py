@@ -10,7 +10,7 @@ query and reference: *.unlabeled_unknown_rate.<cutoff>.tsv.gz (n_unknown per gro
 (unlabeled cells caught when at most 1% and 5% of labeled cells are lost, per method), youden_cutoff.tsv (the cutoff
 maximising caught minus lost, per method), the figures
 unknown_rate_by_method.png, unknown_rate_by_study.png and unknown_rate_roc.png, and input sha256s, git commit and
-data version to manifest.json. Tables and manifest go to results/unknown_rate/, figures to figures/.
+data version to manifest.json. Tables and manifest go to results/eval_cutoff/unknown_rate/, figures to <outdir>/figures/.
 """
 import argparse, glob, os, subprocess, json, hashlib, datetime
 import pandas as pd, numpy as np
@@ -28,8 +28,8 @@ MATCH_RATES = [0.01, 0.05]  # largest share of labeled cells we accept losing to
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--results", default=RESULTS, help="eval-pipeline cutoff dir holding {scvi_knn,scvi_rf,seurat}/")
-ap.add_argument("--outdir", default=f"{ROOT}/results/unknown_rate", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/eval_cutoff/unknown_rate", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/results/eval_cutoff/unknown_rate/figures")
 args = ap.parse_args()
 OUT, FIG = args.outdir, args.figdir
 os.makedirs(OUT, exist_ok=True)

@@ -8,7 +8,7 @@ F1 = 2 tp / (n_true + n_pred), the share of its labeled cells called unknown, an
 cells whose top prediction is that subclass that are called unknown. Subclasses with fewer than --min-cells labeled
 cells are left out of the grid figure. Writes cutoff_tradeoff_by_celltype.tsv, cutoff_tradeoff_by_celltype.png and manifest.json
 (input sha256s, git commit, data version), plus one figure per subclass that has labeled cells,
-figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/cutoff_tradeoff_by_celltype/, the figure to figures/.
+figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/eval_cutoff/cutoff_tradeoff_by_celltype/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
@@ -23,8 +23,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--rebuilt", default=REBUILT)
 ap.add_argument("--min-cells", type=int, default=500, help="smallest labeled count (all queries pooled) to plot a subclass")
-ap.add_argument("--outdir", default=f"{ROOT}/results/cutoff_tradeoff_by_celltype")
-ap.add_argument("--figdir", default=f"{ROOT}/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/eval_cutoff/cutoff_tradeoff_by_celltype")
+ap.add_argument("--figdir", default=f"{ROOT}/results/eval_cutoff/cutoff_tradeoff_by_celltype/figures")
 args = ap.parse_args()
 os.makedirs(args.outdir, exist_ok=True)
 os.makedirs(args.figdir, exist_ok=True)
@@ -57,11 +57,13 @@ tab = plt.get_cmap("tab20")
 col = {l: tab(i % 20) for i, l in enumerate(labels)}
 
 plt.rcParams.update({"font.size": 13})
-cols = [("f1", "F1"), ("frac_labeled_unknown", "labeled called unknown"),
-        ("frac_unlabeled_unknown", "unlabeled called unknown")]
-fig, axes = plt.subplots(len(METHODS), 3, figsize=(18, 13), sharex=True, sharey=True)
+# each column is its own quantity, so each gets its own y label (F1 score vs two fractions of cells)
+cols = [("f1", "F1 per subclass", "F1 score"),
+        ("frac_labeled_unknown", "Labeled cells called unknown", "fraction of labeled cells"),
+        ("frac_unlabeled_unknown", "Unlabeled cells called unknown", "fraction of unlabeled cells")]
+fig, axes = plt.subplots(len(METHODS), 3, figsize=(19, 13), sharex=True)
 for i, meth in enumerate(METHODS):
-    for j, (c, title) in enumerate(cols):
+    for j, (c, title, ylab) in enumerate(cols):
         ax = axes[i, j]
         for l in labels:
             g = t[(t["method"] == meth) & (t["label"] == l)]
@@ -69,14 +71,16 @@ for i, meth in enumerate(METHODS):
         ax.spines[["top", "right"]].set_visible(False); ax.set_ylim(0, 1); ax.set_xlim(0, t["cutoff"].max())
         if i == 0: ax.set_title(title, fontsize=13)
         if i == len(METHODS) - 1: ax.set_xlabel("probability cutoff")
-        if j == 0: ax.set_ylabel(meth)
+        ax.set_ylabel(ylab, fontsize=11)
+        if j == 0: ax.annotate(meth, xy=(-0.32, 0.5), xycoords="axes fraction", rotation=90, ha="center", va="center",
+                               fontsize=15, fontweight="bold")
 h, l_ = axes[0, 0].get_legend_handles_labels()
 fig.legend(h, l_, frameon=False, fontsize=11, loc="lower center", ncol=min(len(l_), 9))
-fig.tight_layout(rect=(0, 0.09, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_tradeoff_by_celltype.png", dpi=200); plt.close(fig)
+fig.tight_layout(rect=(0.03, 0.09, 1, 1)); fig.savefig(f"{args.figdir}/cutoff_tradeoff_by_celltype.png", dpi=200); plt.close(fig)
 # one figure per subclass: F1, labeled unknown and unlabeled unknown for that subclass, a panel per method
-os.makedirs(f"{args.figdir}/cutoff_tradeoff_by_celltype", exist_ok=True)
+os.makedirs(f"{args.figdir}/per_subclass", exist_ok=True)
 for l in sorted(has_labeled):
-    fig, axes = plt.subplots(1, 3, figsize=(18, 5.5), sharey=True)
+    fig, axes = plt.subplots(1, 3, figsize=(18, 5.5), sharey=True)  # one panel per method; all three lines share 0-1
     for ax, meth in zip(axes, METHODS):
         g = tall[(tall["method"] == meth) & (tall["label"] == l)]
         ax.plot(g["cutoff"], g["f1"], color="#1b9e77", lw=2.5, label=f"F1, {l}")
@@ -84,12 +88,12 @@ for l in sorted(has_labeled):
         ax.plot(g["cutoff"], g["frac_unlabeled_unknown"], color="#d95f02", lw=2.5, label="unlabeled called unknown")
         ax.set_title(meth); ax.set_xlabel("probability cutoff"); ax.set_xlim(0, g["cutoff"].max()); ax.set_ylim(0, 1)
         ax.spines[["top", "right"]].set_visible(False)
-    axes[0].set_ylabel("score or fraction of cells")
+    axes[0].set_ylabel("F1 (solid green) or fraction of cells")
     h, l_ = axes[0].get_legend_handles_labels()
     fig.legend(h, l_, frameon=False, fontsize=13, loc="lower center", ncol=3)
     fig.suptitle(l, fontsize=16)
     fig.tight_layout(rect=(0, 0.07, 1, 1))
-    fig.savefig(f"{args.figdir}/cutoff_tradeoff_by_celltype/{l.replace('/', '_').replace(' ', '_')}.png", dpi=200); plt.close(fig)
+    fig.savefig(f"{args.figdir}/per_subclass/{l.replace('/', '_').replace(' ', '_')}.png", dpi=200); plt.close(fig)
 print(len(labels), "subclasses:", ", ".join(labels))
 
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()

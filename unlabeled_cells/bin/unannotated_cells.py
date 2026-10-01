@@ -7,7 +7,7 @@ The author file lists annotated cells only, so a cell is unannotated if it is ab
 or has an empty/NA/unknown label. Masks and predicted cell types come from the same pipeline results dir;
 when a study has no pipeline output, the mask comes from qc_counts/<study>_cell_flags.tsv.gz (no predictions).
 
-Outputs (tables + manifest in results/unannotated/, figures in figures/):
+Outputs (tables + manifest in results/gemma_qc/unannotated/, figures in <outdir>/figures/):
   unannotated_masked_counts.tsv       per study: unannotated cells masked vs unmasked (question 1);
                                       masked cells unannotated vs annotated (question 3)
   unannotated_predicted_celltypes.tsv per study, level, predicted type, mask status: cell counts (question 2)
@@ -27,8 +27,8 @@ LEVELS = ["family", "class", "subclass"]
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/unannotated", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/gemma_qc/unannotated", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/results/gemma_qc/unannotated/figures")
 ap.add_argument("--qc-counts", default=f"{ROOT}/qc_counts", help="local QC flags, used when a study has no pipeline mask")
 args = ap.parse_args()
 OUT = args.outdir
@@ -36,7 +36,7 @@ FIG = args.figdir
 os.makedirs(OUT, exist_ok=True)
 os.makedirs(FIG, exist_ok=True)
 QCC = os.path.realpath(args.qc_counts)  # resolve Nextflow staging symlink so manifests show the real path
-os.makedirs(f"{FIG}/unannotated_predicted", exist_ok=True)
+os.makedirs(f"{FIG}/predicted", exist_ok=True)
 KEY = ["sample_id", "cell_id"]
 C_MASK, C_UNMASK = "#d95f02", "#8c8c8c"
 
@@ -200,6 +200,6 @@ for l in LEVELS:
         ax.set_xlim(0, w["total"].max() * 1.8); ax.set_xlabel("unannotated cells")
         ax.set_title(f"{s}: predicted {l} of {n:,} unannotated cells", fontsize=10)
         ax.legend(frameon=False, fontsize=8, loc="lower right"); ax.spines[["top", "right"]].set_visible(False)
-    fig.tight_layout(); fig.savefig(f"{FIG}/unannotated_predicted/unannotated_predicted_{l}.png", dpi=200); plt.close(fig)
+    fig.tight_layout(); fig.savefig(f"{FIG}/predicted/unannotated_predicted_{l}.png", dpi=200); plt.close(fig)
 
 print(counts.T.to_string())

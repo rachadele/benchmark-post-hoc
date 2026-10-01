@@ -8,8 +8,8 @@ nextflow.enable.dsl = 2
 
 process QC_LABELED_VS_UNLABELED {
     // QC metrics of labeled vs unlabeled cells and unlabeled:labeled ratios (reads raw mex; slowest step)
-    publishDir "${params.outdir}/results/qc_labeled_vs_unlabeled", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/gemma_qc/qc_labeled_vs_unlabeled", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/gemma_qc/qc_labeled_vs_unlabeled/figures", mode: 'copy', pattern: '*.png'
     output:
     path 'qc_labeled_vs_unlabeled.tsv', emit: qc
     path '*'
@@ -19,7 +19,7 @@ process QC_LABELED_VS_UNLABELED {
 
 process SPLIT_COMPOSITION {
     // region, age and condition of each Gemma split's samples, with labeled counts
-    publishDir "${params.outdir}/results/paper_counts", mode: 'copy'
+    publishDir "${params.outdir}/results/gemma_qc/paper_counts", mode: 'copy'
     input:
     path qc
     output:
@@ -31,7 +31,7 @@ process SPLIT_COMPOSITION {
 
 process COMPARE_PAPER_COUNTS {
     // paper-reported final cell counts vs labeled cells on disk
-    publishDir "${params.outdir}/results/paper_counts", mode: 'copy'
+    publishDir "${params.outdir}/results/gemma_qc/paper_counts", mode: 'copy'
     input:
     path qc
     path split
@@ -44,8 +44,8 @@ process COMPARE_PAPER_COUNTS {
 
 process UNANNOTATED_CELLS {
     // questions 1-3: unannotated cells masked vs not, masked cells' annotation status, predicted cell types
-    publishDir "${params.outdir}/results/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '{*.png,unannotated_predicted}'
+    publishDir "${params.outdir}/results/gemma_qc/unannotated", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/gemma_qc/unannotated/figures", mode: 'copy', pattern: '{*.png,predicted}'
     input:
     path qc_counts
     output:
@@ -56,8 +56,8 @@ process UNANNOTATED_CELLS {
 
 process THRESHOLD_SWEEP {
     // question 5: nmads and fixed UMI/gene floors, unannotated caught vs annotated lost
-    publishDir "${params.outdir}/results/threshold_sweep", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/gemma_qc/threshold_sweep", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/gemma_qc/threshold_sweep/figures", mode: 'copy', pattern: '*.png'
     output:
     path '*'
     script:
@@ -66,8 +66,8 @@ process THRESHOLD_SWEEP {
 
 process UNKNOWN_RATE {
     // eval-pipeline cutoff test: share of labeled vs author-unlabeled cells called "unknown", by method and study
-    publishDir "${params.outdir}/results/unknown_rate", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/eval_cutoff/unknown_rate", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/eval_cutoff/unknown_rate/figures", mode: 'copy', pattern: '*.png'
     output:
     path '*'
     script:
@@ -76,8 +76,8 @@ process UNKNOWN_RATE {
 
 process CUTOFF_TRADEOFF {
     // macro F1 and unknown rates against the probability cutoff, rebuilt from the mouse cutoff 0 run
-    publishDir "${params.outdir}/results/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/eval_cutoff/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/eval_cutoff/cutoff_tradeoff/figures", mode: 'copy', pattern: '*.png'
     output:
     path '*'
     script:
@@ -86,8 +86,8 @@ process CUTOFF_TRADEOFF {
 
 process CUTOFF_TRADEOFF_BY_CELLTYPE {
     // the same trade-off per subclass
-    publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '{*.png,cutoff_tradeoff_by_celltype}'
+    publishDir "${params.outdir}/results/eval_cutoff/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/eval_cutoff/cutoff_tradeoff_by_celltype/figures", mode: 'copy', pattern: '{*.png,per_subclass}'
     output:
     path '*'
     script:
@@ -96,14 +96,14 @@ process CUTOFF_TRADEOFF_BY_CELLTYPE {
 
 process CUTOFF_PARETO_BY_CELLTYPE {
     // best cutoff per subclass: where unlabeled cells caught minus labeled cells lost peaks
-    publishDir "${params.outdir}/results/cutoff_pareto_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/eval_cutoff/cutoff_pareto_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/eval_cutoff/cutoff_pareto_by_celltype/figures", mode: 'copy', pattern: '*.png'
     input:
     path done
     output:
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/cutoff_pareto_by_celltype.py --outdir . --figdir . --table ${params.outdir}/results/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv"
+    "${params.python} ${projectDir}/bin/cutoff_pareto_by_celltype.py --outdir . --figdir . --table ${params.outdir}/results/eval_cutoff/cutoff_tradeoff_by_celltype/cutoff_tradeoff_by_celltype.tsv"
 }
 
 workflow {

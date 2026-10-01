@@ -6,7 +6,7 @@ Reads the raw Gemma mex matrices (genes x cells) and the author CTA files. A cel
 (sample_id, cell_id) appears in the author file. Writes per-sample percentiles (10/50/90) to
 qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_study.tsv, per-study
 unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.tsv and .png, the figure
-qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/qc_labeled_vs_unlabeled/, figures to figures/.
+qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/gemma_qc/qc_labeled_vs_unlabeled/, figures to <outdir>/figures/.
 """
 import argparse, glob, os, subprocess, json, hashlib, datetime
 import scipy.io, pandas as pd, numpy as np
@@ -19,8 +19,8 @@ GENES = "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", default=f"{ROOT}/results/qc_labeled_vs_unlabeled", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/gemma_qc/qc_labeled_vs_unlabeled", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/results/gemma_qc/qc_labeled_vs_unlabeled/figures")
 args = ap.parse_args()
 OUT = args.outdir
 FIG = args.figdir
