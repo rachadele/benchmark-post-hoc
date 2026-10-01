@@ -25,7 +25,11 @@ process QC_COUNTS {
     path "${study}_qc_counts_per_sample.tsv"
     path "${study}_manifest.json"
     script:
-    "python ${projectDir}/bin/qc_counts_local.py ${study} --gemma-dir ${gemma_dir} --outdir ."
+    // numba (scanpy/scrublet) needs a writable cache dir inside the container
+    """
+    export NUMBA_CACHE_DIR=\$PWD/.numba_cache MPLCONFIGDIR=\$PWD/.mpl
+    python ${projectDir}/bin/qc_counts_local.py ${study} --gemma-dir ${gemma_dir} --outdir .
+    """
 }
 
 process QC_LABELED_VS_UNLABELED {
