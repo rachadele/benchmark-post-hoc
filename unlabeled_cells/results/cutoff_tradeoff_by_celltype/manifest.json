@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-10-01T11:02:25",
- "git_commit": "097bf697116c0d8024dbb88a1c4bb69b838cd487",
+ "timestamp": "2026-10-01T11:11:17",
+ "git_commit": "f6f0108adc432e89e16cc77fb61c9b0d3136bb3a",
  "script_uncommitted_changes": false,
  "data_version": {
   "rebuilt_dir": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs",
@@ -10,6 +10,7 @@
  },
  "inputs": {
   "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs/rebuilt_per_label.tsv": "846eebd92450a721c5c7160e9441af1f1cff4ca36669d5e4220910ebfb9fccdd",
+  "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs/rebuilt_label_metrics.tsv.gz": "3f9ffc477b7b4691ada310c9725485838d52a4dfe11c6e2a729fba856d897324",
   "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes/meta/census_map_mouse_author.tsv": "ab4eab7f3b6657c570c9713421e30c83caf712971cee924d912f8f141aa27a9d",
   "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs/manifest.json": "8573cf5f1b79598ea933075bc2e1f837cce9b1d8a621c0d17d0c40d4ef8588f7"
  }
