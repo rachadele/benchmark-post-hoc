@@ -18,7 +18,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 REBUILT = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs"
-EVAL_REPO = "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes"
+EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
 MAP = f"{EVAL_REPO}/meta/census_map_mouse_author.tsv"
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

@@ -20,7 +20,7 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
 RESULTS = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25"
-EVAL_REPO = "/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline-worktrees/census-map-fixes"
+EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 COLORS = {"labeled": "#1b9e77", "author_unlabeled": "#d95f02"}
 MCOLORS = {"scvi_knn": "#1b9e77", "scvi_rf": "#d95f02", "seurat": "#7570b3"}
