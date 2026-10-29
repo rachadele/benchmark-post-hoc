@@ -1,0 +1,14 @@
+# Benchmark post-hoc analyses
+
+Each folder holds one analysis of the annotation benchmark results, with its script, outputs, figure and a manifest of input hashes.
+
+- `psychencode_cohort_correlation/`: whether the eight PsychENCODE cohorts score more alike than other human query studies (per-label F1 and setting deviation profiles).
+- `hippocampal_leakage/`: mouse cells from non-hippocampal tissue predicted as hippocampal types, and their QC (hemoglobin contamination). Used in Supplementary Note 4 of the manuscript.
+- `final_study_correlation/`: the same correlations among the nine final human query studies (CMC as the only PsychENCODE cohort).
+- `entorhinal_nomenclature/`: whether entorhinal excitatory neurons fit neocortical classes (Siletti whole-brain atlas, human); copied from unfiltered-nuclei-celltype-loss/docs.
+- `seurat_persample_vs_study/`: superseded (see its README); do not use for the manuscript.
+- `pipeline_modes_compute/`: sc-annotation-pipeline v2.2.0 (465552e), RF, kNN and Seurat in whole-study and per-sample mode on seven studies; runtime, memory and accuracy (in progress).
+
+## Shared figure style and palette
+
+`figstyle.py` holds the manuscript figure style. `manuscript_palette.tsv` (level, label, hex) is the one colour palette for every sc-manuscript figure; Python producers read it through `figstyle.PALETTE` or `figstyle.color()`, R producers with `read.delim(path, comment.char = "")`. We checked it with `palette_cvd_check.py` (colorspacious, /usr/bin/python3): the minimum pairwise CAM02-UCS delta-E within any figure's colour set under simulated deuteranopia, protanopia and tritanopia was 9.8 (`palette_cvd_check.json`).
