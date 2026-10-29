@@ -1,0 +1,35 @@
+# Nextflow and run outputs (large, regenerable)
+work/
+.nextflow*
+*.log
+runs/
+runs_*/
+out/
+results/
+rerun_v2.1.3/
+scaling/
+superseded_*/
+invalid_stopped_attempt_*/
+pipeline_code/
+gemma_upload_v2.1.3/pre/
+gemma_upload_v2.1.3/post/
+# large data formats
+*.h5ad
+*.rds
+*.h5
+*.mtx
+*.mtx.gz
+*.pt
+*.loom
+# python / editor
+__pycache__/
+*.pyc
+.vscode/
+.claude/
+# copies of pipeline code, reference annotations and raw API dumps
+knn_hippocampal_subsample/pipeline_celltype_subsample/
+*/author_cell_annotations/
+*.obs.tsv
+*multiqc*.html
+*/gemma_inventory/raw/
+*/gemma_check/raw*/
