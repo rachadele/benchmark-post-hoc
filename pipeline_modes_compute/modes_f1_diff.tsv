@@ -1,0 +1,649 @@
+metric	study	organism	classifier	ref_n	qc_mask	level	f1_whole_study	f1_per_sample	diff	n_studies	median_diff	mean_diff	n_sample_better	n_study_better	wilcoxon_p
+pooled_macro_f1	GSE124952	mus_musculus	knn	50	all	class	0.759	0.759	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	50	all	family	0.7627	0.7627	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	50	all	subclass	0.7571	0.7571	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	50	unmasked	class	0.7473	0.7473	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	50	unmasked	family	0.7511	0.7511	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	50	unmasked	subclass	0.7454	0.7454	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	100	all	class	0.8085	0.8085	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	100	all	family	0.8084	0.8084	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	100	all	subclass	0.8077	0.8077	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	100	unmasked	class	0.7979	0.7979	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	100	unmasked	family	0.7978	0.7978	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	100	unmasked	subclass	0.7971	0.7971	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	500	all	class	0.8464	0.8464	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	500	all	family	0.8464	0.8464	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	500	all	subclass	0.8449	0.8449	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	500	unmasked	class	0.8355	0.8355	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	500	unmasked	family	0.8355	0.8355	0						
+pooled_macro_f1	GSE124952	mus_musculus	knn	500	unmasked	subclass	0.834	0.834	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	50	all	class	0.8657	0.8657	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	50	all	family	0.8656	0.8656	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	50	all	subclass	0.8649	0.8649	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	50	unmasked	class	0.848	0.848	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	50	unmasked	family	0.848	0.848	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	50	unmasked	subclass	0.8472	0.8472	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	100	all	class	0.7906	0.7906	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	100	all	family	0.7864	0.7864	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	100	all	subclass	0.785	0.785	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	100	unmasked	class	0.7778	0.7778	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	100	unmasked	family	0.7755	0.7755	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	100	unmasked	subclass	0.774	0.774	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	500	all	class	0.8993	0.8993	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	500	all	family	0.8993	0.8993	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	500	all	subclass	0.8974	0.8974	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	500	unmasked	class	0.885	0.885	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	500	unmasked	family	0.8851	0.8851	0						
+pooled_macro_f1	GSE124952	mus_musculus	rf	500	unmasked	subclass	0.8831	0.8831	0						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	50	all	class	0.8034	0.7912	-0.01214						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	50	all	family	0.9279	0.9144	-0.01349						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	50	all	subclass	0.8029	0.7922	-0.01063						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	50	unmasked	class	0.7942	0.7831	-0.01116						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	50	unmasked	family	0.9191	0.9064	-0.01267						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	50	unmasked	subclass	0.7938	0.7841	-0.009677						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	100	all	class	0.9453	0.9378	-0.007457						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	100	all	family	0.9652	0.9669	0.001671						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	100	all	subclass	0.9454	0.9385	-0.006914						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	100	unmasked	class	0.938	0.931	-0.006945						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	100	unmasked	family	0.9583	0.9605	0.002212						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	100	unmasked	subclass	0.9382	0.9316	-0.00651						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	500	all	class	0.952	0.9633	0.01133						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	500	all	family	0.9516	0.9627	0.01113						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	500	all	subclass	0.9516	0.9629	0.01129						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	500	unmasked	class	0.9465	0.9577	0.01122						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	500	unmasked	family	0.9461	0.9571	0.01101						
+pooled_macro_f1	GSE124952	mus_musculus	seurat	500	unmasked	subclass	0.9462	0.9573	0.01113						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	50	all	class	0.5777	0.5777	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	50	all	family	0.604	0.604	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	50	all	subclass	0.5149	0.5149	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	50	unmasked	class	0.5804	0.5804	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	50	unmasked	family	0.6063	0.6063	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	50	unmasked	subclass	0.5167	0.5167	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	100	all	class	0.5805	0.5805	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	100	all	family	0.6276	0.6276	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	100	all	subclass	0.5149	0.5149	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	100	unmasked	class	0.583	0.583	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	100	unmasked	family	0.6296	0.6296	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	100	unmasked	subclass	0.5165	0.5165	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	500	all	class	0.6197	0.6197	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	500	all	family	0.6269	0.6269	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	500	all	subclass	0.531	0.531	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	500	unmasked	class	0.6228	0.6228	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	500	unmasked	family	0.6293	0.6293	0						
+pooled_macro_f1	GSE144136	homo_sapiens	knn	500	unmasked	subclass	0.5331	0.5331	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	50	all	class	0.6821	0.6821	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	50	all	family	0.7075	0.7075	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	50	all	subclass	0.5689	0.5689	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	50	unmasked	class	0.6855	0.6855	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	50	unmasked	family	0.7113	0.7113	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	50	unmasked	subclass	0.5712	0.5712	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	100	all	class	0.6791	0.6791	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	100	all	family	0.7094	0.7094	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	100	all	subclass	0.5534	0.5534	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	100	unmasked	class	0.6824	0.6824	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	100	unmasked	family	0.7127	0.7127	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	100	unmasked	subclass	0.5555	0.5555	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	500	all	class	0.6806	0.6806	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	500	all	family	0.7072	0.7072	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	500	all	subclass	0.5641	0.5641	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	500	unmasked	class	0.6836	0.6836	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	500	unmasked	family	0.7103	0.7103	0						
+pooled_macro_f1	GSE144136	homo_sapiens	rf	500	unmasked	subclass	0.566	0.566	0						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	50	all	class	0.6229	0.5785	-0.04445						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	50	all	family	0.6988	0.6817	-0.01703						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	50	all	subclass	0.5182	0.4902	-0.02804						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	50	unmasked	class	0.6246	0.581	-0.04365						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	50	unmasked	family	0.7008	0.6839	-0.01698						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	50	unmasked	subclass	0.5194	0.4921	-0.02736						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	100	all	class	0.645	0.6431	-0.001901						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	100	all	family	0.636	0.6551	0.01908						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	100	all	subclass	0.5719	0.5675	-0.00434						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	100	unmasked	class	0.6485	0.6458	-0.002659						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	100	unmasked	family	0.6388	0.6571	0.0183						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	100	unmasked	subclass	0.574	0.5693	-0.004667						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	500	all	class	0.6707	0.6418	-0.02891						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	500	all	family	0.6806	0.6763	-0.004375						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	500	all	subclass	0.5776	0.5515	-0.0261						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	500	unmasked	class	0.6729	0.6451	-0.02784						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	500	unmasked	family	0.6826	0.6783	-0.004251						
+pooled_macro_f1	GSE144136	homo_sapiens	seurat	500	unmasked	subclass	0.5792	0.5539	-0.02533						
+pooled_macro_f1	GSE185454	mus_musculus	knn	50	all	class	0.8308	0.8308	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	50	all	family	0.9687	0.9687	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	50	all	subclass	0.7843	0.7843	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	50	unmasked	class	0.8498	0.8498	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	50	unmasked	family	0.9843	0.9843	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	50	unmasked	subclass	0.8021	0.8021	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	100	all	class	0.8131	0.8131	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	100	all	family	0.9675	0.9675	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	100	all	subclass	0.7677	0.7677	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	100	unmasked	class	0.8288	0.8288	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	100	unmasked	family	0.9833	0.9833	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	100	unmasked	subclass	0.7825	0.7825	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	500	all	class	0.8073	0.8073	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	500	all	family	0.9572	0.9572	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	500	all	subclass	0.7717	0.7717	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	500	unmasked	class	0.8207	0.8207	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	500	unmasked	family	0.9727	0.9727	0						
+pooled_macro_f1	GSE185454	mus_musculus	knn	500	unmasked	subclass	0.7848	0.7848	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	50	all	class	0.8282	0.8282	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	50	all	family	0.9409	0.9409	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	50	all	subclass	0.7778	0.7778	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	50	unmasked	class	0.8511	0.8511	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	50	unmasked	family	0.9681	0.9681	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	50	unmasked	subclass	0.7978	0.7978	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	100	all	class	0.8151	0.8151	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	100	all	family	0.9403	0.9403	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	100	all	subclass	0.7603	0.7603	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	100	unmasked	class	0.833	0.833	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	100	unmasked	family	0.9649	0.9649	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	100	unmasked	subclass	0.7759	0.7759	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	500	all	class	0.82	0.82	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	500	all	family	0.9438	0.9438	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	500	all	subclass	0.7821	0.7821	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	500	unmasked	class	0.8368	0.8368	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	500	unmasked	family	0.9689	0.9689	0						
+pooled_macro_f1	GSE185454	mus_musculus	rf	500	unmasked	subclass	0.7976	0.7976	0						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	50	all	class	0.7937	0.7722	-0.02154						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	50	all	family	0.9654	0.9674	0.002004						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	50	all	subclass	0.8242	0.8047	-0.01953						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	50	unmasked	class	0.8174	0.793	-0.02442						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	50	unmasked	family	0.9868	0.9873	0.0004936						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	50	unmasked	subclass	0.8432	0.8214	-0.02174						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	100	all	class	0.8613	0.873	0.01169						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	100	all	family	0.958	0.9661	0.008141						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	100	all	subclass	0.8765	0.8828	0.006323						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	100	unmasked	class	0.8845	0.8931	0.00867						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	100	unmasked	family	0.9779	0.9832	0.005381						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	100	unmasked	subclass	0.8953	0.8992	0.003864						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	500	all	class	0.9061	0.9075	0.001347						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	500	all	family	0.9662	0.9671	0.0009702						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	500	all	subclass	0.9099	0.9095	-0.0004087						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	500	unmasked	class	0.9192	0.9224	0.003169						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	500	unmasked	family	0.9791	0.9804	0.001283						
+pooled_macro_f1	GSE185454	mus_musculus	seurat	500	unmasked	subclass	0.9205	0.9214	0.000847						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	50	all	class	0.9481	0.9481	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	50	all	family	0.9481	0.9481	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	50	all	subclass	0.9481	0.9481	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	50	unmasked	class	0.9522	0.9522	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	50	unmasked	family	0.9522	0.9522	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	50	unmasked	subclass	0.9522	0.9522	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	100	all	class	0.9344	0.9344	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	100	all	family	0.9344	0.9344	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	100	all	subclass	0.9344	0.9344	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	100	unmasked	class	0.9388	0.9388	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	100	unmasked	family	0.9388	0.9388	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	100	unmasked	subclass	0.9388	0.9388	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	500	all	class	0.9695	0.9695	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	500	all	family	0.9695	0.9695	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	500	all	subclass	0.9695	0.9695	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	500	unmasked	class	0.9738	0.9738	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	500	unmasked	family	0.9738	0.9738	0						
+pooled_macro_f1	GSE211870	homo_sapiens	knn	500	unmasked	subclass	0.9738	0.9738	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	50	all	class	0.9787	0.9787	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	50	all	family	0.9787	0.9787	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	50	all	subclass	0.9787	0.9787	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	50	unmasked	class	0.983	0.983	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	50	unmasked	family	0.983	0.983	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	50	unmasked	subclass	0.983	0.983	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	100	all	class	0.9699	0.9699	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	100	all	family	0.9699	0.9699	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	100	all	subclass	0.9699	0.9699	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	100	unmasked	class	0.9745	0.9745	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	100	unmasked	family	0.9745	0.9745	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	100	unmasked	subclass	0.9745	0.9745	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	500	all	class	0.9809	0.9809	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	500	all	family	0.9809	0.9809	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	500	all	subclass	0.9809	0.9809	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	500	unmasked	class	0.9842	0.9842	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	500	unmasked	family	0.9842	0.9842	0						
+pooled_macro_f1	GSE211870	homo_sapiens	rf	500	unmasked	subclass	0.9842	0.9842	0						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	50	all	class	0.9748	0.9757	0.0008607						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	50	all	family	0.9748	0.9757	0.0008607						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	50	all	subclass	0.9748	0.9757	0.0008607						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	50	unmasked	class	0.9787	0.9796	0.0008443						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	50	unmasked	family	0.9787	0.9796	0.0008443						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	50	unmasked	subclass	0.9787	0.9796	0.0008443						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	100	all	class	0.9819	0.9823	0.0003974						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	100	all	family	0.9819	0.9823	0.0003974						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	100	all	subclass	0.9819	0.9823	0.0003974						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	100	unmasked	class	0.9856	0.9854	-0.0001761						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	100	unmasked	family	0.9856	0.9854	-0.0001761						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	100	unmasked	subclass	0.9856	0.9854	-0.0001761						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	500	all	class	0.9634	0.9623	-0.001186						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	500	all	family	0.9634	0.9623	-0.001186						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	500	all	subclass	0.9634	0.9623	-0.001186						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	500	unmasked	class	0.9671	0.9652	-0.001961						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	500	unmasked	family	0.9671	0.9652	-0.001961						
+pooled_macro_f1	GSE211870	homo_sapiens	seurat	500	unmasked	subclass	0.9671	0.9652	-0.001961						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	50	all	class	0.824	0.824	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	50	all	family	0.9588	0.9588	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	50	all	subclass	0.8413	0.8413	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	50	unmasked	class	0.8242	0.8242	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	50	unmasked	family	0.9595	0.9595	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	50	unmasked	subclass	0.8413	0.8413	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	100	all	class	0.8335	0.8335	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	100	all	family	0.9623	0.9623	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	100	all	subclass	0.8457	0.8457	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	100	unmasked	class	0.8331	0.8331	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	100	unmasked	family	0.963	0.963	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	100	unmasked	subclass	0.8453	0.8453	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	500	all	class	0.8518	0.8518	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	500	all	family	0.9731	0.9731	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	500	all	subclass	0.8582	0.8582	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	500	unmasked	class	0.8515	0.8515	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	500	unmasked	family	0.974	0.974	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	knn	500	unmasked	subclass	0.8579	0.8579	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	50	all	class	0.8403	0.8403	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	50	all	family	0.9654	0.9654	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	50	all	subclass	0.8359	0.8359	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	50	unmasked	class	0.8411	0.8411	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	50	unmasked	family	0.9667	0.9667	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	50	unmasked	subclass	0.837	0.837	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	100	all	class	0.8861	0.8861	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	100	all	family	0.9729	0.9729	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	100	all	subclass	0.8756	0.8756	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	100	unmasked	class	0.886	0.886	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	100	unmasked	family	0.9738	0.9738	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	100	unmasked	subclass	0.8755	0.8755	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	500	all	class	0.8714	0.8714	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	500	all	family	0.9752	0.9752	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	500	all	subclass	0.8628	0.8628	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	500	unmasked	class	0.8717	0.8717	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	500	unmasked	family	0.9763	0.9763	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	rf	500	unmasked	subclass	0.8635	0.8635	0						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	50	all	class	0.9338	0.8674	-0.06633						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	50	all	family	0.9781	0.9854	0.007312						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	50	all	subclass	0.9216	0.874	-0.04766						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	50	unmasked	class	0.9345	0.8676	-0.06682						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	50	unmasked	family	0.9789	0.9861	0.007194						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	50	unmasked	subclass	0.9232	0.8751	-0.04809						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	100	all	class	0.9744	0.973	-0.001327						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	100	all	family	0.9788	0.986	0.007166						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	100	all	subclass	0.9562	0.9551	-0.001094						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	100	unmasked	class	0.9751	0.9735	-0.001636						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	100	unmasked	family	0.9796	0.9865	0.006916						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	100	unmasked	subclass	0.9578	0.9564	-0.001384						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	500	all	class	0.9846	0.9853	0.000675						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	500	all	family	0.9844	0.9854	0.001057						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	500	all	subclass	0.9611	0.9633	0.002206						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	500	unmasked	class	0.9852	0.9859	0.0007258						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	500	unmasked	family	0.985	0.9861	0.001125						
+pooled_macro_f1	GSE214244.1	mus_musculus	seurat	500	unmasked	subclass	0.9626	0.9648	0.002223						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	50	all	class	0.6423	0.6423	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	50	all	family	0.7399	0.7399	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	50	all	subclass	0.6674	0.6674	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	50	unmasked	class	0.64	0.64	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	50	unmasked	family	0.7374	0.7374	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	50	unmasked	subclass	0.6652	0.6652	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	100	all	class	0.6655	0.6655	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	100	all	family	0.7532	0.7532	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	100	all	subclass	0.6883	0.6883	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	100	unmasked	class	0.6634	0.6634	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	100	unmasked	family	0.7508	0.7508	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	100	unmasked	subclass	0.6863	0.6863	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	500	all	class	0.6636	0.6636	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	500	all	family	0.7537	0.7537	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	500	all	subclass	0.6872	0.6872	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	500	unmasked	class	0.6615	0.6615	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	500	unmasked	family	0.7514	0.7514	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	knn	500	unmasked	subclass	0.6852	0.6852	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	50	all	class	0.5867	0.5867	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	50	all	family	0.6751	0.6751	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	50	all	subclass	0.618	0.618	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	50	unmasked	class	0.5836	0.5836	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	50	unmasked	family	0.6717	0.6717	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	50	unmasked	subclass	0.6151	0.6151	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	100	all	class	0.5872	0.5872	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	100	all	family	0.6661	0.6661	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	100	all	subclass	0.6194	0.6194	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	100	unmasked	class	0.5848	0.5848	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	100	unmasked	family	0.6634	0.6634	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	100	unmasked	subclass	0.6171	0.6171	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	500	all	class	0.6175	0.6175	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	500	all	family	0.7058	0.7058	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	500	all	subclass	0.6447	0.6447	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	500	unmasked	class	0.6152	0.6152	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	500	unmasked	family	0.7032	0.7032	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	rf	500	unmasked	subclass	0.6425	0.6425	0						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	50	all	class	0.6373	0.6525	0.0152						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	50	all	family	0.7606	0.8033	0.04271						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	50	all	subclass	0.6665	0.6799	0.01344						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	50	unmasked	class	0.6358	0.6515	0.01564						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	50	unmasked	family	0.7589	0.8016	0.04262						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	50	unmasked	subclass	0.665	0.6789	0.01385						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	100	all	class	0.6724	0.6961	0.02368						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	100	all	family	0.7641	0.7963	0.03215						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	100	all	subclass	0.6985	0.718	0.01952						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	100	unmasked	class	0.6717	0.6951	0.02347						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	100	unmasked	family	0.7633	0.7951	0.03187						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	100	unmasked	subclass	0.6978	0.7171	0.0193						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	500	all	class	0.7044	0.6995	-0.004967						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	500	all	family	0.7982	0.7935	-0.004699						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	500	all	subclass	0.7265	0.7238	-0.002693						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	500	unmasked	class	0.7034	0.6987	-0.004684						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	500	unmasked	family	0.797	0.7926	-0.004327						
+pooled_macro_f1	GSE247339.1	mus_musculus	seurat	500	unmasked	subclass	0.7255	0.7231	-0.002445						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	all	class	0.8343	0.8343	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	all	family	0.8581	0.8581	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	all	subclass	0.8352	0.8352	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	unmasked	class	0.8344	0.8344	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	unmasked	family	0.8581	0.8581	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	unmasked	subclass	0.8358	0.8358	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	all	class	0.8279	0.8279	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	all	family	0.8574	0.8574	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	all	subclass	0.8363	0.8363	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	unmasked	class	0.8279	0.8279	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	unmasked	family	0.8573	0.8573	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	unmasked	subclass	0.8368	0.8368	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	all	class	0.8814	0.8814	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	all	family	0.8809	0.8809	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	all	subclass	0.8483	0.8483	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	unmasked	class	0.8816	0.8816	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	unmasked	family	0.8812	0.8812	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	unmasked	subclass	0.8487	0.8487	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	all	class	0.8948	0.8948	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	all	family	0.8853	0.8853	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	all	subclass	0.8394	0.8394	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	unmasked	class	0.8951	0.8951	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	unmasked	family	0.8856	0.8856	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	unmasked	subclass	0.8398	0.8398	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	all	class	0.8879	0.8879	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	all	family	0.879	0.879	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	all	subclass	0.8471	0.8471	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	unmasked	class	0.8887	0.8887	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	unmasked	family	0.8802	0.8802	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	unmasked	subclass	0.848	0.848	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	all	class	0.902	0.902	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	all	family	0.8914	0.8914	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	all	subclass	0.8496	0.8496	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	unmasked	class	0.9025	0.9025	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	unmasked	family	0.892	0.892	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	unmasked	subclass	0.8504	0.8504	0						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	all	class	0.7665	0.7515	-0.015						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	all	family	0.9079	0.9299	0.02206						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	all	subclass	0.7149	0.6993	-0.01569						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	unmasked	class	0.7663	0.7513	-0.01499						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	unmasked	family	0.9075	0.9296	0.02214						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	unmasked	subclass	0.7155	0.7002	-0.0153						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	all	class	0.8832	0.8851	0.001883						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	all	family	0.8609	0.8632	0.002329						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	all	subclass	0.7867	0.7751	-0.01164						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	unmasked	class	0.8835	0.8853	0.001779						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	unmasked	family	0.8612	0.8634	0.002158						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	unmasked	subclass	0.7873	0.7752	-0.01203						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	all	class	0.8783	0.8713	-0.006976						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	all	family	0.8636	0.864	0.0004155						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	all	subclass	0.8458	0.8533	0.007551						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	unmasked	class	0.8783	0.8713	-0.007027						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	unmasked	family	0.8638	0.8643	0.0004515						
+pooled_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	unmasked	subclass	0.8461	0.8533	0.007244						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	50	all	class	0.7586	0.7586	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	50	all	family	0.7625	0.7625	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	50	all	subclass	0.756	0.756	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	100	all	class	0.8007	0.8007	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	100	all	family	0.801	0.801	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	100	all	subclass	0.7993	0.7993	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	500	all	class	0.844	0.844	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	500	all	family	0.8442	0.8442	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	knn	500	all	subclass	0.8419	0.8419	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	50	all	class	0.8397	0.8397	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	50	all	family	0.8397	0.8397	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	50	all	subclass	0.8385	0.8385	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	100	all	class	0.7807	0.7807	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	100	all	family	0.7758	0.7758	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	100	all	subclass	0.7746	0.7746	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	500	all	class	0.8708	0.8708	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	500	all	family	0.8713	0.8713	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	rf	500	all	subclass	0.869	0.869	0						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	50	all	class	0.8026	0.7991	-0.003441						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	50	all	family	0.9229	0.9212	-0.001616						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	50	all	subclass	0.8017	0.7997	-0.001942						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	100	all	class	0.9373	0.9272	-0.01011						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	100	all	family	0.9579	0.9616	0.003712						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	100	all	subclass	0.9372	0.9276	-0.009619						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	500	all	class	0.9468	0.9522	0.0054						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	500	all	family	0.9463	0.9516	0.005219						
+mean_per_sample_macro_f1	GSE124952	mus_musculus	seurat	500	all	subclass	0.9463	0.9519	0.005577						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	50	all	class	0.5379	0.5379	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	50	all	family	0.5921	0.5921	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	50	all	subclass	0.4858	0.4858	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	100	all	class	0.5406	0.5406	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	100	all	family	0.6138	0.6138	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	100	all	subclass	0.4869	0.4869	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	500	all	class	0.5822	0.5822	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	500	all	family	0.6144	0.6144	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	knn	500	all	subclass	0.5046	0.5046	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	50	all	class	0.641	0.641	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	50	all	family	0.6851	0.6851	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	50	all	subclass	0.5395	0.5395	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	100	all	class	0.6392	0.6392	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	100	all	family	0.6867	0.6867	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	100	all	subclass	0.5257	0.5257	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	500	all	class	0.6371	0.6371	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	500	all	family	0.6809	0.6809	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	rf	500	all	subclass	0.5345	0.5345	0						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	50	all	class	0.5812	0.5398	-0.0414						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	50	all	family	0.6783	0.6629	-0.01542						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	50	all	subclass	0.4874	0.4615	-0.02585						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	100	all	class	0.5905	0.6106	0.02013						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	100	all	family	0.5897	0.654	0.06428						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	100	all	subclass	0.5302	0.5432	0.01302						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	500	all	class	0.6398	0.6222	-0.01756						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	500	all	family	0.67	0.681	0.01097						
+mean_per_sample_macro_f1	GSE144136	homo_sapiens	seurat	500	all	subclass	0.5448	0.5354	-0.009415						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	50	all	class	0.8243	0.8243	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	50	all	family	0.9668	0.9668	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	50	all	subclass	0.7795	0.7795	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	100	all	class	0.8094	0.8094	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	100	all	family	0.9646	0.9646	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	100	all	subclass	0.7649	0.7649	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	500	all	class	0.8012	0.8012	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	500	all	family	0.9523	0.9523	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	knn	500	all	subclass	0.7671	0.7671	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	50	all	class	0.8077	0.8077	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	50	all	family	0.9271	0.9271	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	50	all	subclass	0.7612	0.7612	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	100	all	class	0.7963	0.7963	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	100	all	family	0.925	0.925	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	100	all	subclass	0.7451	0.7451	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	500	all	class	0.8028	0.8028	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	500	all	family	0.9309	0.9309	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	rf	500	all	subclass	0.7679	0.7679	0						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	50	all	class	0.7911	0.7692	-0.02189						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	50	all	family	0.9609	0.9629	0.001986						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	50	all	subclass	0.8221	0.8025	-0.01958						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	100	all	class	0.8578	0.8713	0.01356						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	100	all	family	0.9523	0.9615	0.009195						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	100	all	subclass	0.8737	0.8814	0.007702						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	500	all	class	0.9035	0.9046	0.001095						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	500	all	family	0.9613	0.9618	0.0004439						
+mean_per_sample_macro_f1	GSE185454	mus_musculus	seurat	500	all	subclass	0.9077	0.9069	-0.0007905						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	50	all	class	0.9131	0.9131	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	50	all	family	0.9131	0.9131	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	50	all	subclass	0.9131	0.9131	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	100	all	class	0.9199	0.9199	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	100	all	family	0.9199	0.9199	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	100	all	subclass	0.9199	0.9199	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	500	all	class	0.9372	0.9372	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	500	all	family	0.9372	0.9372	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	knn	500	all	subclass	0.9372	0.9372	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	50	all	class	0.9629	0.9629	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	50	all	family	0.9629	0.9629	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	50	all	subclass	0.9629	0.9629	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	100	all	class	0.9143	0.9143	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	100	all	family	0.9143	0.9143	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	100	all	subclass	0.9143	0.9143	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	500	all	class	0.9468	0.9468	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	500	all	family	0.9468	0.9468	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	rf	500	all	subclass	0.9468	0.9468	0						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	50	all	class	0.9708	0.9675	-0.003369						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	50	all	family	0.9708	0.9675	-0.003369						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	50	all	subclass	0.9708	0.9675	-0.003369						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	100	all	class	0.9585	0.9317	-0.02681						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	100	all	family	0.9585	0.9317	-0.02681						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	100	all	subclass	0.9585	0.9317	-0.02681						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	500	all	class	0.9561	0.9118	-0.04435						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	500	all	family	0.9561	0.9118	-0.04435						
+mean_per_sample_macro_f1	GSE211870	homo_sapiens	seurat	500	all	subclass	0.9561	0.9118	-0.04435						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	50	all	class	0.8216	0.8216	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	50	all	family	0.9563	0.9563	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	50	all	subclass	0.8397	0.8397	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	100	all	class	0.8307	0.8307	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	100	all	family	0.9605	0.9605	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	100	all	subclass	0.8449	0.8449	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	500	all	class	0.8491	0.8491	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	500	all	family	0.9725	0.9725	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	knn	500	all	subclass	0.8567	0.8567	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	50	all	class	0.8389	0.8389	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	50	all	family	0.9664	0.9664	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	50	all	subclass	0.8364	0.8364	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	100	all	class	0.8805	0.8805	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	100	all	family	0.9722	0.9722	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	100	all	subclass	0.8743	0.8743	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	500	all	class	0.8676	0.8676	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	500	all	family	0.9755	0.9755	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	rf	500	all	subclass	0.862	0.862	0						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	50	all	class	0.9192	0.8668	-0.05238						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	50	all	family	0.9779	0.9842	0.006264						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	50	all	subclass	0.8942	0.8623	-0.03188						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	100	all	class	0.967	0.97	0.002961						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	100	all	family	0.9777	0.9863	0.008609						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	100	all	subclass	0.948	0.9246	-0.02347						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	500	all	class	0.983	0.9859	0.002814						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	500	all	family	0.9829	0.9859	0.003043						
+mean_per_sample_macro_f1	GSE214244.1	mus_musculus	seurat	500	all	subclass	0.9455	0.9419	-0.003596						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	50	all	class	0.6418	0.6418	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	50	all	family	0.7411	0.7411	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	50	all	subclass	0.6681	0.6681	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	100	all	class	0.6657	0.6657	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	100	all	family	0.7549	0.7549	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	100	all	subclass	0.6897	0.6897	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	500	all	class	0.6659	0.6659	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	500	all	family	0.7577	0.7577	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	knn	500	all	subclass	0.6904	0.6904	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	50	all	class	0.5819	0.5819	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	50	all	family	0.6705	0.6705	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	50	all	subclass	0.6141	0.6141	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	100	all	class	0.587	0.587	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	100	all	family	0.667	0.667	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	100	all	subclass	0.62	0.62	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	500	all	class	0.6148	0.6148	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	500	all	family	0.7044	0.7044	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	rf	500	all	subclass	0.6435	0.6435	0						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	50	all	class	0.6283	0.6537	0.02536						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	50	all	family	0.7503	0.8063	0.05594						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	50	all	subclass	0.6586	0.6805	0.02193						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	100	all	class	0.6621	0.6859	0.02382						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	100	all	family	0.7528	0.7859	0.03303						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	100	all	subclass	0.6897	0.7089	0.01922						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	500	all	class	0.6991	0.6977	-0.001371						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	500	all	family	0.7926	0.7918	-0.000782						
+mean_per_sample_macro_f1	GSE247339.1	mus_musculus	seurat	500	all	subclass	0.7221	0.7223	0.0002329						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	all	class	0.8112	0.8112	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	all	family	0.8526	0.8526	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	50	all	subclass	0.8102	0.8102	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	all	class	0.8061	0.8061	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	all	family	0.8554	0.8554	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	100	all	subclass	0.8105	0.8105	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	all	class	0.8641	0.8641	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	all	family	0.8836	0.8836	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	knn	500	all	subclass	0.8283	0.8283	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	all	class	0.8776	0.8776	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	all	family	0.8864	0.8864	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	50	all	subclass	0.8185	0.8185	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	all	class	0.8699	0.8699	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	all	family	0.8775	0.8775	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	100	all	subclass	0.8288	0.8288	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	all	class	0.8878	0.8878	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	all	family	0.8941	0.8941	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	rf	500	all	subclass	0.8314	0.8314	0						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	all	class	0.7601	0.7365	-0.0236						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	all	family	0.9218	0.9292	0.007387						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	50	all	subclass	0.7011	0.664	-0.0371						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	all	class	0.8671	0.8667	-0.0003374						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	all	family	0.8625	0.8655	0.002906						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	100	all	subclass	0.7648	0.7572	-0.00762						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	all	class	0.8634	0.858	-0.005427						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	all	family	0.8649	0.8659	0.000949						
+mean_per_sample_macro_f1	PTSDBrainomics	homo_sapiens	seurat	500	all	subclass	0.8254	0.8222	-0.00317						
+mean_per_sample_macro_f1	ALL (paired summary)		knn	50	all	class				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		knn	100	all	class				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		knn	500	all	class				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	50	all	class				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	100	all	class				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	500	all	class				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	50	all	class				7	-0.02189	-0.01725	1	6	0.1562
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	100	all	class				7	0.002961	0.003317	4	3	0.6875
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	500	all	class				7	-0.001371	-0.008485	3	4	0.375
+mean_per_sample_macro_f1	ALL (paired summary)		knn	50	all	family				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		knn	100	all	family				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		knn	500	all	family				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	50	all	family				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	100	all	family				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	500	all	family				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	50	all	family				7	0.001986	0.007311	4	3	0.5781
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	100	all	family				7	0.008609	0.01356	6	1	0.1562
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	500	all	family				7	0.000949	-0.003502	5	2	0.4688
+mean_per_sample_macro_f1	ALL (paired summary)		knn	50	all	subclass				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		knn	100	all	subclass				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		knn	500	all	subclass				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	50	all	subclass				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	100	all	subclass				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		rf	500	all	subclass				7	0	0	0	0	
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	50	all	subclass				7	-0.01958	-0.01397	1	6	0.1094
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	100	all	subclass				7	-0.00762	-0.003939	3	4	0.6875
+mean_per_sample_macro_f1	ALL (paired summary)		seurat	500	all	subclass				7	-0.00317	-0.00793	2	5	0.2188
+pooled_macro_f1	ALL (paired summary)		knn	50	all	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	100	all	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	500	all	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	50	all	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	100	all	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	500	all	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		seurat	50	all	class				7	-0.015	-0.02049	2	5	0.1562
+pooled_macro_f1	ALL (paired summary)		seurat	100	all	class				7	0.0003974	0.003853	4	3	0.6875
+pooled_macro_f1	ALL (paired summary)		seurat	500	all	class				7	-0.001186	-0.004098	3	4	0.5781
+pooled_macro_f1	ALL (paired summary)		knn	50	all	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	100	all	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	500	all	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	50	all	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	100	all	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	500	all	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		seurat	50	all	family				7	0.002004	0.006346	5	2	0.4688
+pooled_macro_f1	ALL (paired summary)		seurat	100	all	family				7	0.007166	0.01013	7	0	0.01562
+pooled_macro_f1	ALL (paired summary)		seurat	500	all	family				7	0.0004155	0.0004728	4	3	0.9375
+pooled_macro_f1	ALL (paired summary)		knn	50	all	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	100	all	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	500	all	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	50	all	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	100	all	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	500	all	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		seurat	50	all	subclass				7	-0.01569	-0.01532	2	5	0.1094
+pooled_macro_f1	ALL (paired summary)		seurat	100	all	subclass				7	-0.001094	0.000322	3	4	0.8125
+pooled_macro_f1	ALL (paired summary)		seurat	500	all	subclass				7	-0.0004087	-0.001333	3	4	1
+pooled_macro_f1	ALL (paired summary)		knn	50	unmasked	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	100	unmasked	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	500	unmasked	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	50	unmasked	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	100	unmasked	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	500	unmasked	class				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		seurat	50	unmasked	class				7	-0.01499	-0.02065	2	5	0.1562
+pooled_macro_f1	ALL (paired summary)		seurat	100	unmasked	class				7	-0.0001761	0.003215	3	4	0.8125
+pooled_macro_f1	ALL (paired summary)		seurat	500	unmasked	class				7	-0.001961	-0.003771	3	4	0.5781
+pooled_macro_f1	ALL (paired summary)		knn	50	unmasked	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	100	unmasked	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	500	unmasked	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	50	unmasked	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	100	unmasked	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	500	unmasked	family				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		seurat	50	unmasked	family				7	0.0008443	0.006234	5	2	0.4688
+pooled_macro_f1	ALL (paired summary)		seurat	100	unmasked	family				7	0.005381	0.009523	6	1	0.03125
+pooled_macro_f1	ALL (paired summary)		seurat	500	unmasked	family				7	0.0004515	0.0004762	4	3	0.9375
+pooled_macro_f1	ALL (paired summary)		knn	50	unmasked	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	100	unmasked	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		knn	500	unmasked	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	50	unmasked	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	100	unmasked	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		rf	500	unmasked	subclass				7	0	0	0	0	
+pooled_macro_f1	ALL (paired summary)		seurat	50	unmasked	subclass				7	-0.0153	-0.01535	2	5	0.1094
+pooled_macro_f1	ALL (paired summary)		seurat	100	unmasked	subclass				7	-0.001384	-0.0002289	2	5	0.5781
+pooled_macro_f1	ALL (paired summary)		seurat	500	unmasked	subclass				7	0.000847	-0.001185	4	3	0.9375

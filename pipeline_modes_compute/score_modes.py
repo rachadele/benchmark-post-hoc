@@ -23,8 +23,8 @@ Harmonization (annotation-benchmark main, read only):
     annotation-benchmark/score/bin/utils.py, loaded from source; ref support = the run's
     reference cell counts per label.
 Cells scored: author-labelled cells predicted in both modes. The benchmark does not drop
-QC outliers, so the main scores keep masked cells (qc_mask = "all"); a second set drops
-cells with mask == true in the pipeline's QC mask (qc_mask = "unmasked").
+QC-masked cells, so neither do we (qc_mask = "all", used in the figure); a pooled-only
+sensitivity check drops cells with mask == true in the pipeline's QC mask (qc_mask = "unmasked").
 Rerun: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python score_modes.py
 """
 import ast, datetime, glob, hashlib, json, os, sys
@@ -162,11 +162,53 @@ def truth(st, org, mapping):
     return o.set_index(["sample_id", "cell_id"])
 
 
+def score_pair(st, org, c, n, ddir, sdir):
+    mapping = pd.read_csv(MAPFILE[org], sep="\t")
+    tr = truth(st, org, mapping)
+    rename_d, lookup = rename_and_support(ddir, org, mapping)
+    rename_s, lookup_s = rename_and_support(sdir, org, mapping)
+    assert rename_d == rename_s and lookup == lookup_s, f"{st} {c} {n}: references differ"
+    pd_, fd = read_preds(ddir, st)
+    ps_, fs = read_preds(sdir, st)
+    inputs = {f: sha(f) for f in fd + fs}
+    cells = tr.index.intersection(pd_.index).intersection(ps_.index)
+    mask = read_mask(ddir, st).reindex(cells).fillna(False).astype(bool)
+    agree = float((pd_.reindex(cells) == ps_.reindex(cells)).mean())
+    info = {"study": st, "classifier": c, "ref_n": n,
+            "study_dir": os.path.relpath(ddir, HERE), "sample_dir": os.path.relpath(sdir, HERE),
+            "labelled_cells": int(len(tr)), "pred_whole": int(len(pd_)),
+            "pred_sample": int(len(ps_)), "scored_cells": int(len(cells)),
+            "scored_unmasked": int((~mask).sum()), "subclass_agreement_between_modes": agree}
+    rows = []
+    for mode, p in [("study", pd_), ("sample", ps_)]:
+        lab = p.reindex(cells).map(rename_d)
+        assert lab.notna().all(), set(p.reindex(cells)[lab.isna()])
+        base = tr.loc[cells, REFKEYS].copy()
+        base["predicted_subclass"] = lab.values
+        base = ns["aggregate_preds"](base.reset_index(), REFKEYS, mapping)
+        base["masked"] = mask.values
+        common = {"study": st, "classifier": c, "ref_n": n, "organism": org, "mode": mode}
+        # main scores: all author-labelled cells (as the benchmark); sensitivity: QC-unmasked, pooled only
+        for qc, sub in [("all", base), ("unmasked", base[~base.masked])]:
+            f = macro_f1(sub, mapping, lookup)
+            for lv in LEVELS:
+                rows.append({**common, "qc_mask": qc, "scope": "pooled", "sample_id": "",
+                             "n_cells": len(sub), "level": lv, "macro_f1": f[lv]})
+        for sid, g in base.groupby("sample_id"):
+            f = macro_f1(g, mapping, lookup)
+            for lv in LEVELS:
+                rows.append({**common, "qc_mask": "all", "scope": "sample", "sample_id": sid,
+                             "n_cells": len(g), "level": lv, "macro_f1": f[lv]})
+    return rows, info, inputs
+
+
 def main():
+    import warnings
+    from concurrent.futures import ProcessPoolExecutor
+    warnings.filterwarnings("ignore")
     rows, man = [], {"inputs": {}, "pairs": [], "missing_pairs": []}
+    jobs = []
     for st, org in STUDIES.items():
-        mapping = pd.read_csv(MAPFILE[org], sep="\t")
-        tr = None
         for c in CLF:
             for n, sdirs in SAMPLE_DIRS.items():
                 ddir = f"{RUNS}/{st}/{c}/study/ref_{n}"
@@ -175,45 +217,11 @@ def main():
                 if not done(ddir) or sdir is None:
                     man["missing_pairs"].append(f"{st}/{c}/ref_{n}")
                     continue
-                if tr is None:
-                    tr = truth(st, org, mapping)
-                rename_d, lookup = rename_and_support(ddir, org, mapping)
-                rename_s, lookup_s = rename_and_support(sdir, org, mapping)
-                assert rename_d == rename_s and lookup == lookup_s, f"{st} {c} {n}: references differ"
-                pd_, fd = read_preds(ddir, st)
-                ps_, fs = read_preds(sdir, st)
-                for f in fd + fs:
-                    man["inputs"][f] = sha(f)
-                cells = tr.index.intersection(pd_.index).intersection(ps_.index)
-                mask = read_mask(ddir, st).reindex(cells).fillna(False).astype(bool)
-                info = {"study": st, "classifier": c, "ref_n": n,
-                        "study_dir": os.path.relpath(ddir, HERE), "sample_dir": os.path.relpath(sdir, HERE),
-                        "labelled_cells": int(len(tr)), "pred_whole": int(len(pd_)),
-                        "pred_sample": int(len(ps_)), "scored_cells": int(len(cells)),
-                        "scored_unmasked": int((~mask).sum())}
-                man["pairs"].append(info)
-                for mode, p in [("study", pd_), ("sample", ps_)]:
-                    lab = p.reindex(cells).map(rename_d)
-                    assert lab.notna().all(), set(p.reindex(cells)[lab.isna()])
-                    base = tr.loc[cells, REFKEYS].copy()
-                    base["predicted_subclass"] = lab.values
-                    base = ns["aggregate_preds"](base.reset_index(), REFKEYS, mapping)
-                    base["masked"] = mask.values
-                    for qc, sub in [("all", base), ("unmasked", base[~base.masked])]:
-                        f = macro_f1(sub, mapping, lookup)
-                        for lv in LEVELS:
-                            rows.append({**{k: info[k] for k in ("study", "classifier", "ref_n")},
-                                         "organism": org, "mode": mode, "qc_mask": qc,
-                                         "scope": "pooled", "sample_id": "", "n_cells": len(sub),
-                                         "level": lv, "macro_f1": f[lv]})
-                        for sid, g in sub.groupby("sample_id"):
-                            f = macro_f1(g, mapping, lookup)
-                            for lv in LEVELS:
-                                rows.append({**{k: info[k] for k in ("study", "classifier", "ref_n")},
-                                             "organism": org, "mode": mode, "qc_mask": qc,
-                                             "scope": "sample", "sample_id": sid, "n_cells": len(g),
-                                             "level": lv, "macro_f1": f[lv]})
-                print(json.dumps(info), flush=True)
+                jobs.append((st, org, c, n, ddir, sdir))
+    with ProcessPoolExecutor(max_workers=12) as ex:
+        for r, info, inp in ex.map(score_pair, *zip(*jobs)):
+            rows += r; man["pairs"].append(info); man["inputs"].update(inp)
+            print(json.dumps(info), flush=True)
     df = pd.DataFrame(rows)
     df.to_csv(os.path.join(HERE, "modes_f1.tsv"), sep="\t", index=False, float_format="%.5g")
 

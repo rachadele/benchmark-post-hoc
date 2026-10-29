@@ -175,6 +175,10 @@ GSE214244.1	rf	study	100	False	ref_100	reference	0	0		0
 GSE214244.1	rf	study	100	False	ref_100	query	0	0		0
 GSE214244.1	rf	study	100	False	ref_100	classification	0	0		0
 GSE214244.1	rf	study	100	False	ref_100	qc_report	0.78817	0.21375	13.7	2
+GSE214244.1	rf	study	500	False	ref_500	reference	0.19844	0.10417	8	1
+GSE214244.1	rf	study	500	False	ref_500	query	0.038193	0.028333	4.4	1
+GSE214244.1	rf	study	500	False	ref_500	classification	0.010228	0.0079722	0.96934	1
+GSE214244.1	rf	study	500	False	ref_500	qc_report	0.64852	0.21515	13.7	3
 GSE214244.1	rf	sample	50	False	ref_50	reference	0.093851	0.043611	6.8	1
 GSE214244.1	rf	sample	50	False	ref_50	query	0.11595	0.071917	2.8	4
 GSE214244.1	rf	sample	50	False	ref_50	classification	0.030916	0.050567	0.74766	6
@@ -183,6 +187,10 @@ GSE214244.1	rf	sample	100	False	ref_100	reference	0.1402	0.069167	6.9	1
 GSE214244.1	rf	sample	100	False	ref_100	query	0.054055	0.042556	2.8	4
 GSE214244.1	rf	sample	100	False	ref_100	classification	0.017808	0.011672	0.75049	6
 GSE214244.1	rf	sample	100	False	ref_100	qc_report	0.92771	0.19901	9.7	7
+GSE214244.1	rf	sample	500	False	ref_500	reference	0.2579	0.11417	7.9	1
+GSE214244.1	rf	sample	500	False	ref_500	query	0.047262	0.028111	2.8	4
+GSE214244.1	rf	sample	500	False	ref_500	classification	0.029875	0.022947	0.77656	6
+GSE214244.1	rf	sample	500	False	ref_500	qc_report	0.88159	0.33478	9.7	7
 GSE214244.1	rf	sample	100	True	ref_100_capped	reference	0	0		0
 GSE214244.1	rf	sample	100	True	ref_100_capped	query	0	0.0083333		1
 GSE214244.1	rf	sample	100	True	ref_100_capped	classification	0	0		0
@@ -195,6 +203,10 @@ GSE214244.1	knn	study	100	False	ref_100	reference	0	0		0
 GSE214244.1	knn	study	100	False	ref_100	query	0	0		0
 GSE214244.1	knn	study	100	False	ref_100	classification	0	0		0
 GSE214244.1	knn	study	100	False	ref_100	qc_report	0.7273	0.21525	13.7	2
+GSE214244.1	knn	study	500	False	ref_500	reference	0.1596	0.066389	7.8	1
+GSE214244.1	knn	study	500	False	ref_500	query	0.037093	0.021667	4.4	1
+GSE214244.1	knn	study	500	False	ref_500	classification	0.010401	0.0051389	0.82959	1
+GSE214244.1	knn	study	500	False	ref_500	qc_report	0.606	0.21428	13.7	3
 GSE214244.1	knn	sample	50	False	ref_50	reference	0.095358	0.046111	6.8	1
 GSE214244.1	knn	sample	50	False	ref_50	query	0.044185	0.032111	2.8	4
 GSE214244.1	knn	sample	50	False	ref_50	classification	0.020924	0.012806	0.54717	6
@@ -203,6 +215,10 @@ GSE214244.1	knn	sample	100	False	ref_100	reference	0.10021	0.055	6.7	1
 GSE214244.1	knn	sample	100	False	ref_100	query	0.049219	0.029028	2.8	4
 GSE214244.1	knn	sample	100	False	ref_100	classification	0.01613	0.010778	0.81611	6
 GSE214244.1	knn	sample	100	False	ref_100	qc_report	0.78781	0.16569	9.7	7
+GSE214244.1	knn	sample	500	False	ref_500	reference	0.19319	0.088056	7.9	1
+GSE214244.1	knn	sample	500	False	ref_500	query	0.050234	0.041556	2.8	4
+GSE214244.1	knn	sample	500	False	ref_500	classification	0.024411	0.01797	0.55459	6
+GSE214244.1	knn	sample	500	False	ref_500	qc_report	0.86159	0.34203	9.7	7
 GSE214244.1	knn	sample	100	True	ref_100_capped	reference	0	0		0
 GSE214244.1	knn	sample	100	True	ref_100_capped	query	0	0.0083333		1
 GSE214244.1	knn	sample	100	True	ref_100_capped	classification	0	0		0
@@ -215,6 +231,10 @@ GSE214244.1	seurat	study	100	False	ref_100	reference	0	0		0
 GSE214244.1	seurat	study	100	False	ref_100	query	0	0		0
 GSE214244.1	seurat	study	100	False	ref_100	classification	0	0		0
 GSE214244.1	seurat	study	100	False	ref_100	qc_report	0.73535	0.21578	13.7	2
+GSE214244.1	seurat	study	500	False	ref_500	reference	0.92541	0.24694	16.3	2
+GSE214244.1	seurat	study	500	False	ref_500	query	0.035804	0.017778	4.4	1
+GSE214244.1	seurat	study	500	False	ref_500	classification	0.41657	0.098194	9.4	3
+GSE214244.1	seurat	study	500	False	ref_500	qc_report	0.59849	0.18656	13.7	3
 GSE214244.1	seurat	sample	50	False	ref_50	reference	0.42458	0.093889	6.8	2
 GSE214244.1	seurat	sample	50	False	ref_50	query	0.12239	0.055056	2.8	4
 GSE214244.1	seurat	sample	50	False	ref_50	classification	0.53378	0.21285	4.6	12
@@ -223,6 +243,10 @@ GSE214244.1	seurat	sample	100	False	ref_100	reference	0.36125	0.089722	6.9	2
 GSE214244.1	seurat	sample	100	False	ref_100	query	0.042171	0.022593	2.8	4
 GSE214244.1	seurat	sample	100	False	ref_100	classification	0.54763	0.17448	4.6	12
 GSE214244.1	seurat	sample	100	False	ref_100	qc_report	0.72704	0.27347	9.7	7
+GSE214244.1	seurat	sample	500	False	ref_500	reference	0.99697	0.27194	16.4	2
+GSE214244.1	seurat	sample	500	False	ref_500	query	0.043659	0.033111	2.8	4
+GSE214244.1	seurat	sample	500	False	ref_500	classification	0.65692	0.18525	6.6	12
+GSE214244.1	seurat	sample	500	False	ref_500	qc_report	0.79144	0.25425	9.7	7
 GSE214244.1	seurat	sample	100	True	ref_100_capped	reference	0	0		0
 GSE214244.1	seurat	sample	100	True	ref_100_capped	query	0	0.0083333		1
 GSE214244.1	seurat	sample	100	True	ref_100_capped	classification	0	0		0
@@ -235,6 +259,10 @@ GSE247339.1	rf	study	100	False	ref_100	reference	0.19384	0.13222	6.8	1
 GSE247339.1	rf	study	100	False	ref_100	query	0.061425	0.018056	2.9	1
 GSE247339.1	rf	study	100	False	ref_100	classification	0.006341	0.0085	0.93486	1
 GSE247339.1	rf	study	100	False	ref_100	qc_report	8.8274	0.6831	18.3	3
+GSE247339.1	rf	study	500	False	ref_500	reference	0.2346	0.091389	7.8	1
+GSE247339.1	rf	study	500	False	ref_500	query	0.064907	0.017778	2.9	1
+GSE247339.1	rf	study	500	False	ref_500	classification	0.0054285	0.0055	0.90449	1
+GSE247339.1	rf	study	500	False	ref_500	qc_report	7.927	1.022	19.1	3
 GSE247339.1	rf	sample	50	False	ref_50	reference	0.091159	0.042778	6.8	1
 GSE247339.1	rf	sample	50	False	ref_50	query	0.31445	0.12025	1.1	21
 GSE247339.1	rf	sample	50	False	ref_50	classification	0.12445	0.092499	0.63535	24
@@ -259,6 +287,10 @@ GSE247339.1	knn	study	100	False	ref_100	reference	0.23721	0.12278	6.8	1
 GSE247339.1	knn	study	100	False	ref_100	query	0.079083	0.021667	2.9	1
 GSE247339.1	knn	study	100	False	ref_100	classification	0.011052	0.0091944	1.1	1
 GSE247339.1	knn	study	100	False	ref_100	qc_report	7.9143	0.90397	18.3	3
+GSE247339.1	knn	study	500	False	ref_500	reference	0.15694	0.076667	8	1
+GSE247339.1	knn	study	500	False	ref_500	query	0.065078	0.015861	2.9	1
+GSE247339.1	knn	study	500	False	ref_500	classification	0.011949	0.0076111	1	1
+GSE247339.1	knn	study	500	False	ref_500	qc_report	8.2512	1.0223	19.1	3
 GSE247339.1	knn	sample	50	False	ref_50	reference	0.077216	0.040833	6.8	1
 GSE247339.1	knn	sample	50	False	ref_50	query	0.53039	0.12794	1.1	21
 GSE247339.1	knn	sample	50	False	ref_50	classification	0.09298	0.066456	0.70898	24
@@ -283,6 +315,10 @@ GSE247339.1	seurat	study	100	False	ref_100	reference	0.52361	0.16639	6.8	2
 GSE247339.1	seurat	study	100	False	ref_100	query	0.078451	0.023889	3	1
 GSE247339.1	seurat	study	100	False	ref_100	classification	0.82769	0.2195	31.3	3
 GSE247339.1	seurat	study	100	False	ref_100	qc_report	8.0947	0.89417	19.1	3
+GSE247339.1	seurat	study	500	False	ref_500	reference	0.9244	0.19139	16.5	2
+GSE247339.1	seurat	study	500	False	ref_500	query	0.061332	0.018889	3	1
+GSE247339.1	seurat	study	500	False	ref_500	classification	0.62429	0.27764	31.3	3
+GSE247339.1	seurat	study	500	False	ref_500	qc_report	7.9434	0.99672	19.1	3
 GSE247339.1	seurat	sample	50	False	ref_50	reference	0.26075	0.073889	6.8	2
 GSE247339.1	seurat	sample	50	False	ref_50	query	0.64976	0.14203	1.1	21
 GSE247339.1	seurat	sample	50	False	ref_50	classification	2.8046	0.71492	3.2	66
@@ -363,6 +399,10 @@ GSE211870	seurat	study	100	False	ref_100	reference	0.83804	0.27333	7.7	2
 GSE211870	seurat	study	100	False	ref_100	query	0.01301	0.013194	2.1	1
 GSE211870	seurat	study	100	False	ref_100	classification	0.14754	0.045556	2.4	3
 GSE211870	seurat	study	100	False	ref_100	qc_report	0.37337	0.08685	4.3	3
+GSE211870	seurat	study	500	False	ref_500	reference	2.0008	0.615	25.8	2
+GSE211870	seurat	study	500	False	ref_500	query	0.014922	0.011194	2.1	1
+GSE211870	seurat	study	500	False	ref_500	classification	0.19222	0.06	4.9	3
+GSE211870	seurat	study	500	False	ref_500	qc_report	0.34971	0.12565	4.3	3
 GSE211870	seurat	sample	50	False	ref_50	reference	0.3747	0.087778	6.3	2
 GSE211870	seurat	sample	50	False	ref_50	query	0.046183	0.034083	1.8	4
 GSE211870	seurat	sample	50	False	ref_50	classification	0.37511	0.083336	1.4	15
@@ -371,6 +411,10 @@ GSE211870	seurat	sample	100	False	ref_100	reference	0.58926	0.10417	7.4	2
 GSE211870	seurat	sample	100	False	ref_100	query	0.030786	0.015917	1.8	4
 GSE211870	seurat	sample	100	False	ref_100	classification	0.40894	0.10801	1.5	15
 GSE211870	seurat	sample	100	False	ref_100	qc_report	0.33908	0.17124	2.4	8
+GSE211870	seurat	sample	500	False	ref_500	reference	2.1675	0.60833	26	2
+GSE211870	seurat	sample	500	False	ref_500	query	0.048675	0.024583	1.8	4
+GSE211870	seurat	sample	500	False	ref_500	classification	0.39512	0.12116	4.3	15
+GSE211870	seurat	sample	500	False	ref_500	qc_report	0.36631	0.28124	2.4	8
 GSE211870	seurat	sample	100	True	ref_100_capped	reference	0.91284	0.24861	7.3	2
 GSE211870	seurat	sample	100	True	ref_100_capped	query	0.047684	0.032889	1.8	4
 GSE211870	seurat	sample	100	True	ref_100_capped	classification	0.32911	0.10005	1.6	15
@@ -439,6 +483,10 @@ GSE144136	seurat	study	100	False	ref_100	reference	0.87908	0.27278	7.6	2
 GSE144136	seurat	study	100	False	ref_100	query	0.042243	0.031667	6	1
 GSE144136	seurat	study	100	False	ref_100	classification	0.48646	0.13358	12.1	3
 GSE144136	seurat	study	100	False	ref_100	qc_report	1.6889	0.30916	20.6	3
+GSE144136	seurat	study	500	False	ref_500	reference	1.5682	0.6075	25.8	2
+GSE144136	seurat	study	500	False	ref_500	query	0.047901	0.021111	6.1	1
+GSE144136	seurat	study	500	False	ref_500	classification	0.32917	0.23689	12.1	3
+GSE144136	seurat	study	500	False	ref_500	qc_report	1.4226	0.27901	18.5	3
 GSE144136	seurat	sample	50	False	ref_50	reference	0.37117	0.084444	6.3	2
 GSE144136	seurat	sample	50	False	ref_50	query	0.31213	0.18239	1.9	34
 GSE144136	seurat	sample	50	False	ref_50	classification	2.849	0.82436	1.5	105
@@ -447,6 +495,10 @@ GSE144136	seurat	sample	100	False	ref_100	reference	0.51734	0.12083	7.4	2
 GSE144136	seurat	sample	100	False	ref_100	query	0.24657	0.15394	1.8	34
 GSE144136	seurat	sample	100	False	ref_100	classification	2.7853	0.67141	1.6	105
 GSE144136	seurat	sample	100	False	ref_100	qc_report	2.7987	1.0614	3.2	38
+GSE144136	seurat	sample	500	False	ref_500	reference	1.6237	0.62	25.9	2
+GSE144136	seurat	sample	500	False	ref_500	query	0.30653	0.17386	1.8	34
+GSE144136	seurat	sample	500	False	ref_500	classification	2.8968	0.95696	4.4	105
+GSE144136	seurat	sample	500	False	ref_500	qc_report	2.7924	1.3306	3.2	38
 GSE144136	seurat	sample	100	True	ref_100_capped	reference	0.97053	0.26194	7.3	2
 GSE144136	seurat	sample	100	True	ref_100_capped	query	0.33074	0.24336	1.9	34
 GSE144136	seurat	sample	100	True	ref_100_capped	classification	3.5187	1.0727	1.7	105
@@ -459,6 +511,10 @@ PTSDBrainomics	rf	study	100	False	ref_100	reference	0.22586	0.13806	6.3	1
 PTSDBrainomics	rf	study	100	False	ref_100	query	0.12706	0.070278	21.3	1
 PTSDBrainomics	rf	study	100	False	ref_100	classification	0.01103	0.016611	1.8	1
 PTSDBrainomics	rf	study	100	False	ref_100	qc_report	5.4717	0.46314	63.5	3
+PTSDBrainomics	rf	study	500	False	ref_500	reference	0.37154	0.1275	6.8	1
+PTSDBrainomics	rf	study	500	False	ref_500	query	0.12936	0.073333	21.3	1
+PTSDBrainomics	rf	study	500	False	ref_500	classification	0.011502	0.0089722	1.8	1
+PTSDBrainomics	rf	study	500	False	ref_500	qc_report	4.2256	0.802	66.7	3
 PTSDBrainomics	rf	sample	50	False	ref_50	reference	0.083679	0.036944	7	1
 PTSDBrainomics	rf	sample	50	False	ref_50	query	0.65481	0.21542	3.6	19
 PTSDBrainomics	rf	sample	50	False	ref_50	classification	0.099777	0.073937	0.70732	22
@@ -483,6 +539,10 @@ PTSDBrainomics	knn	study	100	False	ref_100	reference	0.22367	0.13556	6.3	1
 PTSDBrainomics	knn	study	100	False	ref_100	query	0.13242	0.086944	21.3	1
 PTSDBrainomics	knn	study	100	False	ref_100	classification	0.010598	0.014	1.8	1
 PTSDBrainomics	knn	study	100	False	ref_100	qc_report	4.1287	0.91755	66.7	3
+PTSDBrainomics	knn	study	500	False	ref_500	reference	0.3115	0.15056	6.8	1
+PTSDBrainomics	knn	study	500	False	ref_500	query	0.12943	0.071389	21.3	1
+PTSDBrainomics	knn	study	500	False	ref_500	classification	0.017834	0.0054722	1.8	1
+PTSDBrainomics	knn	study	500	False	ref_500	qc_report	3.1156	0.91134	58.5	3
 PTSDBrainomics	knn	sample	50	False	ref_50	reference	0.079537	0.0375	6.3	1
 PTSDBrainomics	knn	sample	50	False	ref_50	query	0.21551	0.13861	3.6	19
 PTSDBrainomics	knn	sample	50	False	ref_50	classification	0.085925	0.072768	0.76748	22
@@ -491,6 +551,10 @@ PTSDBrainomics	knn	sample	100	False	ref_100	reference	0.10308	0.056389	6.3	1
 PTSDBrainomics	knn	sample	100	False	ref_100	query	0.24944	0.14358	3.6	19
 PTSDBrainomics	knn	sample	100	False	ref_100	classification	0.10141	0.0881	0.75791	22
 PTSDBrainomics	knn	sample	100	False	ref_100	qc_report	7.8991	1.7167	11.6	23
+PTSDBrainomics	knn	sample	500	False	ref_500	reference	0.33105	0.14111	6.8	1
+PTSDBrainomics	knn	sample	500	False	ref_500	query	0.27786	0.16414	3.6	19
+PTSDBrainomics	knn	sample	500	False	ref_500	classification	0.15416	0.11511	0.76279	22
+PTSDBrainomics	knn	sample	500	False	ref_500	qc_report	7.2737	2.1325	11.6	23
 PTSDBrainomics	knn	sample	100	True	ref_100_capped	reference	0.26396	0.13139	6.3	1
 PTSDBrainomics	knn	sample	100	True	ref_100_capped	query	0.30142	0.18844	3.6	19
 PTSDBrainomics	knn	sample	100	True	ref_100_capped	classification	0.14487	0.1091	0.78496	22
@@ -503,6 +567,10 @@ PTSDBrainomics	seurat	study	100	False	ref_100	reference	0.71511	0.20194	7.3	2
 PTSDBrainomics	seurat	study	100	False	ref_100	query	0.13991	0.070556	21.3	1
 PTSDBrainomics	seurat	study	100	False	ref_100	classification	1.0636	0.38164	29.3	3
 PTSDBrainomics	seurat	study	100	False	ref_100	qc_report	4.0609	0.80611	66.7	3
+PTSDBrainomics	seurat	study	500	False	ref_500	reference	1.979	0.46333	26	2
+PTSDBrainomics	seurat	study	500	False	ref_500	query	0.15325	0.10694	21.3	1
+PTSDBrainomics	seurat	study	500	False	ref_500	classification	0.72087	0.38161	29.3	3
+PTSDBrainomics	seurat	study	500	False	ref_500	qc_report	3.1256	0.68542	61.6	3
 PTSDBrainomics	seurat	sample	50	False	ref_50	reference	0.50466	0.19972	6.3	2
 PTSDBrainomics	seurat	sample	50	False	ref_50	query	0.30372	0.20311	3.6	19
 PTSDBrainomics	seurat	sample	50	False	ref_50	classification	2.4884	0.90203	3.7	60
@@ -511,6 +579,10 @@ PTSDBrainomics	seurat	sample	100	False	ref_100	reference	0.53127	0.145	7.4	2
 PTSDBrainomics	seurat	sample	100	False	ref_100	query	0.54793	0.18469	3.6	19
 PTSDBrainomics	seurat	sample	100	False	ref_100	classification	2.8384	0.67982	3.7	60
 PTSDBrainomics	seurat	sample	100	False	ref_100	qc_report	7.3628	1.6037	11.6	23
+PTSDBrainomics	seurat	sample	500	False	ref_500	reference	1.7981	0.39167	25.9	2
+PTSDBrainomics	seurat	sample	500	False	ref_500	query	0.54675	0.19975	3.6	19
+PTSDBrainomics	seurat	sample	500	False	ref_500	classification	2.5641	0.80828	5.3	60
+PTSDBrainomics	seurat	sample	500	False	ref_500	qc_report	6.5545	1.865	11.6	23
 PTSDBrainomics	seurat	sample	100	True	ref_100_capped	reference	1.1577	0.24361	7.5	2
 PTSDBrainomics	seurat	sample	100	True	ref_100_capped	query	0.27902	0.18169	3.6	19
 PTSDBrainomics	seurat	sample	100	True	ref_100_capped	classification	2.9556	0.84697	3.6	60

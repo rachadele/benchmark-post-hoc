@@ -1,11 +1,12 @@
 {
  "figure_in": [
   7.2,
-  7.4
+  7.6
  ],
  "dpi": 300,
- "n_text": 55,
+ "n_text": 50,
  "min_font_pt": 10.0,
  "issues": [],
- "n_runs_plotted": 108
+ "n_runs_plotted": 126,
+ "n_points_AB": 42
 }
