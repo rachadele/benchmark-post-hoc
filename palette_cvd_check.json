@@ -1,0 +1,64 @@
+{
+  "palette": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv",
+  "sha256": "54eb54a57549d997d3c32ea48a2e0dec0c80ae1394bdd18a990ac9ca9303cd56",
+  "generated": "2026-10-29T16:37:27+00:00",
+  "metric": "CAM02-UCS delta-E, CVD severity 100",
+  "sets": {
+    "fig1_global_and_classifier": {
+      "n": 6,
+      "min_delta_e": 10.97,
+      "pair": [
+        "GABAergic",
+        "scVI kNN"
+      ],
+      "vision": "trit"
+    },
+    "human_family": {
+      "n": 11,
+      "min_delta_e": 10.04,
+      "pair": [
+        "Oligodendrocyte",
+        "Vascular"
+      ],
+      "vision": "deuter"
+    },
+    "mouse_family": {
+      "n": 14,
+      "min_delta_e": 9.78,
+      "pair": [
+        "CNS macrophage",
+        "scVI kNN"
+      ],
+      "vision": "prot"
+    },
+    "human_class": {
+      "n": 15,
+      "min_delta_e": 9.91,
+      "pair": [
+        "LAMP5",
+        "SST"
+      ],
+      "vision": "prot"
+    },
+    "mouse_class": {
+      "n": 16,
+      "min_delta_e": 9.91,
+      "pair": [
+        "LAMP5",
+        "SST"
+      ],
+      "vision": "prot"
+    },
+    "hippocampal_subclass_and_classifier": {
+      "n": 8,
+      "min_delta_e": 10.27,
+      "pair": [
+        "CA2-IG-FC",
+        "Seurat"
+      ],
+      "vision": "deuter"
+    }
+  },
+  "cortical_vs_hippocampal_glutamatergic": 32.53,
+  "min_delta_e": 9.78
+}

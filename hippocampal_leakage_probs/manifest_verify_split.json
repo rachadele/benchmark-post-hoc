@@ -1,0 +1,16 @@
+{
+ "created": "2026-10-29T17:23:49.894265+00:00",
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/verify_split_summary.py",
+ "data_version": "evaluation_summary.nf mus_musculus_split_taxonomy(_matched), annotation-benchmark c7422c6",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "a774a50749029e908d52003656b1ed5a5a8ce9e4e31cf215758f3d892015010f",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy_matched/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "4bc3bedb628386b79dd03d7d19694f35f2833f38660742bb23cf053a4697557b",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary_results_keep/mouse_census_map_fixes/label_results.tsv.gz": "f25493fbbda42b08ef20fad9dbed3e83d4dd9ea8391dc518a576cef3b04e65e5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/compare_f1_per_query.tsv": "c9f126ccbdcef27760e59ee4a368374f651f5585a56233fb6f026735ff7f9280",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/leakage_vs_f1.tsv": "fedd7eacd6905c3637cecfcfa2cbcf9ef17f263dc450f703481bf83a450468a7"
+ },
+ "outputs": {
+  "verify_split_checks.tsv": "cc7de90e54506343a8483e43f0e077406b04d8ade51e0f263943958614e240c1",
+  "verify_split_cutoffs.tsv": "27cab815e1e753a866af8302887a04677c00a07f8405da46ba86d04a96260057"
+ }
+}

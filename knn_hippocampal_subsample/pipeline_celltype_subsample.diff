@@ -1,0 +1,4 @@
+67c67
+<     group_key = pd.read_csv(rename_file, sep=None, engine="python", nrows=1).columns[1]
+---
+>     group_key = "cell_type"  # TEMP variant: pre-2211947 behaviour, subsample per original census cell_type

@@ -1,0 +1,400 @@
+method	celltype_a	celltype_b	n_studies	spearman_r
+scvi_rf	Chandelier	Astrocyte	3	0.5
+scvi_rf	Chandelier	Oligodendrocyte	3	0.5
+scvi_rf	Chandelier	VIP	3	0.5
+scvi_rf	Chandelier	OPC	3	0.5
+scvi_rf	Chandelier	Microglia	3	0.5
+scvi_rf	Chandelier	L2/3-6 IT	3	-0.5
+scvi_rf	Chandelier	SST	3	0.5
+scvi_rf	Chandelier	L6b	3	-1.0
+scvi_rf	Chandelier	PVALB	3	-1.0
+scvi_rf	Chandelier	Endothelial	3	0.5
+scvi_rf	Chandelier	L5/6 NP	3	-1.0
+scvi_rf	Chandelier	L5 ET	3	-1.0
+scvi_rf	Astrocyte	Oligodendrocyte	9	0.7833333333333333
+scvi_rf	Astrocyte	GABAergic	8	0.7142857142857144
+scvi_rf	Astrocyte	VIP	5	0.9999999999999999
+scvi_rf	Astrocyte	OPC	8	0.6190476190476191
+scvi_rf	Astrocyte	Microglia	9	0.8499999999999999
+scvi_rf	Astrocyte	LAMP5	3	-0.5
+scvi_rf	Astrocyte	L2/3-6 IT	6	0.028571428571428574
+scvi_rf	Astrocyte	SST	6	0.942857142857143
+scvi_rf	Astrocyte	Glutamatergic	5	0.8999999999999998
+scvi_rf	Astrocyte	L6b	4	-0.19999999999999998
+scvi_rf	Astrocyte	PVALB	6	0.48571428571428577
+scvi_rf	Astrocyte	L6 CT	4	1.0
+scvi_rf	Astrocyte	Endothelial	7	0.6071428571428572
+scvi_rf	Astrocyte	L5/6 NP	5	0.0
+scvi_rf	Astrocyte	Vascular	4	0.7999999999999999
+scvi_rf	Astrocyte	L5 ET	6	0.5428571428571429
+scvi_rf	Oligodendrocyte	GABAergic	8	0.9047619047619048
+scvi_rf	Oligodendrocyte	VIP	5	0.7
+scvi_rf	Oligodendrocyte	OPC	8	0.9047619047619048
+scvi_rf	Oligodendrocyte	Microglia	9	0.9166666666666666
+scvi_rf	Oligodendrocyte	LAMP5	3	-0.5
+scvi_rf	Oligodendrocyte	L2/3-6 IT	6	-0.14285714285714288
+scvi_rf	Oligodendrocyte	SST	6	0.7142857142857143
+scvi_rf	Oligodendrocyte	Glutamatergic	5	0.7
+scvi_rf	Oligodendrocyte	L6b	4	-0.7999999999999999
+scvi_rf	Oligodendrocyte	PVALB	6	0.7714285714285715
+scvi_rf	Oligodendrocyte	L6 CT	4	0.39999999999999997
+scvi_rf	Oligodendrocyte	Endothelial	7	0.7500000000000002
+scvi_rf	Oligodendrocyte	L5/6 NP	5	-0.3
+scvi_rf	Oligodendrocyte	Vascular	4	0.39999999999999997
+scvi_rf	Oligodendrocyte	L5 ET	6	0.5428571428571429
+scvi_rf	GABAergic	VIP	4	0.39999999999999997
+scvi_rf	GABAergic	OPC	7	0.8214285714285715
+scvi_rf	GABAergic	Microglia	8	0.9047619047619048
+scvi_rf	GABAergic	L2/3-6 IT	5	-0.3
+scvi_rf	GABAergic	SST	5	0.49999999999999994
+scvi_rf	GABAergic	Glutamatergic	5	0.8999999999999998
+scvi_rf	GABAergic	L6b	3	-1.0
+scvi_rf	GABAergic	PVALB	5	0.7999999999999999
+scvi_rf	GABAergic	L6 CT	3	-0.5
+scvi_rf	GABAergic	Endothelial	6	0.8285714285714287
+scvi_rf	GABAergic	L5/6 NP	4	-0.7999999999999999
+scvi_rf	GABAergic	Vascular	4	0.7999999999999999
+scvi_rf	GABAergic	L5 ET	5	0.49999999999999994
+scvi_rf	VIP	OPC	5	0.7
+scvi_rf	VIP	Microglia	5	0.7
+scvi_rf	VIP	LAMP5	3	-0.5
+scvi_rf	VIP	L2/3-6 IT	5	-0.09999999999999999
+scvi_rf	VIP	SST	5	0.9999999999999999
+scvi_rf	VIP	L6b	4	-0.19999999999999998
+scvi_rf	VIP	PVALB	5	0.19999999999999998
+scvi_rf	VIP	L6 CT	4	1.0
+scvi_rf	VIP	Endothelial	5	0.39999999999999997
+scvi_rf	VIP	L5/6 NP	5	0.0
+scvi_rf	VIP	L5 ET	5	0.3
+scvi_rf	OPC	Microglia	8	0.8333333333333335
+scvi_rf	OPC	LAMP5	3	-0.5
+scvi_rf	OPC	L2/3-6 IT	6	-0.08571428571428573
+scvi_rf	OPC	SST	6	0.6
+scvi_rf	OPC	Glutamatergic	4	0.39999999999999997
+scvi_rf	OPC	L6b	4	-0.7999999999999999
+scvi_rf	OPC	PVALB	6	0.8285714285714287
+scvi_rf	OPC	L6 CT	4	0.39999999999999997
+scvi_rf	OPC	Endothelial	6	0.942857142857143
+scvi_rf	OPC	L5/6 NP	5	-0.3
+scvi_rf	OPC	Vascular	4	0.39999999999999997
+scvi_rf	OPC	L5 ET	6	0.6
+scvi_rf	Microglia	LAMP5	3	-0.5
+scvi_rf	Microglia	L2/3-6 IT	6	-0.08571428571428573
+scvi_rf	Microglia	SST	6	0.6
+scvi_rf	Microglia	Glutamatergic	5	0.8999999999999998
+scvi_rf	Microglia	L6b	4	-0.7999999999999999
+scvi_rf	Microglia	PVALB	6	0.8285714285714287
+scvi_rf	Microglia	L6 CT	4	0.39999999999999997
+scvi_rf	Microglia	Endothelial	7	0.8928571428571429
+scvi_rf	Microglia	L5/6 NP	5	-0.3
+scvi_rf	Microglia	Vascular	4	1.0
+scvi_rf	Microglia	L5 ET	6	0.6
+scvi_rf	LAMP5	L2/3-6 IT	3	0.5
+scvi_rf	LAMP5	SST	3	-0.5
+scvi_rf	LAMP5	L6b	3	-0.5
+scvi_rf	LAMP5	PVALB	3	-0.5
+scvi_rf	LAMP5	L6 CT	3	-0.5
+scvi_rf	LAMP5	Endothelial	3	-0.5
+scvi_rf	LAMP5	L5/6 NP	3	-0.5
+scvi_rf	LAMP5	L5 ET	3	-1.0
+scvi_rf	L2/3-6 IT	SST	6	-0.14285714285714288
+scvi_rf	L2/3-6 IT	L6b	4	0.7999999999999999
+scvi_rf	L2/3-6 IT	PVALB	6	0.3142857142857143
+scvi_rf	L2/3-6 IT	L6 CT	4	0.7999999999999999
+scvi_rf	L2/3-6 IT	Endothelial	6	-0.2571428571428572
+scvi_rf	L2/3-6 IT	L5/6 NP	5	0.8999999999999998
+scvi_rf	L2/3-6 IT	Vascular	3	-0.5
+scvi_rf	L2/3-6 IT	L5 ET	6	0.6571428571428573
+scvi_rf	SST	L6b	4	-0.19999999999999998
+scvi_rf	SST	PVALB	6	0.2571428571428572
+scvi_rf	SST	L6 CT	4	1.0
+scvi_rf	SST	Endothelial	6	0.3714285714285715
+scvi_rf	SST	L5/6 NP	5	0.0
+scvi_rf	SST	Vascular	3	1.0
+scvi_rf	SST	L5 ET	6	0.3714285714285715
+scvi_rf	Glutamatergic	Endothelial	3	1.0
+scvi_rf	Glutamatergic	Vascular	3	1.0
+scvi_rf	L6b	PVALB	4	-0.19999999999999998
+scvi_rf	L6b	L6 CT	3	1.0
+scvi_rf	L6b	Endothelial	4	-0.7999999999999999
+scvi_rf	L6b	L5/6 NP	4	1.0
+scvi_rf	L6b	L5 ET	4	0.7999999999999999
+scvi_rf	PVALB	L6 CT	4	0.39999999999999997
+scvi_rf	PVALB	Endothelial	6	0.7714285714285715
+scvi_rf	PVALB	L5/6 NP	5	0.19999999999999998
+scvi_rf	PVALB	Vascular	3	0.5
+scvi_rf	PVALB	L5 ET	6	0.8285714285714287
+scvi_rf	L6 CT	Endothelial	4	-0.19999999999999998
+scvi_rf	L6 CT	L5/6 NP	4	1.0
+scvi_rf	L6 CT	L5 ET	4	0.7999999999999999
+scvi_rf	Endothelial	L5/6 NP	5	-0.6
+scvi_rf	Endothelial	Vascular	3	1.0
+scvi_rf	Endothelial	L5 ET	6	0.4285714285714286
+scvi_rf	L5/6 NP	L5 ET	5	0.7999999999999999
+scvi_rf	Vascular	L5 ET	3	0.5
+scvi_knn	Chandelier	Astrocyte	3	0.5
+scvi_knn	Chandelier	Oligodendrocyte	3	0.5
+scvi_knn	Chandelier	VIP	3	-0.5
+scvi_knn	Chandelier	OPC	3	-1.0
+scvi_knn	Chandelier	Microglia	3	0.5
+scvi_knn	Chandelier	L2/3-6 IT	3	-0.5
+scvi_knn	Chandelier	SST	3	1.0
+scvi_knn	Chandelier	L6b	3	-1.0
+scvi_knn	Chandelier	PVALB	3	-1.0
+scvi_knn	Chandelier	Endothelial	3	0.5
+scvi_knn	Chandelier	L5/6 NP	3	-1.0
+scvi_knn	Chandelier	L5 ET	3	-1.0
+scvi_knn	Astrocyte	Oligodendrocyte	9	0.8666666666666667
+scvi_knn	Astrocyte	GABAergic	8	0.7380952380952381
+scvi_knn	Astrocyte	VIP	5	0.6
+scvi_knn	Astrocyte	OPC	8	0.523809523809524
+scvi_knn	Astrocyte	Microglia	9	0.9333333333333332
+scvi_knn	Astrocyte	LAMP5	3	-1.0
+scvi_knn	Astrocyte	L2/3-6 IT	6	-0.028571428571428574
+scvi_knn	Astrocyte	SST	6	-0.028571428571428574
+scvi_knn	Astrocyte	Glutamatergic	5	0.8999999999999998
+scvi_knn	Astrocyte	L6b	4	-0.39999999999999997
+scvi_knn	Astrocyte	PVALB	6	0.7142857142857143
+scvi_knn	Astrocyte	L6 CT	4	0.7999999999999999
+scvi_knn	Astrocyte	Endothelial	7	0.8214285714285715
+scvi_knn	Astrocyte	L5/6 NP	5	-0.09999999999999999
+scvi_knn	Astrocyte	Vascular	4	1.0
+scvi_knn	Astrocyte	L5 ET	6	0.4285714285714286
+scvi_knn	Oligodendrocyte	GABAergic	8	0.6904761904761906
+scvi_knn	Oligodendrocyte	VIP	5	0.3
+scvi_knn	Oligodendrocyte	OPC	8	0.6428571428571429
+scvi_knn	Oligodendrocyte	Microglia	9	0.9166666666666666
+scvi_knn	Oligodendrocyte	LAMP5	3	-0.5
+scvi_knn	Oligodendrocyte	L2/3-6 IT	6	0.028571428571428574
+scvi_knn	Oligodendrocyte	SST	6	0.2
+scvi_knn	Oligodendrocyte	Glutamatergic	5	0.9999999999999999
+scvi_knn	Oligodendrocyte	L6b	4	-0.7999999999999999
+scvi_knn	Oligodendrocyte	PVALB	6	0.7714285714285715
+scvi_knn	Oligodendrocyte	L6 CT	4	0.39999999999999997
+scvi_knn	Oligodendrocyte	Endothelial	7	0.5
+scvi_knn	Oligodendrocyte	L5/6 NP	5	-0.3
+scvi_knn	Oligodendrocyte	Vascular	4	1.0
+scvi_knn	Oligodendrocyte	L5 ET	6	0.2571428571428572
+scvi_knn	GABAergic	VIP	4	-0.39999999999999997
+scvi_knn	GABAergic	OPC	7	0.5
+scvi_knn	GABAergic	Microglia	8	0.8095238095238096
+scvi_knn	GABAergic	L2/3-6 IT	5	-0.3
+scvi_knn	GABAergic	SST	5	-0.09999999999999999
+scvi_knn	GABAergic	Glutamatergic	5	0.7999999999999999
+scvi_knn	GABAergic	L6b	3	-1.0
+scvi_knn	GABAergic	PVALB	5	0.6
+scvi_knn	GABAergic	L6 CT	3	-0.5
+scvi_knn	GABAergic	Endothelial	6	0.8285714285714287
+scvi_knn	GABAergic	L5/6 NP	4	-0.7999999999999999
+scvi_knn	GABAergic	Vascular	4	0.7999999999999999
+scvi_knn	GABAergic	L5 ET	5	0.0
+scvi_knn	VIP	OPC	5	0.3
+scvi_knn	VIP	Microglia	5	0.3
+scvi_knn	VIP	LAMP5	3	-0.5
+scvi_knn	VIP	L2/3-6 IT	5	0.09999999999999999
+scvi_knn	VIP	SST	5	0.49999999999999994
+scvi_knn	VIP	L6b	4	0.7999999999999999
+scvi_knn	VIP	PVALB	5	0.3
+scvi_knn	VIP	L6 CT	4	1.0
+scvi_knn	VIP	Endothelial	5	-0.09999999999999999
+scvi_knn	VIP	L5/6 NP	5	0.7
+scvi_knn	VIP	L5 ET	5	0.6
+scvi_knn	OPC	Microglia	8	0.5952380952380953
+scvi_knn	OPC	LAMP5	3	-0.5
+scvi_knn	OPC	L2/3-6 IT	6	0.5428571428571429
+scvi_knn	OPC	SST	6	-0.08571428571428573
+scvi_knn	OPC	Glutamatergic	4	0.39999999999999997
+scvi_knn	OPC	L6b	4	-0.19999999999999998
+scvi_knn	OPC	PVALB	6	0.942857142857143
+scvi_knn	OPC	L6 CT	4	0.39999999999999997
+scvi_knn	OPC	Endothelial	6	0.6571428571428573
+scvi_knn	OPC	L5/6 NP	5	0.19999999999999998
+scvi_knn	OPC	Vascular	4	0.39999999999999997
+scvi_knn	OPC	L5 ET	6	0.6
+scvi_knn	Microglia	LAMP5	3	-0.5
+scvi_knn	Microglia	L2/3-6 IT	6	0.08571428571428573
+scvi_knn	Microglia	SST	6	-0.08571428571428573
+scvi_knn	Microglia	Glutamatergic	5	0.8999999999999998
+scvi_knn	Microglia	L6b	4	-0.7999999999999999
+scvi_knn	Microglia	PVALB	6	0.8285714285714287
+scvi_knn	Microglia	L6 CT	4	0.39999999999999997
+scvi_knn	Microglia	Endothelial	7	0.8571428571428573
+scvi_knn	Microglia	L5/6 NP	5	-0.3
+scvi_knn	Microglia	Vascular	4	1.0
+scvi_knn	Microglia	L5 ET	6	0.3714285714285715
+scvi_knn	LAMP5	L2/3-6 IT	3	0.5
+scvi_knn	LAMP5	SST	3	0.5
+scvi_knn	LAMP5	L6b	3	-0.5
+scvi_knn	LAMP5	PVALB	3	-0.5
+scvi_knn	LAMP5	L6 CT	3	-0.5
+scvi_knn	LAMP5	Endothelial	3	-0.5
+scvi_knn	LAMP5	L5/6 NP	3	-0.5
+scvi_knn	LAMP5	L5 ET	3	-1.0
+scvi_knn	L2/3-6 IT	SST	6	-0.5428571428571429
+scvi_knn	L2/3-6 IT	L6b	4	0.19999999999999998
+scvi_knn	L2/3-6 IT	PVALB	6	0.6
+scvi_knn	L2/3-6 IT	L6 CT	4	0.19999999999999998
+scvi_knn	L2/3-6 IT	Endothelial	6	0.028571428571428574
+scvi_knn	L2/3-6 IT	L5/6 NP	5	0.6
+scvi_knn	L2/3-6 IT	Vascular	3	-0.5
+scvi_knn	L2/3-6 IT	L5 ET	6	0.7714285714285715
+scvi_knn	SST	L6b	4	-0.39999999999999997
+scvi_knn	SST	PVALB	6	-0.3714285714285715
+scvi_knn	SST	L6 CT	4	0.7999999999999999
+scvi_knn	SST	Endothelial	6	-0.2571428571428572
+scvi_knn	SST	L5/6 NP	5	-0.09999999999999999
+scvi_knn	SST	Vascular	3	-0.5
+scvi_knn	SST	L5 ET	6	-0.6
+scvi_knn	Glutamatergic	Endothelial	3	0.5
+scvi_knn	Glutamatergic	Vascular	3	1.0
+scvi_knn	L6b	PVALB	4	-0.19999999999999998
+scvi_knn	L6b	L6 CT	3	1.0
+scvi_knn	L6b	Endothelial	4	-0.7999999999999999
+scvi_knn	L6b	L5/6 NP	4	1.0
+scvi_knn	L6b	L5 ET	4	0.7999999999999999
+scvi_knn	PVALB	L6 CT	4	0.39999999999999997
+scvi_knn	PVALB	Endothelial	6	0.7714285714285715
+scvi_knn	PVALB	L5/6 NP	5	0.19999999999999998
+scvi_knn	PVALB	Vascular	3	0.5
+scvi_knn	PVALB	L5 ET	6	0.7142857142857143
+scvi_knn	L6 CT	Endothelial	4	-0.19999999999999998
+scvi_knn	L6 CT	L5/6 NP	4	1.0
+scvi_knn	L6 CT	L5 ET	4	0.7999999999999999
+scvi_knn	Endothelial	L5/6 NP	5	-0.6
+scvi_knn	Endothelial	Vascular	3	1.0
+scvi_knn	Endothelial	L5 ET	6	0.2571428571428572
+scvi_knn	L5/6 NP	L5 ET	5	0.8999999999999998
+scvi_knn	Vascular	L5 ET	3	0.5
+seurat	Chandelier	Astrocyte	3	0.5
+seurat	Chandelier	Oligodendrocyte	3	0.5
+seurat	Chandelier	VIP	3	0.5
+seurat	Chandelier	OPC	3	0.5
+seurat	Chandelier	Microglia	3	0.5
+seurat	Chandelier	L2/3-6 IT	3	-0.5
+seurat	Chandelier	SST	3	-0.5
+seurat	Chandelier	L6b	3	0.5
+seurat	Chandelier	PVALB	3	0.5
+seurat	Chandelier	Endothelial	3	0.5
+seurat	Chandelier	L5/6 NP	3	0.5
+seurat	Chandelier	L5 ET	3	0.5
+seurat	Astrocyte	Oligodendrocyte	9	0.8666666666666667
+seurat	Astrocyte	GABAergic	8	0.3333333333333334
+seurat	Astrocyte	VIP	5	0.8999999999999998
+seurat	Astrocyte	OPC	8	0.880952380952381
+seurat	Astrocyte	Microglia	9	0.8499999999999999
+seurat	Astrocyte	LAMP5	3	-0.5
+seurat	Astrocyte	L2/3-6 IT	6	0.14285714285714288
+seurat	Astrocyte	SST	6	0.7142857142857143
+seurat	Astrocyte	Glutamatergic	5	0.7999999999999999
+seurat	Astrocyte	L6b	4	0.39999999999999997
+seurat	Astrocyte	PVALB	6	0.4285714285714286
+seurat	Astrocyte	L6 CT	4	1.0
+seurat	Astrocyte	Endothelial	7	0.4642857142857144
+seurat	Astrocyte	L5/6 NP	5	0.19999999999999998
+seurat	Astrocyte	Vascular	4	1.0
+seurat	Astrocyte	L5 ET	6	0.2571428571428572
+seurat	Oligodendrocyte	GABAergic	8	0.4285714285714286
+seurat	Oligodendrocyte	VIP	5	0.8999999999999998
+seurat	Oligodendrocyte	OPC	8	0.7380952380952381
+seurat	Oligodendrocyte	Microglia	9	0.7666666666666667
+seurat	Oligodendrocyte	LAMP5	3	-1.0
+seurat	Oligodendrocyte	L2/3-6 IT	6	-0.14285714285714288
+seurat	Oligodendrocyte	SST	6	0.6
+seurat	Oligodendrocyte	Glutamatergic	5	0.3
+seurat	Oligodendrocyte	L6b	4	-0.39999999999999997
+seurat	Oligodendrocyte	PVALB	6	0.6571428571428573
+seurat	Oligodendrocyte	L6 CT	4	0.7999999999999999
+seurat	Oligodendrocyte	Endothelial	7	0.7142857142857144
+seurat	Oligodendrocyte	L5/6 NP	5	0.0
+seurat	Oligodendrocyte	Vascular	4	0.7999999999999999
+seurat	Oligodendrocyte	L5 ET	6	0.08571428571428573
+seurat	GABAergic	VIP	4	0.39999999999999997
+seurat	GABAergic	OPC	7	0.3571428571428572
+seurat	GABAergic	Microglia	8	0.7380952380952381
+seurat	GABAergic	L2/3-6 IT	5	-0.3
+seurat	GABAergic	SST	5	0.19999999999999998
+seurat	GABAergic	Glutamatergic	5	0.8999999999999998
+seurat	GABAergic	L6b	3	-1.0
+seurat	GABAergic	PVALB	5	0.7999999999999999
+seurat	GABAergic	L6 CT	3	-0.5
+seurat	GABAergic	Endothelial	6	0.942857142857143
+seurat	GABAergic	L5/6 NP	4	-0.39999999999999997
+seurat	GABAergic	Vascular	4	1.0
+seurat	GABAergic	L5 ET	5	-0.09999999999999999
+seurat	VIP	OPC	5	0.8999999999999998
+seurat	VIP	Microglia	5	0.9999999999999999
+seurat	VIP	LAMP5	3	-0.5
+seurat	VIP	L2/3-6 IT	5	-0.3
+seurat	VIP	SST	5	0.8999999999999998
+seurat	VIP	L6b	4	-0.19999999999999998
+seurat	VIP	PVALB	5	0.19999999999999998
+seurat	VIP	L6 CT	4	1.0
+seurat	VIP	Endothelial	5	0.39999999999999997
+seurat	VIP	L5/6 NP	5	-0.09999999999999999
+seurat	VIP	L5 ET	5	-0.09999999999999999
+seurat	OPC	Microglia	8	0.6428571428571429
+seurat	OPC	LAMP5	3	-0.5
+seurat	OPC	L2/3-6 IT	6	0.14285714285714288
+seurat	OPC	SST	6	0.7142857142857143
+seurat	OPC	Glutamatergic	4	0.7999999999999999
+seurat	OPC	L6b	4	0.39999999999999997
+seurat	OPC	PVALB	6	0.4285714285714286
+seurat	OPC	L6 CT	4	1.0
+seurat	OPC	Endothelial	6	0.3142857142857143
+seurat	OPC	L5/6 NP	5	0.19999999999999998
+seurat	OPC	Vascular	4	0.7999999999999999
+seurat	OPC	L5 ET	6	0.2571428571428572
+seurat	Microglia	LAMP5	3	-0.5
+seurat	Microglia	L2/3-6 IT	6	-0.028571428571428574
+seurat	Microglia	SST	6	0.6
+seurat	Microglia	Glutamatergic	5	0.7999999999999999
+seurat	Microglia	L6b	4	-0.19999999999999998
+seurat	Microglia	PVALB	6	0.5428571428571429
+seurat	Microglia	L6 CT	4	1.0
+seurat	Microglia	Endothelial	7	0.6071428571428572
+seurat	Microglia	L5/6 NP	5	-0.09999999999999999
+seurat	Microglia	Vascular	4	0.7999999999999999
+seurat	Microglia	L5 ET	6	0.08571428571428573
+seurat	LAMP5	L2/3-6 IT	3	1.0
+seurat	LAMP5	SST	3	0.5
+seurat	LAMP5	L6b	3	-0.5
+seurat	LAMP5	PVALB	3	-0.5
+seurat	LAMP5	L6 CT	3	-0.5
+seurat	LAMP5	Endothelial	3	-0.5
+seurat	LAMP5	L5/6 NP	3	-1.0
+seurat	LAMP5	L5 ET	3	-1.0
+seurat	L2/3-6 IT	SST	6	-0.3142857142857143
+seurat	L2/3-6 IT	L6b	4	0.39999999999999997
+seurat	L2/3-6 IT	PVALB	6	0.4285714285714286
+seurat	L2/3-6 IT	L6 CT	4	0.39999999999999997
+seurat	L2/3-6 IT	Endothelial	6	-0.14285714285714288
+seurat	L2/3-6 IT	L5/6 NP	5	0.6
+seurat	L2/3-6 IT	Vascular	3	-0.5
+seurat	L2/3-6 IT	L5 ET	6	0.7714285714285715
+seurat	SST	L6b	4	-0.39999999999999997
+seurat	SST	PVALB	6	-0.08571428571428573
+seurat	SST	L6 CT	4	0.7999999999999999
+seurat	SST	Endothelial	6	0.08571428571428573
+seurat	SST	L5/6 NP	5	-0.3
+seurat	SST	Vascular	3	0.5
+seurat	SST	L5 ET	6	-0.4285714285714286
+seurat	Glutamatergic	Endothelial	3	0.5
+seurat	Glutamatergic	Vascular	3	1.0
+seurat	L6b	PVALB	4	-0.19999999999999998
+seurat	L6b	L6 CT	3	1.0
+seurat	L6b	Endothelial	4	-0.7999999999999999
+seurat	L6b	L5/6 NP	4	0.7999999999999999
+seurat	L6b	L5 ET	4	0.7999999999999999
+seurat	PVALB	L6 CT	4	0.39999999999999997
+seurat	PVALB	Endothelial	6	0.7714285714285715
+seurat	PVALB	L5/6 NP	5	0.49999999999999994
+seurat	PVALB	Vascular	3	0.5
+seurat	PVALB	L5 ET	6	0.5428571428571429
+seurat	L6 CT	Endothelial	4	-0.19999999999999998
+seurat	L6 CT	L5/6 NP	4	0.7999999999999999
+seurat	L6 CT	L5 ET	4	0.7999999999999999
+seurat	Endothelial	L5/6 NP	5	-0.3
+seurat	Endothelial	Vascular	3	1.0
+seurat	Endothelial	L5 ET	6	-0.028571428571428574
+seurat	L5/6 NP	L5 ET	5	0.9999999999999999
+seurat	Vascular	L5 ET	3	-0.5

@@ -1,0 +1,65 @@
+organism	key	study	reference	n_cells	n_cells_missing_type	frac_missing	n_cells_in_no_reference	missing_types
+mus_musculus	subclass	GSE124952	AITAEAOMPMCCT	1500	0	0.0	0.0	
+mus_musculus	subclass	GSE181021.2	AITAEAOMPMCCT	400	0	0.0	0.0	
+mus_musculus	subclass	GSE185454	AITAEAOMPMCCT	400	272	0.68	0.0	CA1-ProS;CA3;DG;Hippocampal glutamatergic
+mus_musculus	subclass	GSE199460.2	AITAEAOMPMCCT	500	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	AITAEAOMPMCCT	300	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.1	AITAEAOMPMCCT	1900	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.2	AITAEAOMPMCCT	1779	0	0.0	0.0	
+mus_musculus	subclass	GSE124952	SRFACHR1	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	subclass	GSE181021.2	SRFACHR1	400	57	0.1425	0.0	OPC
+mus_musculus	subclass	GSE185454	SRFACHR1	400	3	0.0075	0.0	OPC
+mus_musculus	subclass	GSE199460.2	SRFACHR1	500	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	SRFACHR1	300	18	0.06	0.0	OPC;Pericyte
+mus_musculus	subclass	GSE247339.1	SRFACHR1	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE247339.2	SRFACHR1	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE124952	SRFACHRSV	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	subclass	GSE181021.2	SRFACHRSV	400	57	0.1425	0.0	OPC
+mus_musculus	subclass	GSE185454	SRFACHRSV	400	3	0.0075	0.0	OPC
+mus_musculus	subclass	GSE199460.2	SRFACHRSV	500	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	SRFACHRSV	300	18	0.06	0.0	OPC;Pericyte
+mus_musculus	subclass	GSE247339.1	SRFACHRSV	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE247339.2	SRFACHRSV	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE124952	WC	1500	0	0.0	0.0	
+mus_musculus	subclass	GSE181021.2	WC	400	0	0.0	0.0	
+mus_musculus	subclass	GSE185454	WC	400	0	0.0	0.0	
+mus_musculus	subclass	GSE199460.2	WC	500	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	WC	300	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.1	WC	1900	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.2	WC	1779	0	0.0	0.0	
+mus_musculus	class	GSE124952	AITAEAOMPMCCT	1500	0	0.0	0.0	
+mus_musculus	class	GSE181021.2	AITAEAOMPMCCT	400	0	0.0	0.0	
+mus_musculus	class	GSE185454	AITAEAOMPMCCT	400	272	0.68	0.0	Hippocampal glutamatergic;Hippocampal neuron
+mus_musculus	class	GSE199460.2	AITAEAOMPMCCT	500	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	AITAEAOMPMCCT	300	0	0.0	0.0	
+mus_musculus	class	GSE247339.1	AITAEAOMPMCCT	1900	0	0.0	0.0	
+mus_musculus	class	GSE247339.2	AITAEAOMPMCCT	1779	0	0.0	0.0	
+mus_musculus	class	GSE124952	SRFACHR1	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	class	GSE181021.2	SRFACHR1	400	57	0.1425	0.0	OPC
+mus_musculus	class	GSE185454	SRFACHR1	400	3	0.0075	0.0	OPC
+mus_musculus	class	GSE199460.2	SRFACHR1	500	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	SRFACHR1	300	12	0.04	0.0	OPC
+mus_musculus	class	GSE247339.1	SRFACHR1	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE247339.2	SRFACHR1	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE124952	SRFACHRSV	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	class	GSE181021.2	SRFACHRSV	400	57	0.1425	0.0	OPC
+mus_musculus	class	GSE185454	SRFACHRSV	400	3	0.0075	0.0	OPC
+mus_musculus	class	GSE199460.2	SRFACHRSV	500	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	SRFACHRSV	300	12	0.04	0.0	OPC
+mus_musculus	class	GSE247339.1	SRFACHRSV	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE247339.2	SRFACHRSV	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE124952	WC	1500	0	0.0	0.0	
+mus_musculus	class	GSE181021.2	WC	400	0	0.0	0.0	
+mus_musculus	class	GSE185454	WC	400	0	0.0	0.0	
+mus_musculus	class	GSE199460.2	WC	500	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	WC	300	0	0.0	0.0	
+mus_musculus	class	GSE247339.1	WC	1900	0	0.0	0.0	
+mus_musculus	class	GSE247339.2	WC	1779	0	0.0	0.0	
+mus_musculus	class	ALL	AITAEAOMPMCCT	6779	272	0.04012391208142794		
+mus_musculus	class	ALL	SRFACHR1	6779	719	0.10606284112700988		
+mus_musculus	class	ALL	SRFACHRSV	6779	719	0.10606284112700988		
+mus_musculus	class	ALL	WC	6779	0	0.0		
+mus_musculus	subclass	ALL	AITAEAOMPMCCT	6779	272	0.04012391208142794		
+mus_musculus	subclass	ALL	SRFACHR1	6779	725	0.10694792742292374		
+mus_musculus	subclass	ALL	SRFACHRSV	6779	725	0.10694792742292374		
+mus_musculus	subclass	ALL	WC	6779	0	0.0		

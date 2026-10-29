@@ -1,0 +1,33 @@
+ee_id	subset_id	cell_type	sub_bioassay_id	source_bioassay_id	name	gemma_numberOfCells	knn_family_cells	rf_family_cells
+41949	93640	glutamatergic neuron	2167476	1051989	WT_F_hippocampus - glutamatergic neuron	3214	3292	3370
+41949	93640	glutamatergic neuron	2167477	1051990	HET_F_hippocampus - glutamatergic neuron	3888	3976	4088
+41949	93640	glutamatergic neuron	2167478	1051991	HET_M_hippocampus - glutamatergic neuron	3719	3788	3880
+41949	93640	glutamatergic neuron	2167475	1051992	WT_M_hippocampus - glutamatergic neuron	2762	2824	2880
+41949	93641	neural stem cell	2167480	1051989	WT_F_hippocampus - neural stem cell	1133	1156	1123
+41949	93641	neural stem cell	2167481	1051990	HET_F_hippocampus - neural stem cell	1587	1614	1561
+41949	93641	neural stem cell	2167479	1051992	WT_M_hippocampus - neural stem cell	1005	1025	1046
+41949	93641	neural stem cell	2167482	1051991	HET_M_hippocampus - neural stem cell	1280	1297	1308
+41949	93642	oligodendrocyte precursor cell	2167485	1051990	HET_F_hippocampus - oligodendrocyte precursor cell	35	35	10
+41949	93642	oligodendrocyte precursor cell	2167484	1051989	WT_F_hippocampus - oligodendrocyte precursor cell	34	34	11
+41949	93642	oligodendrocyte precursor cell	2167483	1051992	WT_M_hippocampus - oligodendrocyte precursor cell	39	39	6
+41949	93642	oligodendrocyte precursor cell	2167486	1051991	HET_M_hippocampus - oligodendrocyte precursor cell	31	31	6
+41949	93643	brain vascular cell	2167490	1051991	HET_M_hippocampus - brain vascular cell	51	52	51
+41949	93643	brain vascular cell	2167488	1051989	WT_F_hippocampus - brain vascular cell	67	68	72
+41949	93643	brain vascular cell	2167489	1051990	HET_F_hippocampus - brain vascular cell	66	68	73
+41949	93643	brain vascular cell	2167487	1051992	WT_M_hippocampus - brain vascular cell	27	27	28
+41949	93644	GABAergic interneuron	2167494	1051991	HET_M_hippocampus - GABAergic interneuron	202	202	216
+41949	93644	GABAergic interneuron	2167493	1051990	HET_F_hippocampus - GABAergic interneuron	175	175	228
+41949	93644	GABAergic interneuron	2167491	1051992	WT_M_hippocampus - GABAergic interneuron	192	192	220
+41949	93644	GABAergic interneuron	2167492	1051989	WT_F_hippocampus - GABAergic interneuron	216	216	245
+41949	93645	astrocyte	2167496	1051989	WT_F_hippocampus - astrocyte	254	295	234
+41949	93645	astrocyte	2167497	1051990	HET_F_hippocampus - astrocyte	317	371	274
+41949	93645	astrocyte	2167495	1051992	WT_M_hippocampus - astrocyte	245	281	205
+41949	93645	astrocyte	2167498	1051991	HET_M_hippocampus - astrocyte	272	322	226
+41949	93646	central nervous system macrophage	2167500	1051989	WT_F_hippocampus - central nervous system macrophage	23	24	29
+41949	93646	central nervous system macrophage	2167502	1051991	HET_M_hippocampus - central nervous system macrophage	9	12	22
+41949	93646	central nervous system macrophage	2167501	1051990	HET_F_hippocampus - central nervous system macrophage	32	32	36
+41949	93646	central nervous system macrophage	2167499	1051992	WT_M_hippocampus - central nervous system macrophage	20	21	23
+41949	93647	oligodendrocyte	2167504	1051989	WT_F_hippocampus - oligodendrocyte	3	3	4
+41949	93647	oligodendrocyte	2167506	1051991	HET_M_hippocampus - oligodendrocyte	8	9	4
+41949	93647	oligodendrocyte	2167505	1051990	HET_F_hippocampus - oligodendrocyte	3	3	4
+41949	93647	oligodendrocyte	2167503	1051992	WT_M_hippocampus - oligodendrocyte	3	3	4

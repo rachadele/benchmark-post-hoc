@@ -1,0 +1,14 @@
+436551 sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass preferred= False protocol= 107575 sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0 n= 18171
+436553 sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class preferred= False protocol= 107575 sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0 n= 18171
+436554 sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family preferred= False protocol= 107575 sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0 n= 18171
+436559 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class preferred= False protocol= 107576 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0 n= 18171
+436560 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass preferred= False protocol= 107576 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0 n= 18171
+436561 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family preferred= True protocol= 107576 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0 n= 18171
+glutamatergic 12620 (local 12620), hippocampal class 581 (local 581), frac 0.046 (local 0.046) -> MATCH
+class per-type counts equal local file: True
+subclass per-type counts equal local file: True
+family per-type counts equal local file: True
+preferred CTAs: [436561]
+factors: [(60986, 'genotype'), (60987, 'sex'), (74441, 'cell type')]
+subsets: [93648, 93649, 93650, 93651, 93652, 93653, 93654, 93655]
+CLCs: [3364, 3365, 3366, 3367, 3368, 3369, 3370] DEA: []

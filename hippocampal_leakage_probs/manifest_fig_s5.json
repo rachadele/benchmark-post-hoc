@@ -1,0 +1,24 @@
+{
+ "created": "2026-10-29T19:09:38.664547+00:00",
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/fig_s5_leakage.py",
+ "data_version": "annotation-benchmark-mm-probs-2026-10-28 (predict main 7f62bc6; ref_100, cutoff 0; split hierarchy for truth)",
+ "scope": "mouse studies except GSE185454, GSE214244.1, GSE247339.1",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/note7_recheck_by_label_ref.tsv": "761013cee3654395cf3478686d742a7465ceee4cc6c1fce2cc5fa342780f6e2d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/note7_recheck_groups.tsv": "6cc761ad36aaecef3b2a2846fc818ea92b8e905f2e1172550418292b2166d8e2",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/note7_recheck_summary.tsv": "13250b9d297daa29f4107025ceeb5473564d0b8902c0e2ad60f43fd1cd0700c1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/qc_all_continuous.tsv": "a48f85bd9ec59d7f6fdbec84974c057df831dc0a31041d509028a0bc20d87876",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/qc_all_flags.tsv": "50ec2f70fddb1b200b795e8477539e838e1924e83939c11a79caf44bd7ebd29b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/qc_all_samples.tsv": "a60941a558ce1492b44d3e5628e12a0195df2b48c642c8085a9228833073a4d5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/qc_all_cells.tsv": "95dc840770d2ca3d292c0a2dc00a51c541525d1081dc399d05dc281f77afcdad",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/leakage_probs.tsv": "bd733190b8005b9b4a1d182afe236ce47c6634bdac10a2e3730e0092b06b1a9b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/leakage_vs_f1.tsv": "fedd7eacd6905c3637cecfcfa2cbcf9ef17f263dc450f703481bf83a450468a7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/s5_calls.tsv": "b541cda87c87b5a25a062072dd3d15b0c1d303843856a778eda45c8ac37252b1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "54eb54a57549d997d3c32ea48a2e0dec0c80ae1394bdd18a990ac9ca9303cd56"
+ },
+ "outputs_sha256": {
+  "fig_s5_leakage.png": "d6dfc0aea45fb0ef0e61193b1344f9863486360f1e8b73c93159cbfb5b031282",
+  "fig_s5_values.tsv": "45bbe9c7c8fb9ad4deb4136aaef74f85075be6df4357743de66c58afed794460",
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/three_classifier/mouse_hippocampal_leakage.png": "d6dfc0aea45fb0ef0e61193b1344f9863486360f1e8b73c93159cbfb5b031282"
+ }
+}

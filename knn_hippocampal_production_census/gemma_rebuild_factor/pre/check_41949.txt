@@ -1,0 +1,7 @@
+host build df1b109e43 | preferred CTA 436558 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family
+cell type factors: [(74440, 'Cell type factor pre-populated from CellTypeAssignment Name=sc-pipeline-2.1.1-knn-census20')]
+QTs: [(613151, '10x MEX', 'SingleCellExpressionDataVector', True), (626902, '10x MEX aggregated by cell type (log2cpm)', 'RawExpressionDataVector', True)]
+DEAs: []
+sub-assays 32: numberOfCells equals kNN family 13, equals RF family 1
+subset cell types: ['GABAergic interneuron', 'astrocyte', 'brain vascular cell', 'central nervous system macrophage', 'glutamatergic neuron', 'neural stem cell', 'oligodendrocyte', 'oligodendrocyte precursor cell']
+RF family cell types: ['GABAergic interneuron', 'astrocyte', 'brain vascular cell', 'central nervous system macrophage', 'glutamatergic neuron', 'neural stem cell', 'oligodendrocyte', 'oligodendrocyte precursor cell']

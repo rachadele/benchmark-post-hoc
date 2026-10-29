@@ -1,0 +1,33 @@
+ee_id	subset_id	cell_type	sub_bioassay_id	source_bioassay_id	name	gemma_numberOfCells	rf_family_unmasked_cells	match
+41967	93648	glutamatergic neuron	2167510	1052248	WT_F_cortex - glutamatergic neuron	3174	3174	True
+41967	93648	glutamatergic neuron	2167509	1052352	HET_F_cortex - glutamatergic neuron	3049	3049	True
+41967	93648	glutamatergic neuron	2167508	1052353	WT_M_cortex - glutamatergic neuron	2503	2503	True
+41967	93648	glutamatergic neuron	2167507	1052351	HET_M_cortex - glutamatergic neuron	3731	3731	True
+41967	93649	neural stem cell	2167513	1052352	HET_F_cortex - neural stem cell	1018	1018	True
+41967	93649	neural stem cell	2167511	1052351	HET_M_cortex - neural stem cell	1247	1247	True
+41967	93649	neural stem cell	2167512	1052353	WT_M_cortex - neural stem cell	915	915	True
+41967	93649	neural stem cell	2167514	1052248	WT_F_cortex - neural stem cell	1013	1013	True
+41967	93650	astrocyte	2167517	1052352	HET_F_cortex - astrocyte	45	45	True
+41967	93650	astrocyte	2167518	1052248	WT_F_cortex - astrocyte	35	35	True
+41967	93650	astrocyte	2167516	1052353	WT_M_cortex - astrocyte	54	54	True
+41967	93650	astrocyte	2167515	1052351	HET_M_cortex - astrocyte	61	61	True
+41967	93651	GABAergic interneuron	2167521	1052352	HET_F_cortex - GABAergic interneuron	91	91	True
+41967	93651	GABAergic interneuron	2167520	1052353	WT_M_cortex - GABAergic interneuron	111	111	True
+41967	93651	GABAergic interneuron	2167522	1052248	WT_F_cortex - GABAergic interneuron	89	89	True
+41967	93651	GABAergic interneuron	2167519	1052351	HET_M_cortex - GABAergic interneuron	132	132	True
+41967	93652	oligodendrocyte precursor cell	2167525	1052352	HET_F_cortex - oligodendrocyte precursor cell	11	11	True
+41967	93652	oligodendrocyte precursor cell	2167523	1052351	HET_M_cortex - oligodendrocyte precursor cell	14	14	True
+41967	93652	oligodendrocyte precursor cell	2167526	1052248	WT_F_cortex - oligodendrocyte precursor cell	34	34	True
+41967	93652	oligodendrocyte precursor cell	2167524	1052353	WT_M_cortex - oligodendrocyte precursor cell	11	11	True
+41967	93653	brain vascular cell	2167527	1052351	HET_M_cortex - brain vascular cell	41	41	True
+41967	93653	brain vascular cell	2167530	1052248	WT_F_cortex - brain vascular cell	36	36	True
+41967	93653	brain vascular cell	2167528	1052353	WT_M_cortex - brain vascular cell	22	22	True
+41967	93653	brain vascular cell	2167529	1052352	HET_F_cortex - brain vascular cell	29	29	True
+41967	93654	central nervous system macrophage	2167531	1052351	HET_M_cortex - central nervous system macrophage	13	13	True
+41967	93654	central nervous system macrophage	2167533	1052352	HET_F_cortex - central nervous system macrophage	7	7	True
+41967	93654	central nervous system macrophage	2167532	1052353	WT_M_cortex - central nervous system macrophage	7	7	True
+41967	93654	central nervous system macrophage	2167534	1052248	WT_F_cortex - central nervous system macrophage	11	11	True
+41967	93655	oligodendrocyte	2167536	1052353	WT_M_cortex - oligodendrocyte	7	7	True
+41967	93655	oligodendrocyte	2167538	1052248	WT_F_cortex - oligodendrocyte	5	5	True
+41967	93655	oligodendrocyte	2167537	1052352	HET_F_cortex - oligodendrocyte	4	4	True
+41967	93655	oligodendrocyte	2167535	1052351	HET_M_cortex - oligodendrocyte	7	7	True

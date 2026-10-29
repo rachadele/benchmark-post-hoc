@@ -1,0 +1,7 @@
+pair	GSE124952	GSE181021.2	GSE199460.2	GSE214244.1	GSE247339.2
+Endothelial → SUB-ProS	0	0	0	0	1
+Pericyte → SUB-ProS	0	0	0	1	0
+Macrophage → Hippocampal neuron	0	0	0	0	3
+Microglia → Hippocampal neuron	4	1	0	0	2
+Endothelial → CA2-IG-FC	21	1	3	0	3
+Endothelial → CA3	29	1	4	0	0

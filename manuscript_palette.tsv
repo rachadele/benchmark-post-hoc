@@ -1,0 +1,46 @@
+level	label	hex
+classifier	scVI RF	#0072B2
+classifier	scVI kNN	#E69F00
+classifier	Seurat	#009E73
+global	Glutamatergic	#882255
+global	GABAergic	#CC79A7
+global	Non-neuronal	#D55E00
+global	Non-neuron	#D55E00
+global	Neural stem cell	#BFBFBF
+family	Glutamatergic	#882255
+family	Cortical glutamatergic	#882255
+family	Hippocampal glutamatergic	#F2738C
+family	Cajal-Retzius cell	#737373
+family	GABAergic	#CC79A7
+family	Astrocyte	#FFCC99
+family	Oligodendrocyte	#734026
+family	OPC	#A6400D
+family	Microglia	#998000
+family	Immune	#B3B366
+family	CNS macrophage	#A6A659
+family	Vascular	#736640
+family	Neural stem cell	#BFBFBF
+class	L2/3-6 IT	#882255
+class	deep layer non-IT	#4D0D33
+class	Hippocampal neuron	#F2738C
+class	Cajal-Retzius cell	#737373
+class	LAMP5	#CC80B3
+class	VIP	#A64D8C
+class	SNCG	#8C66BF
+class	PAX6	#E6D9FF
+class	PVALB	#D9A6F2
+class	SST	#B380D9
+class	Chandelier	#734099
+class	OPC	#A6400D
+class	Oligodendrocyte	#734026
+class	Astrocyte	#FFCC99
+class	Microglia	#998000
+class	Immune	#B3B366
+class	Macrophage	#A6A659
+class	Vascular	#736640
+class	Neural stem cell	#BFBFBF
+subclass	CA1-ProS	#BF8CA6
+subclass	CA2-IG-FC	#BF4D4D
+subclass	CA3	#FFBFCC
+subclass	DG	#734059
+subclass	SUB-ProS	#803333

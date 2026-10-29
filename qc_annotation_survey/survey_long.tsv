@@ -1,0 +1,191 @@
+organism	role	study	citation_key	experiments	category	item	item_short	value	original_text	mapping	table
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	QC	Ambient RNA	Ambient RNA	yes	yes	exact	S1
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	QC	Clustering	Cluster removal	no	no	exact	S1
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	QC	Doublets	Doublets	no	no	exact	S1
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	QC	Clustering	Cluster removal	no	no	exact	S1
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	QC	Ambient RNA	Ambient RNA	yes	yes	exact	S1
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	QC	Counts/genes	Counts/genes	not reported	not reported	exact	S1
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	QC	Ambient RNA	Ambient RNA	yes	yes	exact	S1
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	QC	Clustering	Cluster removal	no	no	exact	S1
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	QC	Mitochondrial	Mitochondrial	no	no	exact	S1
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	QC	Ambient RNA	Ambient RNA	yes	yes	exact	S1
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	QC	Ambient RNA	Ambient RNA	not reported	not reported	exact	S1
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	QC	Clustering	Cluster removal	no	no	exact	S1
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	QC	Mitochondrial	Mitochondrial	no	no	exact	S1
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	QC	Ambient RNA	Ambient RNA	yes	yes	exact	S1
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Mitochondrial	Mitochondrial	no	no	exact	S1
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S2
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Doublets	Doublets	yes	yes	exact	S2
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Clustering	Cluster removal	yes	yes	exact	S2
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	QC	Counts/genes	Counts/genes	not reported	not reported	exact	S2
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	QC	Mitochondrial	Mitochondrial	no	no	exact	S2
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	QC	Doublets	Doublets	yes	yes	exact	S2
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	QC	Clustering	Cluster removal	no	no	exact	S2
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S2
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	QC	Doublets	Doublets	no	no	exact	S2
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	QC	Clustering	Cluster removal	no	no	exact	S2
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S2
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	QC	Doublets	Doublets	no	no	exact	S2
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	QC	Clustering	Cluster removal	no	no	exact	S2
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S2
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	QC	Doublets	Doublets	yes	yes	exact	S2
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	QC	Ambient RNA	Ambient RNA	yes	yes	exact	S2
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	QC	Clustering	Cluster removal	yes	yes	exact	S2
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S2
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	QC	Doublets	Doublets	no	no	exact	S2
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	QC	Clustering	Cluster removal	no	no	exact	S2
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	QC	Mitochondrial	Mitochondrial	no	no	exact	S2
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	QC	Doublets	Doublets	yes	yes	exact	S2
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	QC	Clustering	Cluster removal	yes	yes	exact	S2
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	QC	Mitochondrial	Mitochondrial	no	no	exact	S2
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	QC	Doublets	Doublets	yes	yes	exact	S2
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	QC	Ambient RNA	Ambient RNA	no	no	exact	S2
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	QC	Clustering	Cluster removal	yes	yes	exact	S2
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S3
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Emani 2024	emaniSinglecellGenomicsRegulatory2024	CMC	Annotation	Custom refinement	Custom refinement	no	no	exact	S3
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	Annotation	Label transfer	Label transfer	no	no	exact	S3
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Garza 2023	garzaLINE1RetrotransposonsDrive2023	GSE211870	Annotation	Custom refinement	Custom refinement	no	no	exact	S3
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	Annotation	Label transfer	Label transfer	no	no	exact	S3
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Lau 2020	lauSinglenucleusTranscriptomeAnalysis2020	GSE157827	Annotation	Custom refinement	Custom refinement	no	no	exact	S3
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Li 2025	liAPOEGenotypeDetermines2025	GSE237718	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	Annotation	Label transfer	Label transfer	not reported	not reported	exact	S3
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Lim 2022	limHuntingtonDiseaseOligodendrocyte2022	GSE180928.1	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S3
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Ling 2024	lingConcertedNeuronAstrocyte2024c	Ling-2024	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Mathys 2023	mathysSinglecellAtlasReveals2023	Mathys-2023	Annotation	Custom refinement	Custom refinement	no	no	exact	S3
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	Annotation	Label transfer	Label transfer	no	no	exact	S3
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Nagy 2020	nagySinglenucleusTranscriptomicsPrefrontal2020	GSE144136	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	Annotation	Hierarchy	Hierarchy	no	no	exact	S3
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	Annotation	Spatial	Spatial	no	no	exact	S3
+Human	Query	Pineda 2024	pinedaSinglecellDissectionHuman2024a	GSE174332	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S3
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	Annotation	Spatial	Spatial	yes	yes	exact	S3
+Human	Reference	Gabitto 2023	gabittoIntegratedMultimodalCell2023	SEA-AD	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S3
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Spatial	Spatial	yes	yes	exact	S3
+Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Hierarchy	Hierarchy	not reported	not reported	exact	S4
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Spatial	Spatial	yes	yes	exact	S4
+Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S4
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	Annotation	Hierarchy	Hierarchy	no	no	exact	S4
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	Annotation	Spatial	Spatial	no	no	exact	S4
+Mouse	Query	Burns 2022	burnsHDACInhibitorCI9942022	GSE185454	Annotation	Custom refinement	Custom refinement	no	no	exact	S4
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	Annotation	Hierarchy	Hierarchy	no	no	exact	S4
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	Annotation	Spatial	Spatial	yes	yes	exact	S4
+Mouse	Query	Chen 2022	chenCellTypespecificMechanism2022	GSE181021.2	Annotation	Custom refinement	Custom refinement	not reported	not reported	exact	S4
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	Annotation	Hierarchy	Hierarchy	no	no	exact	S4
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	Annotation	Spatial	Spatial	no	no	exact	S4
+Mouse	Query	Fournier 2023	fournierSingleCellTranscriptomicsIdentifies2023	GSE199460.2	Annotation	Custom refinement	Custom refinement	no	no	exact	S4
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	Annotation	Hierarchy	Hierarchy	no	no	exact	S4
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	Annotation	Spatial	Spatial	no	no	exact	S4
+Mouse	Query	Gaunt 2023	gauntCytokineEnrichmentDeep2023	GSE214244.1	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S4
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	Annotation	Hierarchy	Hierarchy	no	no	exact	S4
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	Annotation	Spatial	Spatial	no	no	exact	S4
+Mouse	Query	Zhang 2024	zhangThyroidHormoneT42024	GSE247339.1, GSE247339.2	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	Annotation	Spatial	Spatial	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTranscriptomicEpigenomicCell2021	Primary motor cortex atlas	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	Annotation	Markers	Markers	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	Annotation	Label transfer	Label transfer	no	no	exact	S4
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	Annotation	Spatial	Spatial	yes	yes	exact	S4
+Mouse	Reference	Yao 2021	yaoTaxonomyTranscriptomicCell2021	Isocortex and hippocampal taxonomy	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S4

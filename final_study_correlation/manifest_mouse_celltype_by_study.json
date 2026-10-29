@@ -1,0 +1,18 @@
+{
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "a330e7910af686889320dae02e23d5225a8251ada724c73a1412d2887d26a08b",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": "a2d8b5116d4aeb8c8830fc3b5ee6b8f6986b472642dbb5e817806f3b916f4259",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0_f1_results.tsv.gz": "f56fcb82e481e3b98e7ca7efa846b9414161a46bb5c672e81904de7c265024e7"
+ },
+ "data_version": "evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only",
+ "studies": [
+  "GSE124952",
+  "GSE181021.2",
+  "GSE185454",
+  "GSE199460.2",
+  "GSE214244.1",
+  "GSE247339.1",
+  "GSE247339.2"
+ ],
+ "run_at": "2026-10-27T19:01:04.347559+00:00"
+}

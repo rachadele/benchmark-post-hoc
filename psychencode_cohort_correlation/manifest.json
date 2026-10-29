@@ -1,0 +1,16 @@
+{
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "70413646c989513d3e80803bb272c6116e9a73edf183f99571654116c1eb49b4",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": "8d5a036c531320ba713d86bd1440f839df59ae5057bbd7ffe38e522ad48b3ea4",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0_f1_results.tsv.gz": "89cbeea6e70909ae1a13068bdc75da0dcb25878cf98018593128646c331676c4"
+ },
+ "data_version": "evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier",
+ "run_at": "2026-10-27T18:34:09.574567+00:00",
+ "settings": {
+  "cutoff": 0,
+  "level": "subclass",
+  "min_shared_labels": 5,
+  "n_perm": 2000,
+  "seed": 0
+ }
+}

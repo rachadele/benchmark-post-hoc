@@ -1,0 +1,23 @@
+{
+ "generated": "2026-10-28T12:51:34",
+ "data_version": "GSE124952 mex from get_gemma_data.nf (Gemma staging export); census 2024-07-01; pipeline v2.1.2",
+ "pipeline_head": "ecf37cd10d5049c2af54d89753529957897f94ea",
+ "sources_sha256": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE124952.celltypes.tsv": "5485523c8a5dc2fb56795dea0d62beb318bd32683acfe04ca691a3b8d130cbc4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n100/results/GSE124952/predicted_celltypes/GSE124952_subclass_cell_type.tsv": "d798565a71e96eed903eef3c84be31150d0eb002f70856d3ba2555a39b3c2995",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n100/results/GSE124952/predicted_celltypes/GSE124952_class_cell_type.tsv": "42c53f70ed41abd6aad5a6a9b7f18e2f668c7e79364d459c286de38e3699c84b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n100/results/GSE124952/predicted_celltypes/GSE124952_family_cell_type.tsv": "42a38b402872a4ae303db8188764711e7d02b14fd2181d5e2cde56d46b2fa455",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n500/results/GSE124952/predicted_celltypes/GSE124952_subclass_cell_type.tsv": "9bf325596c01aecb8a7a0b1af653f617a0b99023f2da1b12cfe11bf194151f29",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n500/results/GSE124952/predicted_celltypes/GSE124952_class_cell_type.tsv": "97ea271361a1d8ed795b12551bc33c016abc18bf9e5205d4a8605f5f09b11c29",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n500/results/GSE124952/predicted_celltypes/GSE124952_family_cell_type.tsv": "9b9089badc2fcc2b904be268bcdb944379f1a6a71d02bd54aea3b6accf048e61",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/rf_n100/results/GSE124952/predicted_celltypes/GSE124952_subclass_cell_type.tsv": "ca5bb693f5fbbc0e0e782e1a83b1f91d462070b247b4d702df0fb67307ff0d53",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/rf_n100/results/GSE124952/predicted_celltypes/GSE124952_class_cell_type.tsv": "ce03740ed2c370c0faf74cbd0c0c63823cf17a2177244cfc005a6846aaad3d92",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/rf_n100/results/GSE124952/predicted_celltypes/GSE124952_family_cell_type.tsv": "0f6bbcfdabe45009196ebd897208437f47ff95d101244c50f7e987e5f78f29c5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/rf_n500/results/GSE124952/predicted_celltypes/GSE124952_subclass_cell_type.tsv": "fd8e2f0ebaed0a7f14594efe1ced03ffb17a08dc87bce9a60a1cdd07d56874bb",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/rf_n500/results/GSE124952/predicted_celltypes/GSE124952_class_cell_type.tsv": "17541e75a4ae89089ca63d7aa1fd1872404279556f46e2ec7daabcd33378a444",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/rf_n500/results/GSE124952/predicted_celltypes/GSE124952_family_cell_type.tsv": "6927a5e1268edca639e79a10a15215aac7690b2e58c95a5598292660b2d6fc14",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n100_celltype/results/GSE124952/predicted_celltypes/GSE124952_subclass_cell_type.tsv": "42f4c97e73b88f5e12fd5b3984ae8f7069428069c0380a32f3c60a7d759a7280",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n100_celltype/results/GSE124952/predicted_celltypes/GSE124952_class_cell_type.tsv": "b217da7e1ae28cd2b2a569e7b9e50c6321bfb5ba0db7ecd42bae4eaebd85a345",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample/runs/knn_n100_celltype/results/GSE124952/predicted_celltypes/GSE124952_family_cell_type.tsv": "03ebbc645ded1059d8f01db12d5042a6dbe568610677d076a4deb26f2e9031c9"
+ }
+}

@@ -1,0 +1,131 @@
+run	ref	subclass_cell_type	n_cells	hippocampal
+knn_n100	whole_cortex.h5ad	sst GABAergic cortical interneuron	100	False
+knn_n100	whole_cortex.h5ad	CA2-IG-FC hippocampal neuron	100	True
+knn_n100	whole_cortex.h5ad	pericyte	100	False
+knn_n100	whole_cortex.h5ad	oligodendrocyte precursor cell	100	False
+knn_n100	whole_cortex.h5ad	central nervous system macrophage	100	False
+knn_n100	whole_cortex.h5ad	vascular leptomeningeal cell	100	False
+knn_n100	whole_cortex.h5ad	astrocyte	100	False
+knn_n100	whole_cortex.h5ad	Cajal-Retzius cell	100	False
+knn_n100	whole_cortex.h5ad	oligodendrocyte	100	False
+knn_n100	whole_cortex.h5ad	endothelial cell	100	False
+knn_n100	whole_cortex.h5ad	L2/3-6 intratelencephalic projecting glutamatergic neuron	100	False
+knn_n100	whole_cortex.h5ad	CA3 hippocampal neuron	100	True
+knn_n100	whole_cortex.h5ad	dentate gyrus neuron	100	True
+knn_n100	whole_cortex.h5ad	lamp5 GABAergic cortical interneuron	100	False
+knn_n100	whole_cortex.h5ad	sncg GABAergic cortical interneuron	100	False
+knn_n100	whole_cortex.h5ad	VIP GABAergic interneuron	100	False
+knn_n100	whole_cortex.h5ad	near-projecting glutamatergic cortical neuron	100	False
+knn_n100	whole_cortex.h5ad	microglial cell	100	False
+knn_n100	whole_cortex.h5ad	pvalb GABAergic cortical interneuron	100	False
+knn_n100	whole_cortex.h5ad	smooth muscle cell	100	False
+knn_n100	whole_cortex.h5ad	CA1-prosubiculum hippocampal neuron	100	True
+knn_n100	whole_cortex.h5ad	L6b glutamatergic cortical neuron	100	False
+knn_n100	whole_cortex.h5ad	subiculum-prosubiculum hippocampal neuron	100	True
+knn_n100	whole_cortex.h5ad	L5 extratelencephalic projecting glutamatergic cortical neuron	100	False
+knn_n100	whole_cortex.h5ad	corticothalamic-projecting glutamatergic cortical neuron	100	False
+knn_n100	whole_cortex.h5ad	neural stem cell	100	False
+knn_n500	whole_cortex.h5ad	dentate gyrus neuron	500	True
+knn_n500	whole_cortex.h5ad	L5 extratelencephalic projecting glutamatergic cortical neuron	500	False
+knn_n500	whole_cortex.h5ad	pericyte	500	False
+knn_n500	whole_cortex.h5ad	oligodendrocyte precursor cell	500	False
+knn_n500	whole_cortex.h5ad	central nervous system macrophage	500	False
+knn_n500	whole_cortex.h5ad	oligodendrocyte	500	False
+knn_n500	whole_cortex.h5ad	L6b glutamatergic cortical neuron	500	False
+knn_n500	whole_cortex.h5ad	sst GABAergic cortical interneuron	500	False
+knn_n500	whole_cortex.h5ad	corticothalamic-projecting glutamatergic cortical neuron	500	False
+knn_n500	whole_cortex.h5ad	vascular leptomeningeal cell	500	False
+knn_n500	whole_cortex.h5ad	endothelial cell	500	False
+knn_n500	whole_cortex.h5ad	pvalb GABAergic cortical interneuron	500	False
+knn_n500	whole_cortex.h5ad	CA3 hippocampal neuron	500	True
+knn_n500	whole_cortex.h5ad	microglial cell	500	False
+knn_n500	whole_cortex.h5ad	L2/3-6 intratelencephalic projecting glutamatergic neuron	500	False
+knn_n500	whole_cortex.h5ad	subiculum-prosubiculum hippocampal neuron	500	True
+knn_n500	whole_cortex.h5ad	lamp5 GABAergic cortical interneuron	500	False
+knn_n500	whole_cortex.h5ad	astrocyte	500	False
+knn_n500	whole_cortex.h5ad	VIP GABAergic interneuron	500	False
+knn_n500	whole_cortex.h5ad	near-projecting glutamatergic cortical neuron	500	False
+knn_n500	whole_cortex.h5ad	CA1-prosubiculum hippocampal neuron	500	True
+knn_n500	whole_cortex.h5ad	sncg GABAergic cortical interneuron	500	False
+knn_n500	whole_cortex.h5ad	smooth muscle cell	456	False
+knn_n500	whole_cortex.h5ad	CA2-IG-FC hippocampal neuron	347	True
+knn_n500	whole_cortex.h5ad	Cajal-Retzius cell	331	False
+knn_n500	whole_cortex.h5ad	neural stem cell	246	False
+rf_n100	whole_cortex.h5ad	sst GABAergic cortical interneuron	100	False
+rf_n100	whole_cortex.h5ad	CA2-IG-FC hippocampal neuron	100	True
+rf_n100	whole_cortex.h5ad	pericyte	100	False
+rf_n100	whole_cortex.h5ad	oligodendrocyte precursor cell	100	False
+rf_n100	whole_cortex.h5ad	central nervous system macrophage	100	False
+rf_n100	whole_cortex.h5ad	vascular leptomeningeal cell	100	False
+rf_n100	whole_cortex.h5ad	astrocyte	100	False
+rf_n100	whole_cortex.h5ad	Cajal-Retzius cell	100	False
+rf_n100	whole_cortex.h5ad	oligodendrocyte	100	False
+rf_n100	whole_cortex.h5ad	endothelial cell	100	False
+rf_n100	whole_cortex.h5ad	L2/3-6 intratelencephalic projecting glutamatergic neuron	100	False
+rf_n100	whole_cortex.h5ad	CA3 hippocampal neuron	100	True
+rf_n100	whole_cortex.h5ad	dentate gyrus neuron	100	True
+rf_n100	whole_cortex.h5ad	lamp5 GABAergic cortical interneuron	100	False
+rf_n100	whole_cortex.h5ad	sncg GABAergic cortical interneuron	100	False
+rf_n100	whole_cortex.h5ad	VIP GABAergic interneuron	100	False
+rf_n100	whole_cortex.h5ad	near-projecting glutamatergic cortical neuron	100	False
+rf_n100	whole_cortex.h5ad	microglial cell	100	False
+rf_n100	whole_cortex.h5ad	pvalb GABAergic cortical interneuron	100	False
+rf_n100	whole_cortex.h5ad	smooth muscle cell	100	False
+rf_n100	whole_cortex.h5ad	CA1-prosubiculum hippocampal neuron	100	True
+rf_n100	whole_cortex.h5ad	L6b glutamatergic cortical neuron	100	False
+rf_n100	whole_cortex.h5ad	subiculum-prosubiculum hippocampal neuron	100	True
+rf_n100	whole_cortex.h5ad	L5 extratelencephalic projecting glutamatergic cortical neuron	100	False
+rf_n100	whole_cortex.h5ad	corticothalamic-projecting glutamatergic cortical neuron	100	False
+rf_n100	whole_cortex.h5ad	neural stem cell	100	False
+rf_n500	whole_cortex.h5ad	dentate gyrus neuron	500	True
+rf_n500	whole_cortex.h5ad	L5 extratelencephalic projecting glutamatergic cortical neuron	500	False
+rf_n500	whole_cortex.h5ad	pericyte	500	False
+rf_n500	whole_cortex.h5ad	oligodendrocyte precursor cell	500	False
+rf_n500	whole_cortex.h5ad	central nervous system macrophage	500	False
+rf_n500	whole_cortex.h5ad	oligodendrocyte	500	False
+rf_n500	whole_cortex.h5ad	L6b glutamatergic cortical neuron	500	False
+rf_n500	whole_cortex.h5ad	sst GABAergic cortical interneuron	500	False
+rf_n500	whole_cortex.h5ad	corticothalamic-projecting glutamatergic cortical neuron	500	False
+rf_n500	whole_cortex.h5ad	vascular leptomeningeal cell	500	False
+rf_n500	whole_cortex.h5ad	endothelial cell	500	False
+rf_n500	whole_cortex.h5ad	pvalb GABAergic cortical interneuron	500	False
+rf_n500	whole_cortex.h5ad	CA3 hippocampal neuron	500	True
+rf_n500	whole_cortex.h5ad	microglial cell	500	False
+rf_n500	whole_cortex.h5ad	L2/3-6 intratelencephalic projecting glutamatergic neuron	500	False
+rf_n500	whole_cortex.h5ad	subiculum-prosubiculum hippocampal neuron	500	True
+rf_n500	whole_cortex.h5ad	lamp5 GABAergic cortical interneuron	500	False
+rf_n500	whole_cortex.h5ad	astrocyte	500	False
+rf_n500	whole_cortex.h5ad	VIP GABAergic interneuron	500	False
+rf_n500	whole_cortex.h5ad	near-projecting glutamatergic cortical neuron	500	False
+rf_n500	whole_cortex.h5ad	CA1-prosubiculum hippocampal neuron	500	True
+rf_n500	whole_cortex.h5ad	sncg GABAergic cortical interneuron	500	False
+rf_n500	whole_cortex.h5ad	smooth muscle cell	456	False
+rf_n500	whole_cortex.h5ad	CA2-IG-FC hippocampal neuron	347	True
+rf_n500	whole_cortex.h5ad	Cajal-Retzius cell	331	False
+rf_n500	whole_cortex.h5ad	neural stem cell	246	False
+knn_n100_celltype	whole_cortex.h5ad	L2/3-6 intratelencephalic projecting glutamatergic neuron	590	False
+knn_n100_celltype	whole_cortex.h5ad	sst GABAergic cortical interneuron	229	False
+knn_n100_celltype	whole_cortex.h5ad	corticothalamic-projecting glutamatergic cortical neuron	224	False
+knn_n100_celltype	whole_cortex.h5ad	vascular leptomeningeal cell	200	False
+knn_n100_celltype	whole_cortex.h5ad	microglial cell	155	False
+knn_n100_celltype	whole_cortex.h5ad	pvalb GABAergic cortical interneuron	125	False
+knn_n100_celltype	whole_cortex.h5ad	VIP GABAergic interneuron	125	False
+knn_n100_celltype	whole_cortex.h5ad	lamp5 GABAergic cortical interneuron	117	False
+knn_n100_celltype	whole_cortex.h5ad	near-projecting glutamatergic cortical neuron	106	False
+knn_n100_celltype	whole_cortex.h5ad	sncg GABAergic cortical interneuron	104	False
+knn_n100_celltype	whole_cortex.h5ad	L6b glutamatergic cortical neuron	104	False
+knn_n100_celltype	whole_cortex.h5ad	neural stem cell	100	False
+knn_n100_celltype	whole_cortex.h5ad	Cajal-Retzius cell	100	False
+knn_n100_celltype	whole_cortex.h5ad	astrocyte	100	False
+knn_n100_celltype	whole_cortex.h5ad	CA1-prosubiculum hippocampal neuron	100	True
+knn_n100_celltype	whole_cortex.h5ad	endothelial cell	100	False
+knn_n100_celltype	whole_cortex.h5ad	oligodendrocyte precursor cell	100	False
+knn_n100_celltype	whole_cortex.h5ad	central nervous system macrophage	100	False
+knn_n100_celltype	whole_cortex.h5ad	oligodendrocyte	100	False
+knn_n100_celltype	whole_cortex.h5ad	dentate gyrus neuron	93	True
+knn_n100_celltype	whole_cortex.h5ad	pericyte	82	False
+knn_n100_celltype	whole_cortex.h5ad	L5 extratelencephalic projecting glutamatergic cortical neuron	75	False
+knn_n100_celltype	whole_cortex.h5ad	smooth muscle cell	65	False
+knn_n100_celltype	whole_cortex.h5ad	CA3 hippocampal neuron	6	True
+knn_n100_celltype	whole_cortex.h5ad	CA2-IG-FC hippocampal neuron	1	True
+knn_n100_celltype	whole_cortex.h5ad	subiculum-prosubiculum hippocampal neuron	1	True

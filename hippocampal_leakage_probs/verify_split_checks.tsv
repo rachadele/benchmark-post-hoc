@@ -1,0 +1,11 @@
+check	n_compared	n_only_summary	n_only_reference	n_mismatch	max_abs_diff	detail
+1 macro F1 per query, new vs score_split	18720	864.0	0.0	0	5.923505197458212e-08	
+1 macro F1 per query, matched vs score_split	18720	0.0	0.0	0	5.923505197458212e-08	
+2 glutamatergic family label F1, new vs leakage_vs_f1	270	0.0	0.0	0	3.206939225286476e-08	
+2 glutamatergic family label F1, matched vs leakage_vs_f1	270	0.0	0.0	0	3.206939225286476e-08	
+3 queries in new not in old	68			3		GSE199460.2_1161378_EAE1_CD31; GSE199460.2_1161380_EAE2_CD31; GSE199460.2_1161382_CTL1_CD31
+3 queries in old not in new	65			0		
+3 queries in matched not in old	65			0		
+3 queries in old not in matched	65			0		
+3 queries in new not in matched	68			3		GSE199460.2_1161378_EAE1_CD31; GSE199460.2_1161380_EAE2_CD31; GSE199460.2_1161382_CTL1_CD31
+3 queries in matched not in new	65			0		

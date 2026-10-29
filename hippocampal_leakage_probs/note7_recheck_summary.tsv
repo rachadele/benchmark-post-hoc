@@ -1,0 +1,41 @@
+scope	run	method	reference	n_predictions	n_hippocampal	pct_hippocampal
+Note 7 as computed (no GSE214244.1)	new (full resolution)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4179	829	19.837281646326872
+Note 7 as computed (no GSE214244.1)	new (full resolution)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4179	816	19.526202440775304
+Note 7 as computed (no GSE214244.1)	new (full resolution)	scvi_knn	whole_cortex	4179	790	18.90404402967217
+Note 7 as computed (no GSE214244.1)	new (full resolution)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4179	167	3.99617133285475
+Note 7 as computed (no GSE214244.1)	new (full resolution)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4179	428	10.24168461354391
+Note 7 as computed (no GSE214244.1)	new (full resolution)	scvi_rf	whole_cortex	4179	164	3.9243838238813114
+Note 7 as computed (no GSE214244.1)	new (full resolution)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4179	34	0.8135917683656377
+Note 7 as computed (no GSE214244.1)	new (full resolution)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4179	52	1.2443168222062695
+Note 7 as computed (no GSE214244.1)	new (full resolution)	seurat	whole_cortex	4179	20	0.4785833931562575
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	3877	28	0.7222078927005416
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	3877	40	1.0317255610007738
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	scvi_knn	whole_cortex	3877	17	0.43848336342532884
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	3877	26	0.670621614650503
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	3877	7	0.1805519731751354
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	scvi_rf	whole_cortex	3877	14	0.3611039463502708
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	3877	1	0.025793139025019344
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	3877	3	0.07737941707505804
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	seurat	whole_cortex	3877	0	0.0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4479	883	19.714221924536727
+Note 7 as stated (with GSE214244.1)	new (full resolution)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4479	851	18.999776735878545
+Note 7 as stated (with GSE214244.1)	new (full resolution)	scvi_knn	whole_cortex	4479	844	18.843491850859568
+Note 7 as stated (with GSE214244.1)	new (full resolution)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4479	177	3.9517749497655728
+Note 7 as stated (with GSE214244.1)	new (full resolution)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4479	433	9.667336459031034
+Note 7 as stated (with GSE214244.1)	new (full resolution)	scvi_rf	whole_cortex	4479	175	3.9071221254744364
+Note 7 as stated (with GSE214244.1)	new (full resolution)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4479	35	0.7814244250948873
+Note 7 as stated (with GSE214244.1)	new (full resolution)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4479	56	1.2502790801518195
+Note 7 as stated (with GSE214244.1)	new (full resolution)	seurat	whole_cortex	4479	21	0.46885465505693236
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4177	28	0.6703375628441465
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4177	40	0.9576250897773522
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	scvi_knn	whole_cortex	4177	17	0.4069906631553747
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4177	26	0.6224563083552789
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4177	7	0.16758439071103662
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	scvi_rf	whole_cortex	4177	14	0.33516878142207324
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4177	1	0.023940627244433806
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4177	4	0.09576250897773522
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	seurat	whole_cortex	4177	0	0.0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	all	all	37611	3300	8.774028874531387
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	all	all	34893	136	0.38976298971140344
+Note 7 as stated (with GSE214244.1)	new (full resolution)	all	all	40311	3475	8.620475800649947
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	all	all	37593	137	0.364429548054159

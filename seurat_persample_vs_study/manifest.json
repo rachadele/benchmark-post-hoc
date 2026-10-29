@@ -1,0 +1,90 @@
+{
+ "created": "2026-10-27T16:48:36",
+ "data_version": "census 2024-07-01, mus_musculus, subsample_ref 100 (26 subclasses x 100 cells), seed 42, seurat, cutoff 0 (scored at 0 and 0.25)",
+ "pipeline_worktree": "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-seurat-reffix",
+ "base_commit": "ddc0c4d (seurat-classifier)",
+ "applied_uncommitted": [
+  "2211947",
+  "942b491",
+  "8120c1a",
+  "3b55b29",
+  "process_query_samples.py line 99 _empty.h5ad write via write_h5ad_safely"
+ ],
+ "worktree_diff_sha256": "84e5f5100406f03bf102f33a4a00c2665eaca7358de23649ab4da901703e1b44",
+ "scorer": "/space/grp/rschwartz/rschwartz/annotation-benchmark/score/main.nf (unmodified), commit 7f62bc6",
+ "input_h5ad_sha256_before": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483956_GSM3559988.h5ad": "f2e7b9ac010436b1bf5af65b6ab6bcac8fc2bd7c56956005dfd5d59b4651510d",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483957_GSM3559980.h5ad": "75c257fd9dcc73f97410444883a240d2251953d2b9e5f9e574bdc24d57cf8bb5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483958_GSM3559979.h5ad": "26394e016f280199a6876bc0060a28530024fc0a34f22e70f972ddaa0d614531",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483959_GSM3559982.h5ad": "baeed51a91ca8193c48aab8041550d0110b41ad50d84f02a1061fa231c3b93e0",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483960_GSM3559992.h5ad": "0691576a446d9c188ab22125192e4ff30be635b183c140a778ab80d316587375",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483961_GSM3559989.h5ad": "c67a5474123e930eafb429c944b466184d54283dd5918fa3154e787071b4e7d7",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483962_GSM3559987.h5ad": "588525c228477495586e654dc90729994ecae162cea822e04faab8c74952ae84",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483963_GSM3559978.h5ad": "1d64ab66b98922484207c0031155f8c99d77b065587c365fe749dad87e17775b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483964_GSM3559985.h5ad": "1f5e76eea368b2b4bf9a7b285628b9bb96884ed92989963f1c699f45aa379a43",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483965_GSM3559990.h5ad": "9affdb045f3c21f813470bec50566d792029839dc661e8ad04c33171ebf44efe",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483966_GSM3559984.h5ad": "6cb346816c6fa38a2fe0e43ae883d314f5c5f24e81c821596c63a0bfcea8c7c6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483967_GSM3559983.h5ad": "324fa1d8eca088bb36a8613758315cbc032703796555a0499476867ebcaaf927",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483968_GSM3559986.h5ad": "efca2c554d00385c660c4197d55bdd464c3c5f3cff43a94306daf76897b60979",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483969_GSM3559981.h5ad": "ea2156629c0c9be340bb68d2b37f1799e4a57c3ce1a2680bff558ab5ab46594c",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE124952/GSE124952_483970_GSM3559991.h5ad": "489bc135154158b58d8b1138b51aacd3a4426d74c4466589b7b8ad52d7400db3",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE185454/GSE185454_1010393_GSM5615603.h5ad": "14c860c4c6624f29384dd1f4adbd05e1a943efc81e8c3f30525847cad240ca0d",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE185454/GSE185454_1010394_GSM5615602.h5ad": "4e5ec7ad40dceaea1d82b819bdec951beeaea44227caf7a8b21db3585899752c",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE185454/GSE185454_1010395_GSM5615604.h5ad": "f7e4a3734f8e39be68ea40e69dce53edcfa2d6db10e6d9604a8552ca2086ac92",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE185454/GSE185454_1010397_GSM5615605.h5ad": "d5eb3f083ffa44b2481507ef81eb138c8754c4e8e31532fa5e6489bb9e1fdd6d"
+ },
+ "input_h5ad_unchanged_after_runs": true,
+ "prediction_files_sha256": {
+  "results/sample_h5ad/predict/GSE124952_483956_GSM3559988.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "769dcebb0047b46d42698fe7151ac952a6f5c136db19347439d9aa25d49c4043",
+  "results/sample_h5ad/predict/GSE124952_483957_GSM3559980.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "ef098335e75fc0d8221f00f46aa55bdf60fbdbdf388c9946347fe97b9a424955",
+  "results/sample_h5ad/predict/GSE124952_483958_GSM3559979.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "b3543aa63f824c57da27f64ec58b172ee617a6b21aa5b8541a82741ea538db78",
+  "results/sample_h5ad/predict/GSE124952_483959_GSM3559982.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "4f1f70d3eed020943b127fecdfd65e8c2e602781fb201c43b69bd5d9e33ce6cc",
+  "results/sample_h5ad/predict/GSE124952_483960_GSM3559992.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "dcddef262dd17ce6901d2e79c2b80f9d1e9f3b830bbc7938c298640db50486c1",
+  "results/sample_h5ad/predict/GSE124952_483961_GSM3559989.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "d918482fcb21861f97cc569b9a5629dfa475c9ece3409d041c17c57cfd9fa26b",
+  "results/sample_h5ad/predict/GSE124952_483962_GSM3559987.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "015a441ded6a931e438b655277a539af14929d7ec83a31fc01242441b951bd12",
+  "results/sample_h5ad/predict/GSE124952_483963_GSM3559978.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "ee9ffb416f8947c31bbfd903abf72fe3fe1a6a8b4ef2fee700e1ae1f31548d6b",
+  "results/sample_h5ad/predict/GSE124952_483964_GSM3559985.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "d45377c8b0ed7e01057638423810f1cb5c0aa27c1cc9c15369f8d45f8edbddbd",
+  "results/sample_h5ad/predict/GSE124952_483965_GSM3559990.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "887adb52fd82c88bc633e5473c32eff4a2574b74b092114b313af643c1906828",
+  "results/sample_h5ad/predict/GSE124952_483966_GSM3559984.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "fc3b159acb2b4e1a461ecaf45983073764b26b722d446202dd2f9d972c3e168e",
+  "results/sample_h5ad/predict/GSE124952_483967_GSM3559983.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "1abee474a97288f84276e39f14f7c3ad0433c644b999fd12990a8a3c8c07b6bd",
+  "results/sample_h5ad/predict/GSE124952_483968_GSM3559986.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "455b0663c36851bf4543eeb27c7ef595afcce2374dc122da53db403d3f18d9ff",
+  "results/sample_h5ad/predict/GSE124952_483969_GSM3559981.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "b03dccb1a1aade49d920db158033d5646d1543204a78e9c057a08fbfddbe656f",
+  "results/sample_h5ad/predict/GSE124952_483970_GSM3559991.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "b9de146f6341341e53704091a2fea0c3e0efa414939e6dc3ba5abaee837d8f7e",
+  "results/sample_h5ad/predict/GSE185454_1010393_GSM5615603.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "ffb4e0b06530377214cd3de8ab0ac4bb7bc4fd120cb095f97097664d686a8748",
+  "results/sample_h5ad/predict/GSE185454_1010394_GSM5615602.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "fa04cac225ea4fab5421af8536a43bf03514325a27cc9ccd8be490760f42d6f2",
+  "results/sample_h5ad/predict/GSE185454_1010395_GSM5615604.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "3866bc01e9e1332d2558c7585faab0e3a3c7e27fed0a6afad234d4bf7711ca01",
+  "results/sample_h5ad/predict/GSE185454_1010397_GSM5615605.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "4b3ba2ab2c9bf8397caffd8ce96c4614c66fc0db0aa4ab6f1fa499aea77dd90f",
+  "results/study/predict/GSE124952.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "44faf63e2b836ca893563dbcee7c69bd658a41b6c0701cd770bf186aeef1e2e5",
+  "results/study/predict/GSE185454.rds_whole_cortex_prediction_scores_seurat.tsv.gz": "0d5b1011382eb893d38d2fe2b5ed8ce194e0def437cf1bf147ed1cc040cc2a27"
+ },
+ "outputs_sha256": {
+  "scoring/f1_by_level.tsv": "82dc3620798fba61cfea395e5e3b4f1e70eef820392ee0773664a3eeafe36851",
+  "scoring/f1_summary.tsv": "97d57fd5ccf4ccfb024ea76c6560b37fb6ad7ac760fe39ca91efa72152f901ad",
+  "scoring/persample_better_subclass_cutoff0.tsv": "1c5afebd934171191b784d1166f67dfccead3a50544c6f9fbf11e9e3541bbc79",
+  "scoring/whole_vs_persample.png": "89c57f5bf6ec264453d7eb5cbd245f65204106b33f6132866439e7d82c6253d3",
+  "scoring/label_rename.json": "504e405f59d9fc4e9b3b51b653f7f3b81ea5de18ea27153aa37e75a10963ba29",
+  "scoring/adapter_manifest.json": "8e03725557f2943db0c762c71bf48281e6b2b6c34e3e849ea9eed8703d709139",
+  "scoring/cost_summary.tsv": "9a547f46dea945d24350e90639ea7919e82c0b37abab7e2d61d35be0e0fd37a2",
+  "scoring/cost_by_process.tsv": "2d7172130f0b9f3ef8625822bcaf4a80d430ca999d8fa88e7ce3b8c0ff4216aa"
+ },
+ "invalid_previous_attempt": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/seurat_persample_vs_study/invalid_stopped_attempt_20261027 (stopped run that overwrote shared inputs; not used)",
+ "adapter_changes": "per-sample h5ad index check now expects the pipeline suffix _<sample_id>; n_counts taken from the pipeline query h5ad (original per-sample h5ads have none). The earlier run had passed these checks only because it read the overwritten inputs.",
+ "figure_restyle": [
+  {
+   "time": "2026-10-28T15:03:07",
+   "file": "scoring/whole_vs_persample.png",
+   "note": "Restyled for sc-manuscript Figure S6 at 183 mm (figstyle.py): A pooled macro F1 dot plot, B per-sample minus whole-study F1 by level; layout QA in scoring/whole_vs_persample_layout_qa.json. Data unchanged (f1_by_level.tsv, f1_summary.tsv byte-identical)."
+  }
+ ],
+ "compute_cost": {
+  "time": "2026-10-28T15:52:47",
+  "producer": "cost_from_traces.py (called by plot_from_scores.py)",
+  "input_traces_sha256": {
+   "results/trace_study.txt": "4ebd273ad34479198ca97cbf4bbf27d3ce7f4d339b7e502e67fc8f1ff52a4be5",
+   "results/trace_sample_h5ad.txt": "e58f61ee810cff0a1716d5a0b46fe34bd73ca6b2aab094969d91c22420d81a58"
+  },
+  "traces_ingested": "run of 2026-10-27 (study 16:07-16:23, per sample 16:24-16:28), SLURM executor",
+  "definition": "query-specific steps PROCESS_QUERY_COMBINED, QUERY_PROCESS_SEURAT, PREDICT_SEURAT, CLASSIFY_SEURAT; CPU h = realtime x %cpu; shared reference steps (GET_CENSUS_ADATA, REF_PROCESS_SEURAT, cached in the per-sample run) excluded; annotation_qc rows add QC reporting",
+  "note": "Figure S6 gained panel C (total CPU h, longest job, peak RSS); A and B data unchanged"
+ }
+}

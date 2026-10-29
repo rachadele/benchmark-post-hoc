@@ -1,0 +1,8 @@
+build df1b109e43 | preferred CTA 436558 sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family | mask CLC 3371
+cell type factors: [74440] n values [8]
+factor value terms == CTA terms: True
+QTs: [(613151, '10x MEX', 'SingleCellExpressionDataVector', True), (626904, '10x MEX aggregated by cell type (log2cpm)', 'RawExpressionDataVector', True)]
+DEAs: []
+subsets: [93640, 93641, 93642, 93643, 93644, 93645, 93646, 93647]
+sub-assays matching RF family (unmasked): 32/32; total cells 20912 of 20912 unmasked
+cells per cell type: {'glutamatergic neuron': 13942, 'neural stem cell': 4893, 'oligodendrocyte precursor cell': 33, 'brain vascular cell': 215, 'GABAergic interneuron': 907, 'astrocyte': 803, 'central nervous system macrophage': 103, 'oligodendrocyte': 16}

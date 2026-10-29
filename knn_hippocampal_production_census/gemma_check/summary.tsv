@@ -1,0 +1,3 @@
+dataset	ee_id	organism_part	cta_ids_class_family_subclass	preferred_cta	author_cta	gemma_n_cells	gemma_n_glutamatergic_family	gemma_n_hippocampal_class	gemma_n_hippocampal_subclass	gemma_n_exc_nonhippocampal	gemma_frac_exc_hippocampal	local_n_cells	local_n_pred_excitatory	local_n_exc_hippocampal	local_frac_exc_hippocampal	local_frac_exc_hippocampal_unmasked	counts_match_local
+GSE152715.1	41949	Ammon's horn	436549,436550,436552	436550 (family)	none	21487	13880	12892	12892	988	0.929	21487	13880	12892	0.929	0.935	True
+GSE152715.2	41967	neocortex	436553,436554,436551	436554 (family)	none	18171	11728	9441	9441	2287	0.805	18171	11728	9441	0.805	0.808	True

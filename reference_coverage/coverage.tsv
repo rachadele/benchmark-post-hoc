@@ -1,0 +1,285 @@
+organism	key	study	reference	n_cells	n_cells_missing_type	frac_missing	n_cells_in_no_reference	missing_types
+homo_sapiens	subclass	CMC	DAGA	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	DAGA	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	DAGA	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	DAGA	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	DAGA	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	DAGA	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	DAGA	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	DAGA	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	DAGA	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	DACCA	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	DACCA	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	DACCA	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	DACCA	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	DACCA	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	DACCA	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	DACCA	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	DACCA	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	DACCA	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	DDPCD	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	DDPCD	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	DDPCD	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	DDPCD	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	DDPCD	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	DDPCD	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	DDPCD	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	DDPCD	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	DDPCD	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	DPAC	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	DPAC	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	DPAC	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	DPAC	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	DPAC	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	DPAC	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	DPAC	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	DPAC	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	DPAC	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	DPSCS	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	DPSCS	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	DPSCS	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	DPSCS	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	DPSCS	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	DPSCS	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	DPSCS	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	DPSCS	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	DPSCS	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	DPVC	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	DPVC	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	DPVC	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	DPVC	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	DPVC	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	DPVC	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	DPVC	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	DPVC	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	DPVC	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	HMCAS	10000	227	0.0227	0.0	Chandelier;Immune;SMC;SNCG
+homo_sapiens	subclass	GSE144136	HMCAS	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	HMCAS	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	HMCAS	6600	43	0.0065151515151515155	0.0	Chandelier;T Cell
+homo_sapiens	subclass	GSE180928.1	HMCAS	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	HMCAS	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	HMCAS	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	HMCAS	19100	278	0.014554973821989529	0.0	SNCG
+homo_sapiens	subclass	Mathys-2023	HMCAS	42700	343	0.008032786885245901	0.0	Chandelier;SMC;T Cell
+homo_sapiens	subclass	CMC	STDFTD	10000	36	0.0036	0.0	PAX6
+homo_sapiens	subclass	GSE144136	STDFTD	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	STDFTD	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	STDFTD	6600	0	0.0	0.0	
+homo_sapiens	subclass	GSE180928.1	STDFTD	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	STDFTD	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	STDFTD	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	STDFTD	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	STDFTD	42700	125	0.002927400468384075	0.0	PAX6
+homo_sapiens	subclass	CMC	WT-DSADAS	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	WT-DSADAS	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	WT-DSADAS	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	WT-DSADAS	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	WT-DSADAS	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	WT-DSADAS	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	WT-DSADAS	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	WT-DSADAS	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	WT-DSADAS	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	WT-MSADAS	10000	88	0.0088	0.0	Immune;Pericyte;SMC
+homo_sapiens	subclass	GSE144136	WT-MSADAS	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	WT-MSADAS	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	WT-MSADAS	6600	6	0.0009090909090909091	0.0	T Cell
+homo_sapiens	subclass	GSE180928.1	WT-MSADAS	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	WT-MSADAS	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	WT-MSADAS	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	WT-MSADAS	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	WT-MSADAS	42700	192	0.004496487119437939	0.0	Pericyte;SMC;T Cell
+homo_sapiens	subclass	CMC	WC	10000	0	0.0	0.0	
+homo_sapiens	subclass	GSE144136	WC	3135	0	0.0	0.0	
+homo_sapiens	subclass	GSE157827	WC	2100	0	0.0	0.0	
+homo_sapiens	subclass	GSE174332	WC	6600	0	0.0	0.0	
+homo_sapiens	subclass	GSE180928.1	WC	1066	0	0.0	0.0	
+homo_sapiens	subclass	GSE211870	WC	400	0	0.0	0.0	
+homo_sapiens	subclass	GSE237718	WC	5600	0	0.0	0.0	
+homo_sapiens	subclass	Ling-2024	WC	19100	0	0.0	0.0	
+homo_sapiens	subclass	Mathys-2023	WC	42700	0	0.0	0.0	
+homo_sapiens	class	CMC	DAGA	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	DAGA	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	DAGA	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	DAGA	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	DAGA	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	DAGA	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	DAGA	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	DAGA	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	DAGA	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	DACCA	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	DACCA	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	DACCA	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	DACCA	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	DACCA	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	DACCA	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	DACCA	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	DACCA	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	DACCA	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	DDPCD	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	DDPCD	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	DDPCD	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	DDPCD	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	DDPCD	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	DDPCD	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	DDPCD	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	DDPCD	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	DDPCD	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	DPAC	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	DPAC	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	DPAC	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	DPAC	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	DPAC	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	DPAC	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	DPAC	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	DPAC	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	DPAC	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	DPSCS	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	DPSCS	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	DPSCS	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	DPSCS	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	DPSCS	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	DPSCS	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	DPSCS	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	DPSCS	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	DPSCS	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	DPVC	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	DPVC	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	DPVC	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	DPVC	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	DPVC	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	DPVC	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	DPVC	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	DPVC	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	DPVC	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	HMCAS	10000	224	0.0224	0.0	Chandelier;Immune;SNCG
+homo_sapiens	class	GSE144136	HMCAS	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	HMCAS	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	HMCAS	6600	43	0.0065151515151515155	0.0	Chandelier;Immune
+homo_sapiens	class	GSE180928.1	HMCAS	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	HMCAS	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	HMCAS	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	HMCAS	19100	278	0.014554973821989529	0.0	SNCG
+homo_sapiens	class	Mathys-2023	HMCAS	42700	304	0.00711943793911007	0.0	Chandelier;Immune
+homo_sapiens	class	CMC	STDFTD	10000	36	0.0036	0.0	PAX6
+homo_sapiens	class	GSE144136	STDFTD	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	STDFTD	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	STDFTD	6600	0	0.0	0.0	
+homo_sapiens	class	GSE180928.1	STDFTD	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	STDFTD	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	STDFTD	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	STDFTD	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	STDFTD	42700	125	0.002927400468384075	0.0	PAX6
+homo_sapiens	class	CMC	WT-DSADAS	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	WT-DSADAS	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	WT-DSADAS	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	WT-DSADAS	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	WT-DSADAS	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	WT-DSADAS	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	WT-DSADAS	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	WT-DSADAS	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	WT-DSADAS	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	WT-MSADAS	10000	37	0.0037	0.0	Immune
+homo_sapiens	class	GSE144136	WT-MSADAS	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	WT-MSADAS	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	WT-MSADAS	6600	6	0.0009090909090909091	0.0	Immune
+homo_sapiens	class	GSE180928.1	WT-MSADAS	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	WT-MSADAS	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	WT-MSADAS	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	WT-MSADAS	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	WT-MSADAS	42700	57	0.0013348946135831382	0.0	Immune
+homo_sapiens	class	CMC	WC	10000	0	0.0	0.0	
+homo_sapiens	class	GSE144136	WC	3135	0	0.0	0.0	
+homo_sapiens	class	GSE157827	WC	2100	0	0.0	0.0	
+homo_sapiens	class	GSE174332	WC	6600	0	0.0	0.0	
+homo_sapiens	class	GSE180928.1	WC	1066	0	0.0	0.0	
+homo_sapiens	class	GSE211870	WC	400	0	0.0	0.0	
+homo_sapiens	class	GSE237718	WC	5600	0	0.0	0.0	
+homo_sapiens	class	Ling-2024	WC	19100	0	0.0	0.0	
+homo_sapiens	class	Mathys-2023	WC	42700	0	0.0	0.0	
+mus_musculus	subclass	GSE124952	AITAEAOMPMCCT	1500	0	0.0	0.0	
+mus_musculus	subclass	GSE181021.2	AITAEAOMPMCCT	400	0	0.0	0.0	
+mus_musculus	subclass	GSE185454	AITAEAOMPMCCT	400	262	0.655	0.0	CA1-ProS;CA3;DG
+mus_musculus	subclass	GSE199460.2	AITAEAOMPMCCT	198	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	AITAEAOMPMCCT	300	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.1	AITAEAOMPMCCT	1900	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.2	AITAEAOMPMCCT	1779	0	0.0	0.0	
+mus_musculus	subclass	GSE124952	SRFACHR1	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	subclass	GSE181021.2	SRFACHR1	400	57	0.1425	0.0	OPC
+mus_musculus	subclass	GSE185454	SRFACHR1	400	3	0.0075	0.0	OPC
+mus_musculus	subclass	GSE199460.2	SRFACHR1	198	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	SRFACHR1	300	18	0.06	0.0	OPC;Pericyte
+mus_musculus	subclass	GSE247339.1	SRFACHR1	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE247339.2	SRFACHR1	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE124952	SRFACHRSV	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	subclass	GSE181021.2	SRFACHRSV	400	57	0.1425	0.0	OPC
+mus_musculus	subclass	GSE185454	SRFACHRSV	400	3	0.0075	0.0	OPC
+mus_musculus	subclass	GSE199460.2	SRFACHRSV	198	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	SRFACHRSV	300	18	0.06	0.0	OPC;Pericyte
+mus_musculus	subclass	GSE247339.1	SRFACHRSV	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE247339.2	SRFACHRSV	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	subclass	GSE124952	WC	1500	0	0.0	0.0	
+mus_musculus	subclass	GSE181021.2	WC	400	0	0.0	0.0	
+mus_musculus	subclass	GSE185454	WC	400	0	0.0	0.0	
+mus_musculus	subclass	GSE199460.2	WC	198	0	0.0	0.0	
+mus_musculus	subclass	GSE214244.1	WC	300	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.1	WC	1900	0	0.0	0.0	
+mus_musculus	subclass	GSE247339.2	WC	1779	0	0.0	0.0	
+mus_musculus	class	GSE124952	AITAEAOMPMCCT	1500	0	0.0	0.0	
+mus_musculus	class	GSE181021.2	AITAEAOMPMCCT	400	0	0.0	0.0	
+mus_musculus	class	GSE185454	AITAEAOMPMCCT	400	262	0.655	0.0	Hippocampal neuron
+mus_musculus	class	GSE199460.2	AITAEAOMPMCCT	198	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	AITAEAOMPMCCT	300	0	0.0	0.0	
+mus_musculus	class	GSE247339.1	AITAEAOMPMCCT	1900	0	0.0	0.0	
+mus_musculus	class	GSE247339.2	AITAEAOMPMCCT	1779	0	0.0	0.0	
+mus_musculus	class	GSE124952	SRFACHR1	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	class	GSE181021.2	SRFACHR1	400	57	0.1425	0.0	OPC
+mus_musculus	class	GSE185454	SRFACHR1	400	3	0.0075	0.0	OPC
+mus_musculus	class	GSE199460.2	SRFACHR1	198	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	SRFACHR1	300	12	0.04	0.0	OPC
+mus_musculus	class	GSE247339.1	SRFACHR1	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE247339.2	SRFACHR1	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE124952	SRFACHRSV	1500	32	0.021333333333333333	0.0	OPC
+mus_musculus	class	GSE181021.2	SRFACHRSV	400	57	0.1425	0.0	OPC
+mus_musculus	class	GSE185454	SRFACHRSV	400	3	0.0075	0.0	OPC
+mus_musculus	class	GSE199460.2	SRFACHRSV	198	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	SRFACHRSV	300	12	0.04	0.0	OPC
+mus_musculus	class	GSE247339.1	SRFACHRSV	1900	282	0.14842105263157895	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE247339.2	SRFACHRSV	1779	333	0.18718381112984822	0.0	Macrophage;Neural stem cell;OPC
+mus_musculus	class	GSE124952	WC	1500	0	0.0	0.0	
+mus_musculus	class	GSE181021.2	WC	400	0	0.0	0.0	
+mus_musculus	class	GSE185454	WC	400	0	0.0	0.0	
+mus_musculus	class	GSE199460.2	WC	198	0	0.0	0.0	
+mus_musculus	class	GSE214244.1	WC	300	0	0.0	0.0	
+mus_musculus	class	GSE247339.1	WC	1900	0	0.0	0.0	
+mus_musculus	class	GSE247339.2	WC	1779	0	0.0	0.0	
+homo_sapiens	class	ALL	DACCA	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	DAGA	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	DDPCD	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	DPAC	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	DPSCS	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	DPVC	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	HMCAS	90701	849	0.009360426015148676		
+homo_sapiens	class	ALL	STDFTD	90701	161	0.001775063119480491		
+homo_sapiens	class	ALL	WC	90701	0	0.0		
+homo_sapiens	class	ALL	WT-DSADAS	90701	100	0.001102523676695957		
+homo_sapiens	class	ALL	WT-MSADAS	90701	100	0.001102523676695957		
+homo_sapiens	subclass	ALL	DACCA	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	DAGA	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	DDPCD	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	DPAC	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	DPSCS	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	DPVC	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	HMCAS	90701	891	0.009823485959360978		
+homo_sapiens	subclass	ALL	STDFTD	90701	161	0.001775063119480491		
+homo_sapiens	subclass	ALL	WC	90701	0	0.0		
+homo_sapiens	subclass	ALL	WT-DSADAS	90701	286	0.003153217715350437		
+homo_sapiens	subclass	ALL	WT-MSADAS	90701	286	0.003153217715350437		
+mus_musculus	class	ALL	AITAEAOMPMCCT	6477	262	0.040450825999691215		
+mus_musculus	class	ALL	SRFACHR1	6477	719	0.11100818280067933		
+mus_musculus	class	ALL	SRFACHRSV	6477	719	0.11100818280067933		
+mus_musculus	class	ALL	WC	6477	0	0.0		
+mus_musculus	subclass	ALL	AITAEAOMPMCCT	6477	262	0.040450825999691215		
+mus_musculus	subclass	ALL	SRFACHR1	6477	725	0.11193453759456538		
+mus_musculus	subclass	ALL	SRFACHRSV	6477	725	0.11193453759456538		
+mus_musculus	subclass	ALL	WC	6477	0	0.0		

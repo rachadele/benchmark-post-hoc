@@ -1,0 +1,73 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/reference_coverage.py",
+ "script_sha256": "6443a4fd84564974e87ccbb789e7fcd4f6a9a3044be9c389aadf2f029bdc602d",
+ "ranker": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/bin/plot_config_ranking.py",
+ "ranker_sha256": "c3c4a7d78030336d794762bad1ac980a038b53cf0fdea6247f868c245fa049c4",
+ "command": "run_cov_split.py --out_dir /space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy",
+ "timestamp": "2026-10-29T10:43:12-07:00",
+ "data_version": "census 2024-07-01; homo_sapiens_three_classifier_cmc_only and mus_musculus_census_map_fixes; subsample_query 100; cutoff 0",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.ref_counts.tsv": {
+   "sha256": "d2ef4a3134dbb773cb433853addadec836614fa5160756cac3f1951504d922ea",
+   "mtime": "2026-09-24T20:52:52"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x.ref_counts.tsv": {
+   "sha256": "42b91338abab316dcecdd4526780b53a0960d7286ffdade960900451334edf76",
+   "mtime": "2026-09-24T20:52:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4.ref_counts.tsv": {
+   "sha256": "09e2c74e721023c8d89055465a790dd547c77fd6de60978270acb47a307a18b4",
+   "mtime": "2026-09-24T20:52:52"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "b7a484cea8f5e7eaf5049414fd32f483c82b5bef725b6615a223b05fd6ed0351",
+   "mtime": "2026-09-24T20:52:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.ref_counts.tsv": {
+   "sha256": "a47293538d3ae865ec5f7e04e6706381c4d65de59d933121fdfabdc13e375ca1",
+   "mtime": "2026-09-24T16:57:52"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x.ref_counts.tsv": {
+   "sha256": "536e850248b95ae1c4b268501ab1bb9497c4bfa942d0da6d5362db27267b8114",
+   "mtime": "2026-09-24T16:57:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4.ref_counts.tsv": {
+   "sha256": "6ae353eb948bef1ff48321b42c2c81cd4d1267d9d17dfc8f6af0e0dda6185649",
+   "mtime": "2026-09-24T16:57:50"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "3102210dceaaa8e2f73e10bb5052eae682c52cef45e507fd559c67c1dc27485c",
+   "mtime": "2026-09-24T16:57:55"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "3a5f723f4976a819a640e08c7796a804ee0a9b098aa6b9570f620da4752e1157",
+   "mtime": "2026-10-29T09:45:58"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "a2b12295d5e65f9b34fe456bbceb3e4613f577cddea24fc81c275ac2f637696e",
+   "mtime": "2026-10-29T09:44:00"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "a962b8f4a01b46d8edb6b9a7c26b3f6d7fc97b49e3439b6df64351c0aeac2bd2",
+   "mtime": "2026-10-29T09:43:51"
+  }
+ },
+ "absent_type_assignments": {
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/absent_type_assignments.py",
+  "script_sha256": "a13051937489a8472e993c4c6e9626ee968282264156e0796c66e981d2742b69",
+  "command": "run_absent_split.py --out_dir /space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy --threads 8",
+  "timestamp": "2026-10-29T10:44:02-07:00",
+  "data_version": "census 2024-07-01; per-cell predictions ref_100 cutoff_0 from knn-and-ma-et-al (human) and census-map-fixes (mouse); final studies of the evaluation_summary runs",
+  "inputs": {
+   "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_100/cutoff_0 (612 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
+    "sha256": "4c9cbbab13e7740e33d20a0c83b6e952737e90f5b63705497744ce75d215b77e"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+    "sha256": "3a5f723f4976a819a640e08c7796a804ee0a9b098aa6b9570f620da4752e1157"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+    "sha256": "a2b12295d5e65f9b34fe456bbceb3e4613f577cddea24fc81c275ac2f637696e"
+   }
+  }
+ }
+}

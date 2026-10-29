@@ -1,0 +1,27 @@
+experiment_id	short_name	object	object_id	detail	source	note
+41949	GSE152715.1	cell type factor	74440	8 values: glutamatergic neuron, neural stem cell, oligodendrocyte precursor cell, brain vascular cell, GABAergic interneuron, astrocyte, central nervous system macrophage, oligodendrocyte	/datasets/{id}/design + auditEvents	Created a cell type factor ExperimentalFactor Id=74440 Name=cell type Type=CATEGORICAL from preferred cell type assignment CellTypeAssignment Name=sc-pipeline-2 @ 2026-10-20T18:04:00
+41949	GSE152715.1	subset	none	0 returned	/datasets/{id}/subSets	no subsets, so no subset-level DEA can hang off a subset id
+41949	GSE152715.1	subset group	none	0 returned	/datasets/{id}/subSetGroups	no subsets, so no subset-level DEA can hang off a subset id
+41949	GSE152715.1	differential expression analysis	none	0 returned	/datasets/{id}/analyses/differential	no subsets, so no subset-level DEA can hang off a subset id
+41949	GSE152715.1	quantitation type	613151	10x MEX (SingleCellExpressionDataVector)	/datasets/{id}/quantitationTypes	raw single-cell counts; no pseudobulk/aggregated QT present
+41949	GSE152715.1	cell-level characteristic	3376	genes_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	cell-level characteristic	3373	non_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	cell-level characteristic	3377	counts_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	cell-level characteristic	3372	mito_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	cell-level characteristic	3375	umi_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	cell-level characteristic	3371	mask	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	cell-level characteristic	3374	predicted_doublet	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41949	GSE152715.1	author CTA	none	0 non-pipeline CTAs	/datasets/{id}/singleCellDimension	
+41967	GSE152715.2	cell type factor	74441	8 values: glutamatergic neuron, neural stem cell, astrocyte, GABAergic interneuron, oligodendrocyte precursor cell, brain vascular cell, central nervous system macrophage, oligodendrocyte	/datasets/{id}/design + auditEvents	Created a cell type factor ExperimentalFactor Id=74441 Name=cell type Type=CATEGORICAL from preferred cell type assignment CellTypeAssignment Name=sc-pipeline-2 @ 2026-10-20T18:04:01
+41967	GSE152715.2	subset	none	0 returned	/datasets/{id}/subSets	no subsets, so no subset-level DEA can hang off a subset id
+41967	GSE152715.2	subset group	none	0 returned	/datasets/{id}/subSetGroups	no subsets, so no subset-level DEA can hang off a subset id
+41967	GSE152715.2	differential expression analysis	none	0 returned	/datasets/{id}/analyses/differential	no subsets, so no subset-level DEA can hang off a subset id
+41967	GSE152715.2	quantitation type	613152	10x MEX (SingleCellExpressionDataVector)	/datasets/{id}/quantitationTypes	raw single-cell counts; no pseudobulk/aggregated QT present
+41967	GSE152715.2	cell-level characteristic	3370	counts_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	cell-level characteristic	3365	mito_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	cell-level characteristic	3368	umi_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	cell-level characteristic	3367	predicted_doublet	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	cell-level characteristic	3364	mask	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	cell-level characteristic	3366	non_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	cell-level characteristic	3369	genes_outlier	/datasets/{id}/singleCellDimension	QC flag uploaded in the same run; not classifier output
+41967	GSE152715.2	author CTA	none	0 non-pipeline CTAs	/datasets/{id}/singleCellDimension	

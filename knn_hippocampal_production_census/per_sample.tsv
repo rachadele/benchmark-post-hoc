@@ -1,0 +1,25 @@
+dataset	sample_id	sample_name	tissue	n_cells	n_pred_neurons	n_pred_excitatory	n_exc_hippocampal	frac_exc_hippocampal	frac_exc_hippocampal_unmasked
+GSE214273	1011618	WT_1	Hippocampus	1039	156	156	78	0.5	0.434
+GSE214273	1011619	WT_2	Hippocampus	1708	210	208	159	0.764	0.742
+GSE214273	1011620	Dp2Yey_1	Hippocampus	1372	198	197	138	0.701	0.672
+GSE214273	1011621	Dp2Yey_2	Hippocampus	2345	327	325	240	0.738	0.564
+GSE181021.2	1051985	PFC WT scRNA-Seq Sample2	PFC	7558	2834	2662	1756	0.66	0.657
+GSE181021.2	1051986	PFC Setd1+/- scRNA-Seq Sample2	PFC	3884	1121	1037	777	0.749	0.739
+GSE181021.2	1051987	PFC Setd1+/- scRNA-Seq Sample1	PFC	5448	1408	1278	717	0.561	0.523
+GSE181021.2	1051988	PFC WT scRNA-Seq Sample1	PFC	4859	904	842	481	0.571	0.496
+GSE234278	1072324	exercise4weeks_B_2	whole hippocampus, tissue from adult mice brain	1764	1635	1406	833	0.592	0.592
+GSE234278	1072325	exercise4weeks_B_3	whole hippocampus, tissue from adult mice brain	3430	3204	2840	2401	0.845	0.845
+GSE234278	1072326	exercise4weeks_B_4	whole hippocampus, tissue from adult mice brain	3871	3635	3176	2298	0.724	0.723
+GSE234278	1072327	control4weeks_A_1	whole hippocampus, tissue from adult mice brain	2234	2115	1811	1259	0.695	0.696
+GSE234278	1072328	control4weeks_A_2	whole hippocampus, tissue from adult mice brain	1849	1713	1465	953	0.651	0.651
+GSE234278	1072329	control4weeks_A_3	whole hippocampus, tissue from adult mice brain	1417	1260	1095	702	0.641	0.64
+GSE234278	1072330	control4weeks_A_4	whole hippocampus, tissue from adult mice brain	2778	2624	2143	1450	0.677	0.676
+GSE234278	1072331	exercise4weeks_B_1	whole hippocampus, tissue from adult mice brain	1420	1308	1135	681	0.6	0.6
+GSE152715.1	1051989	WT_F_hippocampus	hippocampus	5088	3508	3292	3050	0.926	0.935
+GSE152715.1	1051990	HET_F_hippocampus	hippocampus	6274	4151	3976	3715	0.934	0.94
+GSE152715.1	1051991	HET_M_hippocampus	hippocampus	5713	3990	3788	3550	0.937	0.943
+GSE152715.1	1051992	WT_M_hippocampus	hippocampus	4412	3016	2824	2577	0.913	0.92
+GSE152715.2	1052248	WT_F_cortex	neocortex	4574	3167	3008	2463	0.819	0.823
+GSE152715.2	1052351	HET_M_cortex	neocortex	5425	3736	3526	2859	0.811	0.816
+GSE152715.2	1052352	HET_F_cortex	neocortex	4389	2943	2807	2205	0.786	0.788
+GSE152715.2	1052353	WT_M_cortex	neocortex	3783	2540	2387	1914	0.802	0.803

@@ -1,0 +1,192 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/reference_coverage.py",
+ "script_sha256": "054b2694e7ddfb5bab5e3bfc4f17f537bf2090a6c72e50f0b5520089287f2c41",
+ "ranker": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/bin/plot_config_ranking.py",
+ "ranker_sha256": "c3c4a7d78030336d794762bad1ac980a038b53cf0fdea6247f868c245fa049c4",
+ "command": "reference_coverage.py",
+ "timestamp": "2026-10-27T16:31:35-07:00",
+ "data_version": "census 2024-07-01; homo_sapiens_three_classifier_cmc_only and mus_musculus_census_map_fixes; subsample_query 100; cutoff 0",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Angular_gyrus_AnG.ref_counts.tsv": {
+   "sha256": "82024f15246502c3ccce7c63c5c0d9625e8cd61b43b9e9ebd880068a9d839420",
+   "mtime": "2026-09-07T14:49:25"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Anterior_cingulate_cortex_ACC.ref_counts.tsv": {
+   "sha256": "7498fa1c0552f0d0bca25bc0b2b79ad2f1ed35afe78beabffe802aafd6a73e73",
+   "mtime": "2026-09-07T14:49:27"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Dorsolateral_prefrontal_cortex_DFC.ref_counts.tsv": {
+   "sha256": "c6039be5966bf888d05308d83a38239d81777d587eac062639df06a12799b6ee",
+   "mtime": "2026-09-07T14:49:25"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Primary_auditory_cortexA1.ref_counts.tsv": {
+   "sha256": "ef998a33a48d8c591c182d68e03357df53877e518f84dec1b1d87e2e032178ec",
+   "mtime": "2026-09-07T14:49:26"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Primary_somatosensory_cortex_S1.ref_counts.tsv": {
+   "sha256": "7498fa1c0552f0d0bca25bc0b2b79ad2f1ed35afe78beabffe802aafd6a73e73",
+   "mtime": "2026-09-07T14:49:27"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Primary_visual_cortexV1.ref_counts.tsv": {
+   "sha256": "672f16ae101abc103077a6450e5d93477ebe747bd0bc475dbe10405f913d5881",
+   "mtime": "2026-09-07T14:49:27"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Human_Multiple_Cortical_Areas_SMART-seq.ref_counts.tsv": {
+   "sha256": "cfd1cf452966a33bef33b72ffc94096d84640ba9fad5f637c486c749ce8d53cf",
+   "mtime": "2026-09-07T14:49:26"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Single-nucleus_transcriptome_data_from_the_dlPFC.ref_counts.tsv": {
+   "sha256": "4bab77a59f247842b519bbc57bba2316863bf044380a8b6fc5d6860383b02e72",
+   "mtime": "2026-09-07T14:49:28"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Whole_Taxonomy_-_DLPFC_Seattle_Alzheimers_Disease_Atlas_SEA-AD.ref_counts.tsv": {
+   "sha256": "7498fa1c0552f0d0bca25bc0b2b79ad2f1ed35afe78beabffe802aafd6a73e73",
+   "mtime": "2026-09-07T14:49:29"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Whole_Taxonomy_-_MTG_Seattle_Alzheimers_Disease_Atlas_SEA-AD.ref_counts.tsv": {
+   "sha256": "7498fa1c0552f0d0bca25bc0b2b79ad2f1ed35afe78beabffe802aafd6a73e73",
+   "mtime": "2026-09-07T14:49:28"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "9a744f25ec50784282935e87ad36ecf19d05e35bc438e646872cd7836eb424ef",
+   "mtime": "2026-09-07T14:49:29"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Dissection_Angular_gyrus_AnG.ref_counts.tsv": {
+   "sha256": "864afb52e25c27fab6ea5406593fa4f873303306bc53926a4805cdbd3872a494",
+   "mtime": "2026-09-15T00:26:39"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Dissection_Anterior_cingulate_cortex_ACC.ref_counts.tsv": {
+   "sha256": "083ebed8a311254ced82c5078ecac444524ec7cb1e4e6d1d9c303e8d60e86940",
+   "mtime": "2026-09-15T00:26:45"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Dissection_Dorsolateral_prefrontal_cortex_DFC.ref_counts.tsv": {
+   "sha256": "80a6b5dc9ecc82b51812c62f471768bbdc337a8e1a67f5960e2c52056cc3947c",
+   "mtime": "2026-09-15T00:26:40"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Dissection_Primary_auditory_cortexA1.ref_counts.tsv": {
+   "sha256": "107c3fb7cf667b8ddccc3a5cb99477834ebdb48157180166bfd94fdd9573abee",
+   "mtime": "2026-09-15T00:26:43"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Dissection_Primary_somatosensory_cortex_S1.ref_counts.tsv": {
+   "sha256": "228f8d1ef647c5154131fdcb14d4d5f69d4e8ceae31ec20b88c4ec2201b38e8f",
+   "mtime": "2026-09-15T00:26:46"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Dissection_Primary_visual_cortexV1.ref_counts.tsv": {
+   "sha256": "92df442e6a5b4f51458af84b708129f1bbde00c32e6e1db72d5d0b7a6eddd04d",
+   "mtime": "2026-09-15T00:26:48"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Human_Multiple_Cortical_Areas_SMART-seq.ref_counts.tsv": {
+   "sha256": "4ac62c2563a82f2294abb6d78425f1e26a99153175ac9c82b00b536414def20c",
+   "mtime": "2026-09-15T00:26:42"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Single-nucleus_transcriptome_data_from_the_dlPFC.ref_counts.tsv": {
+   "sha256": "5cd292a7d224649426a4f0860a4702916f09d476258be6f07e845b9b4061d357",
+   "mtime": "2026-09-15T00:26:49"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Whole_Taxonomy_-_DLPFC_Seattle_Alzheimers_Disease_Atlas_SEA-AD.ref_counts.tsv": {
+   "sha256": "b80ad5bab38afbcb5be0b997821eb2b17a8be8a1619eaf30a2aa1847d56cbb6a",
+   "mtime": "2026-09-15T00:26:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/Whole_Taxonomy_-_MTG_Seattle_Alzheimers_Disease_Atlas_SEA-AD.ref_counts.tsv": {
+   "sha256": "b80ad5bab38afbcb5be0b997821eb2b17a8be8a1619eaf30a2aa1847d56cbb6a",
+   "mtime": "2026-09-15T00:26:51"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "5d704cb29e23a13d3cf0331052bb246f2e32ba394b999b90e35808f28f1c8fb8",
+   "mtime": "2026-09-15T00:26:55"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.ref_counts.tsv": {
+   "sha256": "d2ef4a3134dbb773cb433853addadec836614fa5160756cac3f1951504d922ea",
+   "mtime": "2026-09-24T20:52:52"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x.ref_counts.tsv": {
+   "sha256": "42b91338abab316dcecdd4526780b53a0960d7286ffdade960900451334edf76",
+   "mtime": "2026-09-24T20:52:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4.ref_counts.tsv": {
+   "sha256": "09e2c74e721023c8d89055465a790dd547c77fd6de60978270acb47a307a18b4",
+   "mtime": "2026-09-24T20:52:52"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_100/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "b7a484cea8f5e7eaf5049414fd32f483c82b5bef725b6615a223b05fd6ed0351",
+   "mtime": "2026-09-24T20:52:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.ref_counts.tsv": {
+   "sha256": "a47293538d3ae865ec5f7e04e6706381c4d65de59d933121fdfabdc13e375ca1",
+   "mtime": "2026-09-24T16:57:52"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x.ref_counts.tsv": {
+   "sha256": "536e850248b95ae1c4b268501ab1bb9497c4bfa942d0da6d5362db27267b8114",
+   "mtime": "2026-09-24T16:57:53"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4.ref_counts.tsv": {
+   "sha256": "6ae353eb948bef1ff48321b42c2c81cd4d1267d9d17dfc8f6af0e0dda6185649",
+   "mtime": "2026-09-24T16:57:50"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "3102210dceaaa8e2f73e10bb5052eae682c52cef45e507fd559c67c1dc27485c",
+   "mtime": "2026-09-24T16:57:55"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "212c121feec42d330f226e890a9cac36c50cdc726f4867dd8aac9c39c7dcc88c",
+   "mtime": "2026-10-26T16:49:50"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "70413646c989513d3e80803bb272c6116e9a73edf183f99571654116c1eb49b4",
+   "mtime": "2026-10-09T16:05:52"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "8d5a036c531320ba713d86bd1440f839df59ae5057bbd7ffe38e522ad48b3ea4",
+   "mtime": "2026-10-09T15:10:04"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "8571eb13886b00cfb483aac45bd131b0907cbeb17dbe85b4945ef0b0eddb73a6",
+   "mtime": "2026-10-14T09:52:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "a330e7910af686889320dae02e23d5225a8251ada724c73a1412d2887d26a08b",
+   "mtime": "2026-10-14T09:50:24"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "a2d8b5116d4aeb8c8830fc3b5ee6b8f6986b472642dbb5e817806f3b916f4259",
+   "mtime": "2026-10-14T09:50:26"
+  }
+ },
+ "absent_type_assignments": {
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/absent_type_assignments.py",
+  "script_sha256": "a13051937489a8472e993c4c6e9626ee968282264156e0796c66e981d2742b69",
+  "command": "absent_type_assignments.py",
+  "timestamp": "2026-10-27T16:46:52-07:00",
+  "data_version": "census 2024-07-01; per-cell predictions ref_100 cutoff_0 from knn-and-ma-et-al (human) and census-map-fixes (mouse); final studies of the evaluation_summary runs",
+  "inputs": {
+   "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes/2024-07-01/mus_musculus/100/dataset_id/SCT/gap_false/ref_100/cutoff_0 (585 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
+    "sha256": "e9450a88d2e743e261492edcd05e473a7184195374d4e83028dbb04d925dad73"
+   },
+   "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_100/cutoff_0 (27330 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
+    "sha256": "5c94a8f136cf81f12a83086bfc6af28c47936c5db14d04d8b111938241dc9f7a"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+    "sha256": "212c121feec42d330f226e890a9cac36c50cdc726f4867dd8aac9c39c7dcc88c"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+    "sha256": "70413646c989513d3e80803bb272c6116e9a73edf183f99571654116c1eb49b4"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+    "sha256": "8571eb13886b00cfb483aac45bd131b0907cbeb17dbe85b4945ef0b0eddb73a6"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+    "sha256": "a330e7910af686889320dae02e23d5225a8251ada724c73a1412d2887d26a08b"
+   }
+  }
+ },
+ "outputs_sha256": {
+  "fig_reference_coverage.png": "01b762deb3efb6aae2e507d06a03c70429196105bcc944c41c3cd5907e0a5eaf"
+ },
+ "figure_restyle": [
+  {
+   "time": "2026-10-28T15:07:48",
+   "file": "fig_reference_coverage.png",
+   "note": "Figure redrawn with 'reference_coverage.py --plot_only' from ranking.tsv (unchanged) for sc-manuscript Figure S2: 183 mm, figstyle.py, Figure 2 reference names, rank labels dropped; ranking code unchanged; new script sha256 6443a4fd84564974e87ccbb789e7fcd4f6a9a3044be9c389aadf2f029bdc602d; layout QA fig_reference_coverage_layout_qa.json"
+  }
+ ]
+}

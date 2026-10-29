@@ -1,0 +1,96 @@
+dataset	ee_id	organism_part	cta_id	level	preferred	cell_type	n_cells	n_cells_total
+GSE152715.1	41949	Ammon's horn	436549	class	False	hippocampal neuron	12892	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	neural stem cell	5092	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	astrocyte	1269	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	deep layer non-IT	564	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	Cajal-Retzius cell	380	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	pvalb GABAergic cortical interneuron	370	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	sst GABAergic cortical interneuron	258	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	brain vascular cell	215	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	oligodendrocyte precursor cell	139	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	sncg GABAergic cortical interneuron	117	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	microglial cell	88	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	44	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	lamp5 GABAergic cortical interneuron	39	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	oligodendrocyte	18	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	central nervous system macrophage	1	21487
+GSE152715.1	41949	Ammon's horn	436549	class	False	VIP GABAergic interneuron	1	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	glutamatergic neuron	13880	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	neural stem cell	5092	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	astrocyte	1269	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	GABAergic interneuron	785	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	brain vascular cell	215	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	oligodendrocyte precursor cell	139	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	central nervous system macrophage	89	21487
+GSE152715.1	41949	Ammon's horn	436550	family	True	oligodendrocyte	18	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	CA2-IG-FC hippocampal neuron	7787	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	neural stem cell	5092	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	CA1-prosubiculum hippocampal neuron	3627	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	astrocyte	1269	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	CA3 hippocampal neuron	1018	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	L5 extratelencephalic projecting glutamatergic cortical neuron	489	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	Cajal-Retzius cell	380	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	pvalb GABAergic cortical interneuron	370	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	dentate gyrus neuron	340	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	sst GABAergic cortical interneuron	258	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	oligodendrocyte precursor cell	139	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	subiculum-prosubiculum hippocampal neuron	120	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	sncg GABAergic cortical interneuron	117	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	microglial cell	88	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	vascular leptomeningeal cell	82	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	pericyte	68	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	44	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	lamp5 GABAergic cortical interneuron	39	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	corticothalamic-projecting glutamatergic cortical neuron	37	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	endothelial cell	35	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	L6b glutamatergic cortical neuron	33	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	smooth muscle cell	30	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	oligodendrocyte	18	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	near-projecting glutamatergic cortical neuron	5	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	central nervous system macrophage	1	21487
+GSE152715.1	41949	Ammon's horn	436552	subclass	False	VIP GABAergic interneuron	1	21487
+GSE152715.2	41967	neocortex	436551	subclass	False	neural stem cell	4696	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	CA1-prosubiculum hippocampal neuron	4324	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	CA2-IG-FC hippocampal neuron	3870	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	corticothalamic-projecting glutamatergic cortical neuron	1544	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	dentate gyrus neuron	1222	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	astrocyte	784	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	L5 extratelencephalic projecting glutamatergic cortical neuron	392	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	sst GABAergic cortical interneuron	323	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	pvalb GABAergic cortical interneuron	318	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	180	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	Cajal-Retzius cell	129	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	oligodendrocyte precursor cell	126	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	pericyte	74	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	endothelial cell	55	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	L6b glutamatergic cortical neuron	39	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	microglial cell	34	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	CA3 hippocampal neuron	16	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	lamp5 GABAergic cortical interneuron	10	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	subiculum-prosubiculum hippocampal neuron	9	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	smooth muscle cell	8	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	oligodendrocyte	8	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	sncg GABAergic cortical interneuron	7	18171
+GSE152715.2	41967	neocortex	436551	subclass	False	near-projecting glutamatergic cortical neuron	3	18171
+GSE152715.2	41967	neocortex	436553	class	False	hippocampal neuron	9441	18171
+GSE152715.2	41967	neocortex	436553	class	False	neural stem cell	4696	18171
+GSE152715.2	41967	neocortex	436553	class	False	deep layer non-IT	1978	18171
+GSE152715.2	41967	neocortex	436553	class	False	astrocyte	784	18171
+GSE152715.2	41967	neocortex	436553	class	False	sst GABAergic cortical interneuron	323	18171
+GSE152715.2	41967	neocortex	436553	class	False	pvalb GABAergic cortical interneuron	318	18171
+GSE152715.2	41967	neocortex	436553	class	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	180	18171
+GSE152715.2	41967	neocortex	436553	class	False	brain vascular cell	137	18171
+GSE152715.2	41967	neocortex	436553	class	False	Cajal-Retzius cell	129	18171
+GSE152715.2	41967	neocortex	436553	class	False	oligodendrocyte precursor cell	126	18171
+GSE152715.2	41967	neocortex	436553	class	False	microglial cell	34	18171
+GSE152715.2	41967	neocortex	436553	class	False	lamp5 GABAergic cortical interneuron	10	18171
+GSE152715.2	41967	neocortex	436553	class	False	oligodendrocyte	8	18171
+GSE152715.2	41967	neocortex	436553	class	False	sncg GABAergic cortical interneuron	7	18171
+GSE152715.2	41967	neocortex	436554	family	True	glutamatergic neuron	11728	18171
+GSE152715.2	41967	neocortex	436554	family	True	neural stem cell	4696	18171
+GSE152715.2	41967	neocortex	436554	family	True	astrocyte	784	18171
+GSE152715.2	41967	neocortex	436554	family	True	GABAergic interneuron	658	18171
+GSE152715.2	41967	neocortex	436554	family	True	brain vascular cell	137	18171
+GSE152715.2	41967	neocortex	436554	family	True	oligodendrocyte precursor cell	126	18171
+GSE152715.2	41967	neocortex	436554	family	True	central nervous system macrophage	34	18171
+GSE152715.2	41967	neocortex	436554	family	True	oligodendrocyte	8	18171

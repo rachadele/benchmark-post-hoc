@@ -1,0 +1,505 @@
+scope	study	family	subclass	method	reference	n_predictions	n_hippocampal
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	67	5
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	67	4
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_knn	whole_cortex	67	3
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	67	4
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	67	3
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_rf	whole_cortex	67	5
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	67	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	67	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Astrocyte	Astrocyte	seurat	whole_cortex	67	0
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	76	1
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	76	3
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_knn	whole_cortex	76	2
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	76	0
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	76	0
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_rf	whole_cortex	76	1
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	76	0
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	76	0
+Note 7 as computed (no GSE214244.1)	GSE124952	CNS macrophage	Microglia	seurat	whole_cortex	76	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	870	625
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	870	557
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	whole_cortex	870	619
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	870	64
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	870	224
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	whole_cortex	870	81
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	870	1
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	870	3
+Note 7 as computed (no GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	seurat	whole_cortex	870	1
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	95	17
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	95	3
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_knn	whole_cortex	95	15
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	95	8
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	95	4
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_rf	whole_cortex	95	6
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	95	0
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	95	0
+Note 7 as computed (no GSE214244.1)	GSE124952	GABAergic	GABAergic	seurat	whole_cortex	95	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	scvi_knn	whole_cortex	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	scvi_rf	whole_cortex	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	OPC	OPC	seurat	whole_cortex	32	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	112	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	112	3
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	112	2
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	112	4
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	112	17
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	112	1
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	112	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	112	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	112	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	248	21
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	248	27
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_knn	whole_cortex	248	12
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	248	23
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	248	7
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_rf	whole_cortex	248	10
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	248	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	248	0
+Note 7 as computed (no GSE214244.1)	GSE124952	Vascular	Endothelial	seurat	whole_cortex	248	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	24	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	24	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_knn	whole_cortex	24	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	24	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	24	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_rf	whole_cortex	24	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	24	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	24	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	seurat	whole_cortex	24	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_knn	whole_cortex	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_rf	whole_cortex	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	seurat	whole_cortex	21	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	129	56
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	129	59
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	whole_cortex	129	62
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	129	9
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	129	16
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	whole_cortex	129	13
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	129	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	129	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	seurat	whole_cortex	129	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	13	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	13	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_knn	whole_cortex	13	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	13	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	13	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_rf	whole_cortex	13	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	13	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	13	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	GABAergic	GABAergic	seurat	whole_cortex	13	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	scvi_knn	whole_cortex	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	scvi_rf	whole_cortex	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	OPC	OPC	seurat	whole_cortex	57	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	87	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	87	17
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	87	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	69	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	69	2
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_knn	whole_cortex	69	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	69	1
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	69	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_rf	whole_cortex	69	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	69	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	69	0
+Note 7 as computed (no GSE214244.1)	GSE181021.2	Vascular	Endothelial	seurat	whole_cortex	69	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_knn	whole_cortex	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_rf	whole_cortex	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	500	0
+Note 7 as computed (no GSE214244.1)	GSE199460.2	Vascular	Endothelial	seurat	whole_cortex	500	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	218	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	218	43
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_knn	whole_cortex	218	3
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	218	12
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	218	48
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_rf	whole_cortex	218	9
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	218	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	218	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	seurat	whole_cortex	218	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	2
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_knn	whole_cortex	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_rf	whole_cortex	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	seurat	whole_cortex	32	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	289	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	289	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_knn	whole_cortex	289	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	289	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	289	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_rf	whole_cortex	289	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	289	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	289	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	seurat	whole_cortex	289	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	39
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	54
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_knn	whole_cortex	81	14
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	8
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	20
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_rf	whole_cortex	81	4
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	22
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	20
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	seurat	whole_cortex	81	13
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	53
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	32
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_knn	whole_cortex	81	51
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	28
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	20
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_rf	whole_cortex	81	29
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	8
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	9
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Neuron	Neuron	seurat	whole_cortex	81	5
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	220	4
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	220	21
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	scvi_knn	whole_cortex	220	3
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	220	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	220	13
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	scvi_rf	whole_cortex	220	2
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	220	2
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	220	6
+Note 7 as computed (no GSE214244.1)	GSE247339.2	OPC	OPC	seurat	whole_cortex	220	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	376	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	376	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	376	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	376	2
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	376	37
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	376	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	376	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	376	6
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	376	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	315	3
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	315	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_knn	whole_cortex	315	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	315	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	315	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_rf	whole_cortex	315	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	315	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	315	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Endothelial	seurat	whole_cortex	315	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	167	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	167	2
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_knn	whole_cortex	167	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	167	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	167	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_rf	whole_cortex	167	1
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	167	0
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	167	5
+Note 7 as computed (no GSE214244.1)	GSE247339.2	Vascular	Vascular	seurat	whole_cortex	167	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	67	5
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	67	4
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_knn	whole_cortex	67	3
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	67	4
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	67	3
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	scvi_rf	whole_cortex	67	5
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	67	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	67	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Astrocyte	Astrocyte	seurat	whole_cortex	67	0
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	76	1
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	76	3
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_knn	whole_cortex	76	2
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	76	0
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	76	0
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	scvi_rf	whole_cortex	76	1
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	76	0
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	76	0
+Note 7 as stated (with GSE214244.1)	GSE124952	CNS macrophage	Microglia	seurat	whole_cortex	76	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	870	625
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	870	557
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	whole_cortex	870	619
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	870	64
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	870	224
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	whole_cortex	870	81
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	870	1
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	870	3
+Note 7 as stated (with GSE214244.1)	GSE124952	Cortical glutamatergic	Cortical glutamatergic	seurat	whole_cortex	870	1
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	95	17
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	95	3
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_knn	whole_cortex	95	15
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	95	8
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	95	4
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	scvi_rf	whole_cortex	95	6
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	95	0
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	95	0
+Note 7 as stated (with GSE214244.1)	GSE124952	GABAergic	GABAergic	seurat	whole_cortex	95	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	scvi_knn	whole_cortex	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	scvi_rf	whole_cortex	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	OPC	OPC	seurat	whole_cortex	32	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	112	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	112	3
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	112	2
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	112	4
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	112	17
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	112	1
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	112	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	112	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	112	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	248	21
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	248	27
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_knn	whole_cortex	248	12
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	248	23
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	248	7
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	scvi_rf	whole_cortex	248	10
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	248	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	248	0
+Note 7 as stated (with GSE214244.1)	GSE124952	Vascular	Endothelial	seurat	whole_cortex	248	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	24	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	24	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_knn	whole_cortex	24	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	24	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	24	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	scvi_rf	whole_cortex	24	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	24	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	24	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Astrocyte	Astrocyte	seurat	whole_cortex	24	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_knn	whole_cortex	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	scvi_rf	whole_cortex	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	CNS macrophage	Microglia	seurat	whole_cortex	21	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	129	56
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	129	59
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	whole_cortex	129	62
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	129	9
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	129	16
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	whole_cortex	129	13
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	129	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	129	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Cortical glutamatergic	Cortical glutamatergic	seurat	whole_cortex	129	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	13	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	13	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_knn	whole_cortex	13	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	13	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	13	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	scvi_rf	whole_cortex	13	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	13	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	13	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	GABAergic	GABAergic	seurat	whole_cortex	13	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	scvi_knn	whole_cortex	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	scvi_rf	whole_cortex	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	OPC	OPC	seurat	whole_cortex	57	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	87	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	87	17
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	87	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	69	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	69	2
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_knn	whole_cortex	69	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	69	1
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	69	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	scvi_rf	whole_cortex	69	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	69	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	69	0
+Note 7 as stated (with GSE214244.1)	GSE181021.2	Vascular	Endothelial	seurat	whole_cortex	69	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_knn	whole_cortex	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	scvi_rf	whole_cortex	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	500	0
+Note 7 as stated (with GSE214244.1)	GSE199460.2	Vascular	Endothelial	seurat	whole_cortex	500	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	55	2
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	scvi_knn	whole_cortex	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	scvi_rf	whole_cortex	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Astrocyte	Astrocyte	seurat	whole_cortex	55	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	scvi_knn	whole_cortex	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	scvi_rf	whole_cortex	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	CNS macrophage	Microglia	seurat	whole_cortex	21	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	137	54
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	137	33
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	scvi_knn	whole_cortex	137	54
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	137	10
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	137	4
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	scvi_rf	whole_cortex	137	11
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	137	1
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	137	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Cortical glutamatergic	Cortical glutamatergic	seurat	whole_cortex	137	1
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	scvi_knn	whole_cortex	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	scvi_rf	whole_cortex	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	GABAergic	GABAergic	seurat	whole_cortex	28	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	scvi_knn	whole_cortex	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	scvi_rf	whole_cortex	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	OPC	OPC	seurat	whole_cortex	12	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	37	1
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	37	3
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	37	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	scvi_knn	whole_cortex	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	scvi_rf	whole_cortex	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Endothelial	seurat	whole_cortex	4	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	scvi_knn	whole_cortex	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	scvi_rf	whole_cortex	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	6	0
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	6	1
+Note 7 as stated (with GSE214244.1)	GSE214244.1	Vascular	Pericyte	seurat	whole_cortex	6	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	218	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	218	43
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_knn	whole_cortex	218	3
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	218	12
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	218	48
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	scvi_rf	whole_cortex	218	9
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	218	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	218	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Astrocyte	Astrocyte	seurat	whole_cortex	218	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	2
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_knn	whole_cortex	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	scvi_rf	whole_cortex	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	32	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Macrophage	seurat	whole_cortex	32	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	289	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	289	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_knn	whole_cortex	289	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	289	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	289	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	scvi_rf	whole_cortex	289	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	289	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	289	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	CNS macrophage	Microglia	seurat	whole_cortex	289	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	39
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	54
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_knn	whole_cortex	81	14
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	8
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	20
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	scvi_rf	whole_cortex	81	4
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	22
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	20
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neural stem cell	Neural stem cell	seurat	whole_cortex	81	13
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	53
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	32
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_knn	whole_cortex	81	51
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	28
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	20
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	scvi_rf	whole_cortex	81	29
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	81	8
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	81	9
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Neuron	Neuron	seurat	whole_cortex	81	5
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	220	4
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	220	21
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	scvi_knn	whole_cortex	220	3
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	220	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	220	13
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	scvi_rf	whole_cortex	220	2
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	220	2
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	220	6
+Note 7 as stated (with GSE214244.1)	GSE247339.2	OPC	OPC	seurat	whole_cortex	220	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	376	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	376	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_knn	whole_cortex	376	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	376	2
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	376	37
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	scvi_rf	whole_cortex	376	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	376	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	376	6
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Oligodendrocyte	Oligodendrocyte	seurat	whole_cortex	376	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	315	3
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	315	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_knn	whole_cortex	315	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	315	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	315	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	scvi_rf	whole_cortex	315	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	315	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	315	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Endothelial	seurat	whole_cortex	315	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	167	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	167	2
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_knn	whole_cortex	167	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	167	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	167	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	scvi_rf	whole_cortex	167	1
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	167	0
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	167	5
+Note 7 as stated (with GSE214244.1)	GSE247339.2	Vascular	Vascular	seurat	whole_cortex	167	0

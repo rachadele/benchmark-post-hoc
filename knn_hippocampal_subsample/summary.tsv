@@ -1,0 +1,6 @@
+run	classifier	subsample_ref	subsample_group	n_cells_scored	n_author_excitatory	n_exc_hippocampal	frac_exc_hippocampal	frac_exc_pred_glutamatergic	family_macro_f1	ref_hippocampal_cells	ref_IT_cells	ref_total_cells
+knn_n100	knn	100	subclass	33659	20127	13850	0.6881	0.9984	0.8805	500	100	2600
+knn_n500	knn	500	subclass	33659	20127	8689	0.4317	0.9986	0.8828	2347	500	12380
+rf_n100	rf	100	subclass	33659	20127	2038	0.1013	0.9982	0.7918	500	100	2600
+rf_n500	rf	500	subclass	33659	20127	1959	0.0973	0.9986	0.9047	2347	500	12380
+knn_n100_celltype	knn	100	census cell_type	33659	20127	2206	0.1096	0.9983	0.87	201	590	3202

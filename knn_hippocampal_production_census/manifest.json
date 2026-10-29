@@ -1,0 +1,37 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_production_census/census.py",
+ "script_sha256": "4a562f452e5c152fa8d34c847aacbb81aa90b71cccc585e6578c7fe518ed049a",
+ "data_version": "batch_advance runs run_mm_20261019T212718Z, run_mm_20261020T175829Z",
+ "generated": "2026-10-28T20:05:57.461775+00:00",
+ "inputs": {
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE214273/predicted_celltypes/GSE214273_family_cell_type.tsv": "567e6f3073a4ca73baa44a266269f031c55305c6d1297b99784ecb506110b490",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE214273/predicted_celltypes/GSE214273_class_cell_type.tsv": "c9e00cfbeb125d27aa19e548b67540066b34374a86f47dc1f9e837578bca94ff",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/get/GSE214273_sample_meta.tsv": "c11f9a0a0e8cc9e94830ecf960304dd117d0e0fd336ffe3996619994a4ce65a7",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE214273/qc/GSE214273_mask.tsv": "1107ecada09f8a6299ab97d1e6f959ed39c463a24cf6226def8cde62cb75c960",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE181021.2/predicted_celltypes/GSE181021.2_family_cell_type.tsv": "3963922dc492e9eb45885a1d671c776f9be73310138b7fbf2519ffcd8ff3fe50",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE181021.2/predicted_celltypes/GSE181021.2_class_cell_type.tsv": "0c30c8991febc1b81357690fde9668a34a4939b09922b2468f6a3be66e9811c4",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/get/GSE181021.2_sample_meta.tsv": "ebc838bc2d15f11096f07439d373ba1de2882805b9de3733f076c3721d19de39",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE181021.2/qc/GSE181021.2_mask.tsv": "166d6a71cbf07b4b21cd203a19d70b69a0326d2a154388b807412bd23336ce90",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE234278/predicted_celltypes/GSE234278_family_cell_type.tsv": "e4e59609f8b88ca869276118c0017eb56775769c809b04927b6df98872d48603",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE234278/predicted_celltypes/GSE234278_class_cell_type.tsv": "1e836fe5cf019a1b214fc93fae80ae2a7e54969244a30c01d45259b12e129d11",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/get/GSE234278_sample_meta.tsv": "57eaa759ec19aa5a26a846cfafea439e94ae4dddbdda5e230fb2640edcd2804d",
+  "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z/results/GSE234278/qc/GSE234278_mask.tsv": "ab248fd7f4b1678ecdd3f7be2344e0e0928171d2c3a4a9307dec7abcbeb6f046",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/GSE152715.1/predicted_celltypes/GSE152715.1_family_cell_type.tsv": "e491fb33c99c7197b3d39c09fccf41c8d79d21423ee5a17aef72577ef777a816",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/GSE152715.1/predicted_celltypes/GSE152715.1_class_cell_type.tsv": "3ffb7b1c18e391a8ef85bc6644cae9822fddc6840b27985b0f45e57dc40af5be",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/get/GSE152715.1_sample_meta.tsv": "bcef5daa734f0dc68f07d594e83aab4770d6f55466c290e00d742f36e10cce43",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/GSE152715.1/qc/GSE152715.1_mask.tsv": "198ee2a5f4d9290f28899f9c6552ad0f7865ed6a52f3f242418c7b9dd9eef6d2",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/GSE152715.2/predicted_celltypes/GSE152715.2_family_cell_type.tsv": "228db64eb5c04cba3fb03b5d7a2c4ac19a339095ab30bd40fd8f7ed8416d18a8",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/GSE152715.2/predicted_celltypes/GSE152715.2_class_cell_type.tsv": "187a29e6df321d4eeaf9035aa7cd49e0997752f1381c46b49cf81c4ec2889099",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/get/GSE152715.2_sample_meta.tsv": "f7517a61b0a600751c34000ee59bd0f038900f79887570876d3f8eb662569a8f",
+  "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z/results/GSE152715.2/qc/GSE152715.2_mask.tsv": "877935455e44fe02c6351b9d59891e7b80b4b4ff539b43e3f1f925fe2c85a849"
+ },
+ "definitions": {
+  "excitatory": "family == 'glutamatergic neuron'",
+  "hippocampal": "class == 'hippocampal neuron'",
+  "neurons": [
+   "GABAergic interneuron",
+   "glutamatergic neuron"
+  ],
+  "flag_threshold": 0.2
+ }
+}

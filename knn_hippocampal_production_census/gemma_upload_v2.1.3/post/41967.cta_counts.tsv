@@ -1,0 +1,92 @@
+dataset	ee_id	cta_id	cta_name	preferred	cell_type	n_cells
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	neural stem cell	4696
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	CA1-prosubiculum hippocampal neuron	4324
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	CA2-IG-FC hippocampal neuron	3870
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	corticothalamic-projecting glutamatergic cortical neuron	1544
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	dentate gyrus neuron	1222
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	astrocyte	784
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	L5 extratelencephalic projecting glutamatergic cortical neuron	392
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	sst GABAergic cortical interneuron	323
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	pvalb GABAergic cortical interneuron	318
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	180
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	Cajal-Retzius cell	129
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	oligodendrocyte precursor cell	126
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	pericyte	74
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	endothelial cell	55
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	L6b glutamatergic cortical neuron	39
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	microglial cell	34
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	CA3 hippocampal neuron	16
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	lamp5 GABAergic cortical interneuron	10
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	subiculum-prosubiculum hippocampal neuron	9
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	smooth muscle cell	8
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	oligodendrocyte	8
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	sncg GABAergic cortical interneuron	7
+GSE152715.2	41967	436551	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-subclass	False	near-projecting glutamatergic cortical neuron	3
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	hippocampal neuron	9441
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	neural stem cell	4696
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	deep layer non-IT	1978
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	astrocyte	784
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	sst GABAergic cortical interneuron	323
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	pvalb GABAergic cortical interneuron	318
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	180
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	brain vascular cell	137
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	Cajal-Retzius cell	129
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	oligodendrocyte precursor cell	126
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	microglial cell	34
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	lamp5 GABAergic cortical interneuron	10
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	oligodendrocyte	8
+GSE152715.2	41967	436553	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-class	False	sncg GABAergic cortical interneuron	7
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	glutamatergic neuron	11728
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	neural stem cell	4696
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	astrocyte	784
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	GABAergic interneuron	658
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	brain vascular cell	137
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	oligodendrocyte precursor cell	126
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	central nervous system macrophage	34
+GSE152715.2	41967	436554	sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0-family	False	oligodendrocyte	8
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	11325
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	neural stem cell	4422
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	deep layer non-IT	666
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	hippocampal neuron	581
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	astrocyte	430
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	sst GABAergic cortical interneuron	293
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	brain vascular cell	136
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	pvalb GABAergic cortical interneuron	103
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	oligodendrocyte precursor cell	70
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	Cajal-Retzius cell	48
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	microglial cell	43
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	oligodendrocyte	25
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	sncg GABAergic cortical interneuron	19
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	lamp5 GABAergic cortical interneuron	9
+GSE152715.2	41967	436559	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-class	False	central nervous system macrophage	1
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	L2/3-6 intratelencephalic projecting glutamatergic neuron	11325
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	neural stem cell	4422
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	L5 extratelencephalic projecting glutamatergic cortical neuron	434
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	astrocyte	430
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	sst GABAergic cortical interneuron	293
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	CA1-prosubiculum hippocampal neuron	242
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	CA2-IG-FC hippocampal neuron	218
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	corticothalamic-projecting glutamatergic cortical neuron	158
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	CA3 hippocampal neuron	103
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	pvalb GABAergic cortical interneuron	103
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	L6b glutamatergic cortical neuron	74
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	oligodendrocyte precursor cell	70
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	smooth muscle cell	66
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	endothelial cell	49
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	Cajal-Retzius cell	48
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	microglial cell	43
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	oligodendrocyte	25
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	pericyte	21
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	sncg GABAergic cortical interneuron	19
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	subiculum-prosubiculum hippocampal neuron	14
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	lamp5 GABAergic cortical interneuron	9
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	dentate gyrus neuron	4
+GSE152715.2	41967	436560	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-subclass	False	central nervous system macrophage	1
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	glutamatergic neuron	12620
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	neural stem cell	4422
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	astrocyte	430
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	GABAergic interneuron	424
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	brain vascular cell	136
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	oligodendrocyte precursor cell	70
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	central nervous system macrophage	44
+GSE152715.2	41967	436561	sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0-family	True	oligodendrocyte	25

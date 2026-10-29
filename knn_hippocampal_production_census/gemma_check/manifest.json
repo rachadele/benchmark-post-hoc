@@ -1,0 +1,22 @@
+{
+ "host": "https://gemma.msl.ubc.ca",
+ "build": "2.0.1 df1b109e",
+ "fetched_utc": "2026-10-28",
+ "GEMMA_REFRESH_CACHE": 1,
+ "read_only": true,
+ "files": {
+  "41949.auditEvents.json": "8e89f7cde2e358c4b33cfc186bfaa0c36f40de2dac1f353e5fd2dd89d1c72efc",
+  "41949.cellTypeAssignment.json": "7ed344f9c9f0d77fe3dc22bda8290580a7d6f275157c2fb82c6d5502bd3476b5",
+  "41949.quantitationTypes.json": "e1c981e0604959a9e2dfc3d8d99f1d2255e23cf5d061cd5f70b04e8d945b02c9",
+  "41949.singleCellDimension.json": "e6567f0b5ccb67dfa49e299f10070d86325d45b0d693213dab56ff5418ea1d77",
+  "41967.auditEvents.json": "b753600055bc0f148f80ec72e10bb80c8b9c1505e8dd2f0911b66ba79a0717c7",
+  "41967.cellTypeAssignment.json": "65cf9001b880ba7290f276d3c687ebe38e92b18919176f9060dbda487d56f8b2",
+  "41967.quantitationTypes.json": "769cd5c8ef060ba400e33c2d9964382cbef62fbb087510a6700437e2e97ac7a4",
+  "41967.singleCellDimension.json": "c4cb47d3cb5e78f6f64b77c7173fc571d87c34b31a29f9603fae5c2c06ed43f4",
+  "GSE152715.1.dataset.json": "8659bed099150c8d9a0803407cb7d6c0cb62a4cdf589a3c872db2aef4ca0867c",
+  "GSE152715.2.dataset.json": "2a725363b16855f70bc926c5448993705a1fcf36b28f898c1ae80371c5c0581f",
+  "gemma_cta_counts.tsv": "e09f69a5000520548e2a9f74a82c63569d242728669322b150114f72aedca9e5",
+  "summarize_gemma_check.py": "05b288bd0dbc3c6b9e54ad89cfa678e559f46f31829f3af77cc237e886f8a498",
+  "summary.tsv": "fc156f3cd219c1b4d6525e1e4a3a8b74a507b0fcd43134ff557178bf52737db1"
+ }
+}

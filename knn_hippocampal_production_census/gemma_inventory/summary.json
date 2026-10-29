@@ -1,0 +1,47 @@
+{
+ "n_datasets_crawled": 859,
+ "n_with_singlecell_dimension": 548,
+ "n_datasets_with_sc_pipeline_cta": 271,
+ "n_sc_pipeline_ctas": 709,
+ "by_protocol": {
+  "sc-pipeline-2.1.1-knn-census20240701-ref1710b1-n100-cutoff0": {
+   "classifier": "knn",
+   "ctas": 6,
+   "experiments": 2
+  },
+  "sc-pipeline-1.1.1": {
+   "classifier": "rf (pre-2.1; RandomForest only in code)",
+   "ctas": 11,
+   "experiments": 11
+  },
+  "sc-pipeline-1.1.2": {
+   "classifier": "rf (pre-2.1; RandomForest only in code)",
+   "ctas": 75,
+   "experiments": 74
+  },
+  "sc-pipeline-1.2.0": {
+   "classifier": "rf (pre-2.1; RandomForest only in code)",
+   "ctas": 22,
+   "experiments": 11
+  },
+  "sc-pipeline-2.0.0": {
+   "classifier": "rf (pre-2.1; RandomForest only in code)",
+   "ctas": 559,
+   "experiments": 186
+  },
+  "sc-pipeline-2.0.0dev": {
+   "classifier": "rf (pre-2.1; RandomForest only in code)",
+   "ctas": 33,
+   "experiments": 11
+  },
+  "sc-pipeline-2.1.0-rf-census20240701-ref1710b1-n100-cutoff0": {
+   "classifier": "rf",
+   "ctas": 3,
+   "experiments": 1
+  }
+ },
+ "knn_experiments": [
+  "GSE152715.1",
+  "GSE152715.2"
+ ]
+}
