@@ -43,7 +43,7 @@ ORG_NAMES = {"homo_sapiens": "Human", "mus_musculus": "Mouse"}
 REF_NAMES = {"DAGA": "AnG", "DACCA": "ACC", "DDPCD": "DFC", "DPAC": "A1", "DPSCS": "S1", "DPVC": "V1",
              "HMCAS": "MCA (SMART-seq)", "WT-DSADAS": "SEA-AD DLPFC", "WT-MSADAS": "SEA-AD MTG",
              "STDFTD": "dlPFC (snRNA)", "AITAEAOMPMCCT": "Motor Cortex Atlas", "SRFACHR1": "Ctx & Hippo (10x)",
-             "SRFACHRSV": "Ctx & Hippo (SS v4)", "WC": "Whole cortex"}
+             "SRFACHRSV": "Ctx & Hippo (SS v4)", "WC": "Aggregated"}
 
 
 def plot_figure(rank, out_dir, sub):
