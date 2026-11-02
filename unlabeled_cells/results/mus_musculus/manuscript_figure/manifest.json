@@ -1,0 +1,27 @@
+{
+ "timestamp": "2026-11-02T14:08:24",
+ "git_commit": "34ae9f0c031af700a8a94bfd2b6ce3e0dab917a2",
+ "script_uncommitted_changes": false,
+ "data_version": {
+  "upstream_rebuilt_dir": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs",
+  "upstream_eval_commit": "24e091c09921a654acf784b4eea4b7e4822b364b",
+  "taxonomy": "census-map-fixes (unsplit mouse glutamatergic family)",
+  "per_cell_results": "census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25"
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/confidence_distribution/confidence_roc.tsv": "4b1060a7644e0ed22211b987575aa6b245a09650733676e770a90638fc25ffbc",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/confidence_distribution/confidence_distribution.tsv": "234bab3fd8154d212b205bc8c25da79b33bf1a12d4c94ce58bdf5eae703bef53",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/cutoff_tradeoff/cutoff_tradeoff.tsv": "721b9fe8e5e637e3df6d289c86ef8957d38f47029fbf76076b0d26dd0d9d7547",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/auc_vs_qc/auc_vs_qc.tsv": "1ecc076c9afb18de9b0b7f51b9d6b7f93fa825ea63f93d53e15d10f905cf12ac",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/auc_vs_qc/auc_vs_qc_correlation.tsv": "3171ca870e0b35850d0965f9eaf0ca035f399a3b28305819bceee0811c21f189",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228"
+ },
+ "output_sha256": "dbf31b85a69770ba88e88fc6d9aba49a692dbf828f557941a2ed338f652ba8dd",
+ "layout_qa": {
+  "n_text": 36,
+  "width_mm": 183.0,
+  "height_mm": 85.0,
+  "failures": []
+ }
+}
