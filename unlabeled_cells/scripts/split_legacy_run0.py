@@ -7,11 +7,14 @@ The old run's work dirs are gone, so annotation-benchmark/scripts/legacy_predict
 This script applies the same rules as annotation-benchmark/scripts/make_split_predict_dir.py to the old pipeline's
 per-cell files instead:
   * predicted_meta/*.predictions.0.0.tsv.gz: truth subclass/class/family/global rewritten from the author cell_type with
-    the study's relabel table and the split hierarchy; predicted_class/family/global re-aggregated from predicted_subclass
-    (predicted_subclass and confidence are unchanged);
+    the study's relabel table and the split hierarchy. The predicted columns of these files were already coarsened to the
+    truth level by utils.map_valid_labels, so the raw top subclass comes from the unlabeled_cells table (it lists every
+    query cell, joined on cell_id), is re-aggregated with the split hierarchy (utils.aggregate_labels) and coarsened again
+    with utils.map_valid_labels, as classify_all does. Confidence is unchanged;
   * unlabeled_qc/*.unlabeled_cells.0.0.tsv.gz: linked unchanged (only predicted_subclass and confidence are read);
   * refs/<ref>.ref_counts.tsv: rebuilt from <ref>.obs.tsv with the split hierarchy.
-It stops if subclass, class or global truth changes outside the coarse author labels, or if reference subclass, class
+Check: the same rewrite with the old hierarchy and relabel tables (--old_mapping, --old_relabel_q_dir) must reproduce
+every truth and predicted column of the old files exactly. It stops if subclass, class or global truth changes outside the coarse author labels, or if reference subclass, class
 or global counts change. It refuses to write into an existing --out.
 
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/split_legacy_run0.py --out <new cutoff_0 dir>
@@ -21,7 +24,8 @@ import pandas as pd
 
 AB = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
 sys.path.insert(0, f"{AB}/lib")
-from utils import aggregate_labels  # noqa: E402
+import contextlib, io  # noqa: E402
+from utils import aggregate_labels, map_valid_labels  # noqa: E402
 
 KEYS = ["subclass", "class", "family", "global"]
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
@@ -32,7 +36,10 @@ ap.add_argument("--run0", default=OLD)
 ap.add_argument("--refs", default=REFS)
 ap.add_argument("--mapping", default=f"{AB}/meta/census_map_mouse_author.tsv")
 ap.add_argument("--relabel_q_dir", default=f"{AB}/meta/relabel_mus_musculus")
+ap.add_argument("--old_mapping", required=True, help="hierarchy the old run used (annotation-benchmark 2d3ce91^ census_map_mouse_author.tsv)")
+ap.add_argument("--old_relabel_q_dir", default="/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline/meta/relabel_mus_musculus")
 ap.add_argument("--out", required=True)
+ap.add_argument("--limit", type=int, default=None, help="only the first N files per method (smoke test)")
 a = ap.parse_args()
 if os.path.exists(a.out):
     sys.exit(f"{a.out} exists; refusing to overwrite")
@@ -48,6 +55,24 @@ def sha(p):
 mapping = pd.read_csv(a.mapping, sep="\t")
 relabels = {os.path.basename(f).replace("_relabel.tsv", ""): pd.read_csv(f, sep="\t")
             for f in glob.glob(f"{a.relabel_q_dir}/*_relabel.tsv")}
+
+old_mapping = pd.read_csv(a.old_mapping, sep="\t")
+old_relabels = {os.path.basename(f).replace("_relabel.tsv", ""): pd.read_csv(f, sep="\t")
+                for f in glob.glob(f"{a.old_relabel_q_dir}/*_relabel.tsv")}
+
+
+def rewrite(q, raw, relabel, mp):
+    """Truth from cell_type, prediction from the raw top subclass, as classify_all writes them at cutoff 0."""
+    new = q.drop(columns=KEYS).merge(relabel, on="cell_type", how="left", validate="m:1")
+    if new["subclass"].isna().any():
+        raise ValueError(f"unmapped cell types {sorted(new.loc[new.subclass.isna(), 'cell_type'].unique())}")
+    new = aggregate_labels(new, mapping_df=mp, ref_keys=KEYS, predicted=False)
+    new["predicted_subclass"] = raw["predicted_subclass"].values
+    new = aggregate_labels(new, mapping_df=mp, ref_keys=KEYS, predicted=True)
+    with contextlib.redirect_stdout(io.StringIO()):
+        new = map_valid_labels(new, KEYS, mp)
+    return new[q.columns]
+
 
 # references
 out_refs = f"{a.out}/refs"
@@ -65,29 +90,33 @@ for f in sorted(glob.glob(f"{a.refs}/*.ref_counts.tsv")):
 # per-cell files
 changed, n = {}, 0
 for m in METHODS:
-    for p in sorted(glob.glob(f"{a.run0}/{m}/*/*/*/predicted_meta/*.predictions.0.0.tsv.gz")):
+    for p in sorted(glob.glob(f"{a.run0}/{m}/*/*/*/predicted_meta/*.predictions.0.0.tsv.gz"))[:a.limit]:
         rel = os.path.relpath(p, a.run0)
         study = rel.split("/")[1]
         q = pd.read_csv(p, sep="\t", low_memory=False)
-        new = q.drop(columns=KEYS).merge(relabels[study], on="cell_type", how="left")
-        if new["subclass"].isna().any():
-            sys.exit(f"{rel}: unmapped cell types {sorted(new.loc[new.subclass.isna(), 'cell_type'].unique())}")
-        new = aggregate_labels(new, mapping_df=mapping, ref_keys=KEYS, predicted=False)
-        new = aggregate_labels(new, mapping_df=mapping, ref_keys=KEYS, predicted=True)
-        new = new[q.columns]
+        cells = glob.glob(f"{os.path.dirname(os.path.dirname(p))}/unlabeled_qc/*.unlabeled_cells.0.0.tsv.gz")
+        assert len(cells) == 1, cells
+        raw = pd.read_csv(cells[0], sep="\t", usecols=["cell_id", "predicted_subclass", "confidence"])
+        assert raw.cell_id.is_unique and q.cell_id.is_unique
+        raw = q[["cell_id"]].merge(raw, on="cell_id", how="left", validate="1:1")
+        assert raw.predicted_subclass.notna().all() and (raw.confidence.values == q.confidence.values).all(), rel
+        old_chk = rewrite(q, raw, old_relabels[study], old_mapping)
+        for c in KEYS + [f"predicted_{k}" for k in KEYS]:
+            if not (old_chk[c].astype(str).values == q[c].astype(str).values).all():
+                sys.exit(f"{rel}: old hierarchy does not reproduce column {c}")
+        new = rewrite(q, raw, relabels[study], mapping)
         for k in KEYS:
+            dp = q[f"predicted_{k}"].astype(str) != new[f"predicted_{k}"].astype(str)
+            for (o, nn), c in pd.crosstab(q[f"predicted_{k}"][dp], new[f"predicted_{k}"][dp]).stack().items():
+                if c: changed[(m, study, f"predicted_{k}", o, nn)] = changed.get((m, study, f"predicted_{k}", o, nn), 0) + int(c)
             diff = q[k].astype(str) != new[k].astype(str)
             bad = diff & (q["subclass"].astype(str) != "Glutamatergic") if k in ("subclass", "class") else (diff if k == "global" else None)
             if bad is not None and bad.any():
                 sys.exit(f"{rel}: {k} truth changed for {int(bad.sum())} cells outside coarse labels")
             for (o, nn), c in pd.crosstab(q[k][diff], new[k][diff]).stack().items():
                 if c: changed[(m, study, k, o, nn)] = changed.get((m, study, k, o, nn), 0) + int(c)
-        for k in ("subclass",):
-            assert (q[f"predicted_{k}"].astype(str) == new[f"predicted_{k}"].astype(str)).all()
         os.makedirs(os.path.dirname(f"{a.out}/{rel}"))
         new.to_csv(f"{a.out}/{rel}", sep="\t", index=False, compression="gzip")
-        cells = glob.glob(f"{os.path.dirname(os.path.dirname(p))}/unlabeled_qc/*.unlabeled_cells.0.0.tsv.gz")
-        assert len(cells) == 1, cells
         d = os.path.dirname(f"{a.out}/{os.path.relpath(cells[0], a.run0)}")
         os.makedirs(d)
         os.symlink(cells[0], f"{d}/{os.path.basename(cells[0])}")
@@ -101,6 +130,7 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "git_commit": git(here, "rev-parse", "HEAD"), "script_uncommitted_changes": bool(git(here, "status", "--porcelain", "--", os.path.abspath(__file__))),
            "data_version": {"run0": a.run0, "refs": a.refs, "taxonomy": "annotation-benchmark split Glutamatergic family",
                             "annotation_benchmark_commit": git(AB, "rev-parse", "HEAD"), "mapping": a.mapping, "mapping_sha256": sha(a.mapping),
+                            "old_mapping_sha256": sha(a.old_mapping), "old_relabel_q_dir": a.old_relabel_q_dir,
                             "relabel_sha256": {f: sha(f) for f in sorted(glob.glob(f"{a.relabel_q_dir}/*_relabel.tsv"))}},
            "n_queries": n}, open(f"{a.out}/split_manifest.json", "w"), indent=1)
 print(n, "prediction files rewritten")
