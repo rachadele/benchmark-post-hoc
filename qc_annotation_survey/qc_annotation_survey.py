@@ -1,7 +1,8 @@
 """Grid figure of the QC and annotation literature survey (Supplementary Note 1, Tables S1 to S4).
 
 Parses the four markdown survey tables (survey_tables_source.md: Supplementary Note 1 of
-sc-manuscript/supplement.md at commit 0ccaa5a, before the tables were replaced by this figure), writes the
+sc-manuscript/supplement.md at commit 0ccaa5a, before the tables were replaced by this figure, plus the
+Ma et al. 2022 row added 2026-11-02), writes the
 long table survey_long.tsv, draws fig_qc_annotation_survey.png and writes manifest.json.
 Cell values: "yes", "no", "not reported"; any other free text is mapped to "yes" (it states a
 method was used) and kept verbatim in the original_text column.
@@ -91,7 +92,7 @@ def main():
     df[["value", "mapping"]] = df["original_text"].apply(lambda s: pd.Series(to_value(s)))
     df["study"] = df["citation_key"].map(short_name)
     df["item_short"] = df["item"].map(SHORT)
-    assert len(df) == 19 * 10, len(df)
+    assert len(df) == 20 * 10, len(df)  # 19 studies at 0ccaa5a plus Ma et al. 2022
     cols = ["organism", "role", "study", "citation_key", "experiments", "category", "item",
             "item_short", "value", "original_text", "mapping", "table"]
     df[cols].to_csv(f"{HERE}/survey_long.tsv", sep="\t", index=False)
@@ -113,7 +114,7 @@ def main():
     n_combo = df.pivot(index="row", columns="item", values="value").drop_duplicates().shape[0]
 
     L, R = 0.44, 0.94
-    fig, ax = plt.subplots(figsize=(fs.FULL_W, 175 * fs.MM))
+    fig, ax = plt.subplots(figsize=(fs.FULL_W, 184 * fs.MM))
     ax.imshow(mat.values, cmap=ListedColormap([COLORS[v] for v in LEVELS]), vmin=0, vmax=2,
               aspect="auto", interpolation="none")
     ax.set_xticks(range(len(items)), [SHORT[i] for i in items], rotation=90, ha="center", va="bottom")
@@ -156,7 +157,7 @@ def main():
     now = datetime.datetime.now().astimezone().isoformat(timespec="seconds")
     man = {"script": os.path.abspath(__file__), "script_sha256": sha(__file__),
            "command": "python qc_annotation_survey.py", "timestamp": now,
-           "data_version": f"Supplementary Note 1 tables, sc-manuscript commit {commit}",
+           "data_version": f"Supplementary Note 1 tables, sc-manuscript commit {commit}, plus Ma et al. 2022 row (2026-11-02)",
            "inputs": {p: {"sha256": sha(p), "mtime": datetime.datetime.fromtimestamp(
                os.path.getmtime(p)).isoformat(timespec="seconds"),
                "role": "parsed" if p == SUPP else "provenance (not parsed)"}

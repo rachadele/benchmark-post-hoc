@@ -54,6 +54,11 @@ Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Tr
 Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Doublets	Doublets	yes	yes	exact	S1
 Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
 Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	QC	Clustering	Cluster removal	yes	yes	exact	S1
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	QC	Counts/genes	Counts/genes	yes	yes	exact	S1
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S1
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	QC	Doublets	Doublets	yes	yes	exact	S1
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	QC	Ambient RNA	Ambient RNA	no	no	exact	S1
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	QC	Clustering	Cluster removal	yes	yes	exact	S1
 Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Counts/genes	Counts/genes	yes	yes	exact	S2
 Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Mitochondrial	Mitochondrial	yes	yes	exact	S2
 Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	QC	Doublets	Doublets	yes	yes	exact	S2
@@ -149,6 +154,11 @@ Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Tr
 Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S3
 Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Spatial	Spatial	yes	yes	exact	S3
 Human	Reference	Jorstad 2023	jorstadTranscriptomicCytoarchitectureReveals2023	Transcriptomic cytoarchitecture	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	Annotation	Markers	Markers	yes	yes	exact	S3
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	Annotation	Label transfer	Label transfer	yes	yes	exact	S3
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	Annotation	Hierarchy	Hierarchy	yes	yes	exact	S3
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	Annotation	Spatial	Spatial	yes	yes	exact	S3
+Human	Reference	Ma 2022	maMolecularCellularEvolution2022	Primate dlPFC	Annotation	Custom refinement	Custom refinement	yes	yes	exact	S3
 Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Markers	Markers	yes	yes	exact	S4
 Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Label transfer	Label transfer	no	no	exact	S4
 Mouse	Query	Bhattacherjee 2019	bhattacherjeeCellTypespecificTranscriptional2019b	GSE124952	Annotation	Hierarchy	Hierarchy	not reported	not reported	exact	S4

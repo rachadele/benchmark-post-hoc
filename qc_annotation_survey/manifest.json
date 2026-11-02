@@ -1,13 +1,13 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/qc_annotation_survey.py",
- "script_sha256": "5ea46ce575accd1ed22a03676dcf764b1dbc46010e43cc7084fa32102c0f19a6",
+ "script_sha256": "478c01a4cd82679e9a4c9db2e31028c7e4afd8d088e1d569f6e9b684bf0e791a",
  "command": "python qc_annotation_survey.py",
- "timestamp": "2026-10-29T12:08:28-07:00",
- "data_version": "Supplementary Note 1 tables, sc-manuscript commit 0ccaa5a 2026-10-28T15:04:59-07:00",
+ "timestamp": "2026-11-02T10:11:46-08:00",
+ "data_version": "Supplementary Note 1 tables, sc-manuscript commit 0ccaa5a 2026-10-28T15:04:59-07:00, plus Ma et al. 2022 row (2026-11-02)",
  "inputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/survey_tables_source.md": {
-   "sha256": "4f233be4006ba4cfa6c87f931632414248bec7ff4f69320a0028add8b1cfbe37",
-   "mtime": "2026-10-28T15:54:05",
+   "sha256": "d2255a082f5df4de93b54ce6ef65d3df2a55420f87ecf6057e6a0ff78460ab35",
+   "mtime": "2026-11-02T10:10:31",
    "role": "parsed"
   },
   "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/survey_table_verification.tsv": {
@@ -21,28 +21,28 @@
    "role": "provenance (not parsed)"
   },
   "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/survey_table_verification_pdf_v2.tsv": {
-   "sha256": "fc80cc6cbfc89dfe69f2e01f669676515cb60e4066a8a1ce9ee63c6d4509e24f",
-   "mtime": "2026-10-28T11:33:16",
+   "sha256": "37a7c11a230c06a8de21ccd8e4c633b125e8589a6219f8db3b98e3f9143f408a",
+   "mtime": "2026-11-02T10:11:28",
    "role": "provenance (not parsed)"
   }
  },
  "outputs": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/survey_long.tsv": "fe3f1f933b222516c637648f65a6c48e2f021efb7485485b7df8b0b7db56386f",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/fig_qc_annotation_survey.png": "0ab21e69ae724576dc4cda08b4b5d98aa3f7d15653397301a1ebf34768e8d36f"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/survey_long.tsv": "51138005173c4c215d051875ccadece9dfb5038b29a20b247f1ee599fe066c1c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/fig_qc_annotation_survey.png": "6a4b31ab7f54bd96b95ee532458ab0481ca1ef543186b42eec6d9a02e8fd1905"
  },
  "counts": {
-  "studies": 19,
+  "studies": 20,
   "items": 10,
   "free_text_mapped": 0,
   "distinct_combinations": 16,
-  "yes": 112,
-  "no": 72,
+  "yes": 121,
+  "no": 73,
   "not reported": 6
  },
  "layout_qa": {
-  "n_text": 47,
+  "n_text": 48,
   "width_mm": 183.0,
-  "height_mm": 175.0,
+  "height_mm": 184.0,
   "failures": []
  }
 }

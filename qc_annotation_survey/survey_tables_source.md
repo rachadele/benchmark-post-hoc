@@ -1,6 +1,6 @@
 # Supplementary Note 1: Survey of QC and annotation practice
 
-We read the methods of 11 human and eight mouse studies that served as references or queries in the benchmark and recorded which QC and annotation steps each used (Tables S1 to S4). "Not reported" marks steps the paper neither describes nor rules out.
+We read the methods of 12 human and eight mouse studies that served as references or queries in the benchmark and recorded which QC and annotation steps each used (Tables S1 to S4). "Not reported" marks steps the paper neither describes nor rules out.
 
 ### Table S1: QC approaches in human studies
 
@@ -17,6 +17,7 @@ We read the methods of 11 human and eight mouse studies that served as reference
 | Query | [@pinedaSinglecellDissectionHuman2024a] | GSE174332 | yes | yes | yes | yes | yes |
 | Reference | [@gabittoIntegratedMultimodalCell2023] | SEA-AD | yes | yes | yes | no | yes |
 | Reference | [@jorstadTranscriptomicCytoarchitectureReveals2023] | Transcriptomic cytoarchitecture | yes | no | yes | no | yes |
+| Reference | [@maMolecularCellularEvolution2022] | Primate dlPFC | yes | yes | yes | no | yes |
 
 ### Table S2: QC approaches in mouse studies
 
@@ -46,6 +47,7 @@ We read the methods of 11 human and eight mouse studies that served as reference
 | Query | [@pinedaSinglecellDissectionHuman2024a] | GSE174332 | yes | yes | no | no | yes |
 | Reference | [@gabittoIntegratedMultimodalCell2023] | SEA-AD | yes | yes | yes | yes | yes |
 | Reference | [@jorstadTranscriptomicCytoarchitectureReveals2023] | Transcriptomic cytoarchitecture | yes | yes | yes | yes | yes |
+| Reference | [@maMolecularCellularEvolution2022] | Primate dlPFC | yes | yes | yes | yes | yes |
 
 ### Table S4: Annotation approaches in mouse studies
 
