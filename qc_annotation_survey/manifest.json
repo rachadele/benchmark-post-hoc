@@ -1,8 +1,8 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/qc_annotation_survey.py",
- "script_sha256": "478c01a4cd82679e9a4c9db2e31028c7e4afd8d088e1d569f6e9b684bf0e791a",
+ "script_sha256": "1fb7e5651300638ab57df55f05ef3492a2165798f4646ae91dc6d5560673f9fa",
  "command": "python qc_annotation_survey.py",
- "timestamp": "2026-11-02T10:11:46-08:00",
+ "timestamp": "2026-11-02T10:15:54-08:00",
  "data_version": "Supplementary Note 1 tables, sc-manuscript commit 0ccaa5a 2026-10-28T15:04:59-07:00, plus Ma et al. 2022 row (2026-11-02)",
  "inputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/qc_annotation_survey/survey_tables_source.md": {
@@ -11,16 +11,6 @@
    "role": "parsed"
   },
   "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/survey_table_verification.tsv": {
-   "sha256": "d756d312324abea883ff37e8feb90f113ee35abe0676cf66fe62d4845136d9d4",
-   "mtime": "2026-10-28T11:33:16",
-   "role": "provenance (not parsed)"
-  },
-  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/survey_table_verification_pdf.tsv": {
-   "sha256": "7cccdbd17ef2e6c92a36cc9d12aab7aac281548690288ab5ca0f2fe64caf97d1",
-   "mtime": "2026-10-28T11:33:16",
-   "role": "provenance (not parsed)"
-  },
-  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/survey_table_verification_pdf_v2.tsv": {
    "sha256": "37a7c11a230c06a8de21ccd8e4c633b125e8589a6219f8db3b98e3f9143f408a",
    "mtime": "2026-11-02T10:11:28",
    "role": "provenance (not parsed)"

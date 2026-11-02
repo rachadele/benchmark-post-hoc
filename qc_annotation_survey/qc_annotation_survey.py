@@ -26,9 +26,7 @@ from matplotlib.patches import Patch  # noqa: E402
 
 MS = "/space/grp/rschwartz/rschwartz/sc-manuscript"
 SUPP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "survey_tables_source.md")  # tables as of sc-manuscript 0ccaa5a
-PROVENANCE = [f"{MS}/documents/survey_table_verification.tsv",
-              f"{MS}/documents/survey_table_verification_pdf.tsv",
-              f"{MS}/documents/survey_table_verification_pdf_v2.tsv"]
+PROVENANCE = [f"{MS}/documents/survey_table_verification.tsv"]
 TABLES = {"S1": ("Human", "QC"), "S2": ("Mouse", "QC"),
           "S3": ("Human", "Annotation"), "S4": ("Mouse", "Annotation")}
 SHORT = {"Counts/genes": "Counts/genes", "Mitochondrial": "Mitochondrial", "Doublets": "Doublets",
