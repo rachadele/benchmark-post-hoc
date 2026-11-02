@@ -6,7 +6,7 @@ Reads rebuilt_metrics.tsv and rebuilt_unlabeled_unknown.tsv written by the eval-
 scripts/rebuild_cutoff_metrics.py (metrics rebuilt at each cutoff from the mouse cutoff 0 run; it reproduces the
 real cutoff 0.25 run exactly). Writes cutoff_tradeoff.tsv (per method and cutoff: mean macro F1 over queries at
 --key, pooled unknown fraction of labeled and of author-unlabeled cells), cutoff_tradeoff.png, and manifest.json
-(input sha256s, git commit, data version). Tables and manifest go to results/cutoff_tradeoff/, the figure to figures/.
+(input sha256s, git commit, data version). Tables and manifest go to results/mus_musculus/cutoff_tradeoff/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
 import pandas as pd
@@ -20,8 +20,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--rebuilt", default=REBUILT)
 ap.add_argument("--key", default="subclass", help="label level for F1")
-ap.add_argument("--outdir", default=f"{ROOT}/results/cutoff_tradeoff")
-ap.add_argument("--figdir", default=f"{ROOT}/results/cutoff_tradeoff/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/mus_musculus/cutoff_tradeoff")
+ap.add_argument("--figdir", default=f"{ROOT}/results/mus_musculus/cutoff_tradeoff/figures")
 args = ap.parse_args()
 os.makedirs(args.outdir, exist_ok=True)
 os.makedirs(args.figdir, exist_ok=True)

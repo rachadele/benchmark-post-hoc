@@ -10,7 +10,7 @@ them. The unknown rates stay pooled counts over all queries of a method: the sha
 called unknown, and the share of author-unlabeled cells whose top prediction is that subclass that are called unknown. Subclasses with fewer than --min-cells labeled
 cells are left out of the grid figure. Writes cutoff_tradeoff_by_celltype.tsv, cutoff_tradeoff_by_celltype.png and manifest.json
 (input sha256s, git commit, data version), plus one figure per subclass that has labeled cells,
-figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/cutoff_tradeoff_by_celltype/, the figure to figures/.
+figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/mus_musculus/cutoff_tradeoff_by_celltype/, the figure to figures/.
 """
 import argparse, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
@@ -25,8 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--rebuilt", default=REBUILT)
 ap.add_argument("--min-cells", type=int, default=500, help="smallest labeled count (all queries pooled) to plot a subclass")
-ap.add_argument("--outdir", default=f"{ROOT}/results/cutoff_tradeoff_by_celltype")
-ap.add_argument("--figdir", default=f"{ROOT}/results/cutoff_tradeoff_by_celltype/figures")
+ap.add_argument("--outdir", default=f"{ROOT}/results/mus_musculus/cutoff_tradeoff_by_celltype")
+ap.add_argument("--figdir", default=f"{ROOT}/results/mus_musculus/cutoff_tradeoff_by_celltype/figures")
 args = ap.parse_args()
 os.makedirs(args.outdir, exist_ok=True)
 os.makedirs(args.figdir, exist_ok=True)

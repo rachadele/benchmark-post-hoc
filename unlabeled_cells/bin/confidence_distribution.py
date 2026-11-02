@@ -11,7 +11,7 @@ always lower). A cutoff can only separate the groups to the degree that AUC exce
 (per method and study, plus a pooled "all" row per method), confidence_ecdf.png (empirical CDF of confidence per method and
 study), confidence_roc.tsv (fraction of labeled and of unlabeled cells with confidence <= each cutoff, 0 to 1 in steps
 of 0.01, per method, pooled over studies; the pipeline calls a cell unknown when confidence <= cutoff), confidence_roc.png
-(unlabeled cells caught against labeled cells lost as the cutoff rises, one curve per method) and manifest.json (input sha256s, git commit, data version) to results/confidence_distribution/, figure to figures/.
+(unlabeled cells caught against labeled cells lost as the cutoff rises, one curve per method) and manifest.json (input sha256s, git commit, data version) to results/mus_musculus/confidence_distribution/, figure to figures/.
 """
 import argparse, glob, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
@@ -27,8 +27,10 @@ MCOLORS = {"scvi_knn": "#1b9e77", "scvi_rf": "#d95f02", "seurat": "#7570b3"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--results", default=RESULTS, help="eval-pipeline cutoff dir holding {scvi_knn,scvi_rf,seurat}/")
-ap.add_argument("--outdir", default=f"{ROOT}/results/confidence_distribution", help="tables + manifest")
-ap.add_argument("--figdir", default=f"{ROOT}/results/confidence_distribution/figures")
+ap.add_argument("--stage1", default=None, help="annotation-benchmark stage 1 output dir (predictions/<method>/<study>/<ref>/<query>/probs.tsv.gz + "
+                "*.obs.relabel.tsv); replaces --results. confidence = max probability, as in utils.py")
+ap.add_argument("--outdir", default=f"{ROOT}/results/mus_musculus/confidence_distribution", help="tables + manifest")
+ap.add_argument("--figdir", default=f"{ROOT}/results/mus_musculus/confidence_distribution/figures")
 args = ap.parse_args()
 os.makedirs(args.outdir, exist_ok=True)
 os.makedirs(args.figdir, exist_ok=True)
@@ -42,10 +44,24 @@ def sha(p):
 
 
 inputs, frames = {}, []
-for m in METHODS:
-    for f in sorted(glob.glob(f"{args.results}/{m}/*/*/*/unlabeled_qc/*.unlabeled_cells.*.tsv.gz")):
-        inputs[f] = sha(f)
-        frames.append(pd.read_csv(f, usecols=["author_unlabeled", "confidence"], sep="\t").assign(method=m, study=f.split("/")[-5]))
+if args.stage1:
+    EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+    for m in METHODS:
+        for f in sorted(glob.glob(f"{args.stage1}/predictions/{m}/*/*/*/probs.tsv.gz")):
+            o = glob.glob(f"{os.path.dirname(f)}/*.obs.relabel.tsv")
+            if len(o) != 1: continue  # still being published
+            probs = pd.read_csv(f, sep="\t")
+            obs = pd.read_csv(o[0], sep="\t", usecols=["author_unlabeled"])
+            assert len(probs) == len(obs), (f, len(probs), len(obs))
+            inputs[f], inputs[o[0]] = sha(f), sha(o[0])
+            frames.append(pd.DataFrame({"author_unlabeled": obs["author_unlabeled"].values, "confidence": probs.max(axis=1).values})
+                          .assign(method=m, study=f.split("/")[-4]))
+    inputs[f"{args.stage1}/params.yaml"] = sha(f"{args.stage1}/params.yaml")
+else:
+    for m in METHODS:
+        for f in sorted(glob.glob(f"{args.results}/{m}/*/*/*/unlabeled_qc/*.unlabeled_cells.*.tsv.gz")):
+            inputs[f] = sha(f)
+            frames.append(pd.read_csv(f, usecols=["author_unlabeled", "confidence"], sep="\t").assign(method=m, study=f.split("/")[-5]))
 cells = pd.concat(frames, ignore_index=True)
 cells["group"] = np.where(cells["author_unlabeled"].astype(str) == "True", "author_unlabeled", "labeled")
 
@@ -70,7 +86,7 @@ for m, d in cells.groupby("method"):
 tab = pd.DataFrame(rows)
 tab.to_csv(f"{args.outdir}/confidence_distribution.tsv", sep="\t", index=False)
 
-studies = sorted(cells["study"].unique())
+studies = sorted(tab.loc[tab["study"] != "all", "study"].unique())  # only studies with both groups; a study with no unlabeled cells has no comparison
 plt.rcParams.update({"font.size": 11})
 fig, axes = plt.subplots(len(METHODS), len(studies), figsize=(2.6 * len(studies), 8), sharex=True, sharey=True)
 for i, m in enumerate(METHODS):
@@ -103,7 +119,8 @@ roc.to_csv(f"{args.outdir}/confidence_roc.tsv", sep="\t", index=False)
 fig, ax = plt.subplots(figsize=(7.5, 7))
 for m in METHODS:
     r = roc[roc["method"] == m]
-    ax.plot(r["frac_labeled_unknown"], r["frac_unlabeled_unknown"], color=MCOLORS[m], lw=2.5, label=m)
+    auc = tab[(tab["method"] == m) & (tab["study"] == "all")]["auc_unlabeled_lower"].iloc[0]
+    ax.plot(r["frac_labeled_unknown"], r["frac_unlabeled_unknown"], color=MCOLORS[m], lw=2.5, label=f"{m} (AUC {auc:.2f})")
     for c in (0.25, 0.5, 0.75):
         t = r[np.isclose(r["cutoff"], c)].iloc[0]
         ax.scatter([t["frac_labeled_unknown"]], [t["frac_unlabeled_unknown"]], s=60, color=MCOLORS[m], edgecolor="black", zorder=3)
@@ -118,7 +135,7 @@ fig.tight_layout(); fig.savefig(f"{args.figdir}/confidence_roc.png", dpi=200); p
 git = lambda repo, *a: subprocess.run(["git", "-C", repo, *a], capture_output=True, text=True).stdout.strip()
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "git_commit": git(ROOT, "rev-parse", "HEAD"),
            "script_uncommitted_changes": bool(git(ROOT, "status", "--porcelain", "--", os.path.abspath(__file__))),
-           "data_version": {"results_dir": args.results, "eval_branch": git(EVAL_REPO, "rev-parse", "--abbrev-ref", "HEAD"),
+           "data_version": {"results_dir": args.stage1 or args.results, "eval_branch": git(EVAL_REPO, "rev-parse", "--abbrev-ref", "HEAD"),
                             "eval_commit": git(EVAL_REPO, "rev-parse", "HEAD")},
            "n_files": len(inputs), "inputs": inputs}, open(f"{args.outdir}/manifest.json", "w"), indent=1)
 print(tab[tab["study"] == "all"].round(3).to_string())

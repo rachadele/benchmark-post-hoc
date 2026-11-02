@@ -6,8 +6,8 @@ nextflow.enable.dsl = 2
 
 process CUTOFF_TRADEOFF {
     // macro F1 and unknown rates against the probability cutoff, rebuilt from the mouse cutoff 0 run
-    publishDir "${params.outdir}/results/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/cutoff_tradeoff/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/mus_musculus/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/mus_musculus/cutoff_tradeoff/figures", mode: 'copy', pattern: '*.png'
     output:
     path '*'
     script:
@@ -15,8 +15,8 @@ process CUTOFF_TRADEOFF {
 }
 process CUTOFF_TRADEOFF_BY_CELLTYPE {
     // the same trade-off per subclass
-    publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/cutoff_tradeoff_by_celltype/figures", mode: 'copy', pattern: '{*.png,per_subclass}'
+    publishDir "${params.outdir}/results/mus_musculus/cutoff_tradeoff_by_celltype", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/mus_musculus/cutoff_tradeoff_by_celltype/figures", mode: 'copy', pattern: '{*.png,per_subclass}'
     output:
     path '*'
     script:
@@ -24,16 +24,50 @@ process CUTOFF_TRADEOFF_BY_CELLTYPE {
 }
 process CONFIDENCE_DISTRIBUTION {
     // confidence of labeled vs author-unlabeled cells: can any cutoff separate them?
-    publishDir "${params.outdir}/results/confidence_distribution", mode: 'copy', pattern: '*.{tsv,json}'
-    publishDir "${params.outdir}/results/confidence_distribution/figures", mode: 'copy', pattern: '*.png'
+    publishDir "${params.outdir}/results/mus_musculus/confidence_distribution", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/mus_musculus/confidence_distribution/figures", mode: 'copy', pattern: '*.png'
     output:
+    path 'confidence_distribution.tsv', emit: table
     path '*'
     script:
     "${params.python} ${projectDir}/bin/confidence_distribution.py --outdir . --figdir . --results ${params.per_cell_results}"
+}
+process AUC_VS_QC {
+    // does the AUC per study follow the QC difference between unlabeled and labeled cells?
+    publishDir "${params.outdir}/results/mus_musculus/auc_vs_qc", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/mus_musculus/auc_vs_qc/figures", mode: 'copy', pattern: '*.png'
+    input:
+    path table  // only the per-study AUC table, so the upstream manifest is not staged and overwritten
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/auc_vs_qc.py --outdir . --figdir . --table ${table} --qc ${params.qc_by_study}"
+}
+process CONFIDENCE_DISTRIBUTION_HUMAN {
+    // the same comparison for the human studies with unlabeled cells, from stage 1 probabilities (no scoring needed)
+    publishDir "${params.outdir}/results/homo_sapiens/confidence_distribution", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/homo_sapiens/confidence_distribution/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path 'confidence_distribution.tsv', emit: table
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/confidence_distribution.py --outdir . --figdir . --stage1 ${params.human_stage1}"
+}
+process AUC_VS_QC_HUMAN {
+    // the same AUC vs QC comparison for the human studies that have unlabeled cells
+    publishDir "${params.outdir}/results/homo_sapiens/auc_vs_qc", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/homo_sapiens/auc_vs_qc/figures", mode: 'copy', pattern: '*.png'
+    input:
+    path table
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/auc_vs_qc.py --outdir . --figdir . --table ${table} --qc ${params.qc_by_study_human}"
 }
 
 workflow {
     CUTOFF_TRADEOFF()
     CUTOFF_TRADEOFF_BY_CELLTYPE()
-    CONFIDENCE_DISTRIBUTION()
+    AUC_VS_QC(CONFIDENCE_DISTRIBUTION().table)
+    AUC_VS_QC_HUMAN(CONFIDENCE_DISTRIBUTION_HUMAN().table)
 }
