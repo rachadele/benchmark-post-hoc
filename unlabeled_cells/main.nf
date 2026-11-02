@@ -65,9 +65,34 @@ process AUC_VS_QC_HUMAN {
     "${params.python} ${projectDir}/bin/auc_vs_qc.py --outdir . --figdir . --table ${table} --qc ${params.qc_by_study_human}"
 }
 
+process CUTOFF_TRADEOFF_HUMAN {
+    // the same trade-off for the paper's human query studies, rebuilt from the human cutoff 0 run
+    publishDir "${params.outdir}/results/homo_sapiens/cutoff_tradeoff", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/homo_sapiens/cutoff_tradeoff/figures", mode: 'copy', pattern: '*.png'
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/cutoff_tradeoff.py --outdir . --figdir . --rebuilt ${params.rebuilt_cutoffs_human}"
+}
+process UNLABELED_FRACTION_VS_F1 {
+    // per-sample labeled-cell F1 at cutoff 0 against the fraction of the sample the authors left unlabeled
+    publishDir "${params.outdir}/results/${organism}/unlabeled_fraction_vs_f1", mode: 'copy', pattern: '*.{tsv,json}'
+    publishDir "${params.outdir}/results/${organism}/unlabeled_fraction_vs_f1/figures", mode: 'copy', pattern: '*.png'
+    input:
+    tuple val(organism), val(h5ad), val(rebuilt)
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/unlabeled_fraction_vs_f1.py --organism ${organism} --outdir . --figdir . --h5ad ${h5ad} --rebuilt ${rebuilt}"
+}
+
 workflow {
     CUTOFF_TRADEOFF()
     CUTOFF_TRADEOFF_BY_CELLTYPE()
+    CUTOFF_TRADEOFF_HUMAN()
     AUC_VS_QC(CONFIDENCE_DISTRIBUTION().table)
     AUC_VS_QC_HUMAN(CONFIDENCE_DISTRIBUTION_HUMAN().table)
+    UNLABELED_FRACTION_VS_F1(Channel.of(
+        ['mus_musculus', params.h5ad_mouse, params.rebuilt_cutoffs],
+        ['homo_sapiens', params.h5ad_human, params.rebuilt_cutoffs_human]))
 }
