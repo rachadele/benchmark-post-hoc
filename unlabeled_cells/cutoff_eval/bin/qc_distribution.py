@@ -4,10 +4,10 @@
 Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/qc_distribution.py
   --organism <org> --h5ad <dir of <study>/<query>.h5ad> --studies <studies with unlabeled cells>
 For each cell: total UMI counts, detected genes (counts > 0) and percent of counts from mitochondrially encoded genes.
-Gemma names these without the MT- prefix (COX1, ND4), so they are picked by Ensembl ID (var_names): the 13 protein-coding
-chrM genes (gene_type) in the sc-annotation pipeline's assets/mito_genes_{hs,mm}.tsv (SC_PIPELINE_DIR; PR #57 branch until it
-merges). rRNA and tRNA genes are left out because Gemma carries them for only some studies. Files with none of the
-protein-coding genes (GSE247339.1/.2, which have only mt-Rnr1/2) get NaN and are listed in the manifest. Writes qc_per_cell.tsv.gz (study, query, cell_id, author_unlabeled, total_counts,
+Gemma names these without the MT- prefix (COX1, ND4), so they are picked by Ensembl ID (var_names): every chrM gene in the
+sc-annotation pipeline's assets/mito_genes_{hs,mm}.tsv (SC_PIPELINE_DIR; PR #57 branch until it merges) present in the file.
+Gemma carries the 13 protein-coding genes for most studies but only mt-Rnr1/2 for GSE247339.1/.2; the genes found per study
+are in the manifest, and pooling % mito across studies mixes these gene sets. Files with no listed gene get NaN. Writes qc_per_cell.tsv.gz (study, query, cell_id, author_unlabeled, total_counts,
 n_genes, pct_mito), qc_distribution_summary.tsv (per study and pooled: cells and the 10th, 25th, 50th, 75th and 90th
 percentiles of each measure per group) and manifest.json to --outdir.
 """
@@ -18,7 +18,7 @@ import numpy as np, pandas as pd
 PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 _mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
-MITO_IDS = set(_mt.loc[_mt["gene_type"] == "protein-coding", "ensembl_id"])
+MITO_IDS = set(_mt["ensembl_id"])
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--organism", required=True)
@@ -74,6 +74,7 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__))),
            "data_version": {"organism": a.organism, "h5ad_dir": a.h5ad, "studies": a.studies},
            "n_files": len(files), "files_without_mito_genes": no_mt,
-           "mito_rule": "Ensembl ID, protein-coding chrM genes only", "mito_gene_files": {f: sha(f) for f in MITO_FILES},
+           "mito_rule": "Ensembl ID, every listed chrM gene present", "mito_gene_files": {f: sha(f) for f in MITO_FILES},
+           "mito_genes_found_by_study": {st: sorted({g for f, r in zip(files, res) if f.split("/")[-2] == st for g in r[3]}) for st in a.studies},
            "mito_genes_found": sorted({g for r in res for g in r[3]}), "inputs": {f: r[2] for f, r in zip(files, res)}}, open(f"{a.outdir}/manifest.json", "w"), indent=1)
 print(pd.DataFrame(rows)[["study", "group", "cells", "total_counts_p50", "n_genes_p50", "pct_mito_p50"]].to_string())

@@ -12,7 +12,7 @@ Results live in `results/<organism>/<analysis>/`, all built from raw Gemma count
 
 ## Mitochondrial genes
 
-Gemma uses bare symbols for chrM genes (COX1, ND4), so the old MT/mt/Mt prefix rule found none. We computed % mito from the 13 protein-coding chrM genes by Ensembl ID (pipeline `assets/mito_genes_{hs,mm}.tsv`). GSE247339.1/.2 have only mt-Rnr1/2 in Gemma, so their % mito is NA and the MAD sweep omits them from the mito metric. QC_COUNTS uses the pipeline's rule (all chrM genes), so its GSE247339 mito flags count rRNA only.
+Gemma uses bare symbols for chrM genes (COX1, ND4), so the old MT/mt/Mt prefix rule found none. We computed % mito from every chrM gene in the pipeline's `assets/mito_genes_{hs,mm}.tsv` present in a sample, matched by Ensembl ID. Most studies have the 13 protein-coding genes. GSE247339.1/.2 have only mt-Rnr1/2, so their % mito is rRNA-only (genes per study in each manifest). Within-study comparisons and the per-sample MAD sweep hold, whereas pooled % mito mixes gene sets.
 
 ## Run
 

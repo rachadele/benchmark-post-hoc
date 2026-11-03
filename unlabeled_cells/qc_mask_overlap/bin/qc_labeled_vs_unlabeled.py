@@ -17,7 +17,8 @@ import matplotlib.pyplot as plt
 
 # sc-annotation pipeline checkout whose assets/mito_genes_{hs,mm}.tsv list the chrM genes by Ensembl ID with gene_type
 # (PR #57 branch mito-gene-list-producer until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir).
-# % mito uses the 13 protein-coding genes only: GSE247339.1/.2 carry only mt-Rnr1/2 in Gemma, so their % mito is NA.
+# % mito uses every listed chrM gene present in the sample: the 13 protein-coding genes in most studies, only mt-Rnr1/2 in
+# GSE247339.1/.2. Within-study labeled vs unlabeled comparisons hold; pooling % mito across studies mixes gene sets.
 PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -42,10 +43,10 @@ def sha(p):
     return h.hexdigest()
 
 manifest = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "inputs": {f: sha(f) for f in MITO_FILES},
-            "mito_rule": "ensembl_id, protein-coding chrM genes only (gene_type); NA for samples without them",
-            "samples_without_protein_coding_mito": []}
-_mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
-MITO_IDS = set(_mt.loc[_mt["gene_type"] == "protein-coding", "ensembl_id"])
+            "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
+            "mito_genes_present_by_study": {}, "samples_without_mito_genes": []}
+_mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES]).set_index("ensembl_id")
+MITO_IDS = set(_mt.index)
 rows, cells = [], []
 for s in STUDIES:
     ap = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap] = sha(ap)
@@ -58,10 +59,13 @@ for s in STUDIES:
         umi = np.asarray(X.sum(0)).ravel(); genes = np.diff(X.indptr)
         # percent mito, same rule as qc_utils.flag_mito_genes: Ensembl id (features.tsv column 2) in the chrM list.
         # Gemma symbols for chrM genes are bare names (COX1, ND4), so the old MT/mt/Mt prefix rule found none.
-        mito = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1].isin(MITO_IDS).values
+        fid = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1]
+        mito = fid.isin(MITO_IDS).values
         pct_mito = np.divide(100 * np.asarray(X[mito].sum(0)).ravel(), umi, out=np.zeros(len(umi)), where=umi > 0)
-        if not mito.any():  # e.g. GSE247339.1/.2: only mt-Rnr1/2 in Gemma, so no comparable % mito
-            pct_mito[:] = np.nan; manifest["samples_without_protein_coding_mito"].append(f"{s}/{sid}")
+        present = manifest["mito_genes_present_by_study"].setdefault(s, [])
+        present[:] = sorted(set(present) | set(_mt.loc[fid[mito], "symbol"]))
+        if not mito.any():  # no listed chrM gene: % mito undefined
+            pct_mito[:] = np.nan; manifest["samples_without_mito_genes"].append(f"{s}/{sid}")
         # genes-vs-counts residual, as in qc_utils.get_lm (fit on log1p, per sample)
         lu, lg = np.log1p(umi), np.log1p(genes)
         ok = umi > 0

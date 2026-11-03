@@ -5,9 +5,10 @@ Run: part of main.nf (MAD_SWEEP); standalone: /home/rschwartz/anaconda3/envs/sca
 Reads the raw Gemma mex matrices and author CTAs. Scored samples: non-empty matrix and at least one author label; cells with
 zero counts are dropped, as the pipeline does. Per sample, as in qc_utils.is_outlier (unscaled MAD), each cell gets a MAD
 distance per metric: |x - median| / MAD for log1p UMIs and log1p detected genes (two-sided), (x - median) / MAD for percent
-mitochondrial counts (upper side only; the 13 protein-coding chrM genes by Ensembl ID, gene_type in the pipeline's
-assets/mito_genes_{hs,mm}.tsv). Samples whose Gemma features lack those genes (GSE247339.1/.2, which carry only mt-Rnr1/2) get
-NA % mito and are left out of the mito metric; for them "combined" uses UMI and genes only. A cell is flagged at nmads k when
+mitochondrial counts (upper side only; every chrM gene of the pipeline's assets/mito_genes_{hs,mm}.tsv present in the sample, by Ensembl
+ID: the 13 protein-coding genes in most studies, only mt-Rnr1/2 in GSE247339.1/.2, recorded per study in the manifest).
+Distances are per sample and the TPR/FPR comparison is within study, so the differing gene sets do not mix; a sample with no
+listed chrM gene would get NA % mito and drop out of the mito metric. A cell is flagged at nmads k when
 its distance exceeds k; "combined" flags a cell when any available metric exceeds k, and its score is the largest distance. Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5, genes 5,
 mito 20; combined = any of these). "pipeline_mask" is the full pipeline mask at defaults from QC_COUNTS
 (results/<organism>/qc_counts/<study>_cell_flags.tsv.gz: also the genes-vs-counts band and scrublet).
@@ -65,10 +66,11 @@ def auc(score, unl):
 manifest = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "mito_rule": "ensembl_id",
             "nmads": NMADS, "defaults": DEFAULTS, "fpr_ref": FPR_REF, "skipped_samples": [],
             "inputs": {f: sha(f) for f in MITO_FILES}}
-_mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
-MITO_IDS = set(_mt.loc[_mt["gene_type"] == "protein-coding", "ensembl_id"])
-manifest["mito_rule"] = "ensembl_id, protein-coding chrM genes only (gene_type)"
-manifest["samples_without_protein_coding_mito"] = []  # % mito NA, left out of the mito metric
+_mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES]).set_index("ensembl_id")
+MITO_IDS = set(_mt.index)
+manifest["mito_rule"] = "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample"
+manifest["mito_genes_present_by_study"] = {}
+manifest["samples_without_mito_genes"] = []  # % mito NA, left out of the mito metric
 cells = []
 for s in STUDIES:
     ap_ = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap_] = sha(ap_)
@@ -85,12 +87,15 @@ for s in STUDIES:
             manifest["skipped_samples"].append(f"{s}/{sid}: " + ("empty matrix" if X.nnz == 0 else "no author labels"))
             continue
         for f in ("matrix.mtx.gz", "barcodes.tsv.gz", "features.tsv.gz"): manifest["inputs"][d + f] = sha(d + f)
-        mito = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1].isin(MITO_IDS).values
+        fid = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1]
+        mito = fid.isin(MITO_IDS).values
+        present = manifest["mito_genes_present_by_study"].setdefault(s, [])
+        present[:] = sorted(set(present) | set(_mt.loc[fid[mito], "symbol"]))
         umi = np.asarray(X.sum(0)).ravel(); genes = np.diff(X.indptr)
         keep = umi > 0
         pm = 100 * np.asarray(X[mito].sum(0)).ravel()[keep] / umi[keep]
         if not mito.any():
-            manifest["samples_without_protein_coding_mito"].append(f"{s}/{sid}")
+            manifest["samples_without_mito_genes"].append(f"{s}/{sid}")
         c = pd.DataFrame({"study": s, "sample_id": sid, "cell_id": bc[keep].values, "unlabeled": ~lab[keep],
                           "d_umi": mad_dist(np.log1p(umi[keep])), "d_genes": mad_dist(np.log1p(genes[keep])),
                           "d_mito": mad_dist(pm, upper_only=True) if mito.any() else np.nan})
