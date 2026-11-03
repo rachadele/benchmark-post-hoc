@@ -90,6 +90,17 @@ process THRESHOLD_SWEEP {
     "${params.python} ${projectDir}/bin/threshold_sweep.py --outdir . --figdir . --organism ${params.organism}"
 }
 
+process MAD_SWEEP {
+    // does per-sample MAD QC (UMI, genes, % mito by Ensembl ID, combined) flag author-unlabeled cells? TPR/FPR by nmads, AUC
+    publishDir "${params.outdir}/results/${params.organism}/mad_sweep", mode: 'copy'
+    input:
+    path flags  // <study>_cell_flags.tsv.gz from QC_COUNTS (full pipeline mask at defaults)
+    output:
+    path '*'
+    script:
+    "SC_PIPELINE_DIR=${params.pipeline_dir} ${params.python} ${projectDir}/bin/mad_sweep.py --outdir . --organism ${params.organism} --qc-counts ${params.outdir}/results/${params.organism}/qc_counts"
+}
+
 process LABEL_COVERAGE {
     // cheap screen: share of Gemma barcodes with an author label, every study in the organism's Gemma outdir
     publishDir "${params.outdir}/results/${params.organism}/label_coverage", mode: 'copy'
@@ -108,5 +119,6 @@ workflow {
     }
     flags = QC_COUNTS(Channel.fromList(studies)).flags.collect()
     UNANNOTATED_CELLS(flags)
+    MAD_SWEEP(flags)
     THRESHOLD_SWEEP()
 }
