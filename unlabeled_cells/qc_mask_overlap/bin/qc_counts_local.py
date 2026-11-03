@@ -51,6 +51,8 @@ def read_study(study):
     skipped = []
     for sample_dir in sorted(os.listdir(MEX / study)):
         p = MEX / study / sample_dir
+        if not p.is_dir():  # e.g. mex/GSE214244.1/sample_meta.tsv (added 2026-10-14)
+            continue
         a = sc.read_10x_mtx(p)
         if a.X.nnz == 0:  # all zero count matrix (e.g. GSE214244.1 sample 1161367): MAD is meaningless, skip
             skipped.append({"sample_dir": sample_dir, "n_barcodes": int(a.n_obs), "reason": "all zero count matrix"})
