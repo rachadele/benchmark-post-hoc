@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-11-03T12:54:00",
- "git_commit": "1d772f0ac3761eb44bc858663a4eae1d912690b8",
+ "timestamp": "2026-11-03T13:05:13",
+ "git_commit": "fff6568a1e6c8f11a78ec94a8ae05a4d054962d3",
  "script_uncommitted_changes": false,
  "data_version": {
   "organism": "homo_sapiens",
@@ -13,10 +13,57 @@
  },
  "n_files": 81,
  "files_without_mito_genes": [],
- "mito_rule": "Ensembl ID, protein-coding chrM genes only",
+ "mito_rule": "Ensembl ID, every listed chrM gene present",
  "mito_gene_files": {
   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",
   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_mm.tsv": "927aa13b717fb2dfe355ca9ab595c5aaa74dda4ee2bfc1a854bc7a03b92e276b"
+ },
+ "mito_genes_found_by_study": {
+  "GSE157827": [
+   "ATP6",
+   "ATP8",
+   "COX1",
+   "COX2",
+   "COX3",
+   "CYTB",
+   "ND1",
+   "ND2",
+   "ND3",
+   "ND4",
+   "ND4L",
+   "ND5",
+   "ND6"
+  ],
+  "GSE211870": [
+   "ATP6",
+   "ATP8",
+   "COX1",
+   "COX2",
+   "COX3",
+   "CYTB",
+   "ND1",
+   "ND2",
+   "ND3",
+   "ND4",
+   "ND4L",
+   "ND5",
+   "ND6"
+  ],
+  "GSE237718": [
+   "ATP6",
+   "ATP8",
+   "COX1",
+   "COX2",
+   "COX3",
+   "CYTB",
+   "ND1",
+   "ND2",
+   "ND3",
+   "ND4",
+   "ND4L",
+   "ND5",
+   "ND6"
+  ]
  },
  "mito_genes_found": [
   "ATP6",
