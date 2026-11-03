@@ -95,9 +95,10 @@ def frac_panel(ax):
             f = D[o]["frac"][D[o]["frac"].method == m]
             ax.scatter(f.frac_unlabeled, f.mean_macro_f1, s=12, marker=SHAPE[o], color=COL[m], alpha=0.6, edgecolor="none", zorder=2)
             k = D[o]["fcorr"].set_index("method").loc[m]
-            xs = np.array([f.frac_unlabeled.min(), f.frac_unlabeled.max()])
-            ax.plot(xs, k.ols_intercept + k.ols_slope * xs, color=COL[m], lw=1.4, ls=LS[o], zorder=3)
-    ax.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
+            xs = np.linspace(f.frac_unlabeled.min(), f.frac_unlabeled.max(), 50)
+            ys = k.ols_intercept + k.ols_slope * xs
+            ax.plot(xs[ys <= 1], ys[ys <= 1], color=COL[m], lw=1.4, ls=LS[o], zorder=3)  # F1 cannot exceed 1
+    ax.set(xlim=(0, 1), ylim=(0.5, 1.04), xticks=[0, 0.5, 1], yticks=[0.5, 0.75, 1])
     ax.set_xlabel("Fraction of sample\nunlabeled"); ax.set_ylabel("Labeled-cell macro F1\n(threshold 0)")
 
 
@@ -139,13 +140,14 @@ def dots_block(fig, sub):
     axes = [fig.add_subplot(g[0, i]) for i in range(4)]
     y = np.arange(len(t))[::-1]
     for ax, col, lab, lim in zip(axes[:3], ("umi_log2", "genes_log2", "mito_diff"),
-                                 ("UMI\n(log2 ratio)", "Genes\n(log2 ratio)", "% mito\n(difference)"), (3.4, 2.4, None)):
+                                 ("UMI\n(log2 ratio)", "Genes\n(log2 ratio)", "% mito\n(difference)"), (None, None, None)):
         v = t[col].values
+        T = max(1, np.floor(np.abs(v).max()))
         ax.axvline(0, color="#888888", lw=1)
         ax.hlines(y, 0, v, color="#999999", lw=1)
-        ax.scatter(v, y, s=30, color=np.where(v > 0, "#B2182B", "#2166AC"), zorder=3, edgecolor="black", lw=0.4)
-        L = lim or max(0.5, np.ceil(np.abs(v).max() * 2) / 2)
-        ax.set_xlim(-L, L); ax.set_xticks([-np.floor(L), 0, np.floor(L)] if np.floor(L) > 0 else [-L / 2, 0, L / 2])
+        ax.scatter(v, y, s=30, color=np.where(v > 0.05 * T, "#B2182B", np.where(v < -0.05 * T, "#2166AC", "#BBBBBB")), zorder=3, edgecolor="black", lw=0.4)
+        L = max(T, np.abs(v).max()) * 1.15
+        ax.set_xlim(-L, L); ax.set_xticks([-T, 0, T])
         ax.set_xlabel(lab); ax.set_ylim(-0.6, len(t) - 0.4)
     ax = axes[3]
     ax.axvline(0.5, ls=":", color="#888888", lw=1)
@@ -179,43 +181,46 @@ def bins_block(fig, sub):
     return axes
 
 
-fig_h = {"auc": 150, "dots": 175, "bins": 150, "both": 225}[args.qc]
+# Layout in mm from the top of the page: (top, bottom) of each row.
+ROWS = {"auc": [(31, 75), (99, 135)], "dots": [(31, 71), (95, 155)], "bins": [(31, 71), (103, 137)],
+        "both": [(31, 71), (95, 155), (187, 221)]}[args.qc]
+fig_h = ROWS[-1][1] + 19
 fig = plt.figure(figsize=(fs.FULL_W, fig_h * fs.MM))
 W, H = fig.get_size_inches()
-panels = []
+
+
+def row(i, n, left, right, wspace, **kw):
+    t, b = ROWS[i]
+    g = fig.add_gridspec(1, n, left=left, right=right, top=1 - t / fig_h, bottom=1 - b / fig_h, wspace=wspace, **kw)
+    return g
+
+
+def label(ax, s, x_mm):
+    fs.letter(fig, x_mm * fs.MM, ax.get_position().y1 * H + 0.22, s)
+
+
 if args.qc == "auc":
-    gs = fig.add_gridspec(2, 2, left=0.11, right=0.98, bottom=0.085, top=0.80, wspace=0.42, hspace=0.62)
-    axA, axB, axC, axD = (fig.add_subplot(gs[i, j]) for i in range(2) for j in range(2))
+    g = [row(0, 2, 0.13, 0.96, 0.55), row(1, 2, 0.13, 0.96, 0.55)]
+    axA, axB, axC, axD = (fig.add_subplot(g[i][0, j]) for i in range(2) for j in range(2))
     roc_panel(axA); f1_panel(axB); auc_qc_panel(axC); frac_panel(axD)
-    panels = [(axA, "A"), (axB, "B"), (axC, "C"), (axD, "D")]
-    top = 0.80
+    for ax, s_ in ((axA, "A"), (axC, "C")):
+        label(ax, s_, 1)
+    for ax, s_ in ((axB, "B"), (axD, "D")):
+        label(ax, s_, ax.get_position().x0 * W / fs.MM - 30)
 else:
-    nrow = 3 if args.qc == "both" else 2
-    hr = {"dots": [1, 1.25], "bins": [1, 0.9], "both": [1, 1.25, 0.9]}[args.qc]
-    top = {"dots": 0.81, "bins": 0.79, "both": 0.86}[args.qc]
-    gs = fig.add_gridspec(nrow, 1, left=0.04, right=0.98, bottom={"dots": 0.07, "bins": 0.09, "both": 0.055}[args.qc], top=top,
-                          hspace={"dots": 0.75, "bins": 0.7, "both": 0.62}[args.qc], height_ratios=hr)
-    g0 = gs[0].subgridspec(1, 3, wspace=0.62)
-    axA, axB, axC = (fig.add_subplot(g0[0, i]) for i in range(3))
-    for ax in (axA, axB, axC):
-        p = ax.get_position(); ax.set_position([p.x0 + 0.07, p.y0, p.width - 0.012, p.height])
+    g = row(0, 3, 0.115, 0.965, 0.75)
+    axA, axB, axC = (fig.add_subplot(g[0, i]) for i in range(3))
     roc_panel(axA); f1_panel(axB); frac_panel(axC)
-    panels = [(axA, "A"), (axB, "B"), (axC, "C")]
-    row = 1
+    label(axA, "A", 1)
+    for ax, s_ in ((axB, "B"), (axC, "C")):
+        label(ax, s_, ax.get_position().x0 * W / fs.MM - 30)
+    r = 1
     if args.qc in ("dots", "both"):
-        dax, dtab = dots_block(fig, gs[row])
-        for ax in dax:
-            p = ax.get_position(); ax.set_position([0.23 + (p.x0 - 0.04) * 0.75 / 0.94, p.y0, p.width * 0.75 / 0.94, p.height])
-        panels.append((dax[0], "D")); row += 1
+        dax, dtab = dots_block(fig, row(r, 1, 0.30, 0.965, 0)[0])
+        label(dax[0], "D", 1); r += 1
     if args.qc in ("bins", "both"):
-        bax = bins_block(fig, gs[row])
-        for ax in bax:
-            p = ax.get_position(); ax.set_position([0.13 + (p.x0 - 0.04) * 0.84 / 0.94, p.y0, p.width * 0.84 / 0.94, p.height])
-        panels.append((bax[0], "E" if args.qc == "both" else "D"))
-for ax, s in panels:
-    pos = ax.get_position()
-    x = 0.005 * W if (args.qc != "auc" and s in "DE") else pos.x0 * W - 0.68
-    fs.letter(fig, x, pos.y1 * H + 0.25, s)
+        bax = bins_block(fig, row(r, 1, 0.16, 0.80, 0)[0])
+        label(bax[0], "E" if args.qc == "both" else "D", 1)
 
 auc = {o: D[o]["conf"][D[o]["conf"].study == "all"].set_index("method").auc_unlabeled_lower for o in ORGS}
 h = [Line2D([], [], color=COL[m], lw=2, label=f"{NAME[m]} (AUC {auc['homo_sapiens'][m]:.2f} human, {auc['mus_musculus'][m]:.2f} mouse)") for m in METHODS]
