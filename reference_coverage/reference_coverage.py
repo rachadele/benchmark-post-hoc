@@ -35,6 +35,7 @@ ORGS = {
 REFS = str(ROOT) + "/annotation-benchmark/data/refs_scvi/{org}/2024-07-01/brain/dataset_id/sub_{sub}/refs"
 RANKER = ROOT / "evaluation_summary.nf/bin/plot_config_ranking.py"
 SCHEMES = ["baseline", "shared", "penalized"]
+PLOT_SCHEMES = ["baseline", "penalized"]  # Figure S5 shows the default and the coverage penalty; shared stays in ranking.tsv
 METHODS = {"scvi_rf": "scVI + RF", "scvi_knn": "scVI + kNN", "seurat": "Seurat"}
 COLORS = {"baseline": "#7F7F7F", "shared": "#0072B2", "penalized": "#E69F00"}
 SCHEME_NAMES = {"baseline": "Own types", "shared": "Shared types", "penalized": "Missing types F1 = 0"}
@@ -52,7 +53,7 @@ def plot_figure(rank, out_dir, sub):
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
     import figstyle as fs
     from matplotlib.lines import Line2D
-    r = rank[(rank.key == "subclass") & (rank.subsample_ref == sub)]
+    r = rank[(rank.key == "subclass") & (rank.subsample_ref == sub) & rank.scheme.isin(PLOT_SCHEMES)]
     orders = {org: r[(r.organism == org) & (r.scheme == "penalized")].groupby("reference").mean_macro_f1.mean()
               .sort_values().index for org in ORGS}
     row_h, left, right, top, bottom, gap, vgap = 0.27, 1.6, 0.36, 0.42, 0.62, 0.12, 0.22
@@ -70,9 +71,9 @@ def plot_figure(rank, out_dir, sub):
         for j, meth in enumerate(METHODS):
             ax = fig.add_axes([(left + j * (pw + gap)) / W, y0 / H, pw / W, hs[org] / H])
             ro = r[(r.organism == org) & (r.method == meth)]
-            for k, scheme in enumerate(SCHEMES):
+            for k, scheme in enumerate(PLOT_SCHEMES):
                 g = ro[ro.scheme == scheme].set_index("reference").loc[order]
-                y = np.arange(len(order)) + (1 - k) * 0.25
+                y = np.arange(len(order)) + (0.5 - k) * 0.3
                 ax.errorbar(g.mean_macro_f1, y, xerr=[g.mean_macro_f1 - g.ci_lo, g.ci_hi - g.mean_macro_f1],
                             fmt="o", color=COLORS[scheme], ms=3.5, lw=1.0, capsize=0)
             ax.set_ylim(-0.55, len(order) - 0.45)
@@ -92,8 +93,8 @@ def plot_figure(rank, out_dir, sub):
                 ax.set_xlabel("Mean subclass macro F1 across studies")
             axes.append(ax)
         y0 -= vgap
-    fig.legend(handles=[Line2D([], [], color=COLORS[s], marker="o", ms=4, lw=1.0, label=SCHEME_NAMES[s]) for s in SCHEMES],
-               loc="upper center", bbox_to_anchor=(0.5, 1 - 0.02 / H), ncol=3, borderaxespad=0, columnspacing=1.5)
+    fig.legend(handles=[Line2D([], [], color=COLORS[s], marker="o", ms=4, lw=1.0, label=SCHEME_NAMES[s]) for s in PLOT_SCHEMES],
+               loc="upper center", bbox_to_anchor=(0.5, 1 - 0.02 / H), ncol=2, borderaxespad=0, columnspacing=1.5)
     fs.save(fig, out_dir / "fig_reference_coverage.png", qa_json=out_dir / "fig_reference_coverage_layout_qa.json",
             title_axes=axes)
 

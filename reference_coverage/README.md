@@ -14,7 +14,7 @@ In human, types missing from SEA-AD DLPFC (immune, pericyte, SMC, T cell) held 0
 
 ![](fig_reference_coverage.png)
 
-Figure. Mean subclass macro F1 per reference under the baseline, shared-type and coverage-penalized schemes, per method and organism (bars: bootstrap 95% intervals over studies).
+Figure. Mean subclass macro F1 per reference under the baseline and coverage-penalized schemes (the shared-type scheme stays in `ranking.tsv`), per method and organism (bars: bootstrap 95% intervals over studies).
 
 ## Absent author types
 
