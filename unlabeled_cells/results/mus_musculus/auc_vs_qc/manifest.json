@@ -1,0 +1,13 @@
+{
+ "timestamp": "2026-11-02T18:09:04",
+ "git_commit": "7da5b0f0664b13d6647d9686409d42d1bfb4d0ba",
+ "script_uncommitted_changes": false,
+ "data_version": {
+  "qc_table": "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv",
+  "qc_repo_commit": "8f93cf01cd4a545313c97d50409fa2f19b9c0bbc"
+ },
+ "inputs": {
+  "confidence_distribution.tsv": "234bab3fd8154d212b205bc8c25da79b33bf1a12d4c94ce58bdf5eae703bef53",
+  "/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv": "4e38e417ffc23e8d7cdbaf8794074ae78cc4cbf9a58b4bd234a031962f0978a4"
+ }
+}
