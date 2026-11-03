@@ -8,7 +8,11 @@ Blue boxes are inputs made elsewhere, green boxes are `main.nf` processes (one s
 
 ## Results
 
-Results live in `results/<organism>/<analysis>/`, all built from raw Gemma counts (get_gemma_data mex), author labels and QC masks from `results/<organism>/qc_counts/` (QC_COUNTS). The analyses are `qc_counts/` (QC masks), `label_coverage/` (share of barcodes with labels), `qc_labeled_vs_unlabeled/` (quality of unlabeled cells), `unannotated/` (QC mask overlap), `threshold_sweep/` and, for mouse only, `paper_counts/`. Each folder holds its tables, a `figures/` folder and a `manifest.json` (input sha256s, git commit, data version). Study sets are in `bin/studies.py`: the seven mouse benchmark studies, and the four human benchmark studies with unlabeled barcodes. `results/mus_musculus/README.md` has the inputs per analysis and the figure captions.
+Results live in `results/<organism>/<analysis>/`, all built from raw Gemma counts (get_gemma_data mex), author labels and QC masks from `results/<organism>/qc_counts/` (QC_COUNTS). The analyses are `qc_counts/` (QC masks), `label_coverage/` (share of barcodes with labels), `qc_labeled_vs_unlabeled/` (quality of unlabeled cells), `unannotated/` (QC mask overlap), `threshold_sweep/`, `mad_sweep/` (MAD QC flags of unlabeled vs labeled cells), `mito_fix_delta/` (old vs new mito rule) and, for mouse only, `paper_counts/`. Each folder holds its tables, a `figures/` folder and a `manifest.json` (input sha256s, git commit, data version). Study sets are in `bin/studies.py`: the seven mouse benchmark studies, and the four human benchmark studies with unlabeled barcodes. `results/mus_musculus/README.md` has the inputs per analysis and the figure captions.
+
+## Mitochondrial genes
+
+Gemma uses bare symbols for chrM genes (COX1, ND4), so the old MT/mt/Mt prefix rule found none. We computed % mito from the 13 protein-coding chrM genes by Ensembl ID (pipeline `assets/mito_genes_{hs,mm}.tsv`). GSE247339.1/.2 have only mt-Rnr1/2 in Gemma, so their % mito is NA and the MAD sweep omits them from the mito metric. QC_COUNTS uses the pipeline's rule (all chrM genes), so its GSE247339 mito flags count rRNA only.
 
 ## Run
 

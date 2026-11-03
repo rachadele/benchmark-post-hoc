@@ -15,8 +15,9 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.ticker
 import matplotlib.pyplot as plt
 
-# sc-annotation pipeline checkout whose assets/mito_genes_{hs,mm}.tsv list the chrM genes by Ensembl ID
-# (PR #56 branch fix/mito-genes-by-ensembl until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir)
+# sc-annotation pipeline checkout whose assets/mito_genes_{hs,mm}.tsv list the chrM genes by Ensembl ID with gene_type
+# (PR #57 branch mito-gene-list-producer until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir).
+# % mito uses the 13 protein-coding genes only: GSE247339.1/.2 carry only mt-Rnr1/2 in Gemma, so their % mito is NA.
 PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -41,8 +42,10 @@ def sha(p):
     return h.hexdigest()
 
 manifest = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "inputs": {f: sha(f) for f in MITO_FILES},
-            "mito_rule": "ensembl_id"}
-MITO_IDS = set(pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])["ensembl_id"])
+            "mito_rule": "ensembl_id, protein-coding chrM genes only (gene_type); NA for samples without them",
+            "samples_without_protein_coding_mito": []}
+_mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
+MITO_IDS = set(_mt.loc[_mt["gene_type"] == "protein-coding", "ensembl_id"])
 rows, cells = [], []
 for s in STUDIES:
     ap = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap] = sha(ap)
@@ -56,8 +59,9 @@ for s in STUDIES:
         # percent mito, same rule as qc_utils.flag_mito_genes: Ensembl id (features.tsv column 2) in the chrM list.
         # Gemma symbols for chrM genes are bare names (COX1, ND4), so the old MT/mt/Mt prefix rule found none.
         mito = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1].isin(MITO_IDS).values
-        if not mito.any(): print(s, sid, "WARNING: no chrM genes in features.tsv", flush=True)
         pct_mito = np.divide(100 * np.asarray(X[mito].sum(0)).ravel(), umi, out=np.zeros(len(umi)), where=umi > 0)
+        if not mito.any():  # e.g. GSE247339.1/.2: only mt-Rnr1/2 in Gemma, so no comparable % mito
+            pct_mito[:] = np.nan; manifest["samples_without_protein_coding_mito"].append(f"{s}/{sid}")
         # genes-vs-counts residual, as in qc_utils.get_lm (fit on log1p, per sample)
         lu, lg = np.log1p(umi), np.log1p(genes)
         ok = umi > 0
@@ -71,7 +75,7 @@ for s in STUDIES:
         for name, v in (("umi", umi), ("genes", genes), ("pct_mito", pct_mito), ("genes_counts_resid", resid)):
             for grp, m in (("labeled", lab), ("unlabeled", ~lab)):
                 for p in (10, 50, 90):
-                    r[f"{name}_{grp}_p{p}"] = float(np.percentile(v[m], p)) if m.any() else np.nan
+                    r[f"{name}_{grp}_p{p}"] = float(np.percentile(v[m], p)) if m.any() and not np.isnan(v[m]).all() else np.nan
         rows.append(r)
         cells.append(pd.DataFrame({"study": s, "labeled": lab, "umi": umi, "genes": genes, "pct_mito": pct_mito,
                                    "genes_counts_resid": resid}))

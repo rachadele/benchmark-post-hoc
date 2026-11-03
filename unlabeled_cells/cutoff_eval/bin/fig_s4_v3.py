@@ -8,6 +8,9 @@ Reads, per organism, from results/<organism>/:
   s4_restricted/f1_by_threshold.tsv                                       (B: labeled-cell subclass macro F1 by threshold, mean over queries)
   qc_distribution/qc_per_cell.tsv.gz                                      (C: per-cell UMI, genes, % mito; nuclei per study)
 and results/manuscript_figure/optimal_threshold.tsv (Youden-optimal threshold per study; bin/optimal_threshold.py).
+D (with --mad): qc_mask_overlap/results/<organism>/mad_sweep/mad_sweep.tsv (bin/mad_sweep.py there): per-sample MAD QC on UMI,
+genes, % mito (chrM genes by Ensembl ID) and their combination, nmads 1 to 5 in steps of 0.5; median over the Figure S4
+studies of the fraction of unlabeled and of labeled cells flagged, on panel A's axes; circles at the pipeline defaults.
 A: curve per classifier and organism, squares at threshold 0.5. B: macro F1 by threshold with each curve's pooled AUC printed
 at its end; the dot marks the median across studies of the Youden-optimal threshold (F1 read off the curve; past the last
 scored threshold, 0.95, the curve's last value) and the bar its range across studies (3 human, 7 mouse). C: QC per cell, boxes with each study weighted
@@ -29,6 +32,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
 ap.add_argument("--png", default="/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS4_v3.png")
+ap.add_argument("--mad", action="store_true", help="add panel D (MAD QC sweep) next to A")
+ap.add_argument("--tag", default="v3", help="suffix of layout_qa_<tag>.json and manifest_<tag>.json")
 a = ap.parse_args()
 
 ORGS = {"homo_sapiens": "Human", "mus_musculus": "Mouse"}
@@ -40,6 +45,10 @@ for o in ORGS:
                  "qc": "qc_distribution/qc_per_cell.tsv.gz"}.items():
         INPUTS[f"{o}/{k}"] = f"{ROOT}/results/{o}/{v}"
 INPUTS["opt"] = f"{ROOT}/results/manuscript_figure/optimal_threshold.tsv"
+MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results"
+if a.mad:
+    for o in ORGS:
+        INPUTS[f"{o}/mad"] = f"{MAD_ROOT}/{o}/mad_sweep/mad_sweep.tsv"
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -65,7 +74,7 @@ def letter(ax, s, x_mm=1):
 
 
 LS = {"homo_sapiens": "--", "mus_musculus": "-"}
-gA = row(0, 2, 0.11, 0.87, 0.34, width_ratios=[1, 1.75])
+gA = row(0, 3, 0.11, 0.87, 0.5, width_ratios=[1, 1, 1.6]) if a.mad else row(0, 2, 0.11, 0.87, 0.34, width_ratios=[1, 1.75])
 # A: caught vs lost as the threshold increases, square at 0.5
 ax = fig.add_subplot(gA[0, 0])
 for o in ORGS:
@@ -78,8 +87,28 @@ ax.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
 ax.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
 ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\ncalled unknown"); letter(ax, "A")
 
+# D: MAD QC sweep on A's axes. Median over studies (Figure S4 set) at each nmads; circle at the pipeline defaults.
+# Metric colours: Okabe-Ito colours that manuscript_palette.tsv does not assign to classifiers (no QC-metric level there yet)
+MCOL = {"umi": "#56B4E9", "genes": "#CC79A7", "mito": "#D55E00", "combined": "#000000"}
+MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "combined": "Any of the three"}
+if a.mad:
+    axD = fig.add_subplot(gA[0, 1])
+    for o in ORGS:
+        t = R(f"{o}/mad")
+        t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4")]
+        for mt in MCOL:
+            sw = t[(t.metric == mt) & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
+            med = sw.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index()
+            axD.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL[mt], lw=1.6, ls=LS[o])
+            dft = t[(t.metric == mt) & (t.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
+            axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
+    axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
+    axD.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
+    axD.set_xlabel("Labeled cells\nflagged by QC"); axD.set_ylabel("Unlabeled cells\nflagged by QC")
+    letter(axD, "D", axD.get_position().x0 * W / fs.MM - 22)
+
 # B: labeled-cell macro F1 by threshold; AUC at each curve end; Youden optimum (median, min to max across studies)
-ax = fig.add_subplot(gA[0, 1])
+ax = fig.add_subplot(gA[0, 2 if a.mad else 1])
 ends = []
 for o in ORGS:
     auc = D[o]["conf"].set_index("method").auc_unlabeled_lower
@@ -142,11 +171,14 @@ h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label="Threshold 0.5 (A)"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar) (B)"),
+      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label="Pipeline default nmads (D)")] if a.mad else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled (C)"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled (C)")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
-fig.legend(handles=h, loc="upper left", ncol=2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
+if a.mad:  # QC metrics of D join the classifier legend
+    h = h[:3] + [Line2D([], [], color=MCOL[mt], lw=2, label=f"{MNAME[mt]} (D)") for mt in MCOL] + h[3:]
+fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
 fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25)
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
            title="Dot area: nuclei in the group (C)", frameon=False)
@@ -155,7 +187,7 @@ hs = [Line2D([], [], marker="o", ls="", markerfacecolor=c, markeredgecolor="blac
 fig.legend(handles=hs, loc="lower center", ncol=4, bbox_to_anchor=(0.5, 13 / FH), handletextpad=0.2, columnspacing=0.8, labelspacing=0.3,
            title="Study median (C)", frameon=False)
 
-qa = fs.save(fig, a.png, qa_json=f"{a.outdir}/layout_qa_v3.json")
+qa = fs.save(fig, a.png, qa_json=f"{a.outdir}/layout_qa_{a.tag}.json")
 
 
 def sha(p):
@@ -169,5 +201,5 @@ git = lambda *x: subprocess.run(["git", "-C", ROOT, *x], capture_output=True, te
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "git_commit": git("rev-parse", "HEAD"),
            "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__))),
            "inputs": {p: sha(p) for p in INPUTS.values()}, "output": a.png, "output_sha256": sha(a.png), "layout_qa": qa},
-          open(f"{a.outdir}/manifest_v3.json", "w"), indent=1)
+          open(f"{a.outdir}/manifest_{a.tag}.json", "w"), indent=1)
 print(json.dumps(qa))

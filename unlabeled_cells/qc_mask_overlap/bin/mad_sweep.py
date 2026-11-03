@@ -5,9 +5,10 @@ Run: part of main.nf (MAD_SWEEP); standalone: /home/rschwartz/anaconda3/envs/sca
 Reads the raw Gemma mex matrices and author CTAs. Scored samples: non-empty matrix and at least one author label; cells with
 zero counts are dropped, as the pipeline does. Per sample, as in qc_utils.is_outlier (unscaled MAD), each cell gets a MAD
 distance per metric: |x - median| / MAD for log1p UMIs and log1p detected genes (two-sided), (x - median) / MAD for percent
-mitochondrial counts (upper side only; chrM genes by Ensembl ID from the pipeline's assets/mito_genes_{hs,mm}.tsv). A cell is
-flagged at nmads k when its distance exceeds k; "combined" flags a cell when any of the three metrics exceeds k, and its score
-is the largest of the three distances. Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5, genes 5,
+mitochondrial counts (upper side only; the 13 protein-coding chrM genes by Ensembl ID, gene_type in the pipeline's
+assets/mito_genes_{hs,mm}.tsv). Samples whose Gemma features lack those genes (GSE247339.1/.2, which carry only mt-Rnr1/2) get
+NA % mito and are left out of the mito metric; for them "combined" uses UMI and genes only. A cell is flagged at nmads k when
+its distance exceeds k; "combined" flags a cell when any available metric exceeds k, and its score is the largest distance. Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5, genes 5,
 mito 20; combined = any of these). "pipeline_mask" is the full pipeline mask at defaults from QC_COUNTS
 (results/<organism>/qc_counts/<study>_cell_flags.tsv.gz: also the genes-vs-counts band and scrublet).
 TPR = unlabeled cells flagged / unlabeled cells; FPR = labeled cells flagged / labeled cells (as Figure S4A: unlabeled vs
@@ -64,7 +65,10 @@ def auc(score, unl):
 manifest = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "mito_rule": "ensembl_id",
             "nmads": NMADS, "defaults": DEFAULTS, "fpr_ref": FPR_REF, "skipped_samples": [],
             "inputs": {f: sha(f) for f in MITO_FILES}}
-MITO_IDS = set(pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])["ensembl_id"])
+_mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
+MITO_IDS = set(_mt.loc[_mt["gene_type"] == "protein-coding", "ensembl_id"])
+manifest["mito_rule"] = "ensembl_id, protein-coding chrM genes only (gene_type)"
+manifest["samples_without_protein_coding_mito"] = []  # % mito NA, left out of the mito metric
 cells = []
 for s in STUDIES:
     ap_ = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap_] = sha(ap_)
@@ -85,9 +89,11 @@ for s in STUDIES:
         umi = np.asarray(X.sum(0)).ravel(); genes = np.diff(X.indptr)
         keep = umi > 0
         pm = 100 * np.asarray(X[mito].sum(0)).ravel()[keep] / umi[keep]
+        if not mito.any():
+            manifest["samples_without_protein_coding_mito"].append(f"{s}/{sid}")
         c = pd.DataFrame({"study": s, "sample_id": sid, "cell_id": bc[keep].values, "unlabeled": ~lab[keep],
                           "d_umi": mad_dist(np.log1p(umi[keep])), "d_genes": mad_dist(np.log1p(genes[keep])),
-                          "d_mito": mad_dist(pm, upper_only=True)})
+                          "d_mito": mad_dist(pm, upper_only=True) if mito.any() else np.nan})
         c["d_combined"] = c[["d_umi", "d_genes", "d_mito"]].max(axis=1)
         c["pipeline_mask"] = mask.reindex(pd.MultiIndex.from_arrays([c.sample_id, c.cell_id])).values
         cells.append(c)
@@ -108,13 +114,18 @@ def flags(t, metric, k):
 rows, aucs = [], []
 groups = [(s, t) for s, t in c.groupby("study", sort=False)] + [("pooled_fig_s4", c[~c.study.isin(FIG_S4_EXCLUDE)])]
 for s, t in groups:
-    u = t.unlabeled.values
+    t_all = t
     for metric in METRICS:
+        t = t_all[t_all.d_mito.notna()] if metric == "mito" else t_all
+        if t.empty:  # no protein-coding chrM genes in this study
+            continue
+        u = t.unlabeled.values
         for k in NMADS + ["default"]:
             m = flags(t, metric, k).values
             rows.append({"study": s, "metric": metric, "nmads": k, "n_labeled": int((~u).sum()), "n_unlabeled": int(u.sum()),
                          "tpr_unlabeled_flagged": m[u].mean(), "fpr_labeled_flagged": m[~u].mean()})
         aucs.append({"study": s, "metric": metric, "auc_unlabeled_higher": auc(t[f"d_{metric}"].values, u)})
+    t = t_all; u = t.unlabeled.values
     m = t.pipeline_mask.values
     rows.append({"study": s, "metric": "pipeline_mask", "nmads": "default", "n_labeled": int((~u).sum()),
                  "n_unlabeled": int(u.sum()), "tpr_unlabeled_flagged": m[u].mean(), "fpr_labeled_flagged": m[~u].mean()})
