@@ -93,7 +93,7 @@ ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\n
 # MAD QC sweep (panel B with --mad) on A's axes. Median over studies (Figure S4 set) at each nmads; circle at the pipeline defaults.
 # Metric colours: Okabe-Ito colours that manuscript_palette.tsv does not assign to classifiers (no QC-metric level there yet)
 MCOL = {"umi": "#56B4E9", "genes": "#CC79A7", "mito": "#D55E00", "combined": "#000000"}
-MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "combined": "Any of the three"}
+MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "combined": "Combined"}
 if a.mad:
     axD = fig.add_subplot(gA[0, 1])
     for o in ORGS:
@@ -173,7 +173,7 @@ h = [Line2D([], [], color=COL[m], lw=2, label=NAME[m]) for m in METHODS]
 h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo_sapiens" else "o", ms=5, label=ORGS[o]) for o in ORGS]
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
-             label="Optimal threshold across studies:\nmedian (dot), min to max (bar) ({L['f1']})"),
+             label=f"Optimal threshold across studies:\nmedian (dot), min to max (bar) ({L['f1']})"),
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})")]
