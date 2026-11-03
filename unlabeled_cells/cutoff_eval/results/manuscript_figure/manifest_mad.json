@@ -1,0 +1,28 @@
+{
+ "timestamp": "2026-11-03T14:01:22",
+ "git_commit": "4ab6c76913da7c44d3b39443c3e233de6a04466c",
+ "script_uncommitted_changes": false,
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/roc.tsv": "91b26285291564cdc9a995f44df255e286a74f64e9c22bde334006464042e5e1",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/auc.tsv": "89c44a093c0e363b4f4b9b40fbdb86724e25215c37cc7e60a325f2fd2f5e94b3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/f1_by_threshold.tsv": "cd5c6b5d835a27fd4664536bacafd0cf9a5398d959902ef2ba8f0ed8cfe0c7e0",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/qc_distribution/qc_per_cell.tsv.gz": "d8efa6365ac9d91dae2f125d1baf59983a5c16ba9d59700ca2d9ba620916aac3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/s4_restricted/roc.tsv": "58dff13ea7a62126013980fe00fdcbde47b742e9c2da9ebb072bd2eb3735df25",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/s4_restricted/auc.tsv": "5ac882c66cb0af785f9cb0ca290f6951139cc728f00341814c9fa4464dc59d2d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/s4_restricted/f1_by_threshold.tsv": "e23f62b2e0788165c542e9ecdd5f01f683bde7a868472c63e50b73218564431d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/qc_distribution/qc_per_cell.tsv.gz": "77c78d9c79fedb6a7eef7b57fc6b61669ed9d32078a88a303587e97ed3a36bdd",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/optimal_threshold.tsv": "b43a5c7e5b3bc5a994fa9dc1f78f9efc679953e2682abe4b17dc5b52ebc01220",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep/mad_sweep.tsv": "6428fd5eb8c82b022aec89817ece3730bb4a4eb1bdc09ae0f11b6137c436ab72",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep/mad_sweep.tsv": "a870f7d6320bfc746dae4e62ef79c1e1a5368fe5026eb61781cb6c6caeb9ece5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228"
+ },
+ "output": "/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS4_mad.png",
+ "output_sha256": "052f4b215bb5ec68a25a5145d7507ebfbe0f40a3b6e51859364bececed49cad3",
+ "layout_qa": {
+  "n_text": 83,
+  "width_mm": 183.0,
+  "height_mm": 204.0,
+  "failures": []
+ }
+}
