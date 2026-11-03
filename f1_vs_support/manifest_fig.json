@@ -1,16 +1,16 @@
 {
- "script": "f1_vs_support/fig_f1_vs_support.py",
- "git_commit": "892024369a41",
+ "script": "f1_vs_support/fig_fig3c.py",
+ "git_commit": "94130e4b5c3d",
  "data_version": "census 2024-07-01",
- "run_at": "2026-11-03T14:05:19-07:00",
+ "run_at": "2026-11-03T15:54:50-07:00",
  "inputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/f1_vs_support_points.tsv.gz": "f7847533e55078f8a695f60145d267d8b7ccb27f7ae02f468abb28e4a8834b30",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/f1_vs_support_spearman.tsv": "67076ca9ca7b99213374c4496810786979fd2a8c8900427b197201c872051dcf",
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/combined_orgs/split_taxonomy/celltype_cutoff_heatmap.png": "5c71d7212761d9a2cb3b6bd47b0145c1f28db3c28b001abd32ddacf4ec3796e9"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/combined_orgs/split_taxonomy/study_variance_production.png": "3fba90fe8f3cc91600624de9ee0f3355f5da6ef4e4f19de139b04a26bc689ba1"
  },
  "outputs": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/fig_f1_vs_support.png": "d206f0326814a4c65a672dd51bda6ddd10125cdd795ac6cbab52037f3dc6c2c3",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/fig_s3_combined.png": "92e4d5b38774dee1f0c122b07f1bef9e11c33346dafe803e426376a1341d1d5a"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/fig_fig3c.png": "101e47d18dab0339b5710ad12d90c93cdd6a2d94eb56298985430fdd4917a08a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/fig3_combined.png": "d1961f39605c197c536afe379a8a73feb0ce8a40a9b09a0238d6455b2bddbe4d"
  },
  "panel_c_resized": false
 }
