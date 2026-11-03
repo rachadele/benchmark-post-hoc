@@ -1,0 +1,167 @@
+#!/usr/bin/env python
+"""sc-manuscript Figure S4, draft v3: author-unlabeled cells under a confidence threshold, human and mouse.
+
+Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/fig_s4_v3.py [--png P]
+Reads, per organism, from results/<organism>/:
+  confidence_distribution/confidence_roc.tsv, confidence_distribution.tsv  (A: unlabeled vs labeled cells called unknown; pooled AUC)
+  cutoff_tradeoff/cutoff_tradeoff.tsv                                     (B: labeled-cell subclass macro F1 by threshold, mean over queries)
+  unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1.tsv                   (C: labeled and unlabeled nuclei per study)
+  qc_distribution/qc_per_cell.tsv.gz                                      (D: per-cell UMI, genes, % mito)
+and results/manuscript_figure/optimal_threshold.tsv (Youden-optimal threshold per study; bin/optimal_threshold.py).
+A: curve per classifier and organism, squares at threshold 0.5. B: macro F1 by threshold with each curve's pooled AUC printed
+at its end; the dot marks the median across studies of the Youden-optimal threshold (F1 read off the curve; past the last
+scored threshold, 0.95, the curve's last value) and the bar its range across studies (3 human, 7 mouse). C: nuclei per study. D: QC per cell,
+each study weighted equally (2,000 cells per study and group).
+Writes the PNG, layout_qa_v3.json and manifest_v3.json (input sha256s, git commit) to --outdir.
+"""
+import argparse, datetime, hashlib, json, os, subprocess, sys
+import numpy as np, pandas as pd
+
+BPH = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc"
+sys.path.insert(0, BPH)
+import figstyle as fs  # noqa: E402
+import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.lines import Line2D  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ap = argparse.ArgumentParser()
+ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
+ap.add_argument("--png", default="/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS4_v3.png")
+a = ap.parse_args()
+
+ORGS = {"homo_sapiens": "Human", "mus_musculus": "Mouse"}
+METHODS = ["scvi_rf", "scvi_knn", "seurat"]
+COL, NAME = fs.METHOD_COLORS, fs.METHOD_NAMES
+INPUTS = {}
+for o in ORGS:
+    for k, v in {"roc": "confidence_distribution/confidence_roc.tsv", "conf": "confidence_distribution/confidence_distribution.tsv",
+                 "trade": "cutoff_tradeoff/cutoff_tradeoff.tsv", "frac": "unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1.tsv",
+                 "qc": "qc_distribution/qc_per_cell.tsv.gz"}.items():
+        INPUTS[f"{o}/{k}"] = f"{ROOT}/results/{o}/{v}"
+INPUTS["opt"] = f"{ROOT}/results/manuscript_figure/optimal_threshold.tsv"
+INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
+R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
+D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade", "frac")} for o in ORGS}
+for o in ORGS:
+    D[o]["qc"] = R(f"{o}/qc", usecols=["study", "author_unlabeled", "total_counts", "n_genes", "pct_mito"])
+opt = R("opt").groupby(["organism", "method"]).optimal_threshold.agg(["min", "median", "max"])  # across studies (3 human, 7 mouse)
+ABBR = {"homo_sapiens": "Hs", "mus_musculus": "Mm"}
+
+# Layout in mm from the top: (top, bottom) of each row
+ROWS = [(30, 92), (116, 151), (171, 206)]
+FH = ROWS[-1][1] + 18
+fig = plt.figure(figsize=(fs.FULL_W, FH * fs.MM))
+W, H = fig.get_size_inches()
+
+
+def row(i, n, left, right, wspace, **kw):
+    t, b = ROWS[i]
+    return fig.add_gridspec(1, n, left=left, right=right, top=1 - t / FH, bottom=1 - b / FH, wspace=wspace, **kw)
+
+
+def letter(ax, s, x_mm=1):
+    fs.letter(fig, x_mm * fs.MM, ax.get_position().y1 * H + 0.2, s)
+
+
+LS = {"homo_sapiens": "--", "mus_musculus": "-"}
+gA = row(0, 2, 0.11, 0.87, 0.34, width_ratios=[1, 1.75])
+# A: caught vs lost as the threshold increases, square at 0.5
+ax = fig.add_subplot(gA[0, 0])
+for o in ORGS:
+    for m in METHODS:
+        r = D[o]["roc"][D[o]["roc"].method == m]
+        ax.plot(r.frac_labeled_unknown, r.frac_unlabeled_unknown, color=COL[m], lw=1.6, ls=LS[o])
+        t = r[np.isclose(r.cutoff, 0.5)].iloc[0]
+        ax.scatter(t.frac_labeled_unknown, t.frac_unlabeled_unknown, marker="s", s=30, color=COL[m], edgecolor="black", lw=0.5, zorder=3)
+ax.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
+ax.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
+ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\ncalled unknown"); letter(ax, "A")
+
+# B: labeled-cell macro F1 by threshold; AUC at each curve end; Youden optimum (median, min to max across studies)
+ax = fig.add_subplot(gA[0, 1])
+ends = []
+for o in ORGS:
+    auc = D[o]["conf"][D[o]["conf"].study == "all"].set_index("method").auc_unlabeled_lower
+    for m in METHODS:
+        d = D[o]["trade"][D[o]["trade"].method == m].sort_values("cutoff")
+        ax.plot(d.cutoff, d.mean_macro_f1, color=COL[m], lw=1.6, ls=LS[o])
+        lo, q50, hi = opt.loc[(o, m)]
+        y = np.interp(q50, d.cutoff, d.mean_macro_f1)
+        ax.plot([lo, hi], [y, y], color=COL[m], lw=4, alpha=0.55, solid_capstyle="butt", zorder=3)
+        ax.scatter(q50, y, s=36, marker="D" if o == "homo_sapiens" else "o", color=COL[m], edgecolor="black", lw=0.8, zorder=4)
+        ends.append([d.mean_macro_f1.iloc[-1], d.cutoff.iloc[-1], f"{ABBR[o]} {auc[m]:.2f}", m])
+ends.sort()
+ys = [e[0] for e in ends]
+for i in range(1, len(ys)):  # keep the direct labels apart
+    ys[i] = max(ys[i], ys[i - 1] + 0.085)
+for (y0, x0, txt, m), y in zip(ends, ys):
+    ax.plot([x0, 1.0, 1.03], [y0, y, y], color=COL[m], lw=0.7, ls=":", clip_on=False)  # leader from curve end to label
+    ax.text(1.04, y, txt, color=COL[m], fontsize=fs.TXT, fontweight="bold", va="center", ha="left", transform=ax.get_yaxis_transform(), clip_on=False)
+ax.set(xlim=(0, 1), ylim=(0.1, 1), xticks=[0, 0.5, 1], yticks=[0.2, 0.6, 1])
+ax.set_xlabel("Threshold"); ax.set_ylabel("Labeled-cell\nmacro F1")
+ax.text(1.04, 1.04, "AUC", fontsize=fs.TXT, ha="left", va="bottom", transform=ax.transAxes)
+letter(ax, "B", ax.get_position().x0 * W / fs.MM - 26)
+
+# C: labeled and unlabeled nuclei per study
+GRP = {"labeled": ("#FFFFFF", "Labeled"), "author_unlabeled": ("#999999", "Unlabeled")}
+gC = row(1, 2, 0.17, 0.97, 0.55)
+for j, o in enumerate(ORGS):
+    ax = fig.add_subplot(gC[0, j])
+    d = D[o]["frac"].drop_duplicates("query").groupby("study")[["n_cells", "n_unlabeled"]].sum().sort_index(ascending=False)
+    y = np.arange(len(d)); lab_, unl = (d.n_cells - d.n_unlabeled) / 1e3, d.n_unlabeled / 1e3
+    ax.barh(y, lab_, color=GRP["labeled"][0], edgecolor="black", lw=0.6, height=0.7)
+    ax.barh(y, unl, left=lab_, color=GRP["author_unlabeled"][0], edgecolor="black", lw=0.6, height=0.7)
+    ax.set_yticks(y); ax.set_yticklabels(d.index); ax.set_ylim(-0.6, len(d) - 0.4)
+    ax.set_title(ORGS[o], fontsize=fs.TXT, pad=2); ax.xaxis.set_major_locator(plt.MaxNLocator(3))
+    ax.set_xlabel("Nuclei (thousands)")
+    if j == 0:
+        letter(ax, "C")
+
+# D: QC per cell, labeled vs unlabeled, each study weighted equally
+QC_PER_STUDY = 2000
+gD = row(2, 3, 0.12, 0.97, 0.45)
+for k, (col, lab, logy) in enumerate((("total_counts", "UMI per cell", True), ("n_genes", "Genes per cell", True), ("pct_mito", "% mitochondrial", False))):
+    ax = fig.add_subplot(gD[0, k])
+    pos, data, cols = [], [], []
+    for i, o in enumerate(ORGS):
+        q = pd.concat(x.sample(min(len(x), QC_PER_STUDY), random_state=0) for _, x in D[o]["qc"].groupby(["study", "author_unlabeled"]))
+        for jj, grp in enumerate(GRP):
+            v = q.loc[q.author_unlabeled == (grp == "author_unlabeled"), col].dropna().values
+            data.append(v[v > 0] if logy else v); pos.append(i * 2.6 + jj); cols.append(GRP[grp][0])
+    bp = ax.boxplot(data, positions=pos, widths=0.75, whis=(10, 90), showfliers=False, patch_artist=True,
+                    medianprops={"color": "black", "lw": 1.4}, boxprops={"lw": 0.8}, whiskerprops={"lw": 0.8}, capprops={"lw": 0.8})
+    for b, c in zip(bp["boxes"], cols):
+        b.set_facecolor(c)
+    if logy:
+        ax.set_yscale("log")
+    ax.set_xticks([0.5, 3.1]); ax.set_xticklabels(list(ORGS.values())); ax.set_xlim(-0.7, 4.3); ax.set_ylabel(lab)
+    if k == 0:
+        letter(ax, "D")
+
+h = [Line2D([], [], color=COL[m], lw=2, label=NAME[m]) for m in METHODS]
+h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo_sapiens" else "o", ms=5, label=ORGS[o]) for o in ORGS]
+h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label="Threshold 0.5 (A)"),
+      Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
+             label="Optimal threshold across studies:\nmedian (dot), min to max (bar) (B)"),
+      Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled (C, D)"),
+      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled (C, D)")]
+fig.legend(handles=h, loc="upper left", ncol=2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
+fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25)
+
+qa = fs.save(fig, a.png, qa_json=f"{a.outdir}/layout_qa_v3.json")
+
+
+def sha(p):
+    h_ = hashlib.sha256()
+    with open(p, "rb") as f:
+        for b in iter(lambda: f.read(1 << 20), b""): h_.update(b)
+    return h_.hexdigest()
+
+
+git = lambda *x: subprocess.run(["git", "-C", ROOT, *x], capture_output=True, text=True).stdout.strip()
+json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "git_commit": git("rev-parse", "HEAD"),
+           "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__))),
+           "inputs": {p: sha(p) for p in INPUTS.values()}, "output": a.png, "output_sha256": sha(a.png), "layout_qa": qa},
+          open(f"{a.outdir}/manifest_v3.json", "w"), indent=1)
+print(json.dumps(qa))
