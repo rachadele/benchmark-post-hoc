@@ -85,6 +85,16 @@ process UNLABELED_FRACTION_VS_F1 {
     script:
     "${params.python} ${projectDir}/bin/unlabeled_fraction_vs_f1.py --organism ${organism} --outdir . --figdir . --h5ad ${h5ad} --rebuilt ${rebuilt}"
 }
+process UNKNOWN_BY_QC_BIN {
+    // unknown rate at threshold 0.5 of labeled vs unlabeled cells within study-wise UMI and % mito bins
+    publishDir "${params.outdir}/results/${organism}/unknown_by_qc_bin", mode: 'copy', pattern: '*.{tsv,json}'
+    input:
+    tuple val(organism), val(results)
+    output:
+    path '*'
+    script:
+    "${params.python} ${projectDir}/bin/unknown_by_qc_bin.py --organism ${organism} --outdir . --results ${results}"
+}
 
 workflow {
     CUTOFF_TRADEOFF()
@@ -95,4 +105,5 @@ workflow {
     UNLABELED_FRACTION_VS_F1(Channel.of(
         ['mus_musculus', params.h5ad_mouse, params.rebuilt_cutoffs],
         ['homo_sapiens', params.h5ad_human, params.rebuilt_cutoffs_human]))
+    UNKNOWN_BY_QC_BIN(Channel.of(['mus_musculus', params.per_cell_results], ['homo_sapiens', params.per_cell_results_human]))
 }
