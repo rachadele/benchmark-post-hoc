@@ -1,0 +1,29 @@
+{
+  "study": "GSE180670",
+  "doublet_status": "ok",
+  "skipped_samples": [],
+  "inputs_sha256": {
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036082_GSM5467450/matrix.mtx.gz": "b0933180c4ada177598e7a3206c6792749991ecaea268f01c746ec86131e4e3e",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036082_GSM5467450/features.tsv.gz": "539eea6f07f5b0fd9470f0c073b68d773dee9b365c4ea3ff56a8851770d7322a",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036082_GSM5467450/barcodes.tsv.gz": "94d9b03f0d98d2028dccbf5f7752f8952f940d5cef56bbbb7ba4b33ff613346d",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036083_GSM5467452/matrix.mtx.gz": "fe2b0cd0d7a15f68fe03faa2c7595b76cefd84f2865a869b31c7afba625435b6",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036083_GSM5467452/features.tsv.gz": "539eea6f07f5b0fd9470f0c073b68d773dee9b365c4ea3ff56a8851770d7322a",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036083_GSM5467452/barcodes.tsv.gz": "81c791968453c0fe32ab9e318b5c945f952e092ffbe856f5e401b348187a7586",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036084_GSM5467453/matrix.mtx.gz": "59549404fdfc9e2c83ddfc6ac793def06ff2778d7fdef3df209565da4bfcea61",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036084_GSM5467453/features.tsv.gz": "539eea6f07f5b0fd9470f0c073b68d773dee9b365c4ea3ff56a8851770d7322a",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036084_GSM5467453/barcodes.tsv.gz": "dc523609e2e1b4e71de2dbe37aecdcbfde24c1c1a135e2a6b67d2358fd4dd4b1",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036085_GSM5467451/matrix.mtx.gz": "a899450f04570db6debe9f9be95b4246e094e81f6164dca9d16c44bb3347a013",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036085_GSM5467451/features.tsv.gz": "539eea6f07f5b0fd9470f0c073b68d773dee9b365c4ea3ff56a8851770d7322a",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036085_GSM5467451/barcodes.tsv.gz": "760af17867d37e5387ce475708d1759109d9b7f8e74f3992a87a620f1ef1c512"
+  },
+  "generated_at_utc": "2026-10-01T19:11:24.654358+00:00",
+  "nmads": {
+    "mito": 20,
+    "umi": 5,
+    "genes": 5,
+    "counts": 5
+  },
+  "qc_utils_sha256": "b749b0706879237d3f70a0737c49c921fe126bd2d7c4c347b3ea39fd572cab2b",
+  "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "script_sha256": "38a3f84b08d0b4f31c4de1b1ffb49a5d6bbea422d071f6415c20927136016d1b"
+}

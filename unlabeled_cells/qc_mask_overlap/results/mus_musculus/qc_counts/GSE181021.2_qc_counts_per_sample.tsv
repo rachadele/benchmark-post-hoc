@@ -1,0 +1,5 @@
+study	sample_id	n_cells	n_counts_outlier	n_mito_outlier	n_umi_outlier	n_genes_outlier	n_predicted_doublet	n_masked	doublet_status
+GSE181021.2	1051985	7558	48	43	53	20	342	481	ok
+GSE181021.2	1051986	3884	47	29	54	45	90	215	ok
+GSE181021.2	1051987	5448	92	4	97	65	131	318	ok
+GSE181021.2	1051988	4859	131	29	153	141	100	407	ok
