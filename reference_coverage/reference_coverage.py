@@ -128,9 +128,15 @@ def main():
     p.add_argument("--subsamples", default="100,500")
     p.add_argument("--keys", default="subclass,class")
     p.add_argument("--plot_only", action="store_true", help="redraw the figure from <out_dir>/ranking.tsv")
+    p.add_argument("--mouse_ranking", type=Path, default=Path(__file__).resolve().parent / "mouse_split_taxonomy/ranking.tsv",
+                   help="with --plot_only: mouse rows come from this table (split-taxonomy rerun, run_cov_split.py)")
     a = p.parse_args()
     if a.plot_only:
-        plot_figure(pd.read_csv(a.out_dir / "ranking.tsv", sep="\t"), a.out_dir, int(a.subsamples.split(",")[0]))
+        rank = pd.read_csv(a.out_dir / "ranking.tsv", sep="\t")
+        mm = pd.read_csv(a.mouse_ranking, sep="\t")
+        assert set(mm.organism) == {"mus_musculus"}
+        rank = pd.concat([rank[rank.organism != "mus_musculus"], mm], ignore_index=True)
+        plot_figure(rank, a.out_dir, int(a.subsamples.split(",")[0]))
         return
     rank_rows, pair_rows, cov_rows, inputs = [], [], [], {}
     tmp = Path(tempfile.mkdtemp())
