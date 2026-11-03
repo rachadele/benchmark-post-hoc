@@ -27,7 +27,7 @@ from matplotlib.lines import Line2D  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
-ap.add_argument("--qc", choices=["auc", "dots", "bins", "both"], default="auc")
+ap.add_argument("--qc", choices=["auc", "dots", "bins", "both", "v2"], default="auc")
 ap.add_argument("--png", default=None, help="default <outdir>/fig_unlabeled_cutoff<suffix>.png")
 args = ap.parse_args()
 os.makedirs(args.outdir, exist_ok=True)
@@ -46,6 +46,10 @@ for o in ORGS:
     INPUTS[f"{o}/qcstudy"] = f"/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/{o}/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv"
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 D = {o: {k: pd.read_csv(INPUTS[f"{o}/{k}"], sep="\t") for k in list(FILES) + ["qcstudy"]} for o in ORGS}
+if args.qc == "v2":  # per-cell QC of the native-ratio queries (bin/qc_distribution.py)
+    for o in ORGS:
+        INPUTS[f"{o}/qccell"] = f"{ROOT}/results/{o}/qc_distribution/qc_per_cell.tsv.gz"
+        D[o]["qccell"] = pd.read_csv(INPUTS[f"{o}/qccell"], sep="\t", usecols=["study", "author_unlabeled", "total_counts", "n_genes", "pct_mito"])
 
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
 COL, NAME = fs.METHOD_COLORS, fs.METHOD_NAMES
@@ -181,9 +185,130 @@ def bins_block(fig, sub):
     return axes
 
 
+def roc_panel_v2(ax):
+    """Caught vs lost curves; only threshold 0.5 marked."""
+    for o in ORGS:
+        for m in METHODS:
+            r = D[o]["roc"][D[o]["roc"].method == m]
+            ax.plot(r.frac_labeled_unknown, r.frac_unlabeled_unknown, color=COL[m], lw=1.6, ls=LS[o])
+            t = r[np.isclose(r.cutoff, 0.5)].iloc[0]
+            ax.scatter(t.frac_labeled_unknown, t.frac_unlabeled_unknown, marker="s", s=30, color=COL[m], edgecolor="black", lw=0.5, zorder=3, clip_on=False)
+    ax.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
+    ax.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
+    ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\ncalled unknown")
+
+
+DF1_T = 0.5
+
+
+def auc_df1_table():
+    """Per study and classifier: AUC (confidence_distribution.tsv) and the change in labeled-cell subclass macro F1 from
+    threshold 0 to each scored threshold (mean over queries of the rebuilt_metrics.tsv named in cutoff_tradeoff/manifest.json).
+    Studies without unlabeled cells have no AUC and drop out."""
+    out = []
+    for o in ORGS:
+        r = json.load(open(f"{ROOT}/results/{o}/cutoff_tradeoff/manifest.json"))["data_version"]["rebuilt_dir"]
+        INPUTS[f"{o}/rebuilt_metrics"] = f"{r}/rebuilt_metrics.tsv"
+        m = pd.read_csv(INPUTS[f"{o}/rebuilt_metrics"], sep="\t", usecols=["method", "study", "key", "cutoff", "macro_f1"])
+        f = m[m.key == "subclass"].groupby(["method", "study", "cutoff"]).macro_f1.mean().unstack("cutoff")
+        a = D[o]["conf"][D[o]["conf"].study != "all"].set_index(["method", "study"]).auc_unlabeled_lower
+        d = f.sub(f[0.0], axis=0).stack().rename("delta_f1").reset_index().merge(a.reset_index(), on=["method", "study"], how="inner")
+        out.append(d.assign(organism=o))
+    t = pd.concat(out, ignore_index=True)
+    t.to_csv(f"{args.outdir}/auc_vs_delta_f1.tsv", sep="\t", index=False)
+    return t
+
+
+def auc_df1_panel(ax, t):
+    """AUC per study against the change in labeled-cell F1 from threshold 0 to DF1_T; OLS line per classifier (both organisms)."""
+    d = t[np.isclose(t.cutoff, DF1_T)]
+    for o in ORGS:
+        for m in METHODS:
+            e = d[(d.organism == o) & (d.method == m)]
+            ax.scatter(e.auc_unlabeled_lower, e.delta_f1, s=30, marker=SHAPE[o], color=COL[m], edgecolor="black", lw=0.4, zorder=3)
+    for m in METHODS:
+        e = d[d.method == m]
+        b1, b0 = np.polyfit(e.auc_unlabeled_lower, e.delta_f1, 1)
+        xs = np.array([e.auc_unlabeled_lower.min(), e.auc_unlabeled_lower.max()])
+        ax.plot(xs, b0 + b1 * xs, color=COL[m], lw=1.3, zorder=2)
+    ax.axhline(0, ls=":", color="#888888", lw=1)
+    ax.set(xlim=(0.45, 1), xticks=[0.5, 0.75, 1], ylim=(-0.35, 0.02), yticks=[-0.3, -0.2, -0.1, 0])
+    ax.set_xlabel("AUC per study"); ax.set_ylabel(f"Change in labeled-cell\nmacro F1, 0 to {DF1_T}")
+
+
+def frac_study_panel(ax):
+    """Study means (sample fraction unlabeled, labeled-cell F1 at threshold 0) per classifier, and one OLS line per
+    organism fitted to the sample-level points of all classifiers."""
+    fits = {}
+    for o in ORGS:
+        f = D[o]["frac"].dropna(subset=["mean_macro_f1"])
+        sm = f.groupby(["method", "study"])[["frac_unlabeled", "mean_macro_f1"]].mean().reset_index()
+        n_unl = f.drop_duplicates("query").groupby("study").n_unlabeled.sum()
+        for m in METHODS:
+            d = sm[sm.method == m]
+            none = d.study.map(n_unl).eq(0).values  # a study with no unlabeled nuclei (Ling-2024): open marker
+            ax.scatter(d.frac_unlabeled[~none], d.mean_macro_f1[~none], s=30, marker=SHAPE[o], color=COL[m], edgecolor="black", lw=0.4, zorder=3)
+            ax.scatter(d.frac_unlabeled[none], d.mean_macro_f1[none], s=30, marker=SHAPE[o], facecolor="white", edgecolor=COL[m], lw=1.2, zorder=3, clip_on=False)
+        b1, b0 = np.polyfit(f.frac_unlabeled, f.mean_macro_f1, 1)
+        xs = np.linspace(f.frac_unlabeled.min(), f.frac_unlabeled.max(), 50); ys = b0 + b1 * xs
+        ax.plot(xs[ys <= 1], ys[ys <= 1], color="#333333", lw=1.4, ls=LS[o], zorder=2)  # F1 cannot exceed 1
+        fits[o] = (b1, b0)
+    ax.set(xlim=(0, 1), ylim=(0.5, 1.03), xticks=[0, 0.5, 1], yticks=[0.5, 0.75, 1])
+    ax.set_xlabel("Fraction of sample\nunlabeled"); ax.set_ylabel("Labeled-cell macro F1\n(threshold 0)")
+    return fits
+
+
+QC_PER_STUDY = 2000
+GRP = {"labeled": ("#FFFFFF", "Labeled"), "author_unlabeled": ("#999999", "Unlabeled")}
+
+
+def count_block(sub):
+    """Labeled and unlabeled nuclei per study (all cells of the native-ratio queries), stacked, one axis per organism."""
+    t = {o: D[o]["frac"].drop_duplicates("query").groupby("study")[["n_cells", "n_unlabeled"]].sum() for o in ("homo_sapiens", "mus_musculus")}
+    g = sub.subgridspec(1, 2, wspace=0.55)
+    axes = []
+    for i, o in enumerate(("homo_sapiens", "mus_musculus")):
+        ax = fig.add_subplot(g[0, i]); axes.append(ax)
+        d = t[o].sort_index(ascending=False)
+        lab, unl = (d.n_cells - d.n_unlabeled) / 1e3, d.n_unlabeled / 1e3
+        y = np.arange(len(d))
+        ax.barh(y, lab, color=GRP["labeled"][0], edgecolor="black", lw=0.6, height=0.7)
+        ax.barh(y, unl, left=lab, color=GRP["author_unlabeled"][0], edgecolor="black", lw=0.6, height=0.7)
+        ax.set_yticks(y); ax.set_yticklabels(d.index); ax.set_ylim(-0.6, len(d) - 0.4)
+        ax.set_title(ORGS[o], fontsize=fs.TXT, pad=2)
+        ax.xaxis.set_major_locator(plt.MaxNLocator(3))
+        ax.set_xlabel("Nuclei (thousands)")
+    return axes
+
+
+def qc_box_block(sub):
+    """Per-cell UMI, detected genes and % mito of labeled vs unlabeled cells per organism. Each study weighs equally:
+    QC_PER_STUDY cells are drawn per study and group (seed 0; all cells when fewer). Boxes: quartiles and median;
+    whiskers: 10th and 90th percentiles; no outliers drawn."""
+    g = sub.subgridspec(1, 3, wspace=0.45)
+    axes = [fig.add_subplot(g[0, i]) for i in range(3)]
+    for ax, (col, lab, logy) in zip(axes, (("total_counts", "UMI per cell", True), ("n_genes", "Genes per cell", True),
+                                          ("pct_mito", "% mitochondrial", False))):
+        pos, data, colors = [], [], []
+        for i, o in enumerate(("homo_sapiens", "mus_musculus")):
+            q = pd.concat(d.sample(min(len(d), QC_PER_STUDY), random_state=0) for _, d in D[o]["qccell"].groupby(["study", "author_unlabeled"]))
+            for j, grp in enumerate(("labeled", "author_unlabeled")):
+                v = q.loc[q.author_unlabeled == (grp == "author_unlabeled"), col].dropna().values
+                data.append(v[v > 0] if logy else v); pos.append(i * 2.6 + j); colors.append(GRP[grp][0])
+        bp = ax.boxplot(data, positions=pos, widths=0.75, whis=(10, 90), showfliers=False, patch_artist=True,
+                        medianprops={"color": "black", "lw": 1.4}, boxprops={"lw": 0.8}, whiskerprops={"lw": 0.8}, capprops={"lw": 0.8})
+        for b, c in zip(bp["boxes"], colors):
+            b.set_facecolor(c)
+        if logy:
+            ax.set_yscale("log")
+        ax.set_xticks([0.5, 3.1]); ax.set_xticklabels(["Human", "Mouse"]); ax.set_xlim(-0.7, 4.3)
+        ax.set_ylabel(lab)
+    return axes
+
+
 # Layout in mm from the top of the page: (top, bottom) of each row.
 ROWS = {"auc": [(31, 75), (99, 135)], "dots": [(31, 71), (95, 155)], "bins": [(31, 71), (103, 137)],
-        "both": [(31, 71), (95, 155), (187, 221)]}[args.qc]
+        "both": [(31, 71), (95, 155), (187, 221)], "v2": [(31, 71), (95, 130), (155, 192)]}[args.qc]
 fig_h = ROWS[-1][1] + 19
 fig = plt.figure(figsize=(fs.FULL_W, fig_h * fs.MM))
 W, H = fig.get_size_inches()
@@ -207,6 +332,18 @@ if args.qc == "auc":
         label(ax, s_, 1)
     for ax, s_ in ((axB, "B"), (axD, "D")):
         label(ax, s_, ax.get_position().x0 * W / fs.MM - 30)
+elif args.qc == "v2":
+    g = row(0, 3, 0.115, 0.965, 0.75)
+    axA, axB, axC = (fig.add_subplot(g[0, i]) for i in range(3))
+    adt = auc_df1_table()
+    roc_panel_v2(axA); f1_panel(axB); auc_df1_panel(axC, adt)
+    label(axA, "A", 1)
+    for ax, s_ in ((axB, "B"), (axC, "C")):
+        label(ax, s_, ax.get_position().x0 * W / fs.MM - 30)
+    bax = count_block(row(1, 1, 0.17, 0.965, 0)[0])
+    label(bax[0], "D", 1)
+    qax = qc_box_block(row(2, 1, 0.115, 0.965, 0)[0])
+    label(qax[0], "E", 1)
 else:
     g = row(0, 3, 0.115, 0.965, 0.75)
     axA, axB, axC = (fig.add_subplot(g[0, i]) for i in range(3))
@@ -226,6 +363,9 @@ auc = {o: D[o]["conf"][D[o]["conf"].study == "all"].set_index("method").auc_unla
 h = [Line2D([], [], color=COL[m], lw=2, label=f"{NAME[m]} (AUC {auc['homo_sapiens'][m]:.2f} human, {auc['mus_musculus'][m]:.2f} mouse)") for m in METHODS]
 h2 = [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker=SHAPE[o], ms=5, label=ORGS[o]) for o in ("homo_sapiens", "mus_musculus")]
 h2 += [Line2D([], [], marker=mk, ls="", color="#777777", markeredgecolor="black", markeredgewidth=0.5, ms=6, label=f"Threshold {c}") for c, mk in MARKS.items()]
+if args.qc == "v2":
+    from matplotlib.patches import Patch
+    h2 += [Patch(facecolor=GRP[k][0], edgecolor="black", lw=0.8, label=f"{GRP[k][1]} (D, E)") for k in GRP]
 if args.qc in ("bins", "both"):
     h2 += [Line2D([], [], color="#555555", lw=1.6, ls="-", marker="o", ms=3, label="Unlabeled (E)" if args.qc == "both" else "Unlabeled (D)"),
            Line2D([], [], color="#555555", lw=1.6, ls=":", label="Labeled (E)" if args.qc == "both" else "Labeled (D)")]

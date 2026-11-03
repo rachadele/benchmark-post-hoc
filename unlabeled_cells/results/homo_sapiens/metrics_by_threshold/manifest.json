@@ -1,0 +1,14 @@
+{
+ "timestamp": "2026-11-03T11:24:40",
+ "git_commit": "2cd83c395307e784c63cd80f4f6d1ea7d804c5f7",
+ "script_uncommitted_changes": true,
+ "data_version": {
+  "organism": "homo_sapiens",
+  "rebuilt_dir": "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/rebuilt_cutoffs",
+  "rebuilt_manifest_sha256": "0ff2fbebbf2a7a8993e8248959fd98a10627121ba10cf069589dc9a7b4c59422"
+ },
+ "inputs": {
+  "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/rebuilt_cutoffs/rebuilt_label_metrics.tsv.gz": "851eeaf05ce8855a6c35885457d068a9f00234217f6aa99772a10e46a5f0795b",
+  "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/rebuilt_cutoffs/rebuilt_metrics.tsv": "9f866f71b424948aebdc84fb47ec17f23a5147d373d1bed3bf0e4ff16d780624"
+ }
+}
