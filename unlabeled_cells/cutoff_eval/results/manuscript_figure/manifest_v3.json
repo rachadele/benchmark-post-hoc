@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-11-03T15:55:21",
- "git_commit": "981c34dfdca899a1ac7333d17d510f6f1d88e803",
+ "timestamp": "2026-11-03T15:58:53",
+ "git_commit": "7249918a51e3f644c45851d563481efa64b73f50",
  "script_uncommitted_changes": false,
  "inputs": {
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/roc.tsv": "91b26285291564cdc9a995f44df255e286a74f64e9c22bde334006464042e5e1",
@@ -13,16 +13,18 @@
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/qc_distribution/qc_per_cell.tsv.gz": "77c78d9c79fedb6a7eef7b57fc6b61669ed9d32078a88a303587e97ed3a36bdd",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/optimal_threshold.tsv": "b43a5c7e5b3bc5a994fa9dc1f78f9efc679953e2682abe4b17dc5b52ebc01220",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep/mad_sweep.tsv": "6428fd5eb8c82b022aec89817ece3730bb4a4eb1bdc09ae0f11b6137c436ab72",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep/mad_auc.tsv": "b8bad4468e30cdf02801e1ce1e6cd436a5fbfd0eb0ce59845ca459cb37a6bb74",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep/mad_sweep.tsv": "a870f7d6320bfc746dae4e62ef79c1e1a5368fe5026eb61781cb6c6caeb9ece5",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep/mad_auc.tsv": "ac9fc6db5477c73844816205bd31489544397c86e93dbafe86df7419a1a9971d",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228"
  },
  "output": "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/fig_s4.png",
- "output_sha256": "4915aa57e0c0d60819be4190f10ce114d4533ec1877502e8affbe3c0ba138711",
+ "output_sha256": "76495380d0b0c2a41cf882abda380c99485a387235732df699d2fda0ddb43b32",
  "layout_qa": {
-  "n_text": 83,
+  "n_text": 86,
   "width_mm": 183.0,
-  "height_mm": 204.0,
+  "height_mm": 210.0,
   "failures": []
  }
 }
