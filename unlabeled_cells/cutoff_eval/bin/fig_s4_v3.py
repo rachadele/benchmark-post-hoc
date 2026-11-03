@@ -50,6 +50,7 @@ MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/resul
 if a.mad:
     for o in ORGS:
         INPUTS[f"{o}/mad"] = f"{MAD_ROOT}/{o}/mad_sweep/mad_sweep.tsv"
+        INPUTS[f"{o}/mad_auc"] = f"{MAD_ROOT}/{o}/mad_sweep/mad_auc.tsv"
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -61,7 +62,7 @@ ABBR = {"homo_sapiens": "Hs", "mus_musculus": "Mm"}
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
 # Layout in mm from the top: (top, bottom) of each row
-ROWS = [(30, 92), (116, 156)]
+ROWS = [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 FH = ROWS[-1][1] + 48
 fig = plt.figure(figsize=(fs.FULL_W, FH * fs.MM))
 W, H = fig.get_size_inches()
@@ -77,16 +78,42 @@ def letter(ax, s, x_mm=1):
 
 
 LS = {"homo_sapiens": "--", "mus_musculus": "-"}
-gA = row(0, 3, 0.11, 0.87, 0.5, width_ratios=[1, 1, 1.6]) if a.mad else row(0, 2, 0.11, 0.87, 0.34, width_ratios=[1, 1.75])
+gA = row(0, 3, 0.11, 0.97, 0.62, width_ratios=[1, 1, 1.2]) if a.mad else row(0, 2, 0.11, 0.87, 0.34, width_ratios=[1, 1.75])
 # A: caught vs lost as the threshold increases, square at 0.5
 ax = fig.add_subplot(gA[0, 0])
+ends = []  # (end y, end x, label, colour): pooled AUC as a direct label at the end of each curve
 for o in ORGS:
+    auc = D[o]["conf"].set_index("method").auc_unlabeled_lower
     for m in METHODS:
         r = D[o]["roc"][D[o]["roc"].method == m]
+        if a.mad:  # curves end at the last scored threshold below 1 (at 1 every cell is unknown, the point (1, 1))
+            r = r[r.cutoff < 1]
         ax.plot(r.frac_labeled_unknown, r.frac_unlabeled_unknown, color=COL[m], lw=1.6, ls=LS[o])
         t = r[np.isclose(r.cutoff, 0.5)].iloc[0]
         ax.scatter(t.frac_labeled_unknown, t.frac_unlabeled_unknown, marker="s", s=30, color=COL[m], edgecolor="black", lw=0.5, zorder=3)
+        e = r.sort_values("cutoff").iloc[-1]
+        ends.append((e.frac_unlabeled_unknown, e.frac_labeled_unknown, f"{ABBR[o]} {auc[m]:.2f}", COL[m]))
 ax.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
+
+
+def auc_labels(ax, ends, step=0.075, dx=0.03):
+    """Pooled AUC as a direct label beside each curve's end: to the right of ends left of x = 0.7, below and to the
+    left of ends further right; labels pushed down so none overlap, with a dotted leader when a label moved."""
+    y_prev = np.inf
+    for y0, x0, txt, c in sorted(ends, reverse=True):
+        right = x0 < 0.7
+        y = min(y0 if right else y0 - 0.12, y_prev - step)
+        y_prev = y
+        xl = x0 + dx if right else x0 - dx
+        if abs(y - y0) > 0.02:
+            ax.plot([x0, xl], [y0, y], color=c, lw=0.7, ls=":", zorder=2)
+        ax.text(xl, y, txt, color=c, fontsize=fs.TXT, fontweight="bold", va="center", ha="left" if right else "right", zorder=5,
+                bbox=dict(facecolor="white", edgecolor="none", alpha=0.85, pad=0.4))
+
+
+if a.mad:
+    auc_labels(ax, ends)
+    ax.text(0.98, 0.04, "pooled AUC", fontsize=fs.TXT, ha="right", va="bottom")
 ax.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
 ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\ncalled unknown"); letter(ax, L["roc"])
 
@@ -96,6 +123,7 @@ MCOL = {"umi": "#56B4E9", "genes": "#CC79A7", "mito": "#D55E00", "combined": "#0
 MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "combined": "Combined"}
 if a.mad:
     axD = fig.add_subplot(gA[0, 1])
+    mad_ends = []
     for o in ORGS:
         t = R(f"{o}/mad")
         t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4")]
@@ -105,7 +133,13 @@ if a.mad:
             axD.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL[mt], lw=1.6, ls=LS[o])
             dft = t[(t.metric == mt) & (t.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
+        cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
+        cm = cm.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index().iloc[0]  # nmads 1: curve end
+        pa = R(f"{o}/mad_auc").query("study == 'pooled_fig_s4' and metric == 'combined'").auc_unlabeled_higher.iloc[0]
+        mad_ends.append((cm.tpr_unlabeled_flagged, cm.fpr_labeled_flagged, f"{ABBR[o]} {pa:.2f}", MCOL["combined"]))
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
+    auc_labels(axD, mad_ends)
+    axD.text(0.98, 0.04, "pooled AUC", fontsize=fs.TXT, ha="right", va="bottom")
     axD.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
     axD.set_xlabel("Labeled cells\nflagged by QC"); axD.set_ylabel("Unlabeled cells\nflagged by QC")
     letter(axD, L["mad"], axD.get_position().x0 * W / fs.MM - 22)
@@ -127,12 +161,13 @@ ends.sort()
 ys = [e[0] for e in ends]
 for i in range(1, len(ys)):  # keep the direct labels apart
     ys[i] = max(ys[i], ys[i - 1] + 0.085)
-for (y0, x0, txt, m), y in zip(ends, ys):
+for (y0, x0, txt, m), y in zip(ends, ys) if not a.mad else []:  # with --mad the AUCs label panel A instead
     ax.plot([x0, 1.0, 1.03], [y0, y, y], color=COL[m], lw=0.7, ls=":", clip_on=False)  # leader from curve end to label
     ax.text(1.04, y, txt, color=COL[m], fontsize=fs.TXT, fontweight="bold", va="center", ha="left", transform=ax.get_yaxis_transform(), clip_on=False)
 ax.set(xlim=(0, 1), ylim=(0.1, 1), xticks=[0, 0.5, 1], yticks=[0.2, 0.6, 1])
 ax.set_xlabel("Threshold"); ax.set_ylabel("Labeled-cell\nmacro F1")
-ax.text(1.04, 1.04, "AUC", fontsize=fs.TXT, ha="left", va="bottom", transform=ax.transAxes)
+if not a.mad:
+    ax.text(1.04, 1.04, "AUC", fontsize=fs.TXT, ha="left", va="bottom", transform=ax.transAxes)
 letter(ax, L["f1"], ax.get_position().x0 * W / fs.MM - 26)
 
 GRP = {"labeled": ("#FFFFFF", "Labeled"), "author_unlabeled": ("#999999", "Unlabeled")}
