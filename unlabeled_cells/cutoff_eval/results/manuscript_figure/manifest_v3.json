@@ -1,28 +1,26 @@
 {
- "timestamp": "2026-11-03T11:34:46",
- "git_commit": "2cd83c395307e784c63cd80f4f6d1ea7d804c5f7",
+ "timestamp": "2026-11-03T12:03:10",
+ "git_commit": "7a6255ce070463ee909b8a845b1b0db60ec4f344",
  "script_uncommitted_changes": true,
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/homo_sapiens/confidence_distribution/confidence_roc.tsv": "d415ab73042ab63d1cc114e5d0a929575e957ad6e6c8650ae77357b9676379a4",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/homo_sapiens/confidence_distribution/confidence_distribution.tsv": "c9b7e9c9807d495ebf20ee167d9dbf64ce454f512ad44f5213581d5fe66d5d9b",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/homo_sapiens/cutoff_tradeoff/cutoff_tradeoff.tsv": "638c40224320780f5f5d22f79447e3ab6f36aae59d9f16018341738db434ae04",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/homo_sapiens/unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1.tsv": "becdcb6f0d5a36d0b2b42b2715508f62fcff609059d6e49c523f504b5a6ecbeb",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/homo_sapiens/qc_distribution/qc_per_cell.tsv.gz": "588fb3fdf21925d280352ac78cf07ecda6f58c6ec50b472fb4c312e4b81ed9aa",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/confidence_distribution/confidence_roc.tsv": "4b1060a7644e0ed22211b987575aa6b245a09650733676e770a90638fc25ffbc",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/confidence_distribution/confidence_distribution.tsv": "234bab3fd8154d212b205bc8c25da79b33bf1a12d4c94ce58bdf5eae703bef53",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/cutoff_tradeoff/cutoff_tradeoff.tsv": "e39a12bbbf61b3118a9c5a433c20445f876505e97486285d12861a64a84d456c",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1.tsv": "c1140b7f6c63b85181c49828bb0095f880b38adbf3f458991933f47f3d042dc8",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/mus_musculus/qc_distribution/qc_per_cell.tsv.gz": "70932a2d8d68b463ce6130647237ca2ca5add525fa8b02caeb30ac48dfa1e900",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cutoff-eval/results/manuscript_figure/optimal_threshold.tsv": "b43a5c7e5b3bc5a994fa9dc1f78f9efc679953e2682abe4b17dc5b52ebc01220",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/roc.tsv": "91b26285291564cdc9a995f44df255e286a74f64e9c22bde334006464042e5e1",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/auc.tsv": "89c44a093c0e363b4f4b9b40fbdb86724e25215c37cc7e60a325f2fd2f5e94b3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/f1_by_threshold.tsv": "cd5c6b5d835a27fd4664536bacafd0cf9a5398d959902ef2ba8f0ed8cfe0c7e0",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/qc_distribution/qc_per_cell.tsv.gz": "588fb3fdf21925d280352ac78cf07ecda6f58c6ec50b472fb4c312e4b81ed9aa",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/s4_restricted/roc.tsv": "58dff13ea7a62126013980fe00fdcbde47b742e9c2da9ebb072bd2eb3735df25",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/s4_restricted/auc.tsv": "5ac882c66cb0af785f9cb0ca290f6951139cc728f00341814c9fa4464dc59d2d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/s4_restricted/f1_by_threshold.tsv": "e23f62b2e0788165c542e9ecdd5f01f683bde7a868472c63e50b73218564431d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/qc_distribution/qc_per_cell.tsv.gz": "70932a2d8d68b463ce6130647237ca2ca5add525fa8b02caeb30ac48dfa1e900",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/optimal_threshold.tsv": "b43a5c7e5b3bc5a994fa9dc1f78f9efc679953e2682abe4b17dc5b52ebc01220",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228"
  },
  "output": "/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS4_v3.png",
- "output_sha256": "9f471a7df24ef8275aa7fcbd0355e3474ec6bdba2e7faa8a135eaef25cc56eef",
+ "output_sha256": "b1994378ec6d4f342b64fad43876558a3db1814fb703116aada5e993710e0b74",
  "layout_qa": {
-  "n_text": 74,
+  "n_text": 69,
   "width_mm": 183.0,
-  "height_mm": 224.0,
+  "height_mm": 204.0,
   "failures": []
  }
 }
