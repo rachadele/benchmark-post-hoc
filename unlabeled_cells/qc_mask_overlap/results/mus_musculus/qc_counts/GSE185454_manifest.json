@@ -1,6 +1,7 @@
 {
   "study": "GSE185454",
   "doublet_status": "ok",
+  "skipped_samples": [],
   "inputs_sha256": {
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010393_GSM5615603/matrix.mtx.gz": "ed9416376d152cd0dcbdd8d179bfffe9439ad89c65a8a499ca46884c0464e82b",
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010393_GSM5615603/features.tsv.gz": "4c2adb024996c045dd3b50f0f91215137e1a198e6743a40bf42382f2c7a1093c",
@@ -21,14 +22,16 @@
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010398_GSM5917221/features.tsv.gz": "4c2adb024996c045dd3b50f0f91215137e1a198e6743a40bf42382f2c7a1093c",
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010398_GSM5917221/barcodes.tsv.gz": "ccdb34b8bd634c2f6198dc73b87fb812d908bb1b892a6e7f868d6f9b59870a91"
   },
-  "generated_at_utc": "2026-09-30T02:04:22.650223+00:00",
+  "generated_at_utc": "2026-11-03T20:39:26.428133+00:00",
   "nmads": {
     "mito": 20,
     "umi": 5,
     "genes": 5,
     "counts": 5
   },
-  "qc_utils_sha256": "b749b0706879237d3f70a0737c49c921fe126bd2d7c4c347b3ea39fd572cab2b",
+  "qc_utils_path": "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/bin/qc_utils.py",
+  "qc_utils_sha256": "fad778685a30a3b9cda0ea9d9717223c19212d71b2b05d8fed6cd27ce7583a85",
+  "mito_rule": "ensembl_id",
   "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
-  "script_sha256": "15c983edec29d7f42de2920e1ab02800772f338fcf4af3fb790f090d0c2ac3b2"
+  "script_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
 }

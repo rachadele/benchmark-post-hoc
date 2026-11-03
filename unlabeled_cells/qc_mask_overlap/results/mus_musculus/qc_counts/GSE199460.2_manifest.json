@@ -19,14 +19,16 @@
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/features.tsv.gz": "824bd1f4d7c89be7d271ab6bb0a5424fab4d7af0a22dd94416146d394bf938c5",
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/barcodes.tsv.gz": "5651c111d126891a2c13145ec15e7827385940b1ff1dd69b4aac02bc7bd2a17c"
   },
-  "generated_at_utc": "2026-09-30T02:12:35.746629+00:00",
+  "generated_at_utc": "2026-11-03T20:40:04.823586+00:00",
   "nmads": {
     "mito": 20,
     "umi": 5,
     "genes": 5,
     "counts": 5
   },
-  "qc_utils_sha256": "b749b0706879237d3f70a0737c49c921fe126bd2d7c4c347b3ea39fd572cab2b",
+  "qc_utils_path": "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/bin/qc_utils.py",
+  "qc_utils_sha256": "fad778685a30a3b9cda0ea9d9717223c19212d71b2b05d8fed6cd27ce7583a85",
+  "mito_rule": "ensembl_id",
   "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
-  "script_sha256": "fb010c746d1fa9f7f17cf0ca1498de9313523ff214a9d9e18743aea9da5642a7"
+  "script_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
 }

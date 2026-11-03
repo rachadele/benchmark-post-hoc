@@ -1,5 +1,5 @@
 study	n_cells	n_unannotated	mask_source	n_unannotated_not_in_mask	unannotated_masked	unannotated_unmasked	frac_unannotated_masked	n_masked	masked_annotated	frac_masked_unannotated
-GSE180670	37326	21970	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/homo_sapiens/qc_counts/GSE180670_cell_flags.tsv.gz	0	1644	20326	0.07482931269913519	2188	544	0.7513711151736746
-GSE211870	11640	1989	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/homo_sapiens/qc_counts/GSE211870_cell_flags.tsv.gz	0	31	1958	0.01558572146807441	117	86	0.26495726495726496
-GSE157827	179392	9896	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/homo_sapiens/qc_counts/GSE157827_cell_flags.tsv.gz	0	1248	8648	0.12611156022635409	10710	9462	0.1165266106442577
-GSE237718	467194	123562	/space/grp/rschwartz/rschwartz/mask-annotation-overlap/results/homo_sapiens/qc_counts/GSE237718_cell_flags.tsv.gz	0	23422	100140	0.1895566598145061	25565	2143	0.916174457265793
+GSE180670	37326	21970	/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE180670_cell_flags.tsv.gz	0	1629	20341	0.07414656349567592	2170	541	0.7506912442396313
+GSE211870	11640	1989	/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE211870_cell_flags.tsv.gz	0	58	1931	0.029160382101558573	151	93	0.3841059602649007
+GSE157827	179392	9896	/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE157827_cell_flags.tsv.gz	0	1374	8522	0.13884397736459175	11414	10040	0.12037848256527071
+GSE237718	467194	123562	/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE237718_cell_flags.tsv.gz	0	29012	94550	0.23479710590634661	32658	3646	0.8883581358319554

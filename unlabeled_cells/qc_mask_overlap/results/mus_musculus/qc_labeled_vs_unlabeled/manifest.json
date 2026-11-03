@@ -1,7 +1,8 @@
 {
- "timestamp": "2026-10-01T12:11:51",
+ "timestamp": "2026-11-03T13:33:38",
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/gemma_genes.tsv": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_mm.tsv": "927aa13b717fb2dfe355ca9ab595c5aaa74dda4ee2bfc1a854bc7a03b92e276b",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE124952.celltypes.tsv": "5485523c8a5dc2fb56795dea0d62beb318bd32683acfe04ca691a3b8d130cbc4",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE124952/483956_GSM3559988/matrix.mtx.gz": "96adc11e78676bdee7dde9221dd5cf88f94f64285d1809ebabe844c48aff1f78",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE124952/483956_GSM3559988/barcodes.tsv.gz": "4d53d5da194bd560b1b07e8be4c0bd979017412bb7c2ca041e30c37416f76062",
@@ -160,7 +161,94 @@
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051980_GSM7887386/matrix.mtx.gz": "7ba9102b27eb82b59223936ae86180fb32fa14d6f0d8b28fadf3d231bf9724f6",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE247339.2/1051980_GSM7887386/barcodes.tsv.gz": "0b3dffba370573ca912fa656f10112f5a9f5a5b9f4afc59027e5e7ca21227695"
  },
- "git_commit": "086a2a9c2f5c1a233fe44ed0966b84a9cb889920",
+ "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
+ "mito_genes_present_by_study": {
+  "GSE124952": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ],
+  "GSE181021.2": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ],
+  "GSE185454": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ],
+  "GSE199460.2": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ],
+  "GSE214244.1": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ],
+  "GSE247339.1": [
+   "mt-Rnr1",
+   "mt-Rnr2"
+  ],
+  "GSE247339.2": [
+   "mt-Rnr1",
+   "mt-Rnr2"
+  ]
+ },
+ "samples_without_mito_genes": [],
+ "git_commit": "8fb7589d1caa12dafa7b0db86c7acd945b575db9",
  "script_uncommitted_changes": false,
  "data_version": "study_names_mouse.txt_author_true_process_samples_true"
 }

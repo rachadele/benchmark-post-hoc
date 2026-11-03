@@ -16,14 +16,16 @@
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036085_GSM5467451/features.tsv.gz": "539eea6f07f5b0fd9470f0c073b68d773dee9b365c4ea3ff56a8851770d7322a",
     "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036085_GSM5467451/barcodes.tsv.gz": "760af17867d37e5387ce475708d1759109d9b7f8e74f3992a87a620f1ef1c512"
   },
-  "generated_at_utc": "2026-10-01T19:11:24.654358+00:00",
+  "generated_at_utc": "2026-11-03T19:34:13.902495+00:00",
   "nmads": {
     "mito": 20,
     "umi": 5,
     "genes": 5,
     "counts": 5
   },
-  "qc_utils_sha256": "b749b0706879237d3f70a0737c49c921fe126bd2d7c4c347b3ea39fd572cab2b",
+  "qc_utils_path": "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/bin/qc_utils.py",
+  "qc_utils_sha256": "fad778685a30a3b9cda0ea9d9717223c19212d71b2b05d8fed6cd27ce7583a85",
+  "mito_rule": "ensembl_id",
   "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
-  "script_sha256": "38a3f84b08d0b4f31c4de1b1ffb49a5d6bbea422d071f6415c20927136016d1b"
+  "script_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
 }

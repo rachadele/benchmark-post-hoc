@@ -1,7 +1,8 @@
 {
- "timestamp": "2026-10-01T12:23:08",
+ "timestamp": "2026-11-03T13:55:27",
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/gemma_genes.tsv": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_mm.tsv": "927aa13b717fb2dfe355ca9ab595c5aaa74dda4ee2bfc1a854bc7a03b92e276b",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/cell_type_assignments/GSE180670.celltypes.tsv": "ebcf2c522844d64c6a6efc20cd1b016d812939c9603db66b5170314bf2a7c789",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036082_GSM5467450/matrix.mtx.gz": "b0933180c4ada177598e7a3206c6792749991ecaea268f01c746ec86131e4e3e",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE180670/1036082_GSM5467450/barcodes.tsv.gz": "94d9b03f0d98d2028dccbf5f7752f8952f940d5cef56bbbb7ba4b33ff613346d",
@@ -177,7 +178,71 @@
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE237718/1180361_GSM7646116/matrix.mtx.gz": "5139398f5a4f78f6eaf9f5578d3841d5e3c11aee82292880dd87a52be3664b36",
   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE237718/1180361_GSM7646116/barcodes.tsv.gz": "b85a23804b035c6892e6aae460c2383b776dbfab719c2c5536c2801e617e0594"
  },
- "git_commit": "8363ce4888fb0c881442b2e9633f44f53d9dc030",
+ "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
+ "mito_genes_present_by_study": {
+  "GSE180670": [
+   "MT-ATP6",
+   "MT-ATP8",
+   "MT-CO1",
+   "MT-CO2",
+   "MT-CO3",
+   "MT-CYB",
+   "MT-ND1",
+   "MT-ND2",
+   "MT-ND3",
+   "MT-ND4",
+   "MT-ND4L",
+   "MT-ND5",
+   "MT-ND6"
+  ],
+  "GSE211870": [
+   "MT-ATP6",
+   "MT-ATP8",
+   "MT-CO1",
+   "MT-CO2",
+   "MT-CO3",
+   "MT-CYB",
+   "MT-ND1",
+   "MT-ND2",
+   "MT-ND3",
+   "MT-ND4",
+   "MT-ND4L",
+   "MT-ND5",
+   "MT-ND6"
+  ],
+  "GSE157827": [
+   "MT-ATP6",
+   "MT-ATP8",
+   "MT-CO1",
+   "MT-CO2",
+   "MT-CO3",
+   "MT-CYB",
+   "MT-ND1",
+   "MT-ND2",
+   "MT-ND3",
+   "MT-ND4",
+   "MT-ND4L",
+   "MT-ND5",
+   "MT-ND6"
+  ],
+  "GSE237718": [
+   "MT-ATP6",
+   "MT-ATP8",
+   "MT-CO1",
+   "MT-CO2",
+   "MT-CO3",
+   "MT-CYB",
+   "MT-ND1",
+   "MT-ND2",
+   "MT-ND3",
+   "MT-ND4",
+   "MT-ND4L",
+   "MT-ND5",
+   "MT-ND6"
+  ]
+ },
+ "samples_without_mito_genes": [],
+ "git_commit": "8fb7589d1caa12dafa7b0db86c7acd945b575db9",
  "script_uncommitted_changes": false,
  "data_version": "all_homo_sapiens_samples"
 }
