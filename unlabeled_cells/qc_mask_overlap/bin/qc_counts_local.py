@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """QC outlier flags and mask for mouse studies from local mex folders, without scVI or classification.
 
-Reuses sc-annotation-pipeline-rachel-dev/bin/qc_utils.py (same outlier definitions and nmads as PROCESS_QC):
+Reuses the sc-annotation pipeline's bin/qc_utils.py from SC_PIPELINE_DIR (same outlier definitions and nmads as PROCESS_QC):
 per sample MAD outliers on umi, genes, mito, a counts vs genes line, and scrublet doublets. The mask is true
 when a cell is an outlier in any category, as in process_QC.write_mask_file. Cell keys follow the pipeline:
 sample_id is the mex folder name up to the first underscore, cell_id is the barcode.
@@ -23,7 +23,9 @@ import anndata as ad
 import pandas as pd
 import scanpy as sc
 
-PIPE = Path("/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev")
+# sc-annotation pipeline checkout to import qc_utils from. Default: PR #56 branch (fix/mito-genes-by-ensembl, mito genes
+# by Ensembl ID) until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir.
+PIPE = Path(os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix"))
 sys.path.insert(0, str(PIPE / "bin"))
 from qc_utils import get_qc_metrics  # noqa: E402
 
@@ -31,6 +33,7 @@ MEX = None  # set from --gemma-dir in __main__
 GENES = PIPE / "assets/gemma_genes.tsv"
 NMADS = {"mito": 20, "umi": 5, "genes": 5, "counts": 5}  # nextflow.config default
 OUT = None  # set from --outdir in __main__
+MITO_RULES = set()  # rule(s) qc_utils used to flag mito genes, recorded in the manifest
 FLAGS = ["counts_outlier", "mito_outlier", "umi_outlier", "genes_outlier", "predicted_doublet"]
 
 
@@ -62,6 +65,7 @@ def read_study(study):
 
 
 def run_study(study, gene_mapping):
+    MITO_RULES.clear()
     adata, inputs, skipped = read_study(study)
     adata.obs["cell_id"] = adata.obs.index
     adata.obs_names = adata.obs["cell_id"].astype(str) + "_" + adata.obs["sample_id"].astype(str)
@@ -83,7 +87,9 @@ def run_study(study, gene_mapping):
     subsets = []
     for sample in adata.obs["sample_id"].unique():
         sub = adata[adata.obs["sample_id"] == sample]
-        subsets.append(get_qc_metrics(sub, nmads=NMADS).obs.copy())
+        q = get_qc_metrics(sub, nmads=NMADS)
+        MITO_RULES.add(q.uns.get("mito_rule", "unknown"))
+        subsets.append(q.obs.copy())
     obs = pd.concat(subsets)
     obs["masked"] = obs[FLAGS].any(axis=1)
     cells = obs[["sample_id", "cell_id"] + FLAGS + ["masked"]].copy()
@@ -112,7 +118,9 @@ if __name__ == "__main__":
         per_sample, man = run_study(study, gene_mapping)
         per_sample.to_csv(OUT / f"{study}_qc_counts_per_sample.tsv", sep="\t", index=False)
         man.update(generated_at_utc=datetime.now(timezone.utc).isoformat(), nmads=NMADS,
-                   qc_utils_sha256=sha256(PIPE / "bin/qc_utils.py"), gene_mapping_sha256=sha256(GENES),
+                   qc_utils_path=str(PIPE / "bin/qc_utils.py"), qc_utils_sha256=sha256(PIPE / "bin/qc_utils.py"),
+                   mito_rule=MITO_RULES.pop() if len(MITO_RULES) == 1 else sorted(MITO_RULES),
+                   gene_mapping_sha256=sha256(GENES),
                    script_sha256=sha256(Path(__file__)))
         (OUT / f"{study}_manifest.json").write_text(json.dumps(man, indent=2))
         tot = per_sample[[c for c in per_sample.columns if c.startswith("n_")]].sum()

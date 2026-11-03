@@ -27,7 +27,7 @@ process QC_COUNTS {
     script:
     // numba (scanpy/scrublet) needs a writable cache dir inside the container
     """
-    export NUMBA_CACHE_DIR=\$PWD/.numba_cache MPLCONFIGDIR=\$PWD/.mpl
+    export NUMBA_CACHE_DIR=\$PWD/.numba_cache MPLCONFIGDIR=\$PWD/.mpl SC_PIPELINE_DIR=${params.pipeline_dir}
     python ${projectDir}/bin/qc_counts_local.py ${study} --gemma-dir ${gemma_dir} --outdir .
     """
 }
@@ -40,7 +40,7 @@ process QC_LABELED_VS_UNLABELED {
     path 'qc_labeled_vs_unlabeled.tsv', emit: qc
     path '*'
     script:
-    "${params.python} ${projectDir}/bin/qc_labeled_vs_unlabeled.py --outdir . --figdir . --organism ${params.organism}"
+    "SC_PIPELINE_DIR=${params.pipeline_dir} ${params.python} ${projectDir}/bin/qc_labeled_vs_unlabeled.py --outdir . --figdir . --organism ${params.organism}"
 }
 
 process SPLIT_COMPOSITION {

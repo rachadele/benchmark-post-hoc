@@ -15,7 +15,10 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.ticker
 import matplotlib.pyplot as plt
 
-GENES = "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/gemma_genes.tsv"  # ENSEMBL -> symbol, as in the pipeline
+# sc-annotation pipeline checkout whose assets/mito_genes_{hs,mm}.tsv list the chrM genes by Ensembl ID
+# (PR #56 branch fix/mito-genes-by-ensembl until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir)
+PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
+MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", help="tables + manifest (default: results/<organism>/qc_labeled_vs_unlabeled)")
@@ -37,9 +40,9 @@ def sha(p):
         for b in iter(lambda: f.read(1 << 20), b""): h.update(b)
     return h.hexdigest()
 
-manifest = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "inputs": {GENES: sha(GENES)}}
-gmap = pd.read_csv(GENES, sep="\t", dtype=str).dropna(subset=["ENSEMBL_ID", "OFFICIAL_SYMBOL"])
-gmap = gmap.drop_duplicates("ENSEMBL_ID").set_index("ENSEMBL_ID")["OFFICIAL_SYMBOL"]
+manifest = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "inputs": {f: sha(f) for f in MITO_FILES},
+            "mito_rule": "ensembl_id"}
+MITO_IDS = set(pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])["ensembl_id"])
 rows, cells = [], []
 for s in STUDIES:
     ap = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap] = sha(ap)
@@ -50,9 +53,10 @@ for s in STUDIES:
         X = scipy.io.mmread(f"{d}matrix.mtx.gz").tocsc()
         bc = pd.read_csv(f"{d}barcodes.tsv.gz", header=None)[0].astype(str)
         umi = np.asarray(X.sum(0)).ravel(); genes = np.diff(X.indptr)
-        # percent mito, same rule as qc_utils.get_qc_metrics (symbol starts with MT/mt/Mt)
-        feat = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1].map(gmap)
-        mito = feat.fillna("").str.startswith(("MT", "mt", "Mt")).values
+        # percent mito, same rule as qc_utils.flag_mito_genes: Ensembl id (features.tsv column 2) in the chrM list.
+        # Gemma symbols for chrM genes are bare names (COX1, ND4), so the old MT/mt/Mt prefix rule found none.
+        mito = pd.read_csv(f"{d}features.tsv.gz", header=None, sep="\t")[1].isin(MITO_IDS).values
+        if not mito.any(): print(s, sid, "WARNING: no chrM genes in features.tsv", flush=True)
         pct_mito = np.divide(100 * np.asarray(X[mito].sum(0)).ravel(), umi, out=np.zeros(len(umi)), where=umi > 0)
         # genes-vs-counts residual, as in qc_utils.get_lm (fit on log1p, per sample)
         lu, lg = np.log1p(umi), np.log1p(genes)
