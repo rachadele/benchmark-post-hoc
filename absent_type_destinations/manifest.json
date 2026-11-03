@@ -1,0 +1,31 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/absent_type_destinations.py",
+ "script_sha256": "6d42d4539b212e57223822b995436e5e76deb69799fe8e21191e3eeb2c9c48c9",
+ "command": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/absent_type_destinations.py --plot_only",
+ "data_version": "census 2024-07-01; ref_100, cutoff 0, subclass; human homo_sapiens_three_classifier_cmc_only (predictions knn-and-ma-et-al); mouse mus_musculus_split_taxonomy (predictions annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs)",
+ "timestamp": "2026-11-03T13:21:19-07:00",
+ "plot_inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/destinations.tsv": "cd57a91d3986be5a7d08ae356a6126270d0d341be525e449e3387782766c3e1b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/contamination_by_predicted_label.tsv": "159680f4c80310326768d20e0c272a1c906e89b68a98ba906c38ba8a2c5c0bc6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/contamination_by_predicted_label.tsv": "c46231232251b629d2713b36246617d7723b3c963b3ea075e365b195bed5c579"
+ },
+ "outputs_sha256": {
+  "destinations.tsv": "cd57a91d3986be5a7d08ae356a6126270d0d341be525e449e3387782766c3e1b",
+  "fig_absent_type_destinations.png": "bd3f7f1071ac515414935f54564b6d77e4094c24cd67f6ea16de2baaaf3154df"
+ },
+ "extract": {
+  "timestamp": "2026-11-03T13:19:24-07:00",
+  "inputs_sha256": {
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": "212c121feec42d330f226e890a9cac36c50cdc726f4867dd8aac9c39c7dcc88c",
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "70413646c989513d3e80803bb272c6116e9a73edf183f99571654116c1eb49b4",
+   "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_100/cutoff_0 (6579 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": "fea4919377e10538292abcc747ded6c8eeef0fa108e6b734a7be1fd7c0760539",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/absent_type_assignments.tsv": "7f7303449848f9aad5f6f21328ed735cfc47e672a7ddd42beb6cfb8edee02c19",
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": "3a5f723f4976a819a640e08c7796a804ee0a9b098aa6b9570f620da4752e1157",
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "a2b12295d5e65f9b34fe456bbceb3e4613f577cddea24fc81c275ac2f637696e",
+   "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_100/cutoff_0 (354 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": "a18758e67b77c5ec252308095f0a677b7c4232e2e2071fbb75fddd64c7ba3da9",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/absent_type_assignments.tsv": "89c6c9311413405e13aa58440cf4ee4bed3e9647e0feffb452f42429d7e9ab9c"
+  }
+ }
+}

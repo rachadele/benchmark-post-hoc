@@ -1,0 +1,527 @@
+organism	method	reference	absent_type	predicted_label	n_cells	n_type	pct
+homo_sapiens	scvi_knn	DACCA	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_knn	DACCA	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	DACCA	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_knn	DACCA	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_knn	DACCA	SMC	VLMC	36	42	85.71
+homo_sapiens	scvi_knn	DACCA	SMC	Endothelial	5	42	11.9
+homo_sapiens	scvi_knn	DACCA	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	DACCA	T Cell	Oligodendrocyte	34	63	53.97
+homo_sapiens	scvi_knn	DACCA	T Cell	Microglia	16	63	25.4
+homo_sapiens	scvi_knn	DACCA	T Cell	VLMC	7	63	11.11
+homo_sapiens	scvi_knn	DACCA	T Cell	LAMP5	4	63	6.349
+homo_sapiens	scvi_knn	DACCA	T Cell	Endothelial	2	63	3.175
+homo_sapiens	scvi_knn	DAGA	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_knn	DAGA	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	DAGA	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_knn	DAGA	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_knn	DAGA	SMC	VLMC	33	42	78.57
+homo_sapiens	scvi_knn	DAGA	SMC	Endothelial	8	42	19.05
+homo_sapiens	scvi_knn	DAGA	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	DAGA	T Cell	Microglia	27	63	42.86
+homo_sapiens	scvi_knn	DAGA	T Cell	Oligodendrocyte	22	63	34.92
+homo_sapiens	scvi_knn	DAGA	T Cell	LAMP5	4	63	6.349
+homo_sapiens	scvi_knn	DAGA	T Cell	L2/3-6 IT	3	63	4.762
+homo_sapiens	scvi_knn	DAGA	T Cell	VLMC	3	63	4.762
+homo_sapiens	scvi_knn	DAGA	T Cell	Endothelial	2	63	3.175
+homo_sapiens	scvi_knn	DAGA	T Cell	PVALB	1	63	1.587
+homo_sapiens	scvi_knn	DAGA	T Cell	SST	1	63	1.587
+homo_sapiens	scvi_knn	DDPCD	Immune	Microglia	35	37	94.59
+homo_sapiens	scvi_knn	DDPCD	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_knn	DDPCD	Immune	Oligodendrocyte	1	37	2.703
+homo_sapiens	scvi_knn	DDPCD	Pericyte	Astrocyte	103	144	71.53
+homo_sapiens	scvi_knn	DDPCD	Pericyte	Chandelier	13	144	9.028
+homo_sapiens	scvi_knn	DDPCD	Pericyte	LAMP5	13	144	9.028
+homo_sapiens	scvi_knn	DDPCD	Pericyte	VLMC	10	144	6.944
+homo_sapiens	scvi_knn	DDPCD	Pericyte	L2/3-6 IT	5	144	3.472
+homo_sapiens	scvi_knn	DDPCD	SMC	Chandelier	19	42	45.24
+homo_sapiens	scvi_knn	DDPCD	SMC	L2/3-6 IT	17	42	40.48
+homo_sapiens	scvi_knn	DDPCD	SMC	VLMC	3	42	7.143
+homo_sapiens	scvi_knn	DDPCD	SMC	Astrocyte	2	42	4.762
+homo_sapiens	scvi_knn	DDPCD	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	DDPCD	T Cell	Oligodendrocyte	20	63	31.75
+homo_sapiens	scvi_knn	DDPCD	T Cell	Microglia	18	63	28.57
+homo_sapiens	scvi_knn	DDPCD	T Cell	LAMP5	13	63	20.63
+homo_sapiens	scvi_knn	DDPCD	T Cell	L2/3-6 IT	10	63	15.87
+homo_sapiens	scvi_knn	DDPCD	T Cell	SST	2	63	3.175
+homo_sapiens	scvi_knn	DPAC	Immune	Microglia	33	37	89.19
+homo_sapiens	scvi_knn	DPAC	Immune	Oligodendrocyte	2	37	5.405
+homo_sapiens	scvi_knn	DPAC	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_knn	DPAC	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	DPAC	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_knn	DPAC	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_knn	DPAC	SMC	VLMC	35	42	83.33
+homo_sapiens	scvi_knn	DPAC	SMC	Endothelial	6	42	14.29
+homo_sapiens	scvi_knn	DPAC	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	DPAC	T Cell	Oligodendrocyte	26	63	41.27
+homo_sapiens	scvi_knn	DPAC	T Cell	Microglia	14	63	22.22
+homo_sapiens	scvi_knn	DPAC	T Cell	L2/3-6 IT	7	63	11.11
+homo_sapiens	scvi_knn	DPAC	T Cell	Endothelial	5	63	7.937
+homo_sapiens	scvi_knn	DPAC	T Cell	VLMC	5	63	7.937
+homo_sapiens	scvi_knn	DPAC	T Cell	LAMP5	4	63	6.349
+homo_sapiens	scvi_knn	DPAC	T Cell	PVALB	2	63	3.175
+homo_sapiens	scvi_knn	DPSCS	Immune	Microglia	35	37	94.59
+homo_sapiens	scvi_knn	DPSCS	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_knn	DPSCS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	DPSCS	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_knn	DPSCS	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_knn	DPSCS	SMC	VLMC	35	42	83.33
+homo_sapiens	scvi_knn	DPSCS	SMC	Endothelial	6	42	14.29
+homo_sapiens	scvi_knn	DPSCS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	DPSCS	T Cell	Microglia	27	63	42.86
+homo_sapiens	scvi_knn	DPSCS	T Cell	Oligodendrocyte	17	63	26.98
+homo_sapiens	scvi_knn	DPSCS	T Cell	Endothelial	6	63	9.524
+homo_sapiens	scvi_knn	DPSCS	T Cell	VLMC	5	63	7.937
+homo_sapiens	scvi_knn	DPSCS	T Cell	L2/3-6 IT	3	63	4.762
+homo_sapiens	scvi_knn	DPSCS	T Cell	LAMP5	3	63	4.762
+homo_sapiens	scvi_knn	DPSCS	T Cell	PVALB	2	63	3.175
+homo_sapiens	scvi_knn	DPVC	Immune	Microglia	35	37	94.59
+homo_sapiens	scvi_knn	DPVC	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_knn	DPVC	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	DPVC	Pericyte	VLMC	140	144	97.22
+homo_sapiens	scvi_knn	DPVC	Pericyte	Endothelial	4	144	2.778
+homo_sapiens	scvi_knn	DPVC	SMC	VLMC	34	42	80.95
+homo_sapiens	scvi_knn	DPVC	SMC	Endothelial	7	42	16.67
+homo_sapiens	scvi_knn	DPVC	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	DPVC	T Cell	Microglia	33	63	52.38
+homo_sapiens	scvi_knn	DPVC	T Cell	Oligodendrocyte	12	63	19.05
+homo_sapiens	scvi_knn	DPVC	T Cell	LAMP5	7	63	11.11
+homo_sapiens	scvi_knn	DPVC	T Cell	VLMC	4	63	6.349
+homo_sapiens	scvi_knn	DPVC	T Cell	L2/3-6 IT	3	63	4.762
+homo_sapiens	scvi_knn	DPVC	T Cell	SST	3	63	4.762
+homo_sapiens	scvi_knn	DPVC	T Cell	Endothelial	1	63	1.587
+homo_sapiens	scvi_knn	HMCAS	Chandelier	PVALB	342	343	99.71
+homo_sapiens	scvi_knn	HMCAS	Chandelier	LAMP5	1	343	0.2915
+homo_sapiens	scvi_knn	HMCAS	Immune	Microglia	33	37	89.19
+homo_sapiens	scvi_knn	HMCAS	Immune	Oligodendrocyte	2	37	5.405
+homo_sapiens	scvi_knn	HMCAS	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_knn	HMCAS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	HMCAS	SMC	Pericyte	29	42	69.05
+homo_sapiens	scvi_knn	HMCAS	SMC	L2/3-6 IT	5	42	11.9
+homo_sapiens	scvi_knn	HMCAS	SMC	Endothelial	3	42	7.143
+homo_sapiens	scvi_knn	HMCAS	SMC	L5 ET	2	42	4.762
+homo_sapiens	scvi_knn	HMCAS	SMC	LAMP5	1	42	2.381
+homo_sapiens	scvi_knn	HMCAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	HMCAS	SMC	PVALB	1	42	2.381
+homo_sapiens	scvi_knn	HMCAS	SNCG	VIP	258	406	63.55
+homo_sapiens	scvi_knn	HMCAS	SNCG	PAX6	135	406	33.25
+homo_sapiens	scvi_knn	HMCAS	SNCG	LAMP5	9	406	2.217
+homo_sapiens	scvi_knn	HMCAS	SNCG	SST	4	406	0.9852
+homo_sapiens	scvi_knn	HMCAS	T Cell	Oligodendrocyte	42	63	66.67
+homo_sapiens	scvi_knn	HMCAS	T Cell	LAMP5	15	63	23.81
+homo_sapiens	scvi_knn	HMCAS	T Cell	Microglia	3	63	4.762
+homo_sapiens	scvi_knn	HMCAS	T Cell	SST	2	63	3.175
+homo_sapiens	scvi_knn	HMCAS	T Cell	PVALB	1	63	1.587
+homo_sapiens	scvi_knn	STDFTD	PAX6	SNCG	151	161	93.79
+homo_sapiens	scvi_knn	STDFTD	PAX6	VIP	4	161	2.484
+homo_sapiens	scvi_knn	STDFTD	PAX6	LAMP5	3	161	1.863
+homo_sapiens	scvi_knn	STDFTD	PAX6	SST	3	161	1.863
+homo_sapiens	scvi_knn	WT-DSADAS	Immune	Microglia	35	37	94.59
+homo_sapiens	scvi_knn	WT-DSADAS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	WT-DSADAS	Immune	Oligodendrocyte	1	37	2.703
+homo_sapiens	scvi_knn	WT-DSADAS	Pericyte	VLMC	140	144	97.22
+homo_sapiens	scvi_knn	WT-DSADAS	Pericyte	Endothelial	4	144	2.778
+homo_sapiens	scvi_knn	WT-DSADAS	SMC	VLMC	31	42	73.81
+homo_sapiens	scvi_knn	WT-DSADAS	SMC	Endothelial	10	42	23.81
+homo_sapiens	scvi_knn	WT-DSADAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	Oligodendrocyte	33	63	52.38
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	Microglia	19	63	30.16
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	LAMP5	6	63	9.524
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	L2/3-6 IT	2	63	3.175
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	Endothelial	1	63	1.587
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	PVALB	1	63	1.587
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	VLMC	1	63	1.587
+homo_sapiens	scvi_knn	WT-MSADAS	Immune	Microglia	34	37	91.89
+homo_sapiens	scvi_knn	WT-MSADAS	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_knn	WT-MSADAS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_knn	WT-MSADAS	Immune	Oligodendrocyte	1	37	2.703
+homo_sapiens	scvi_knn	WT-MSADAS	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_knn	WT-MSADAS	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_knn	WT-MSADAS	SMC	VLMC	34	42	80.95
+homo_sapiens	scvi_knn	WT-MSADAS	SMC	Endothelial	7	42	16.67
+homo_sapiens	scvi_knn	WT-MSADAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_knn	WT-MSADAS	T Cell	Oligodendrocyte	31	63	49.21
+homo_sapiens	scvi_knn	WT-MSADAS	T Cell	Microglia	21	63	33.33
+homo_sapiens	scvi_knn	WT-MSADAS	T Cell	LAMP5	6	63	9.524
+homo_sapiens	scvi_knn	WT-MSADAS	T Cell	VLMC	3	63	4.762
+homo_sapiens	scvi_knn	WT-MSADAS	T Cell	PVALB	2	63	3.175
+homo_sapiens	scvi_rf	DACCA	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_rf	DACCA	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	DACCA	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_rf	DACCA	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_rf	DACCA	SMC	VLMC	39	42	92.86
+homo_sapiens	scvi_rf	DACCA	SMC	Endothelial	3	42	7.143
+homo_sapiens	scvi_rf	DACCA	T Cell	Microglia	39	63	61.9
+homo_sapiens	scvi_rf	DACCA	T Cell	VLMC	21	63	33.33
+homo_sapiens	scvi_rf	DACCA	T Cell	Oligodendrocyte	3	63	4.762
+homo_sapiens	scvi_rf	DAGA	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_rf	DAGA	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	DAGA	Pericyte	VLMC	139	144	96.53
+homo_sapiens	scvi_rf	DAGA	Pericyte	Endothelial	5	144	3.472
+homo_sapiens	scvi_rf	DAGA	SMC	VLMC	36	42	85.71
+homo_sapiens	scvi_rf	DAGA	SMC	Endothelial	6	42	14.29
+homo_sapiens	scvi_rf	DAGA	T Cell	Microglia	41	63	65.08
+homo_sapiens	scvi_rf	DAGA	T Cell	VLMC	11	63	17.46
+homo_sapiens	scvi_rf	DAGA	T Cell	Oligodendrocyte	5	63	7.937
+homo_sapiens	scvi_rf	DAGA	T Cell	Chandelier	2	63	3.175
+homo_sapiens	scvi_rf	DAGA	T Cell	Endothelial	2	63	3.175
+homo_sapiens	scvi_rf	DAGA	T Cell	L2/3-6 IT	1	63	1.587
+homo_sapiens	scvi_rf	DAGA	T Cell	L5 ET	1	63	1.587
+homo_sapiens	scvi_rf	DDPCD	Immune	Microglia	35	37	94.59
+homo_sapiens	scvi_rf	DDPCD	Immune	GABAergic	1	37	2.703
+homo_sapiens	scvi_rf	DDPCD	Immune	Oligodendrocyte	1	37	2.703
+homo_sapiens	scvi_rf	DDPCD	Pericyte	VLMC	124	144	86.11
+homo_sapiens	scvi_rf	DDPCD	Pericyte	L2/3-6 IT	11	144	7.639
+homo_sapiens	scvi_rf	DDPCD	Pericyte	Chandelier	4	144	2.778
+homo_sapiens	scvi_rf	DDPCD	Pericyte	Endothelial	2	144	1.389
+homo_sapiens	scvi_rf	DDPCD	Pericyte	L6 CT	2	144	1.389
+homo_sapiens	scvi_rf	DDPCD	Pericyte	Astrocyte	1	144	0.6944
+homo_sapiens	scvi_rf	DDPCD	SMC	VLMC	23	42	54.76
+homo_sapiens	scvi_rf	DDPCD	SMC	L2/3-6 IT	11	42	26.19
+homo_sapiens	scvi_rf	DDPCD	SMC	Chandelier	5	42	11.9
+homo_sapiens	scvi_rf	DDPCD	SMC	Endothelial	2	42	4.762
+homo_sapiens	scvi_rf	DDPCD	SMC	L5 ET	1	42	2.381
+homo_sapiens	scvi_rf	DDPCD	T Cell	Microglia	35	63	55.56
+homo_sapiens	scvi_rf	DDPCD	T Cell	LAMP5	14	63	22.22
+homo_sapiens	scvi_rf	DDPCD	T Cell	L2/3-6 IT	7	63	11.11
+homo_sapiens	scvi_rf	DDPCD	T Cell	L5 ET	3	63	4.762
+homo_sapiens	scvi_rf	DDPCD	T Cell	Oligodendrocyte	3	63	4.762
+homo_sapiens	scvi_rf	DDPCD	T Cell	SST	1	63	1.587
+homo_sapiens	scvi_rf	DPAC	Immune	Microglia	35	37	94.59
+homo_sapiens	scvi_rf	DPAC	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	DPAC	Immune	Vascular	1	37	2.703
+homo_sapiens	scvi_rf	DPAC	Pericyte	VLMC	142	144	98.61
+homo_sapiens	scvi_rf	DPAC	Pericyte	Endothelial	2	144	1.389
+homo_sapiens	scvi_rf	DPAC	SMC	VLMC	40	42	95.24
+homo_sapiens	scvi_rf	DPAC	SMC	Endothelial	2	42	4.762
+homo_sapiens	scvi_rf	DPAC	T Cell	Microglia	31	63	49.21
+homo_sapiens	scvi_rf	DPAC	T Cell	VLMC	23	63	36.51
+homo_sapiens	scvi_rf	DPAC	T Cell	Oligodendrocyte	7	63	11.11
+homo_sapiens	scvi_rf	DPAC	T Cell	Endothelial	1	63	1.587
+homo_sapiens	scvi_rf	DPAC	T Cell	L2/3-6 IT	1	63	1.587
+homo_sapiens	scvi_rf	DPSCS	Immune	Microglia	34	37	91.89
+homo_sapiens	scvi_rf	DPSCS	Immune	Vascular	2	37	5.405
+homo_sapiens	scvi_rf	DPSCS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	DPSCS	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_rf	DPSCS	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_rf	DPSCS	SMC	VLMC	37	42	88.1
+homo_sapiens	scvi_rf	DPSCS	SMC	Endothelial	5	42	11.9
+homo_sapiens	scvi_rf	DPSCS	T Cell	Microglia	40	63	63.49
+homo_sapiens	scvi_rf	DPSCS	T Cell	VLMC	20	63	31.75
+homo_sapiens	scvi_rf	DPSCS	T Cell	Endothelial	1	63	1.587
+homo_sapiens	scvi_rf	DPSCS	T Cell	L5 ET	1	63	1.587
+homo_sapiens	scvi_rf	DPSCS	T Cell	Oligodendrocyte	1	63	1.587
+homo_sapiens	scvi_rf	DPVC	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_rf	DPVC	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	DPVC	Pericyte	VLMC	141	144	97.92
+homo_sapiens	scvi_rf	DPVC	Pericyte	Endothelial	3	144	2.083
+homo_sapiens	scvi_rf	DPVC	SMC	VLMC	36	42	85.71
+homo_sapiens	scvi_rf	DPVC	SMC	Endothelial	5	42	11.9
+homo_sapiens	scvi_rf	DPVC	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_rf	DPVC	T Cell	Microglia	59	63	93.65
+homo_sapiens	scvi_rf	DPVC	T Cell	VLMC	2	63	3.175
+homo_sapiens	scvi_rf	DPVC	T Cell	Endothelial	1	63	1.587
+homo_sapiens	scvi_rf	DPVC	T Cell	Oligodendrocyte	1	63	1.587
+homo_sapiens	scvi_rf	HMCAS	Chandelier	PVALB	340	343	99.13
+homo_sapiens	scvi_rf	HMCAS	Chandelier	SST	2	343	0.5831
+homo_sapiens	scvi_rf	HMCAS	Chandelier	LAMP5	1	343	0.2915
+homo_sapiens	scvi_rf	HMCAS	Immune	Microglia	33	37	89.19
+homo_sapiens	scvi_rf	HMCAS	Immune	Oligodendrocyte	4	37	10.81
+homo_sapiens	scvi_rf	HMCAS	SMC	Pericyte	25	42	59.52
+homo_sapiens	scvi_rf	HMCAS	SMC	L2/3-6 IT	9	42	21.43
+homo_sapiens	scvi_rf	HMCAS	SMC	Endothelial	7	42	16.67
+homo_sapiens	scvi_rf	HMCAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_rf	HMCAS	SNCG	VIP	340	406	83.74
+homo_sapiens	scvi_rf	HMCAS	SNCG	PAX6	56	406	13.79
+homo_sapiens	scvi_rf	HMCAS	SNCG	LAMP5	10	406	2.463
+homo_sapiens	scvi_rf	HMCAS	T Cell	Oligodendrocyte	38	63	60.32
+homo_sapiens	scvi_rf	HMCAS	T Cell	PVALB	11	63	17.46
+homo_sapiens	scvi_rf	HMCAS	T Cell	Endothelial	7	63	11.11
+homo_sapiens	scvi_rf	HMCAS	T Cell	Microglia	5	63	7.937
+homo_sapiens	scvi_rf	HMCAS	T Cell	LAMP5	1	63	1.587
+homo_sapiens	scvi_rf	HMCAS	T Cell	Pericyte	1	63	1.587
+homo_sapiens	scvi_rf	STDFTD	PAX6	SNCG	157	161	97.52
+homo_sapiens	scvi_rf	STDFTD	PAX6	VIP	4	161	2.484
+homo_sapiens	scvi_rf	WT-DSADAS	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_rf	WT-DSADAS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	WT-DSADAS	Pericyte	VLMC	139	144	96.53
+homo_sapiens	scvi_rf	WT-DSADAS	Pericyte	Endothelial	5	144	3.472
+homo_sapiens	scvi_rf	WT-DSADAS	SMC	VLMC	29	42	69.05
+homo_sapiens	scvi_rf	WT-DSADAS	SMC	Endothelial	11	42	26.19
+homo_sapiens	scvi_rf	WT-DSADAS	SMC	Astrocyte	1	42	2.381
+homo_sapiens	scvi_rf	WT-DSADAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_rf	WT-DSADAS	T Cell	Microglia	57	63	90.48
+homo_sapiens	scvi_rf	WT-DSADAS	T Cell	Endothelial	3	63	4.762
+homo_sapiens	scvi_rf	WT-DSADAS	T Cell	Oligodendrocyte	2	63	3.175
+homo_sapiens	scvi_rf	WT-DSADAS	T Cell	L5 ET	1	63	1.587
+homo_sapiens	scvi_rf	WT-MSADAS	Immune	Microglia	36	37	97.3
+homo_sapiens	scvi_rf	WT-MSADAS	Immune	OPC	1	37	2.703
+homo_sapiens	scvi_rf	WT-MSADAS	Pericyte	VLMC	140	144	97.22
+homo_sapiens	scvi_rf	WT-MSADAS	Pericyte	Endothelial	4	144	2.778
+homo_sapiens	scvi_rf	WT-MSADAS	SMC	VLMC	32	42	76.19
+homo_sapiens	scvi_rf	WT-MSADAS	SMC	Endothelial	8	42	19.05
+homo_sapiens	scvi_rf	WT-MSADAS	SMC	L2/3-6 IT	1	42	2.381
+homo_sapiens	scvi_rf	WT-MSADAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	scvi_rf	WT-MSADAS	T Cell	Microglia	63	63	100
+homo_sapiens	seurat	DACCA	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	DACCA	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	DACCA	Pericyte	VLMC	140	144	97.22
+homo_sapiens	seurat	DACCA	Pericyte	Endothelial	4	144	2.778
+homo_sapiens	seurat	DACCA	SMC	VLMC	39	42	92.86
+homo_sapiens	seurat	DACCA	SMC	L5 ET	1	42	2.381
+homo_sapiens	seurat	DACCA	SMC	Microglia	1	42	2.381
+homo_sapiens	seurat	DACCA	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	seurat	DACCA	T Cell	Microglia	51	63	80.95
+homo_sapiens	seurat	DACCA	T Cell	Endothelial	8	63	12.7
+homo_sapiens	seurat	DACCA	T Cell	Astrocyte	2	63	3.175
+homo_sapiens	seurat	DACCA	T Cell	Oligodendrocyte	1	63	1.587
+homo_sapiens	seurat	DACCA	T Cell	VLMC	1	63	1.587
+homo_sapiens	seurat	DAGA	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	DAGA	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	DAGA	Pericyte	VLMC	138	144	95.83
+homo_sapiens	seurat	DAGA	Pericyte	Endothelial	5	144	3.472
+homo_sapiens	seurat	DAGA	Pericyte	Microglia	1	144	0.6944
+homo_sapiens	seurat	DAGA	SMC	VLMC	32	42	76.19
+homo_sapiens	seurat	DAGA	SMC	Endothelial	4	42	9.524
+homo_sapiens	seurat	DAGA	SMC	L2/3-6 IT	2	42	4.762
+homo_sapiens	seurat	DAGA	SMC	Microglia	2	42	4.762
+homo_sapiens	seurat	DAGA	SMC	L5 ET	1	42	2.381
+homo_sapiens	seurat	DAGA	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	seurat	DAGA	T Cell	Microglia	58	63	92.06
+homo_sapiens	seurat	DAGA	T Cell	Endothelial	3	63	4.762
+homo_sapiens	seurat	DAGA	T Cell	Astrocyte	1	63	1.587
+homo_sapiens	seurat	DAGA	T Cell	VLMC	1	63	1.587
+homo_sapiens	seurat	DDPCD	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	DDPCD	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	DDPCD	Pericyte	Microglia	69	144	47.92
+homo_sapiens	seurat	DDPCD	Pericyte	Astrocyte	38	144	26.39
+homo_sapiens	seurat	DDPCD	Pericyte	Endothelial	20	144	13.89
+homo_sapiens	seurat	DDPCD	Pericyte	VLMC	17	144	11.81
+homo_sapiens	seurat	DDPCD	SMC	Microglia	28	42	66.67
+homo_sapiens	seurat	DDPCD	SMC	VLMC	5	42	11.9
+homo_sapiens	seurat	DDPCD	SMC	Astrocyte	4	42	9.524
+homo_sapiens	seurat	DDPCD	SMC	Oligodendrocyte	2	42	4.762
+homo_sapiens	seurat	DDPCD	SMC	Endothelial	1	42	2.381
+homo_sapiens	seurat	DDPCD	SMC	L2/3-6 IT	1	42	2.381
+homo_sapiens	seurat	DDPCD	SMC	L5 ET	1	42	2.381
+homo_sapiens	seurat	DDPCD	T Cell	Microglia	58	63	92.06
+homo_sapiens	seurat	DDPCD	T Cell	Endothelial	4	63	6.349
+homo_sapiens	seurat	DDPCD	T Cell	VLMC	1	63	1.587
+homo_sapiens	seurat	DPAC	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	DPAC	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	DPAC	Pericyte	VLMC	141	144	97.92
+homo_sapiens	seurat	DPAC	Pericyte	Endothelial	2	144	1.389
+homo_sapiens	seurat	DPAC	Pericyte	Microglia	1	144	0.6944
+homo_sapiens	seurat	DPAC	SMC	VLMC	39	42	92.86
+homo_sapiens	seurat	DPAC	SMC	Chandelier	1	42	2.381
+homo_sapiens	seurat	DPAC	SMC	Endothelial	1	42	2.381
+homo_sapiens	seurat	DPAC	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	seurat	DPAC	T Cell	Microglia	57	63	90.48
+homo_sapiens	seurat	DPAC	T Cell	Endothelial	3	63	4.762
+homo_sapiens	seurat	DPAC	T Cell	Astrocyte	1	63	1.587
+homo_sapiens	seurat	DPAC	T Cell	Oligodendrocyte	1	63	1.587
+homo_sapiens	seurat	DPAC	T Cell	VLMC	1	63	1.587
+homo_sapiens	seurat	DPSCS	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	DPSCS	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	DPSCS	Pericyte	VLMC	142	144	98.61
+homo_sapiens	seurat	DPSCS	Pericyte	Endothelial	2	144	1.389
+homo_sapiens	seurat	DPSCS	SMC	VLMC	41	42	97.62
+homo_sapiens	seurat	DPSCS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	seurat	DPSCS	T Cell	Microglia	57	63	90.48
+homo_sapiens	seurat	DPSCS	T Cell	Endothelial	4	63	6.349
+homo_sapiens	seurat	DPSCS	T Cell	L2/3-6 IT	1	63	1.587
+homo_sapiens	seurat	DPSCS	T Cell	VLMC	1	63	1.587
+homo_sapiens	seurat	DPVC	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	DPVC	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	DPVC	Pericyte	VLMC	142	144	98.61
+homo_sapiens	seurat	DPVC	Pericyte	Endothelial	1	144	0.6944
+homo_sapiens	seurat	DPVC	Pericyte	Microglia	1	144	0.6944
+homo_sapiens	seurat	DPVC	SMC	VLMC	21	42	50
+homo_sapiens	seurat	DPVC	SMC	Endothelial	9	42	21.43
+homo_sapiens	seurat	DPVC	SMC	L2/3-6 IT	5	42	11.9
+homo_sapiens	seurat	DPVC	SMC	Microglia	3	42	7.143
+homo_sapiens	seurat	DPVC	SMC	Oligodendrocyte	3	42	7.143
+homo_sapiens	seurat	DPVC	SMC	VIP	1	42	2.381
+homo_sapiens	seurat	DPVC	T Cell	Microglia	54	63	85.71
+homo_sapiens	seurat	DPVC	T Cell	Endothelial	6	63	9.524
+homo_sapiens	seurat	DPVC	T Cell	L2/3-6 IT	2	63	3.175
+homo_sapiens	seurat	DPVC	T Cell	Astrocyte	1	63	1.587
+homo_sapiens	seurat	HMCAS	Chandelier	PVALB	342	343	99.71
+homo_sapiens	seurat	HMCAS	Chandelier	VIP	1	343	0.2915
+homo_sapiens	seurat	HMCAS	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	HMCAS	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	HMCAS	SMC	Pericyte	25	42	59.52
+homo_sapiens	seurat	HMCAS	SMC	Endothelial	9	42	21.43
+homo_sapiens	seurat	HMCAS	SMC	L2/3-6 IT	4	42	9.524
+homo_sapiens	seurat	HMCAS	SMC	L6 CT	1	42	2.381
+homo_sapiens	seurat	HMCAS	SMC	Microglia	1	42	2.381
+homo_sapiens	seurat	HMCAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	seurat	HMCAS	SMC	SST	1	42	2.381
+homo_sapiens	seurat	HMCAS	SNCG	VIP	302	406	74.38
+homo_sapiens	seurat	HMCAS	SNCG	PAX6	71	406	17.49
+homo_sapiens	seurat	HMCAS	SNCG	LAMP5	33	406	8.128
+homo_sapiens	seurat	HMCAS	T Cell	Microglia	60	63	95.24
+homo_sapiens	seurat	HMCAS	T Cell	Astrocyte	1	63	1.587
+homo_sapiens	seurat	HMCAS	T Cell	L2/3-6 IT	1	63	1.587
+homo_sapiens	seurat	HMCAS	T Cell	Oligodendrocyte	1	63	1.587
+homo_sapiens	seurat	STDFTD	PAX6	SNCG	153	161	95.03
+homo_sapiens	seurat	STDFTD	PAX6	LAMP5	3	161	1.863
+homo_sapiens	seurat	STDFTD	PAX6	VIP	3	161	1.863
+homo_sapiens	seurat	STDFTD	PAX6	Chandelier	1	161	0.6211
+homo_sapiens	seurat	STDFTD	PAX6	SST	1	161	0.6211
+homo_sapiens	seurat	WT-DSADAS	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	WT-DSADAS	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	WT-DSADAS	Pericyte	VLMC	142	144	98.61
+homo_sapiens	seurat	WT-DSADAS	Pericyte	Endothelial	2	144	1.389
+homo_sapiens	seurat	WT-DSADAS	SMC	VLMC	28	42	66.67
+homo_sapiens	seurat	WT-DSADAS	SMC	Endothelial	8	42	19.05
+homo_sapiens	seurat	WT-DSADAS	SMC	L5 ET	2	42	4.762
+homo_sapiens	seurat	WT-DSADAS	SMC	Astrocyte	1	42	2.381
+homo_sapiens	seurat	WT-DSADAS	SMC	L2/3-6 IT	1	42	2.381
+homo_sapiens	seurat	WT-DSADAS	SMC	L6 CT	1	42	2.381
+homo_sapiens	seurat	WT-DSADAS	SMC	Oligodendrocyte	1	42	2.381
+homo_sapiens	seurat	WT-DSADAS	T Cell	Microglia	63	63	100
+homo_sapiens	seurat	WT-MSADAS	Immune	Microglia	36	37	97.3
+homo_sapiens	seurat	WT-MSADAS	Immune	OPC	1	37	2.703
+homo_sapiens	seurat	WT-MSADAS	Pericyte	VLMC	139	144	96.53
+homo_sapiens	seurat	WT-MSADAS	Pericyte	Endothelial	5	144	3.472
+homo_sapiens	seurat	WT-MSADAS	SMC	VLMC	22	42	52.38
+homo_sapiens	seurat	WT-MSADAS	SMC	Endothelial	12	42	28.57
+homo_sapiens	seurat	WT-MSADAS	SMC	Oligodendrocyte	2	42	4.762
+homo_sapiens	seurat	WT-MSADAS	SMC	Astrocyte	1	42	2.381
+homo_sapiens	seurat	WT-MSADAS	SMC	L2/3-6 IT	1	42	2.381
+homo_sapiens	seurat	WT-MSADAS	SMC	L5 ET	1	42	2.381
+homo_sapiens	seurat	WT-MSADAS	SMC	L5/6 NP	1	42	2.381
+homo_sapiens	seurat	WT-MSADAS	SMC	L6b	1	42	2.381
+homo_sapiens	seurat	WT-MSADAS	SMC	Microglia	1	42	2.381
+homo_sapiens	seurat	WT-MSADAS	T Cell	Microglia	61	63	96.83
+homo_sapiens	seurat	WT-MSADAS	T Cell	Astrocyte	1	63	1.587
+homo_sapiens	seurat	WT-MSADAS	T Cell	L6 CT	1	63	1.587
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA1-ProS	L5 ET	70	78	89.74
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA1-ProS	L2/3-6 IT	6	78	7.692
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA1-ProS	CT	1	78	1.282
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA1-ProS	PVALB	1	78	1.282
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	L5 ET	14	46	30.43
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	Cajal-Retzius cell	9	46	19.57
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	L2/3-6 IT	9	46	19.57
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	CT	7	46	15.22
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	L6b	6	46	13.04
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	PVALB	1	46	2.174
+mus_musculus	scvi_knn	AITAEAOMPMCCT	DG	L2/3-6 IT	136	138	98.55
+mus_musculus	scvi_knn	AITAEAOMPMCCT	DG	Neural stem cell	2	138	1.449
+mus_musculus	scvi_knn	AITAEAOMPMCCT	Hippocampal glutamatergic	Cortical glutamatergic	8	10	80
+mus_musculus	scvi_knn	AITAEAOMPMCCT	Hippocampal glutamatergic	Cajal-Retzius cell	1	10	10
+mus_musculus	scvi_knn	AITAEAOMPMCCT	Hippocampal glutamatergic	GABAergic	1	10	10
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	Microglia	56	67	83.58
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	Oligodendrocyte	4	67	5.97
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	Vascular	3	67	4.478
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	L2/3-6 IT	2	67	2.985
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	deep layer non-IT	2	67	2.985
+mus_musculus	scvi_knn	SRFACHR1	Neural stem cell	Neuron	96	96	100
+mus_musculus	scvi_knn	SRFACHR1	OPC	Oligodendrocyte	390	556	70.14
+mus_musculus	scvi_knn	SRFACHR1	OPC	Cajal-Retzius cell	50	556	8.993
+mus_musculus	scvi_knn	SRFACHR1	OPC	GABAergic	45	556	8.094
+mus_musculus	scvi_knn	SRFACHR1	OPC	Cortical glutamatergic	25	556	4.496
+mus_musculus	scvi_knn	SRFACHR1	OPC	Astrocyte	24	556	4.317
+mus_musculus	scvi_knn	SRFACHR1	OPC	Hippocampal glutamatergic	15	556	2.698
+mus_musculus	scvi_knn	SRFACHR1	OPC	CNS macrophage	4	556	0.7194
+mus_musculus	scvi_knn	SRFACHR1	OPC	Vascular	3	556	0.5396
+mus_musculus	scvi_knn	SRFACHR1	Pericyte	SMC	6	6	100
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	Microglia	51	67	76.12
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	SST	6	67	8.955
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	L2/3-6 IT	4	67	5.97
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	Hippocampal neuron	2	67	2.985
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	Vascular	2	67	2.985
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	Oligodendrocyte	1	67	1.493
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	deep layer non-IT	1	67	1.493
+mus_musculus	scvi_knn	SRFACHRSV	Neural stem cell	Neuron	96	96	100
+mus_musculus	scvi_knn	SRFACHRSV	OPC	Oligodendrocyte	387	556	69.6
+mus_musculus	scvi_knn	SRFACHRSV	OPC	GABAergic	110	556	19.78
+mus_musculus	scvi_knn	SRFACHRSV	OPC	Hippocampal glutamatergic	43	556	7.734
+mus_musculus	scvi_knn	SRFACHRSV	OPC	Cortical glutamatergic	9	556	1.619
+mus_musculus	scvi_knn	SRFACHRSV	OPC	Cajal-Retzius cell	3	556	0.5396
+mus_musculus	scvi_knn	SRFACHRSV	OPC	Vascular	3	556	0.5396
+mus_musculus	scvi_knn	SRFACHRSV	OPC	CNS macrophage	1	556	0.1799
+mus_musculus	scvi_knn	SRFACHRSV	Pericyte	SMC	5	6	83.33
+mus_musculus	scvi_knn	SRFACHRSV	Pericyte	PVALB	1	6	16.67
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA1-ProS	L2/3-6 IT	50	78	64.1
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA1-ProS	L5 ET	28	78	35.9
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	L2/3-6 IT	24	46	52.17
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	Cajal-Retzius cell	12	46	26.09
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	L6b	6	46	13.04
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	CT	3	46	6.522
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	Neural stem cell	1	46	2.174
+mus_musculus	scvi_rf	AITAEAOMPMCCT	DG	L2/3-6 IT	136	138	98.55
+mus_musculus	scvi_rf	AITAEAOMPMCCT	DG	Cajal-Retzius cell	1	138	0.7246
+mus_musculus	scvi_rf	AITAEAOMPMCCT	DG	Neural stem cell	1	138	0.7246
+mus_musculus	scvi_rf	AITAEAOMPMCCT	Hippocampal glutamatergic	Cortical glutamatergic	9	10	90
+mus_musculus	scvi_rf	AITAEAOMPMCCT	Hippocampal glutamatergic	Neural stem cell	1	10	10
+mus_musculus	scvi_rf	SRFACHR1	Macrophage	Microglia	64	67	95.52
+mus_musculus	scvi_rf	SRFACHR1	Macrophage	Oligodendrocyte	1	67	1.493
+mus_musculus	scvi_rf	SRFACHR1	Macrophage	Vascular	1	67	1.493
+mus_musculus	scvi_rf	SRFACHR1	Macrophage	deep layer non-IT	1	67	1.493
+mus_musculus	scvi_rf	SRFACHR1	Neural stem cell	Neuron	96	96	100
+mus_musculus	scvi_rf	SRFACHR1	OPC	Oligodendrocyte	435	556	78.24
+mus_musculus	scvi_rf	SRFACHR1	OPC	Cortical glutamatergic	40	556	7.194
+mus_musculus	scvi_rf	SRFACHR1	OPC	Cajal-Retzius cell	36	556	6.475
+mus_musculus	scvi_rf	SRFACHR1	OPC	GABAergic	32	556	5.755
+mus_musculus	scvi_rf	SRFACHR1	OPC	Vascular	6	556	1.079
+mus_musculus	scvi_rf	SRFACHR1	OPC	Astrocyte	4	556	0.7194
+mus_musculus	scvi_rf	SRFACHR1	OPC	CNS macrophage	2	556	0.3597
+mus_musculus	scvi_rf	SRFACHR1	OPC	Hippocampal glutamatergic	1	556	0.1799
+mus_musculus	scvi_rf	SRFACHR1	Pericyte	SMC	4	6	66.67
+mus_musculus	scvi_rf	SRFACHR1	Pericyte	Endothelial	2	6	33.33
+mus_musculus	scvi_rf	SRFACHRSV	Macrophage	Microglia	65	67	97.01
+mus_musculus	scvi_rf	SRFACHRSV	Macrophage	Vascular	1	67	1.493
+mus_musculus	scvi_rf	SRFACHRSV	Macrophage	deep layer non-IT	1	67	1.493
+mus_musculus	scvi_rf	SRFACHRSV	Neural stem cell	Neuron	94	96	97.92
+mus_musculus	scvi_rf	SRFACHRSV	Neural stem cell	Non-neuron	2	96	2.083
+mus_musculus	scvi_rf	SRFACHRSV	OPC	Oligodendrocyte	395	556	71.04
+mus_musculus	scvi_rf	SRFACHRSV	OPC	GABAergic	80	556	14.39
+mus_musculus	scvi_rf	SRFACHRSV	OPC	Cortical glutamatergic	37	556	6.655
+mus_musculus	scvi_rf	SRFACHRSV	OPC	Hippocampal glutamatergic	26	556	4.676
+mus_musculus	scvi_rf	SRFACHRSV	OPC	Astrocyte	8	556	1.439
+mus_musculus	scvi_rf	SRFACHRSV	OPC	CNS macrophage	5	556	0.8993
+mus_musculus	scvi_rf	SRFACHRSV	OPC	Cajal-Retzius cell	3	556	0.5396
+mus_musculus	scvi_rf	SRFACHRSV	OPC	Vascular	2	556	0.3597
+mus_musculus	scvi_rf	SRFACHRSV	Pericyte	SMC	6	6	100
+mus_musculus	seurat	AITAEAOMPMCCT	CA1-ProS	L5 ET	78	78	100
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	L5 ET	21	46	45.65
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	L2/3-6 IT	17	46	36.96
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	L6b	4	46	8.696
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	SST	2	46	4.348
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	Astrocyte	1	46	2.174
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	VIP	1	46	2.174
+mus_musculus	seurat	AITAEAOMPMCCT	DG	VIP	125	138	90.58
+mus_musculus	seurat	AITAEAOMPMCCT	DG	L2/3-6 IT	10	138	7.246
+mus_musculus	seurat	AITAEAOMPMCCT	DG	L5 ET	2	138	1.449
+mus_musculus	seurat	AITAEAOMPMCCT	DG	Neural stem cell	1	138	0.7246
+mus_musculus	seurat	AITAEAOMPMCCT	Hippocampal glutamatergic	Cortical glutamatergic	10	10	100
+mus_musculus	seurat	SRFACHR1	Macrophage	Microglia	58	67	86.57
+mus_musculus	seurat	SRFACHR1	Macrophage	deep layer non-IT	4	67	5.97
+mus_musculus	seurat	SRFACHR1	Macrophage	Vascular	3	67	4.478
+mus_musculus	seurat	SRFACHR1	Macrophage	Hippocampal neuron	2	67	2.985
+mus_musculus	seurat	SRFACHR1	Neural stem cell	Neuron	92	96	95.83
+mus_musculus	seurat	SRFACHR1	Neural stem cell	Non-neuron	4	96	4.167
+mus_musculus	seurat	SRFACHR1	OPC	Oligodendrocyte	525	556	94.42
+mus_musculus	seurat	SRFACHR1	OPC	Cortical glutamatergic	15	556	2.698
+mus_musculus	seurat	SRFACHR1	OPC	Astrocyte	6	556	1.079
+mus_musculus	seurat	SRFACHR1	OPC	Hippocampal glutamatergic	4	556	0.7194
+mus_musculus	seurat	SRFACHR1	OPC	Vascular	4	556	0.7194
+mus_musculus	seurat	SRFACHR1	OPC	CNS macrophage	1	556	0.1799
+mus_musculus	seurat	SRFACHR1	OPC	Cajal-Retzius cell	1	556	0.1799
+mus_musculus	seurat	SRFACHR1	Pericyte	SMC	6	6	100
+mus_musculus	seurat	SRFACHRSV	Macrophage	Microglia	42	67	62.69
+mus_musculus	seurat	SRFACHRSV	Macrophage	deep layer non-IT	22	67	32.84
+mus_musculus	seurat	SRFACHRSV	Macrophage	Cajal-Retzius cell	1	67	1.493
+mus_musculus	seurat	SRFACHRSV	Macrophage	Hippocampal neuron	1	67	1.493
+mus_musculus	seurat	SRFACHRSV	Macrophage	Vascular	1	67	1.493
+mus_musculus	seurat	SRFACHRSV	Neural stem cell	Neuron	96	96	100
+mus_musculus	seurat	SRFACHRSV	OPC	Cortical glutamatergic	319	556	57.37
+mus_musculus	seurat	SRFACHRSV	OPC	Oligodendrocyte	227	556	40.83
+mus_musculus	seurat	SRFACHRSV	OPC	Hippocampal glutamatergic	7	556	1.259
+mus_musculus	seurat	SRFACHRSV	OPC	Vascular	2	556	0.3597
+mus_musculus	seurat	SRFACHRSV	OPC	Astrocyte	1	556	0.1799
+mus_musculus	seurat	SRFACHRSV	Pericyte	SMC	3	6	50
+mus_musculus	seurat	SRFACHRSV	Pericyte	CT	2	6	33.33
+mus_musculus	seurat	SRFACHRSV	Pericyte	SUB-ProS	1	6	16.67

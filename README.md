@@ -7,6 +7,7 @@ Each folder holds one analysis of the annotation benchmark results, with its scr
 - `final_study_correlation/`: the same correlations among the nine final human query studies (CMC as the only PsychENCODE cohort).
 - `entorhinal_nomenclature/`: whether entorhinal excitatory neurons fit neocortical classes (Siletti whole-brain atlas, human); copied from unfiltered-nuclei-celltype-loss/docs.
 - `seurat_persample_vs_study/`: superseded (see its README); do not use for the manuscript.
+- `absent_type_destinations/`: where cells of author types missing from a reference were assigned, and their share of the receiving label (sc-manuscript Figure S6).
 - `pipeline_modes_compute/`: sc-annotation-pipeline v2.2.0 (465552e), RF, kNN and Seurat in whole-study and per-sample mode on seven studies; runtime, memory and accuracy (in progress).
 
 ## Shared figure style and palette
