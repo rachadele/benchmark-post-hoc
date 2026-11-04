@@ -7,7 +7,8 @@ A  References ordered by mean coverage-penalty score across classifiers. Mean su
    open marker joined by a line: coverage penalty (F1 = 0 for author types the reference lacks).
 B  For each author type missing from at least one reference, the percent of its cells given each predicted label,
    averaged over the references lacking it and the three classifiers (absent_type_destinations/destinations.tsv);
-   the top two labels are named, labels under MIN_SEG percent go to "other".
+   the top two labels are named if they hold at least MIN_SEG percent; grey is every other predicted label
+   (at threshold 0 no cell is unknown, so grey holds no unknown calls).
 
 Writes the PNG given by --png (default: sc-manuscript/assets/images/drafts/figS5_combined.png) and manifest.json here.
 """
@@ -25,6 +26,7 @@ import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.colors import to_rgb  # noqa: E402
+from matplotlib.patches import Patch  # noqa: E402
 
 RANK_HS = BPH / "reference_coverage/ranking.tsv"
 RANK_MM = BPH / "reference_coverage/mouse_split_taxonomy/ranking.tsv"
@@ -43,7 +45,9 @@ LABEL_NAMES = {"Oligodendrocyte": "Oligo.", "Cortical glutamatergic": "Cortical 
 TYPE_ORDER = {"homo_sapiens": ["Pericyte", "SMC", "Immune", "T Cell", "Chandelier", "SNCG", "PAX6"],
               "mus_musculus": ["OPC", "Macrophage", "Neural stem cell", "Pericyte", "CA1-ProS", "CA3", "DG",
                                "Hippocampal glutamatergic"]}
-MIN_SEG = 15
+MIN_SEG = 20  # percent of a type's cells: the top two labels at or above this are named, the rest is grey
+GREY = "#E6E6E6"
+SHORT_NAMES = {"L2/3-6 IT": "IT"}
 VASCULAR = {"VLMC", "Endothelial", "Pericyte", "SMC"}
 
 
@@ -138,32 +142,36 @@ def main():
     row_hB = avail / sum(nB.values())
     axB_left = 4.55
     axB_w = W - axB_left - 0.16
-    pct_per_char = 0.078 / axB_w * 100  # width of one 10-pt character in bar percent
     y_top = H - top
     axesB = []
     for org in ["homo_sapiens", "mus_musculus"]:
         rows = [r for r in rowsB if r[0] == org]
         h = len(rows) * row_hB
         ax = fig.add_axes([axB_left / W, (y_top - h) / H, axB_w / W, h / H])
+        rend = fig.canvas.get_renderer()
         for y, (_, t) in enumerate(rows):
             s = m.loc[(org, t)].sort_values(ascending=False)
-            segs = [(lab, v) for lab, v in s.head(2).items() if v >= MIN_SEG]
-            segs = [(lab, v) for lab, v in segs if v >= (len(LABEL_NAMES.get(lab, lab)) + 1) * pct_per_char]
-            other = 100 - sum(v for _, v in segs)
+            segs = [(lab, v) for lab, v in s.head(2).items() if v >= MIN_SEG]  # the rest is grey
             x0 = 0
             for lab, v in segs:
                 col = label_color(lab)
                 ax.barh(y, v, left=x0, height=0.72, color=col, edgecolor="white", lw=0.6)
                 name = LABEL_NAMES.get(lab, lab)
-                txt = f"{name} {v:.0f}%"
-                if v < (len(name) + 1) * pct_per_char:  # no room for its name: count it as other
-                    continue
-                if v >= (len(txt) + 1) * pct_per_char:
-                    ax.text(x0 + v / 2, y, txt, ha="center", va="center", fontsize=fs.TXT, color=text_color(col))
-                elif v >= (len(name) + 1) * pct_per_char:
-                    ax.text(x0 + v / 2, y, name, ha="center", va="center", fontsize=fs.TXT, color=text_color(col))
+                seg_w = v / 100 * axB_w * fig.dpi  # segment width in display pixels
+                for txt in [f"{name} {v:.0f}%", name, SHORT_NAMES.get(lab, name)]:
+                    tx = ax.text(x0 + v / 2, y, txt, ha="center", va="center", fontsize=fs.TXT,
+                                 color=text_color(col))
+                    if tx.get_window_extent(rend).width <= seg_w - 4:
+                        break
+                    tx.remove()
+                else:
+                    raise RuntimeError(f"no label fits the {lab} segment of {t} ({v:.1f}%)")
                 x0 += v
-            ax.barh(y, other, left=x0, height=0.72, color="#E6E6E6", edgecolor="white", lw=0.6)
+            ax.barh(y, 100 - x0, left=x0, height=0.72, color=GREY, edgecolor="white", lw=0.6)
+        if org == "mus_musculus":
+            ax.legend(handles=[Patch(color=GREY, label="All other predicted labels")], loc="lower right",
+                      bbox_to_anchor=(1.0, 1.0), borderaxespad=0, borderpad=0, handlelength=0.9,
+                      handletextpad=0.3)
         ax.set_xlim(0, 100)
         ax.set_ylim(len(rows) - 0.5, -0.5)
         ax.set_yticks(range(len(rows)), [TYPE_NAMES.get(t, t) for _, t in rows])
