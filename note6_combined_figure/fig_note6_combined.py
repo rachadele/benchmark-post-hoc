@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """DRAFT: one figure for sc-manuscript Supplementary Note 6 (would replace Figures S5 and S6 if approved).
 
-A  Mean subclass macro F1 across studies (studies weighted equally, 100 reference cells per type, threshold 0) per
+A  References ordered by mean coverage-penalty score across classifiers. Mean subclass macro F1 across studies (studies weighted equally, 100 reference cells per type, threshold 0) per
    reference and classifier, human (reference_coverage/ranking.tsv) and mouse split run
    (reference_coverage/mouse_split_taxonomy/ranking.tsv). Filled marker: default score (the reference's own types);
    open marker joined by a line: coverage penalty (F1 = 0 for author types the reference lacks).
@@ -88,7 +88,8 @@ def main():
     # ---- A: reference performance ------------------------------------------------------------
     orders = {}
     for org in ["homo_sapiens", "mus_musculus"]:
-        b = rk[(rk.organism == org) & (rk.scheme == "baseline")].groupby("reference").mean_macro_f1.mean()
+        # order: mean coverage-penalty score across classifiers, highest first
+        b = rk[(rk.organism == org) & (rk.scheme == "penalized")].groupby("reference").mean_macro_f1.mean()
         orders[org] = list(b.sort_values(ascending=False).index)
     n_rows = sum(len(o) for o in orders.values())
     avail = H - top - bottom - gap_org
