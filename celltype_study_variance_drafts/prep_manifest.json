@@ -1,0 +1,18 @@
+{
+ "script": "celltype_study_variance_drafts/prep.py",
+ "data_version": "census 2024-07-01",
+ "run_at": "2026-11-04T14:16:45-07:00",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
+   "mtime": "2026-10-26T16:49:50.572498"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "a774a50749029e908d52003656b1ed5a5a8ce9e4e31cf215758f3d892015010f",
+   "mtime": "2026-10-29T09:45:58.680127"
+  }
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance_drafts/study_config_f1.tsv.gz": "8510fe23b001049723be9b0e3c78863b98c35f55ed8171e797ce425038b408be"
+ }
+}

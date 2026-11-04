@@ -1,0 +1,20 @@
+{
+ "option_1": {
+  "n_text": 125,
+  "width_mm": 183.0,
+  "height_mm": 180.2,
+  "failures": []
+ },
+ "option_2": {
+  "n_text": 87,
+  "width_mm": 183.0,
+  "height_mm": 244.0,
+  "failures": []
+ },
+ "option_3": {
+  "n_text": 93,
+  "width_mm": 183.0,
+  "height_mm": 182.2,
+  "failures": []
+ }
+}
