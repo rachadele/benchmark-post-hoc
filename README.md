@@ -8,6 +8,7 @@ Each folder holds one analysis of the annotation benchmark results, with its scr
 - `entorhinal_nomenclature/`: whether entorhinal excitatory neurons fit neocortical classes (Siletti whole-brain atlas, human); copied from unfiltered-nuclei-celltype-loss/docs.
 - `seurat_persample_vs_study/`: superseded (see its README); do not use for the manuscript.
 - `absent_type_destinations/`: where cells of author types missing from a reference were assigned, and their share of the receiving label (sc-manuscript Figure S6).
+- `celltype_study_variance/`: per-cell-type F1 across studies and settings, variance decomposition and fraction labelled unknown (sc-manuscript Figures 3 and S3).
 - `pipeline_modes_compute/`: sc-annotation-pipeline v2.2.0 (465552e), RF, kNN and Seurat in whole-study and per-sample mode on seven studies; runtime, memory and accuracy (in progress).
 
 ## Shared figure style and palette

@@ -1,0 +1,2017 @@
+organism	quantity	label	method	cutoff	value
+Human	f1	L2/3-6 IT	scvi_rf	0.0000	0.9015
+Human	f1	L2/3-6 IT	scvi_rf	0.0500	0.9015
+Human	f1	L2/3-6 IT	scvi_rf	0.1000	0.9015
+Human	f1	L2/3-6 IT	scvi_rf	0.1500	0.9016
+Human	f1	L2/3-6 IT	scvi_rf	0.2000	0.9011
+Human	f1	L2/3-6 IT	scvi_rf	0.2500	0.8988
+Human	f1	L2/3-6 IT	scvi_rf	0.5000	0.8087
+Human	f1	L2/3-6 IT	scvi_rf	0.7500	0.4293
+Human	f1	L2/3-6 IT	scvi_knn	0.0000	0.8051
+Human	f1	L2/3-6 IT	scvi_knn	0.0500	0.8051
+Human	f1	L2/3-6 IT	scvi_knn	0.1000	0.8051
+Human	f1	L2/3-6 IT	scvi_knn	0.1500	0.8051
+Human	f1	L2/3-6 IT	scvi_knn	0.2000	0.8051
+Human	f1	L2/3-6 IT	scvi_knn	0.2500	0.8047
+Human	f1	L2/3-6 IT	scvi_knn	0.5000	0.7663
+Human	f1	L2/3-6 IT	scvi_knn	0.7500	0.6309
+Human	f1	L2/3-6 IT	seurat	0.0000	0.8833
+Human	f1	L2/3-6 IT	seurat	0.0500	0.8833
+Human	f1	L2/3-6 IT	seurat	0.1000	0.8833
+Human	f1	L2/3-6 IT	seurat	0.1500	0.8833
+Human	f1	L2/3-6 IT	seurat	0.2000	0.8833
+Human	f1	L2/3-6 IT	seurat	0.2500	0.8832
+Human	f1	L2/3-6 IT	seurat	0.5000	0.8792
+Human	f1	L2/3-6 IT	seurat	0.7500	0.8500
+Human	f1	Glutamatergic	scvi_rf	0.0000	0.8791
+Human	f1	Glutamatergic	scvi_rf	0.0500	0.8791
+Human	f1	Glutamatergic	scvi_rf	0.1000	0.8791
+Human	f1	Glutamatergic	scvi_rf	0.1500	0.8793
+Human	f1	Glutamatergic	scvi_rf	0.2000	0.8750
+Human	f1	Glutamatergic	scvi_rf	0.2500	0.8630
+Human	f1	Glutamatergic	scvi_rf	0.5000	0.6786
+Human	f1	Glutamatergic	scvi_rf	0.7500	0.3017
+Human	f1	Glutamatergic	scvi_knn	0.0000	0.8234
+Human	f1	Glutamatergic	scvi_knn	0.0500	0.8234
+Human	f1	Glutamatergic	scvi_knn	0.1000	0.8234
+Human	f1	Glutamatergic	scvi_knn	0.1500	0.8232
+Human	f1	Glutamatergic	scvi_knn	0.2000	0.8222
+Human	f1	Glutamatergic	scvi_knn	0.2500	0.8194
+Human	f1	Glutamatergic	scvi_knn	0.5000	0.6976
+Human	f1	Glutamatergic	scvi_knn	0.7500	0.4808
+Human	f1	Glutamatergic	seurat	0.0000	0.8396
+Human	f1	Glutamatergic	seurat	0.0500	0.8396
+Human	f1	Glutamatergic	seurat	0.1000	0.8396
+Human	f1	Glutamatergic	seurat	0.1500	0.8396
+Human	f1	Glutamatergic	seurat	0.2000	0.8396
+Human	f1	Glutamatergic	seurat	0.2500	0.8393
+Human	f1	Glutamatergic	seurat	0.5000	0.8066
+Human	f1	Glutamatergic	seurat	0.7500	0.7101
+Human	f1	L6b	scvi_rf	0.0000	0.8160
+Human	f1	L6b	scvi_rf	0.0500	0.8160
+Human	f1	L6b	scvi_rf	0.1000	0.8160
+Human	f1	L6b	scvi_rf	0.1500	0.8160
+Human	f1	L6b	scvi_rf	0.2000	0.8161
+Human	f1	L6b	scvi_rf	0.2500	0.8159
+Human	f1	L6b	scvi_rf	0.5000	0.7409
+Human	f1	L6b	scvi_rf	0.7500	0.4875
+Human	f1	L6b	scvi_knn	0.0000	0.7939
+Human	f1	L6b	scvi_knn	0.0500	0.7939
+Human	f1	L6b	scvi_knn	0.1000	0.7939
+Human	f1	L6b	scvi_knn	0.1500	0.7939
+Human	f1	L6b	scvi_knn	0.2000	0.7939
+Human	f1	L6b	scvi_knn	0.2500	0.7940
+Human	f1	L6b	scvi_knn	0.5000	0.7959
+Human	f1	L6b	scvi_knn	0.7500	0.6325
+Human	f1	L6b	seurat	0.0000	0.8407
+Human	f1	L6b	seurat	0.0500	0.8407
+Human	f1	L6b	seurat	0.1000	0.8407
+Human	f1	L6b	seurat	0.1500	0.8407
+Human	f1	L6b	seurat	0.2000	0.8407
+Human	f1	L6b	seurat	0.2500	0.8407
+Human	f1	L6b	seurat	0.5000	0.8393
+Human	f1	L6b	seurat	0.7500	0.6357
+Human	f1	L6 CT	scvi_rf	0.0000	0.6331
+Human	f1	L6 CT	scvi_rf	0.0500	0.6331
+Human	f1	L6 CT	scvi_rf	0.1000	0.6331
+Human	f1	L6 CT	scvi_rf	0.1500	0.6332
+Human	f1	L6 CT	scvi_rf	0.2000	0.6330
+Human	f1	L6 CT	scvi_rf	0.2500	0.6322
+Human	f1	L6 CT	scvi_rf	0.5000	0.5634
+Human	f1	L6 CT	scvi_rf	0.7500	0.3481
+Human	f1	L6 CT	scvi_knn	0.0000	0.6731
+Human	f1	L6 CT	scvi_knn	0.0500	0.6731
+Human	f1	L6 CT	scvi_knn	0.1000	0.6731
+Human	f1	L6 CT	scvi_knn	0.1500	0.6731
+Human	f1	L6 CT	scvi_knn	0.2000	0.6731
+Human	f1	L6 CT	scvi_knn	0.2500	0.6731
+Human	f1	L6 CT	scvi_knn	0.5000	0.6611
+Human	f1	L6 CT	scvi_knn	0.7500	0.5660
+Human	f1	L6 CT	seurat	0.0000	0.6531
+Human	f1	L6 CT	seurat	0.0500	0.6531
+Human	f1	L6 CT	seurat	0.1000	0.6531
+Human	f1	L6 CT	seurat	0.1500	0.6531
+Human	f1	L6 CT	seurat	0.2000	0.6531
+Human	f1	L6 CT	seurat	0.2500	0.6531
+Human	f1	L6 CT	seurat	0.5000	0.6494
+Human	f1	L6 CT	seurat	0.7500	0.4642
+Human	f1	L5/6 NP	scvi_rf	0.0000	0.6426
+Human	f1	L5/6 NP	scvi_rf	0.0500	0.6426
+Human	f1	L5/6 NP	scvi_rf	0.1000	0.6426
+Human	f1	L5/6 NP	scvi_rf	0.1500	0.6425
+Human	f1	L5/6 NP	scvi_rf	0.2000	0.6418
+Human	f1	L5/6 NP	scvi_rf	0.2500	0.6401
+Human	f1	L5/6 NP	scvi_rf	0.5000	0.6270
+Human	f1	L5/6 NP	scvi_rf	0.7500	0.5923
+Human	f1	L5/6 NP	scvi_knn	0.0000	0.6532
+Human	f1	L5/6 NP	scvi_knn	0.0500	0.6532
+Human	f1	L5/6 NP	scvi_knn	0.1000	0.6532
+Human	f1	L5/6 NP	scvi_knn	0.1500	0.6532
+Human	f1	L5/6 NP	scvi_knn	0.2000	0.6533
+Human	f1	L5/6 NP	scvi_knn	0.2500	0.6532
+Human	f1	L5/6 NP	scvi_knn	0.5000	0.6508
+Human	f1	L5/6 NP	scvi_knn	0.7500	0.6460
+Human	f1	L5/6 NP	seurat	0.0000	0.6222
+Human	f1	L5/6 NP	seurat	0.0500	0.6222
+Human	f1	L5/6 NP	seurat	0.1000	0.6222
+Human	f1	L5/6 NP	seurat	0.1500	0.6222
+Human	f1	L5/6 NP	seurat	0.2000	0.6222
+Human	f1	L5/6 NP	seurat	0.2500	0.6222
+Human	f1	L5/6 NP	seurat	0.5000	0.6183
+Human	f1	L5/6 NP	seurat	0.7500	0.4942
+Human	f1	L5 ET	scvi_rf	0.0000	0.4292
+Human	f1	L5 ET	scvi_rf	0.0500	0.4292
+Human	f1	L5 ET	scvi_rf	0.1000	0.4292
+Human	f1	L5 ET	scvi_rf	0.1500	0.4292
+Human	f1	L5 ET	scvi_rf	0.2000	0.4285
+Human	f1	L5 ET	scvi_rf	0.2500	0.4266
+Human	f1	L5 ET	scvi_rf	0.5000	0.3580
+Human	f1	L5 ET	scvi_rf	0.7500	0.2366
+Human	f1	L5 ET	scvi_knn	0.0000	0.4568
+Human	f1	L5 ET	scvi_knn	0.0500	0.4568
+Human	f1	L5 ET	scvi_knn	0.1000	0.4568
+Human	f1	L5 ET	scvi_knn	0.1500	0.4568
+Human	f1	L5 ET	scvi_knn	0.2000	0.4565
+Human	f1	L5 ET	scvi_knn	0.2500	0.4559
+Human	f1	L5 ET	scvi_knn	0.5000	0.4286
+Human	f1	L5 ET	scvi_knn	0.7500	0.3779
+Human	f1	L5 ET	seurat	0.0000	0.4769
+Human	f1	L5 ET	seurat	0.0500	0.4769
+Human	f1	L5 ET	seurat	0.1000	0.4769
+Human	f1	L5 ET	seurat	0.1500	0.4769
+Human	f1	L5 ET	seurat	0.2000	0.4769
+Human	f1	L5 ET	seurat	0.2500	0.4768
+Human	f1	L5 ET	seurat	0.5000	0.4658
+Human	f1	L5 ET	seurat	0.7500	0.3265
+Human	f1	Chandelier	scvi_rf	0.0000	0.9676
+Human	f1	Chandelier	scvi_rf	0.0500	0.9676
+Human	f1	Chandelier	scvi_rf	0.1000	0.9676
+Human	f1	Chandelier	scvi_rf	0.1500	0.9676
+Human	f1	Chandelier	scvi_rf	0.2000	0.9677
+Human	f1	Chandelier	scvi_rf	0.2500	0.9637
+Human	f1	Chandelier	scvi_rf	0.5000	0.9093
+Human	f1	Chandelier	scvi_rf	0.7500	0.7369
+Human	f1	Chandelier	scvi_knn	0.0000	0.9656
+Human	f1	Chandelier	scvi_knn	0.0500	0.9656
+Human	f1	Chandelier	scvi_knn	0.1000	0.9656
+Human	f1	Chandelier	scvi_knn	0.1500	0.9656
+Human	f1	Chandelier	scvi_knn	0.2000	0.9656
+Human	f1	Chandelier	scvi_knn	0.2500	0.9656
+Human	f1	Chandelier	scvi_knn	0.5000	0.9659
+Human	f1	Chandelier	scvi_knn	0.7500	0.9460
+Human	f1	Chandelier	seurat	0.0000	0.9380
+Human	f1	Chandelier	seurat	0.0500	0.9380
+Human	f1	Chandelier	seurat	0.1000	0.9380
+Human	f1	Chandelier	seurat	0.1500	0.9380
+Human	f1	Chandelier	seurat	0.2000	0.9380
+Human	f1	Chandelier	seurat	0.2500	0.9380
+Human	f1	Chandelier	seurat	0.5000	0.9347
+Human	f1	Chandelier	seurat	0.7500	0.5592
+Human	f1	GABAergic	scvi_rf	0.0000	0.8956
+Human	f1	GABAergic	scvi_rf	0.0500	0.8956
+Human	f1	GABAergic	scvi_rf	0.1000	0.8956
+Human	f1	GABAergic	scvi_rf	0.1500	0.8937
+Human	f1	GABAergic	scvi_rf	0.2000	0.8693
+Human	f1	GABAergic	scvi_rf	0.2500	0.8275
+Human	f1	GABAergic	scvi_rf	0.5000	0.6603
+Human	f1	GABAergic	scvi_rf	0.7500	0.4621
+Human	f1	GABAergic	scvi_knn	0.0000	0.8629
+Human	f1	GABAergic	scvi_knn	0.0500	0.8629
+Human	f1	GABAergic	scvi_knn	0.1000	0.8629
+Human	f1	GABAergic	scvi_knn	0.1500	0.8629
+Human	f1	GABAergic	scvi_knn	0.2000	0.8629
+Human	f1	GABAergic	scvi_knn	0.2500	0.8630
+Human	f1	GABAergic	scvi_knn	0.5000	0.8116
+Human	f1	GABAergic	scvi_knn	0.7500	0.7056
+Human	f1	GABAergic	seurat	0.0000	0.9035
+Human	f1	GABAergic	seurat	0.0500	0.9035
+Human	f1	GABAergic	seurat	0.1000	0.9035
+Human	f1	GABAergic	seurat	0.1500	0.9035
+Human	f1	GABAergic	seurat	0.2000	0.9035
+Human	f1	GABAergic	seurat	0.2500	0.9036
+Human	f1	GABAergic	seurat	0.5000	0.8774
+Human	f1	GABAergic	seurat	0.7500	0.7510
+Human	f1	VIP	scvi_rf	0.0000	0.9115
+Human	f1	VIP	scvi_rf	0.0500	0.9115
+Human	f1	VIP	scvi_rf	0.1000	0.9115
+Human	f1	VIP	scvi_rf	0.1500	0.9116
+Human	f1	VIP	scvi_rf	0.2000	0.9117
+Human	f1	VIP	scvi_rf	0.2500	0.9089
+Human	f1	VIP	scvi_rf	0.5000	0.8139
+Human	f1	VIP	scvi_rf	0.7500	0.5729
+Human	f1	VIP	scvi_knn	0.0000	0.8829
+Human	f1	VIP	scvi_knn	0.0500	0.8829
+Human	f1	VIP	scvi_knn	0.1000	0.8829
+Human	f1	VIP	scvi_knn	0.1500	0.8829
+Human	f1	VIP	scvi_knn	0.2000	0.8830
+Human	f1	VIP	scvi_knn	0.2500	0.8831
+Human	f1	VIP	scvi_knn	0.5000	0.8869
+Human	f1	VIP	scvi_knn	0.7500	0.8437
+Human	f1	VIP	seurat	0.0000	0.8633
+Human	f1	VIP	seurat	0.0500	0.8633
+Human	f1	VIP	seurat	0.1000	0.8633
+Human	f1	VIP	seurat	0.1500	0.8633
+Human	f1	VIP	seurat	0.2000	0.8633
+Human	f1	VIP	seurat	0.2500	0.8633
+Human	f1	VIP	seurat	0.5000	0.8556
+Human	f1	VIP	seurat	0.7500	0.7549
+Human	f1	LAMP5	scvi_rf	0.0000	0.8874
+Human	f1	LAMP5	scvi_rf	0.0500	0.8874
+Human	f1	LAMP5	scvi_rf	0.1000	0.8874
+Human	f1	LAMP5	scvi_rf	0.1500	0.8875
+Human	f1	LAMP5	scvi_rf	0.2000	0.8871
+Human	f1	LAMP5	scvi_rf	0.2500	0.8860
+Human	f1	LAMP5	scvi_rf	0.5000	0.8242
+Human	f1	LAMP5	scvi_rf	0.7500	0.6398
+Human	f1	LAMP5	scvi_knn	0.0000	0.8667
+Human	f1	LAMP5	scvi_knn	0.0500	0.8667
+Human	f1	LAMP5	scvi_knn	0.1000	0.8667
+Human	f1	LAMP5	scvi_knn	0.1500	0.8667
+Human	f1	LAMP5	scvi_knn	0.2000	0.8667
+Human	f1	LAMP5	scvi_knn	0.2500	0.8666
+Human	f1	LAMP5	scvi_knn	0.5000	0.8602
+Human	f1	LAMP5	scvi_knn	0.7500	0.8201
+Human	f1	LAMP5	seurat	0.0000	0.8727
+Human	f1	LAMP5	seurat	0.0500	0.8727
+Human	f1	LAMP5	seurat	0.1000	0.8727
+Human	f1	LAMP5	seurat	0.1500	0.8727
+Human	f1	LAMP5	seurat	0.2000	0.8727
+Human	f1	LAMP5	seurat	0.2500	0.8727
+Human	f1	LAMP5	seurat	0.5000	0.8689
+Human	f1	LAMP5	seurat	0.7500	0.7972
+Human	f1	SST	scvi_rf	0.0000	0.8569
+Human	f1	SST	scvi_rf	0.0500	0.8569
+Human	f1	SST	scvi_rf	0.1000	0.8569
+Human	f1	SST	scvi_rf	0.1500	0.8567
+Human	f1	SST	scvi_rf	0.2000	0.8526
+Human	f1	SST	scvi_rf	0.2500	0.8406
+Human	f1	SST	scvi_rf	0.5000	0.6864
+Human	f1	SST	scvi_rf	0.7500	0.4845
+Human	f1	SST	scvi_knn	0.0000	0.8686
+Human	f1	SST	scvi_knn	0.0500	0.8686
+Human	f1	SST	scvi_knn	0.1000	0.8686
+Human	f1	SST	scvi_knn	0.1500	0.8686
+Human	f1	SST	scvi_knn	0.2000	0.8687
+Human	f1	SST	scvi_knn	0.2500	0.8696
+Human	f1	SST	scvi_knn	0.5000	0.8719
+Human	f1	SST	scvi_knn	0.7500	0.7944
+Human	f1	SST	seurat	0.0000	0.8564
+Human	f1	SST	seurat	0.0500	0.8564
+Human	f1	SST	seurat	0.1000	0.8564
+Human	f1	SST	seurat	0.1500	0.8564
+Human	f1	SST	seurat	0.2000	0.8564
+Human	f1	SST	seurat	0.2500	0.8564
+Human	f1	SST	seurat	0.5000	0.8545
+Human	f1	SST	seurat	0.7500	0.7710
+Human	f1	PAX6	scvi_rf	0.0000	0.8429
+Human	f1	PAX6	scvi_rf	0.0500	0.8429
+Human	f1	PAX6	scvi_rf	0.1000	0.8429
+Human	f1	PAX6	scvi_rf	0.1500	0.8438
+Human	f1	PAX6	scvi_rf	0.2000	0.8447
+Human	f1	PAX6	scvi_rf	0.2500	0.8455
+Human	f1	PAX6	scvi_rf	0.5000	0.7014
+Human	f1	PAX6	scvi_rf	0.7500	0.4943
+Human	f1	PAX6	scvi_knn	0.0000	0.8652
+Human	f1	PAX6	scvi_knn	0.0500	0.8652
+Human	f1	PAX6	scvi_knn	0.1000	0.8652
+Human	f1	PAX6	scvi_knn	0.1500	0.8653
+Human	f1	PAX6	scvi_knn	0.2000	0.8653
+Human	f1	PAX6	scvi_knn	0.2500	0.8653
+Human	f1	PAX6	scvi_knn	0.5000	0.8580
+Human	f1	PAX6	scvi_knn	0.7500	0.7737
+Human	f1	PAX6	seurat	0.0000	0.8452
+Human	f1	PAX6	seurat	0.0500	0.8452
+Human	f1	PAX6	seurat	0.1000	0.8452
+Human	f1	PAX6	seurat	0.1500	0.8452
+Human	f1	PAX6	seurat	0.2000	0.8452
+Human	f1	PAX6	seurat	0.2500	0.8452
+Human	f1	PAX6	seurat	0.5000	0.8395
+Human	f1	PAX6	seurat	0.7500	0.5301
+Human	f1	PVALB	scvi_rf	0.0000	0.7066
+Human	f1	PVALB	scvi_rf	0.0500	0.7066
+Human	f1	PVALB	scvi_rf	0.1000	0.7066
+Human	f1	PVALB	scvi_rf	0.1500	0.7067
+Human	f1	PVALB	scvi_rf	0.2000	0.7008
+Human	f1	PVALB	scvi_rf	0.2500	0.6963
+Human	f1	PVALB	scvi_rf	0.5000	0.6295
+Human	f1	PVALB	scvi_rf	0.7500	0.4661
+Human	f1	PVALB	scvi_knn	0.0000	0.7398
+Human	f1	PVALB	scvi_knn	0.0500	0.7398
+Human	f1	PVALB	scvi_knn	0.1000	0.7398
+Human	f1	PVALB	scvi_knn	0.1500	0.7398
+Human	f1	PVALB	scvi_knn	0.2000	0.7398
+Human	f1	PVALB	scvi_knn	0.2500	0.7398
+Human	f1	PVALB	scvi_knn	0.5000	0.7314
+Human	f1	PVALB	scvi_knn	0.7500	0.6785
+Human	f1	PVALB	seurat	0.0000	0.7737
+Human	f1	PVALB	seurat	0.0500	0.7737
+Human	f1	PVALB	seurat	0.1000	0.7737
+Human	f1	PVALB	seurat	0.1500	0.7737
+Human	f1	PVALB	seurat	0.2000	0.7737
+Human	f1	PVALB	seurat	0.2500	0.7737
+Human	f1	PVALB	seurat	0.5000	0.7720
+Human	f1	PVALB	seurat	0.7500	0.7245
+Human	f1	SNCG	scvi_rf	0.0000	0.7283
+Human	f1	SNCG	scvi_rf	0.0500	0.7283
+Human	f1	SNCG	scvi_rf	0.1000	0.7283
+Human	f1	SNCG	scvi_rf	0.1500	0.7284
+Human	f1	SNCG	scvi_rf	0.2000	0.7277
+Human	f1	SNCG	scvi_rf	0.2500	0.7247
+Human	f1	SNCG	scvi_rf	0.5000	0.6107
+Human	f1	SNCG	scvi_rf	0.7500	0.4057
+Human	f1	SNCG	scvi_knn	0.0000	0.7330
+Human	f1	SNCG	scvi_knn	0.0500	0.7330
+Human	f1	SNCG	scvi_knn	0.1000	0.7330
+Human	f1	SNCG	scvi_knn	0.1500	0.7330
+Human	f1	SNCG	scvi_knn	0.2000	0.7330
+Human	f1	SNCG	scvi_knn	0.2500	0.7330
+Human	f1	SNCG	scvi_knn	0.5000	0.7274
+Human	f1	SNCG	scvi_knn	0.7500	0.6864
+Human	f1	SNCG	seurat	0.0000	0.6833
+Human	f1	SNCG	seurat	0.0500	0.6833
+Human	f1	SNCG	seurat	0.1000	0.6833
+Human	f1	SNCG	seurat	0.1500	0.6833
+Human	f1	SNCG	seurat	0.2000	0.6833
+Human	f1	SNCG	seurat	0.2500	0.6834
+Human	f1	SNCG	seurat	0.5000	0.6730
+Human	f1	SNCG	seurat	0.7500	0.5524
+Human	f1	Astrocyte	scvi_rf	0.0000	0.9404
+Human	f1	Astrocyte	scvi_rf	0.0500	0.9404
+Human	f1	Astrocyte	scvi_rf	0.1000	0.9404
+Human	f1	Astrocyte	scvi_rf	0.1500	0.9404
+Human	f1	Astrocyte	scvi_rf	0.2000	0.9391
+Human	f1	Astrocyte	scvi_rf	0.2500	0.9347
+Human	f1	Astrocyte	scvi_rf	0.5000	0.8455
+Human	f1	Astrocyte	scvi_rf	0.7500	0.6283
+Human	f1	Astrocyte	scvi_knn	0.0000	0.9362
+Human	f1	Astrocyte	scvi_knn	0.0500	0.9362
+Human	f1	Astrocyte	scvi_knn	0.1000	0.9362
+Human	f1	Astrocyte	scvi_knn	0.1500	0.9362
+Human	f1	Astrocyte	scvi_knn	0.2000	0.9362
+Human	f1	Astrocyte	scvi_knn	0.2500	0.9363
+Human	f1	Astrocyte	scvi_knn	0.5000	0.9322
+Human	f1	Astrocyte	scvi_knn	0.7500	0.8750
+Human	f1	Astrocyte	seurat	0.0000	0.9531
+Human	f1	Astrocyte	seurat	0.0500	0.9531
+Human	f1	Astrocyte	seurat	0.1000	0.9531
+Human	f1	Astrocyte	seurat	0.1500	0.9531
+Human	f1	Astrocyte	seurat	0.2000	0.9531
+Human	f1	Astrocyte	seurat	0.2500	0.9530
+Human	f1	Astrocyte	seurat	0.5000	0.9491
+Human	f1	Astrocyte	seurat	0.7500	0.9213
+Human	f1	Oligodendrocyte	scvi_rf	0.0000	0.9318
+Human	f1	Oligodendrocyte	scvi_rf	0.0500	0.9318
+Human	f1	Oligodendrocyte	scvi_rf	0.1000	0.9318
+Human	f1	Oligodendrocyte	scvi_rf	0.1500	0.9318
+Human	f1	Oligodendrocyte	scvi_rf	0.2000	0.9312
+Human	f1	Oligodendrocyte	scvi_rf	0.2500	0.9285
+Human	f1	Oligodendrocyte	scvi_rf	0.5000	0.8630
+Human	f1	Oligodendrocyte	scvi_rf	0.7500	0.6516
+Human	f1	Oligodendrocyte	scvi_knn	0.0000	0.8934
+Human	f1	Oligodendrocyte	scvi_knn	0.0500	0.8934
+Human	f1	Oligodendrocyte	scvi_knn	0.1000	0.8934
+Human	f1	Oligodendrocyte	scvi_knn	0.1500	0.8934
+Human	f1	Oligodendrocyte	scvi_knn	0.2000	0.8935
+Human	f1	Oligodendrocyte	scvi_knn	0.2500	0.8936
+Human	f1	Oligodendrocyte	scvi_knn	0.5000	0.8990
+Human	f1	Oligodendrocyte	scvi_knn	0.7500	0.9101
+Human	f1	Oligodendrocyte	seurat	0.0000	0.9356
+Human	f1	Oligodendrocyte	seurat	0.0500	0.9356
+Human	f1	Oligodendrocyte	seurat	0.1000	0.9356
+Human	f1	Oligodendrocyte	seurat	0.1500	0.9356
+Human	f1	Oligodendrocyte	seurat	0.2000	0.9356
+Human	f1	Oligodendrocyte	seurat	0.2500	0.9356
+Human	f1	Oligodendrocyte	seurat	0.5000	0.9351
+Human	f1	Oligodendrocyte	seurat	0.7500	0.9249
+Human	f1	OPC	scvi_rf	0.0000	0.8897
+Human	f1	OPC	scvi_rf	0.0500	0.8897
+Human	f1	OPC	scvi_rf	0.1000	0.8897
+Human	f1	OPC	scvi_rf	0.1500	0.8861
+Human	f1	OPC	scvi_rf	0.2000	0.8752
+Human	f1	OPC	scvi_rf	0.2500	0.8651
+Human	f1	OPC	scvi_rf	0.5000	0.8014
+Human	f1	OPC	scvi_rf	0.7500	0.7064
+Human	f1	OPC	scvi_knn	0.0000	0.8792
+Human	f1	OPC	scvi_knn	0.0500	0.8792
+Human	f1	OPC	scvi_knn	0.1000	0.8792
+Human	f1	OPC	scvi_knn	0.1500	0.8792
+Human	f1	OPC	scvi_knn	0.2000	0.8792
+Human	f1	OPC	scvi_knn	0.2500	0.8787
+Human	f1	OPC	scvi_knn	0.5000	0.8375
+Human	f1	OPC	scvi_knn	0.7500	0.8296
+Human	f1	OPC	seurat	0.0000	0.8756
+Human	f1	OPC	seurat	0.0500	0.8756
+Human	f1	OPC	seurat	0.1000	0.8756
+Human	f1	OPC	seurat	0.1500	0.8756
+Human	f1	OPC	seurat	0.2000	0.8756
+Human	f1	OPC	seurat	0.2500	0.8753
+Human	f1	OPC	seurat	0.5000	0.8639
+Human	f1	OPC	seurat	0.7500	0.8269
+Human	f1	Microglia	scvi_rf	0.0000	0.8824
+Human	f1	Microglia	scvi_rf	0.0500	0.8824
+Human	f1	Microglia	scvi_rf	0.1000	0.8824
+Human	f1	Microglia	scvi_rf	0.1500	0.8831
+Human	f1	Microglia	scvi_rf	0.2000	0.8835
+Human	f1	Microglia	scvi_rf	0.2500	0.8818
+Human	f1	Microglia	scvi_rf	0.5000	0.7933
+Human	f1	Microglia	scvi_rf	0.7500	0.5363
+Human	f1	Microglia	scvi_knn	0.0000	0.8842
+Human	f1	Microglia	scvi_knn	0.0500	0.8842
+Human	f1	Microglia	scvi_knn	0.1000	0.8842
+Human	f1	Microglia	scvi_knn	0.1500	0.8842
+Human	f1	Microglia	scvi_knn	0.2000	0.8842
+Human	f1	Microglia	scvi_knn	0.2500	0.8842
+Human	f1	Microglia	scvi_knn	0.5000	0.8749
+Human	f1	Microglia	scvi_knn	0.7500	0.7198
+Human	f1	Microglia	seurat	0.0000	0.8682
+Human	f1	Microglia	seurat	0.0500	0.8682
+Human	f1	Microglia	seurat	0.1000	0.8682
+Human	f1	Microglia	seurat	0.1500	0.8682
+Human	f1	Microglia	seurat	0.2000	0.8682
+Human	f1	Microglia	seurat	0.2500	0.8683
+Human	f1	Microglia	seurat	0.5000	0.8635
+Human	f1	Microglia	seurat	0.7500	0.7569
+Human	f1	T Cell	scvi_rf	0.0000	0.9503
+Human	f1	T Cell	scvi_rf	0.0500	0.9503
+Human	f1	T Cell	scvi_rf	0.1000	0.9503
+Human	f1	T Cell	scvi_rf	0.1500	0.9503
+Human	f1	T Cell	scvi_rf	0.2000	0.9503
+Human	f1	T Cell	scvi_rf	0.2500	0.9503
+Human	f1	T Cell	scvi_rf	0.5000	0.8032
+Human	f1	T Cell	scvi_rf	0.7500	0.3875
+Human	f1	T Cell	scvi_knn	0.0000	0.9469
+Human	f1	T Cell	scvi_knn	0.0500	0.9469
+Human	f1	T Cell	scvi_knn	0.1000	0.9469
+Human	f1	T Cell	scvi_knn	0.1500	0.9469
+Human	f1	T Cell	scvi_knn	0.2000	0.9469
+Human	f1	T Cell	scvi_knn	0.2500	0.9469
+Human	f1	T Cell	scvi_knn	0.5000	0.9469
+Human	f1	T Cell	scvi_knn	0.7500	0.9469
+Human	f1	T Cell	seurat	0.0000	0.5897
+Human	f1	T Cell	seurat	0.0500	0.5897
+Human	f1	T Cell	seurat	0.1000	0.5897
+Human	f1	T Cell	seurat	0.1500	0.5897
+Human	f1	T Cell	seurat	0.2000	0.5897
+Human	f1	T Cell	seurat	0.2500	0.5897
+Human	f1	T Cell	seurat	0.5000	0.5849
+Human	f1	T Cell	seurat	0.7500	0.2602
+Human	f1	Immune	scvi_rf	0.0000	0.5554
+Human	f1	Immune	scvi_rf	0.0500	0.5554
+Human	f1	Immune	scvi_rf	0.1000	0.5554
+Human	f1	Immune	scvi_rf	0.1500	0.5554
+Human	f1	Immune	scvi_rf	0.2000	0.5554
+Human	f1	Immune	scvi_rf	0.2500	0.5512
+Human	f1	Immune	scvi_rf	0.5000	0.4125
+Human	f1	Immune	scvi_rf	0.7500	0.1258
+Human	f1	Immune	scvi_knn	0.0000	0.5608
+Human	f1	Immune	scvi_knn	0.0500	0.5608
+Human	f1	Immune	scvi_knn	0.1000	0.5608
+Human	f1	Immune	scvi_knn	0.1500	0.5608
+Human	f1	Immune	scvi_knn	0.2000	0.5608
+Human	f1	Immune	scvi_knn	0.2500	0.5608
+Human	f1	Immune	scvi_knn	0.5000	0.5503
+Human	f1	Immune	scvi_knn	0.7500	0.3388
+Human	f1	Immune	seurat	0.0000	0.3925
+Human	f1	Immune	seurat	0.0500	0.3925
+Human	f1	Immune	seurat	0.1000	0.3925
+Human	f1	Immune	seurat	0.1500	0.3925
+Human	f1	Immune	seurat	0.2000	0.3925
+Human	f1	Immune	seurat	0.2500	0.3925
+Human	f1	Immune	seurat	0.5000	0.3852
+Human	f1	Immune	seurat	0.7500	0.2589
+Human	f1	Pericyte	scvi_rf	0.0000	0.7555
+Human	f1	Pericyte	scvi_rf	0.0500	0.7555
+Human	f1	Pericyte	scvi_rf	0.1000	0.7555
+Human	f1	Pericyte	scvi_rf	0.1500	0.7555
+Human	f1	Pericyte	scvi_rf	0.2000	0.7448
+Human	f1	Pericyte	scvi_rf	0.2500	0.7225
+Human	f1	Pericyte	scvi_rf	0.5000	0.2858
+Human	f1	Pericyte	scvi_rf	0.7500	0.0511
+Human	f1	Pericyte	scvi_knn	0.0000	0.8155
+Human	f1	Pericyte	scvi_knn	0.0500	0.8155
+Human	f1	Pericyte	scvi_knn	0.1000	0.8155
+Human	f1	Pericyte	scvi_knn	0.1500	0.8155
+Human	f1	Pericyte	scvi_knn	0.2000	0.8155
+Human	f1	Pericyte	scvi_knn	0.2500	0.8155
+Human	f1	Pericyte	scvi_knn	0.5000	0.7318
+Human	f1	Pericyte	scvi_knn	0.7500	0.3624
+Human	f1	Pericyte	seurat	0.0000	0.6754
+Human	f1	Pericyte	seurat	0.0500	0.6754
+Human	f1	Pericyte	seurat	0.1000	0.6754
+Human	f1	Pericyte	seurat	0.1500	0.6754
+Human	f1	Pericyte	seurat	0.2000	0.6754
+Human	f1	Pericyte	seurat	0.2500	0.6754
+Human	f1	Pericyte	seurat	0.5000	0.6533
+Human	f1	Pericyte	seurat	0.7500	0.4508
+Human	f1	VLMC	scvi_rf	0.0000	0.6650
+Human	f1	VLMC	scvi_rf	0.0500	0.6650
+Human	f1	VLMC	scvi_rf	0.1000	0.6650
+Human	f1	VLMC	scvi_rf	0.1500	0.6648
+Human	f1	VLMC	scvi_rf	0.2000	0.6583
+Human	f1	VLMC	scvi_rf	0.2500	0.6399
+Human	f1	VLMC	scvi_rf	0.5000	0.2505
+Human	f1	VLMC	scvi_rf	0.7500	0.1083
+Human	f1	VLMC	scvi_knn	0.0000	0.6434
+Human	f1	VLMC	scvi_knn	0.0500	0.6434
+Human	f1	VLMC	scvi_knn	0.1000	0.6434
+Human	f1	VLMC	scvi_knn	0.1500	0.6434
+Human	f1	VLMC	scvi_knn	0.2000	0.6434
+Human	f1	VLMC	scvi_knn	0.2500	0.6434
+Human	f1	VLMC	scvi_knn	0.5000	0.6197
+Human	f1	VLMC	scvi_knn	0.7500	0.4818
+Human	f1	VLMC	seurat	0.0000	0.7736
+Human	f1	VLMC	seurat	0.0500	0.7736
+Human	f1	VLMC	seurat	0.1000	0.7736
+Human	f1	VLMC	seurat	0.1500	0.7736
+Human	f1	VLMC	seurat	0.2000	0.7736
+Human	f1	VLMC	seurat	0.2500	0.7736
+Human	f1	VLMC	seurat	0.5000	0.7458
+Human	f1	VLMC	seurat	0.7500	0.4949
+Human	f1	Endothelial	scvi_rf	0.0000	0.6793
+Human	f1	Endothelial	scvi_rf	0.0500	0.6793
+Human	f1	Endothelial	scvi_rf	0.1000	0.6793
+Human	f1	Endothelial	scvi_rf	0.1500	0.6792
+Human	f1	Endothelial	scvi_rf	0.2000	0.6772
+Human	f1	Endothelial	scvi_rf	0.2500	0.6674
+Human	f1	Endothelial	scvi_rf	0.5000	0.5729
+Human	f1	Endothelial	scvi_rf	0.7500	0.3999
+Human	f1	Endothelial	scvi_knn	0.0000	0.6097
+Human	f1	Endothelial	scvi_knn	0.0500	0.6097
+Human	f1	Endothelial	scvi_knn	0.1000	0.6097
+Human	f1	Endothelial	scvi_knn	0.1500	0.6097
+Human	f1	Endothelial	scvi_knn	0.2000	0.6101
+Human	f1	Endothelial	scvi_knn	0.2500	0.6100
+Human	f1	Endothelial	scvi_knn	0.5000	0.5971
+Human	f1	Endothelial	scvi_knn	0.7500	0.5470
+Human	f1	Endothelial	seurat	0.0000	0.6332
+Human	f1	Endothelial	seurat	0.0500	0.6332
+Human	f1	Endothelial	seurat	0.1000	0.6332
+Human	f1	Endothelial	seurat	0.1500	0.6332
+Human	f1	Endothelial	seurat	0.2000	0.6332
+Human	f1	Endothelial	seurat	0.2500	0.6328
+Human	f1	Endothelial	seurat	0.5000	0.5839
+Human	f1	Endothelial	seurat	0.7500	0.3478
+Human	f1	Vascular	scvi_rf	0.0000	0.6435
+Human	f1	Vascular	scvi_rf	0.0500	0.6435
+Human	f1	Vascular	scvi_rf	0.1000	0.6435
+Human	f1	Vascular	scvi_rf	0.1500	0.6435
+Human	f1	Vascular	scvi_rf	0.2000	0.6385
+Human	f1	Vascular	scvi_rf	0.2500	0.6186
+Human	f1	Vascular	scvi_rf	0.5000	0.3979
+Human	f1	Vascular	scvi_rf	0.7500	0.2425
+Human	f1	Vascular	scvi_knn	0.0000	0.5726
+Human	f1	Vascular	scvi_knn	0.0500	0.5726
+Human	f1	Vascular	scvi_knn	0.1000	0.5726
+Human	f1	Vascular	scvi_knn	0.1500	0.5726
+Human	f1	Vascular	scvi_knn	0.2000	0.5726
+Human	f1	Vascular	scvi_knn	0.2500	0.5727
+Human	f1	Vascular	scvi_knn	0.5000	0.5558
+Human	f1	Vascular	scvi_knn	0.7500	0.4615
+Human	f1	Vascular	seurat	0.0000	0.6751
+Human	f1	Vascular	seurat	0.0500	0.6751
+Human	f1	Vascular	seurat	0.1000	0.6751
+Human	f1	Vascular	seurat	0.1500	0.6751
+Human	f1	Vascular	seurat	0.2000	0.6751
+Human	f1	Vascular	seurat	0.2500	0.6752
+Human	f1	Vascular	seurat	0.5000	0.6154
+Human	f1	Vascular	seurat	0.7500	0.3901
+Human	f1	SMC	scvi_rf	0.0000	0.6381
+Human	f1	SMC	scvi_rf	0.0500	0.6381
+Human	f1	SMC	scvi_rf	0.1000	0.6381
+Human	f1	SMC	scvi_rf	0.1500	0.6381
+Human	f1	SMC	scvi_rf	0.2000	0.6381
+Human	f1	SMC	scvi_rf	0.2500	0.6073
+Human	f1	SMC	scvi_rf	0.5000	0.3565
+Human	f1	SMC	scvi_rf	0.7500	0.1659
+Human	f1	SMC	scvi_knn	0.0000	0.5255
+Human	f1	SMC	scvi_knn	0.0500	0.5255
+Human	f1	SMC	scvi_knn	0.1000	0.5255
+Human	f1	SMC	scvi_knn	0.1500	0.5255
+Human	f1	SMC	scvi_knn	0.2000	0.5255
+Human	f1	SMC	scvi_knn	0.2500	0.5255
+Human	f1	SMC	scvi_knn	0.5000	0.4769
+Human	f1	SMC	scvi_knn	0.7500	0.3233
+Human	f1	SMC	seurat	0.0000	0.5309
+Human	f1	SMC	seurat	0.0500	0.5309
+Human	f1	SMC	seurat	0.1000	0.5309
+Human	f1	SMC	seurat	0.1500	0.5309
+Human	f1	SMC	seurat	0.2000	0.5309
+Human	f1	SMC	seurat	0.2500	0.5309
+Human	f1	SMC	seurat	0.5000	0.4846
+Human	f1	SMC	seurat	0.7500	0.2593
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.1500	0.0003
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.2000	0.0056
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.2500	0.0175
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.5000	0.2021
+Human	unknown_fraction	L2/3-6 IT	scvi_rf	0.7500	0.6601
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.1500	0.0001
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.2000	0.0007
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.2500	0.0026
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.5000	0.1271
+Human	unknown_fraction	L2/3-6 IT	scvi_knn	0.7500	0.4130
+Human	unknown_fraction	L2/3-6 IT	seurat	0.0000	0.0000
+Human	unknown_fraction	L2/3-6 IT	seurat	0.0500	0.0000
+Human	unknown_fraction	L2/3-6 IT	seurat	0.1000	0.0000
+Human	unknown_fraction	L2/3-6 IT	seurat	0.1500	0.0000
+Human	unknown_fraction	L2/3-6 IT	seurat	0.2000	0.0000
+Human	unknown_fraction	L2/3-6 IT	seurat	0.2500	0.0001
+Human	unknown_fraction	L2/3-6 IT	seurat	0.5000	0.0193
+Human	unknown_fraction	L2/3-6 IT	seurat	0.7500	0.1003
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.1500	0.0039
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.2000	0.0244
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.2500	0.0636
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.5000	0.3655
+Human	unknown_fraction	Glutamatergic	scvi_rf	0.7500	0.7503
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.1500	0.0006
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.2000	0.0038
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.2500	0.0122
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.5000	0.2457
+Human	unknown_fraction	Glutamatergic	scvi_knn	0.7500	0.5472
+Human	unknown_fraction	Glutamatergic	seurat	0.0000	0.0000
+Human	unknown_fraction	Glutamatergic	seurat	0.0500	0.0000
+Human	unknown_fraction	Glutamatergic	seurat	0.1000	0.0000
+Human	unknown_fraction	Glutamatergic	seurat	0.1500	0.0000
+Human	unknown_fraction	Glutamatergic	seurat	0.2000	0.0002
+Human	unknown_fraction	Glutamatergic	seurat	0.2500	0.0014
+Human	unknown_fraction	Glutamatergic	seurat	0.5000	0.0945
+Human	unknown_fraction	Glutamatergic	seurat	0.7500	0.2850
+Human	unknown_fraction	L6b	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	L6b	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	L6b	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	L6b	scvi_rf	0.1500	0.0000
+Human	unknown_fraction	L6b	scvi_rf	0.2000	0.0003
+Human	unknown_fraction	L6b	scvi_rf	0.2500	0.0038
+Human	unknown_fraction	L6b	scvi_rf	0.5000	0.1759
+Human	unknown_fraction	L6b	scvi_rf	0.7500	0.5130
+Human	unknown_fraction	L6b	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	L6b	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	L6b	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	L6b	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	L6b	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	L6b	scvi_knn	0.2500	0.0000
+Human	unknown_fraction	L6b	scvi_knn	0.5000	0.0117
+Human	unknown_fraction	L6b	scvi_knn	0.7500	0.3070
+Human	unknown_fraction	L6b	seurat	0.0000	0.0000
+Human	unknown_fraction	L6b	seurat	0.0500	0.0000
+Human	unknown_fraction	L6b	seurat	0.1000	0.0000
+Human	unknown_fraction	L6b	seurat	0.1500	0.0000
+Human	unknown_fraction	L6b	seurat	0.2000	0.0000
+Human	unknown_fraction	L6b	seurat	0.2500	0.0000
+Human	unknown_fraction	L6b	seurat	0.5000	0.0055
+Human	unknown_fraction	L6b	seurat	0.7500	0.2635
+Human	unknown_fraction	L6 CT	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	L6 CT	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	L6 CT	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	L6 CT	scvi_rf	0.1500	0.0010
+Human	unknown_fraction	L6 CT	scvi_rf	0.2000	0.0070
+Human	unknown_fraction	L6 CT	scvi_rf	0.2500	0.0187
+Human	unknown_fraction	L6 CT	scvi_rf	0.5000	0.2592
+Human	unknown_fraction	L6 CT	scvi_rf	0.7500	0.6324
+Human	unknown_fraction	L6 CT	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	L6 CT	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	L6 CT	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	L6 CT	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	L6 CT	scvi_knn	0.2000	0.0002
+Human	unknown_fraction	L6 CT	scvi_knn	0.2500	0.0013
+Human	unknown_fraction	L6 CT	scvi_knn	0.5000	0.1019
+Human	unknown_fraction	L6 CT	scvi_knn	0.7500	0.3538
+Human	unknown_fraction	L6 CT	seurat	0.0000	0.0000
+Human	unknown_fraction	L6 CT	seurat	0.0500	0.0000
+Human	unknown_fraction	L6 CT	seurat	0.1000	0.0000
+Human	unknown_fraction	L6 CT	seurat	0.1500	0.0000
+Human	unknown_fraction	L6 CT	seurat	0.2000	0.0000
+Human	unknown_fraction	L6 CT	seurat	0.2500	0.0000
+Human	unknown_fraction	L6 CT	seurat	0.5000	0.0178
+Human	unknown_fraction	L6 CT	seurat	0.7500	0.2536
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.1500	0.0012
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.2000	0.0091
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.2500	0.0229
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.5000	0.1454
+Human	unknown_fraction	L5/6 NP	scvi_rf	0.7500	0.3324
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.2000	0.0001
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.2500	0.0004
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.5000	0.0412
+Human	unknown_fraction	L5/6 NP	scvi_knn	0.7500	0.1923
+Human	unknown_fraction	L5/6 NP	seurat	0.0000	0.0000
+Human	unknown_fraction	L5/6 NP	seurat	0.0500	0.0000
+Human	unknown_fraction	L5/6 NP	seurat	0.1000	0.0000
+Human	unknown_fraction	L5/6 NP	seurat	0.1500	0.0000
+Human	unknown_fraction	L5/6 NP	seurat	0.2000	0.0000
+Human	unknown_fraction	L5/6 NP	seurat	0.2500	0.0000
+Human	unknown_fraction	L5/6 NP	seurat	0.5000	0.0199
+Human	unknown_fraction	L5/6 NP	seurat	0.7500	0.2097
+Human	unknown_fraction	L5 ET	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	L5 ET	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	L5 ET	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	L5 ET	scvi_rf	0.1500	0.0006
+Human	unknown_fraction	L5 ET	scvi_rf	0.2000	0.0090
+Human	unknown_fraction	L5 ET	scvi_rf	0.2500	0.0300
+Human	unknown_fraction	L5 ET	scvi_rf	0.5000	0.3188
+Human	unknown_fraction	L5 ET	scvi_rf	0.7500	0.6813
+Human	unknown_fraction	L5 ET	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	L5 ET	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	L5 ET	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	L5 ET	scvi_knn	0.1500	0.0006
+Human	unknown_fraction	L5 ET	scvi_knn	0.2000	0.0041
+Human	unknown_fraction	L5 ET	scvi_knn	0.2500	0.0110
+Human	unknown_fraction	L5 ET	scvi_knn	0.5000	0.1892
+Human	unknown_fraction	L5 ET	scvi_knn	0.7500	0.4267
+Human	unknown_fraction	L5 ET	seurat	0.0000	0.0000
+Human	unknown_fraction	L5 ET	seurat	0.0500	0.0000
+Human	unknown_fraction	L5 ET	seurat	0.1000	0.0000
+Human	unknown_fraction	L5 ET	seurat	0.1500	0.0000
+Human	unknown_fraction	L5 ET	seurat	0.2000	0.0000
+Human	unknown_fraction	L5 ET	seurat	0.2500	0.0011
+Human	unknown_fraction	L5 ET	seurat	0.5000	0.0633
+Human	unknown_fraction	L5 ET	seurat	0.7500	0.2907
+Human	unknown_fraction	Chandelier	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Chandelier	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Chandelier	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Chandelier	scvi_rf	0.1500	0.0001
+Human	unknown_fraction	Chandelier	scvi_rf	0.2000	0.0019
+Human	unknown_fraction	Chandelier	scvi_rf	0.2500	0.0122
+Human	unknown_fraction	Chandelier	scvi_rf	0.5000	0.0939
+Human	unknown_fraction	Chandelier	scvi_rf	0.7500	0.3081
+Human	unknown_fraction	Chandelier	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Chandelier	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Chandelier	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Chandelier	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Chandelier	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	Chandelier	scvi_knn	0.2500	0.0000
+Human	unknown_fraction	Chandelier	scvi_knn	0.5000	0.0046
+Human	unknown_fraction	Chandelier	scvi_knn	0.7500	0.0522
+Human	unknown_fraction	Chandelier	seurat	0.0000	0.0000
+Human	unknown_fraction	Chandelier	seurat	0.0500	0.0000
+Human	unknown_fraction	Chandelier	seurat	0.1000	0.0000
+Human	unknown_fraction	Chandelier	seurat	0.1500	0.0000
+Human	unknown_fraction	Chandelier	seurat	0.2000	0.0000
+Human	unknown_fraction	Chandelier	seurat	0.2500	0.0000
+Human	unknown_fraction	Chandelier	seurat	0.5000	0.0107
+Human	unknown_fraction	Chandelier	seurat	0.7500	0.3837
+Human	unknown_fraction	GABAergic	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	GABAergic	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	GABAergic	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	GABAergic	scvi_rf	0.1500	0.0085
+Human	unknown_fraction	GABAergic	scvi_rf	0.2000	0.0597
+Human	unknown_fraction	GABAergic	scvi_rf	0.2500	0.1284
+Human	unknown_fraction	GABAergic	scvi_rf	0.5000	0.3706
+Human	unknown_fraction	GABAergic	scvi_rf	0.7500	0.6088
+Human	unknown_fraction	GABAergic	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	GABAergic	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	GABAergic	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	GABAergic	scvi_knn	0.1500	0.0001
+Human	unknown_fraction	GABAergic	scvi_knn	0.2000	0.0008
+Human	unknown_fraction	GABAergic	scvi_knn	0.2500	0.0037
+Human	unknown_fraction	GABAergic	scvi_knn	0.5000	0.1267
+Human	unknown_fraction	GABAergic	scvi_knn	0.7500	0.3163
+Human	unknown_fraction	GABAergic	seurat	0.0000	0.0000
+Human	unknown_fraction	GABAergic	seurat	0.0500	0.0000
+Human	unknown_fraction	GABAergic	seurat	0.1000	0.0000
+Human	unknown_fraction	GABAergic	seurat	0.1500	0.0000
+Human	unknown_fraction	GABAergic	seurat	0.2000	0.0001
+Human	unknown_fraction	GABAergic	seurat	0.2500	0.0007
+Human	unknown_fraction	GABAergic	seurat	0.5000	0.0592
+Human	unknown_fraction	GABAergic	seurat	0.7500	0.2579
+Human	unknown_fraction	VIP	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	VIP	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	VIP	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	VIP	scvi_rf	0.1500	0.0001
+Human	unknown_fraction	VIP	scvi_rf	0.2000	0.0049
+Human	unknown_fraction	VIP	scvi_rf	0.2500	0.0224
+Human	unknown_fraction	VIP	scvi_rf	0.5000	0.2172
+Human	unknown_fraction	VIP	scvi_rf	0.7500	0.5020
+Human	unknown_fraction	VIP	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	VIP	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	VIP	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	VIP	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	VIP	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	VIP	scvi_knn	0.2500	0.0003
+Human	unknown_fraction	VIP	scvi_knn	0.5000	0.0366
+Human	unknown_fraction	VIP	scvi_knn	0.7500	0.1663
+Human	unknown_fraction	VIP	seurat	0.0000	0.0000
+Human	unknown_fraction	VIP	seurat	0.0500	0.0000
+Human	unknown_fraction	VIP	seurat	0.1000	0.0000
+Human	unknown_fraction	VIP	seurat	0.1500	0.0000
+Human	unknown_fraction	VIP	seurat	0.2000	0.0000
+Human	unknown_fraction	VIP	seurat	0.2500	0.0001
+Human	unknown_fraction	VIP	seurat	0.5000	0.0247
+Human	unknown_fraction	VIP	seurat	0.7500	0.2094
+Human	unknown_fraction	LAMP5	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	LAMP5	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	LAMP5	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	LAMP5	scvi_rf	0.1500	0.0000
+Human	unknown_fraction	LAMP5	scvi_rf	0.2000	0.0024
+Human	unknown_fraction	LAMP5	scvi_rf	0.2500	0.0109
+Human	unknown_fraction	LAMP5	scvi_rf	0.5000	0.1458
+Human	unknown_fraction	LAMP5	scvi_rf	0.7500	0.3927
+Human	unknown_fraction	LAMP5	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	LAMP5	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	LAMP5	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	LAMP5	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	LAMP5	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	LAMP5	scvi_knn	0.2500	0.0001
+Human	unknown_fraction	LAMP5	scvi_knn	0.5000	0.0322
+Human	unknown_fraction	LAMP5	scvi_knn	0.7500	0.1384
+Human	unknown_fraction	LAMP5	seurat	0.0000	0.0000
+Human	unknown_fraction	LAMP5	seurat	0.0500	0.0000
+Human	unknown_fraction	LAMP5	seurat	0.1000	0.0000
+Human	unknown_fraction	LAMP5	seurat	0.1500	0.0000
+Human	unknown_fraction	LAMP5	seurat	0.2000	0.0000
+Human	unknown_fraction	LAMP5	seurat	0.2500	0.0000
+Human	unknown_fraction	LAMP5	seurat	0.5000	0.0128
+Human	unknown_fraction	LAMP5	seurat	0.7500	0.1526
+Human	unknown_fraction	SST	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	SST	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	SST	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	SST	scvi_rf	0.1500	0.0034
+Human	unknown_fraction	SST	scvi_rf	0.2000	0.0239
+Human	unknown_fraction	SST	scvi_rf	0.2500	0.0584
+Human	unknown_fraction	SST	scvi_rf	0.5000	0.2991
+Human	unknown_fraction	SST	scvi_rf	0.7500	0.5547
+Human	unknown_fraction	SST	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	SST	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	SST	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	SST	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	SST	scvi_knn	0.2000	0.0001
+Human	unknown_fraction	SST	scvi_knn	0.2500	0.0002
+Human	unknown_fraction	SST	scvi_knn	0.5000	0.0290
+Human	unknown_fraction	SST	scvi_knn	0.7500	0.1814
+Human	unknown_fraction	SST	seurat	0.0000	0.0000
+Human	unknown_fraction	SST	seurat	0.0500	0.0000
+Human	unknown_fraction	SST	seurat	0.1000	0.0000
+Human	unknown_fraction	SST	seurat	0.1500	0.0000
+Human	unknown_fraction	SST	seurat	0.2000	0.0000
+Human	unknown_fraction	SST	seurat	0.2500	0.0000
+Human	unknown_fraction	SST	seurat	0.5000	0.0181
+Human	unknown_fraction	SST	seurat	0.7500	0.1750
+Human	unknown_fraction	PAX6	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	PAX6	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	PAX6	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	PAX6	scvi_rf	0.1500	0.0000
+Human	unknown_fraction	PAX6	scvi_rf	0.2000	0.0036
+Human	unknown_fraction	PAX6	scvi_rf	0.2500	0.0175
+Human	unknown_fraction	PAX6	scvi_rf	0.5000	0.2615
+Human	unknown_fraction	PAX6	scvi_rf	0.7500	0.5063
+Human	unknown_fraction	PAX6	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	PAX6	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	PAX6	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	PAX6	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	PAX6	scvi_knn	0.2000	0.0001
+Human	unknown_fraction	PAX6	scvi_knn	0.2500	0.0004
+Human	unknown_fraction	PAX6	scvi_knn	0.5000	0.0345
+Human	unknown_fraction	PAX6	scvi_knn	0.7500	0.1863
+Human	unknown_fraction	PAX6	seurat	0.0000	0.0000
+Human	unknown_fraction	PAX6	seurat	0.0500	0.0000
+Human	unknown_fraction	PAX6	seurat	0.1000	0.0000
+Human	unknown_fraction	PAX6	seurat	0.1500	0.0000
+Human	unknown_fraction	PAX6	seurat	0.2000	0.0000
+Human	unknown_fraction	PAX6	seurat	0.2500	0.0000
+Human	unknown_fraction	PAX6	seurat	0.5000	0.0234
+Human	unknown_fraction	PAX6	seurat	0.7500	0.3901
+Human	unknown_fraction	PVALB	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	PVALB	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	PVALB	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	PVALB	scvi_rf	0.1500	0.0176
+Human	unknown_fraction	PVALB	scvi_rf	0.2000	0.0978
+Human	unknown_fraction	PVALB	scvi_rf	0.2500	0.1525
+Human	unknown_fraction	PVALB	scvi_rf	0.5000	0.3227
+Human	unknown_fraction	PVALB	scvi_rf	0.7500	0.5480
+Human	unknown_fraction	PVALB	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	PVALB	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	PVALB	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	PVALB	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	PVALB	scvi_knn	0.2000	0.0015
+Human	unknown_fraction	PVALB	scvi_knn	0.2500	0.0156
+Human	unknown_fraction	PVALB	scvi_knn	0.5000	0.1305
+Human	unknown_fraction	PVALB	scvi_knn	0.7500	0.2526
+Human	unknown_fraction	PVALB	seurat	0.0000	0.0000
+Human	unknown_fraction	PVALB	seurat	0.0500	0.0000
+Human	unknown_fraction	PVALB	seurat	0.1000	0.0000
+Human	unknown_fraction	PVALB	seurat	0.1500	0.0000
+Human	unknown_fraction	PVALB	seurat	0.2000	0.0000
+Human	unknown_fraction	PVALB	seurat	0.2500	0.0000
+Human	unknown_fraction	PVALB	seurat	0.5000	0.0286
+Human	unknown_fraction	PVALB	seurat	0.7500	0.1617
+Human	unknown_fraction	SNCG	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	SNCG	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	SNCG	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	SNCG	scvi_rf	0.1500	0.0001
+Human	unknown_fraction	SNCG	scvi_rf	0.2000	0.0046
+Human	unknown_fraction	SNCG	scvi_rf	0.2500	0.0199
+Human	unknown_fraction	SNCG	scvi_rf	0.5000	0.2887
+Human	unknown_fraction	SNCG	scvi_rf	0.7500	0.5951
+Human	unknown_fraction	SNCG	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	SNCG	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	SNCG	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	SNCG	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	SNCG	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	SNCG	scvi_knn	0.2500	0.0000
+Human	unknown_fraction	SNCG	scvi_knn	0.5000	0.0416
+Human	unknown_fraction	SNCG	scvi_knn	0.7500	0.2180
+Human	unknown_fraction	SNCG	seurat	0.0000	0.0000
+Human	unknown_fraction	SNCG	seurat	0.0500	0.0000
+Human	unknown_fraction	SNCG	seurat	0.1000	0.0000
+Human	unknown_fraction	SNCG	seurat	0.1500	0.0000
+Human	unknown_fraction	SNCG	seurat	0.2000	0.0000
+Human	unknown_fraction	SNCG	seurat	0.2500	0.0001
+Human	unknown_fraction	SNCG	seurat	0.5000	0.0342
+Human	unknown_fraction	SNCG	seurat	0.7500	0.3012
+Human	unknown_fraction	Astrocyte	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Astrocyte	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Astrocyte	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Astrocyte	scvi_rf	0.1500	0.0019
+Human	unknown_fraction	Astrocyte	scvi_rf	0.2000	0.0116
+Human	unknown_fraction	Astrocyte	scvi_rf	0.2500	0.0314
+Human	unknown_fraction	Astrocyte	scvi_rf	0.5000	0.1851
+Human	unknown_fraction	Astrocyte	scvi_rf	0.7500	0.4307
+Human	unknown_fraction	Astrocyte	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Astrocyte	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Astrocyte	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Astrocyte	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Astrocyte	scvi_knn	0.2000	0.0002
+Human	unknown_fraction	Astrocyte	scvi_knn	0.2500	0.0009
+Human	unknown_fraction	Astrocyte	scvi_knn	0.5000	0.0386
+Human	unknown_fraction	Astrocyte	scvi_knn	0.7500	0.1362
+Human	unknown_fraction	Astrocyte	seurat	0.0000	0.0000
+Human	unknown_fraction	Astrocyte	seurat	0.0500	0.0000
+Human	unknown_fraction	Astrocyte	seurat	0.1000	0.0000
+Human	unknown_fraction	Astrocyte	seurat	0.1500	0.0000
+Human	unknown_fraction	Astrocyte	seurat	0.2000	0.0000
+Human	unknown_fraction	Astrocyte	seurat	0.2500	0.0003
+Human	unknown_fraction	Astrocyte	seurat	0.5000	0.0156
+Human	unknown_fraction	Astrocyte	seurat	0.7500	0.0643
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.1500	0.0018
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.2000	0.0102
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.2500	0.0259
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.5000	0.1524
+Human	unknown_fraction	Oligodendrocyte	scvi_rf	0.7500	0.4000
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.2500	0.0003
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.5000	0.0143
+Human	unknown_fraction	Oligodendrocyte	scvi_knn	0.7500	0.0490
+Human	unknown_fraction	Oligodendrocyte	seurat	0.0000	0.0000
+Human	unknown_fraction	Oligodendrocyte	seurat	0.0500	0.0000
+Human	unknown_fraction	Oligodendrocyte	seurat	0.1000	0.0000
+Human	unknown_fraction	Oligodendrocyte	seurat	0.1500	0.0000
+Human	unknown_fraction	Oligodendrocyte	seurat	0.2000	0.0000
+Human	unknown_fraction	Oligodendrocyte	seurat	0.2500	0.0002
+Human	unknown_fraction	Oligodendrocyte	seurat	0.5000	0.0078
+Human	unknown_fraction	Oligodendrocyte	seurat	0.7500	0.0400
+Human	unknown_fraction	OPC	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	OPC	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	OPC	scvi_rf	0.1000	0.0004
+Human	unknown_fraction	OPC	scvi_rf	0.1500	0.0185
+Human	unknown_fraction	OPC	scvi_rf	0.2000	0.0579
+Human	unknown_fraction	OPC	scvi_rf	0.2500	0.0854
+Human	unknown_fraction	OPC	scvi_rf	0.5000	0.1954
+Human	unknown_fraction	OPC	scvi_rf	0.7500	0.3031
+Human	unknown_fraction	OPC	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	OPC	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	OPC	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	OPC	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	OPC	scvi_knn	0.2000	0.0004
+Human	unknown_fraction	OPC	scvi_knn	0.2500	0.0016
+Human	unknown_fraction	OPC	scvi_knn	0.5000	0.0878
+Human	unknown_fraction	OPC	scvi_knn	0.7500	0.1336
+Human	unknown_fraction	OPC	seurat	0.0000	0.0000
+Human	unknown_fraction	OPC	seurat	0.0500	0.0000
+Human	unknown_fraction	OPC	seurat	0.1000	0.0000
+Human	unknown_fraction	OPC	seurat	0.1500	0.0000
+Human	unknown_fraction	OPC	seurat	0.2000	0.0000
+Human	unknown_fraction	OPC	seurat	0.2500	0.0007
+Human	unknown_fraction	OPC	seurat	0.5000	0.0378
+Human	unknown_fraction	OPC	seurat	0.7500	0.1197
+Human	unknown_fraction	Microglia	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Microglia	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Microglia	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Microglia	scvi_rf	0.1500	0.0011
+Human	unknown_fraction	Microglia	scvi_rf	0.2000	0.0094
+Human	unknown_fraction	Microglia	scvi_rf	0.2500	0.0274
+Human	unknown_fraction	Microglia	scvi_rf	0.5000	0.1917
+Human	unknown_fraction	Microglia	scvi_rf	0.7500	0.5058
+Human	unknown_fraction	Microglia	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Microglia	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Microglia	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Microglia	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Microglia	scvi_knn	0.2000	0.0002
+Human	unknown_fraction	Microglia	scvi_knn	0.2500	0.0008
+Human	unknown_fraction	Microglia	scvi_knn	0.5000	0.0362
+Human	unknown_fraction	Microglia	scvi_knn	0.7500	0.2648
+Human	unknown_fraction	Microglia	seurat	0.0000	0.0000
+Human	unknown_fraction	Microglia	seurat	0.0500	0.0000
+Human	unknown_fraction	Microglia	seurat	0.1000	0.0000
+Human	unknown_fraction	Microglia	seurat	0.1500	0.0000
+Human	unknown_fraction	Microglia	seurat	0.2000	0.0002
+Human	unknown_fraction	Microglia	seurat	0.2500	0.0006
+Human	unknown_fraction	Microglia	seurat	0.5000	0.0309
+Human	unknown_fraction	Microglia	seurat	0.7500	0.2014
+Human	unknown_fraction	T Cell	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	T Cell	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	T Cell	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	T Cell	scvi_rf	0.1500	0.0058
+Human	unknown_fraction	T Cell	scvi_rf	0.2000	0.1468
+Human	unknown_fraction	T Cell	scvi_rf	0.2500	0.3889
+Human	unknown_fraction	T Cell	scvi_rf	0.5000	0.8177
+Human	unknown_fraction	T Cell	scvi_rf	0.7500	0.9238
+Human	unknown_fraction	T Cell	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	T Cell	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	T Cell	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	T Cell	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	T Cell	scvi_knn	0.2000	0.0001
+Human	unknown_fraction	T Cell	scvi_knn	0.2500	0.0033
+Human	unknown_fraction	T Cell	scvi_knn	0.5000	0.2474
+Human	unknown_fraction	T Cell	scvi_knn	0.7500	0.5942
+Human	unknown_fraction	T Cell	seurat	0.0000	0.0000
+Human	unknown_fraction	T Cell	seurat	0.0500	0.0000
+Human	unknown_fraction	T Cell	seurat	0.1000	0.0000
+Human	unknown_fraction	T Cell	seurat	0.1500	0.0000
+Human	unknown_fraction	T Cell	seurat	0.2000	0.0000
+Human	unknown_fraction	T Cell	seurat	0.2500	0.0006
+Human	unknown_fraction	T Cell	seurat	0.5000	0.0754
+Human	unknown_fraction	T Cell	seurat	0.7500	0.3931
+Human	unknown_fraction	Immune	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Immune	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Immune	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Immune	scvi_rf	0.1500	0.0009
+Human	unknown_fraction	Immune	scvi_rf	0.2000	0.0214
+Human	unknown_fraction	Immune	scvi_rf	0.2500	0.0541
+Human	unknown_fraction	Immune	scvi_rf	0.5000	0.2733
+Human	unknown_fraction	Immune	scvi_rf	0.7500	0.6274
+Human	unknown_fraction	Immune	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Immune	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Immune	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Immune	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Immune	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	Immune	scvi_knn	0.2500	0.0000
+Human	unknown_fraction	Immune	scvi_knn	0.5000	0.0272
+Human	unknown_fraction	Immune	scvi_knn	0.7500	0.2676
+Human	unknown_fraction	Immune	seurat	0.0000	0.0000
+Human	unknown_fraction	Immune	seurat	0.0500	0.0000
+Human	unknown_fraction	Immune	seurat	0.1000	0.0000
+Human	unknown_fraction	Immune	seurat	0.1500	0.0000
+Human	unknown_fraction	Immune	seurat	0.2000	0.0000
+Human	unknown_fraction	Immune	seurat	0.2500	0.0000
+Human	unknown_fraction	Immune	seurat	0.5000	0.0114
+Human	unknown_fraction	Immune	seurat	0.7500	0.1108
+Human	unknown_fraction	Pericyte	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Pericyte	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Pericyte	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Pericyte	scvi_rf	0.1500	0.0013
+Human	unknown_fraction	Pericyte	scvi_rf	0.2000	0.0255
+Human	unknown_fraction	Pericyte	scvi_rf	0.2500	0.0774
+Human	unknown_fraction	Pericyte	scvi_rf	0.5000	0.2901
+Human	unknown_fraction	Pericyte	scvi_rf	0.7500	0.5571
+Human	unknown_fraction	Pericyte	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Pericyte	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Pericyte	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Pericyte	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Pericyte	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	Pericyte	scvi_knn	0.2500	0.0007
+Human	unknown_fraction	Pericyte	scvi_knn	0.5000	0.0908
+Human	unknown_fraction	Pericyte	scvi_knn	0.7500	0.2712
+Human	unknown_fraction	Pericyte	seurat	0.0000	0.0000
+Human	unknown_fraction	Pericyte	seurat	0.0500	0.0000
+Human	unknown_fraction	Pericyte	seurat	0.1000	0.0000
+Human	unknown_fraction	Pericyte	seurat	0.1500	0.0000
+Human	unknown_fraction	Pericyte	seurat	0.2000	0.0000
+Human	unknown_fraction	Pericyte	seurat	0.2500	0.0000
+Human	unknown_fraction	Pericyte	seurat	0.5000	0.1083
+Human	unknown_fraction	Pericyte	seurat	0.7500	0.3569
+Human	unknown_fraction	VLMC	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	VLMC	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	VLMC	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	VLMC	scvi_rf	0.1500	0.0014
+Human	unknown_fraction	VLMC	scvi_rf	0.2000	0.0467
+Human	unknown_fraction	VLMC	scvi_rf	0.2500	0.1564
+Human	unknown_fraction	VLMC	scvi_rf	0.5000	0.7337
+Human	unknown_fraction	VLMC	scvi_rf	0.7500	0.9002
+Human	unknown_fraction	VLMC	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	VLMC	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	VLMC	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	VLMC	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	VLMC	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	VLMC	scvi_knn	0.2500	0.0000
+Human	unknown_fraction	VLMC	scvi_knn	0.5000	0.0941
+Human	unknown_fraction	VLMC	scvi_knn	0.7500	0.4309
+Human	unknown_fraction	VLMC	seurat	0.0000	0.0000
+Human	unknown_fraction	VLMC	seurat	0.0500	0.0000
+Human	unknown_fraction	VLMC	seurat	0.1000	0.0000
+Human	unknown_fraction	VLMC	seurat	0.1500	0.0000
+Human	unknown_fraction	VLMC	seurat	0.2000	0.0000
+Human	unknown_fraction	VLMC	seurat	0.2500	0.0000
+Human	unknown_fraction	VLMC	seurat	0.5000	0.0812
+Human	unknown_fraction	VLMC	seurat	0.7500	0.4257
+Human	unknown_fraction	Endothelial	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Endothelial	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Endothelial	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Endothelial	scvi_rf	0.1500	0.0006
+Human	unknown_fraction	Endothelial	scvi_rf	0.2000	0.0128
+Human	unknown_fraction	Endothelial	scvi_rf	0.2500	0.0517
+Human	unknown_fraction	Endothelial	scvi_rf	0.5000	0.3009
+Human	unknown_fraction	Endothelial	scvi_rf	0.7500	0.5686
+Human	unknown_fraction	Endothelial	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Endothelial	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Endothelial	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Endothelial	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Endothelial	scvi_knn	0.2000	0.0002
+Human	unknown_fraction	Endothelial	scvi_knn	0.2500	0.0016
+Human	unknown_fraction	Endothelial	scvi_knn	0.5000	0.0903
+Human	unknown_fraction	Endothelial	scvi_knn	0.7500	0.2501
+Human	unknown_fraction	Endothelial	seurat	0.0000	0.0000
+Human	unknown_fraction	Endothelial	seurat	0.0500	0.0000
+Human	unknown_fraction	Endothelial	seurat	0.1000	0.0000
+Human	unknown_fraction	Endothelial	seurat	0.1500	0.0000
+Human	unknown_fraction	Endothelial	seurat	0.2000	0.0000
+Human	unknown_fraction	Endothelial	seurat	0.2500	0.0011
+Human	unknown_fraction	Endothelial	seurat	0.5000	0.1187
+Human	unknown_fraction	Endothelial	seurat	0.7500	0.4608
+Human	unknown_fraction	Vascular	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	Vascular	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	Vascular	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	Vascular	scvi_rf	0.1500	0.0047
+Human	unknown_fraction	Vascular	scvi_rf	0.2000	0.0437
+Human	unknown_fraction	Vascular	scvi_rf	0.2500	0.1166
+Human	unknown_fraction	Vascular	scvi_rf	0.5000	0.5227
+Human	unknown_fraction	Vascular	scvi_rf	0.7500	0.7424
+Human	unknown_fraction	Vascular	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	Vascular	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	Vascular	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	Vascular	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	Vascular	scvi_knn	0.2000	0.0001
+Human	unknown_fraction	Vascular	scvi_knn	0.2500	0.0002
+Human	unknown_fraction	Vascular	scvi_knn	0.5000	0.1289
+Human	unknown_fraction	Vascular	scvi_knn	0.7500	0.3731
+Human	unknown_fraction	Vascular	seurat	0.0000	0.0000
+Human	unknown_fraction	Vascular	seurat	0.0500	0.0000
+Human	unknown_fraction	Vascular	seurat	0.1000	0.0000
+Human	unknown_fraction	Vascular	seurat	0.1500	0.0000
+Human	unknown_fraction	Vascular	seurat	0.2000	0.0000
+Human	unknown_fraction	Vascular	seurat	0.2500	0.0002
+Human	unknown_fraction	Vascular	seurat	0.5000	0.1289
+Human	unknown_fraction	Vascular	seurat	0.7500	0.4512
+Human	unknown_fraction	SMC	scvi_rf	0.0000	0.0000
+Human	unknown_fraction	SMC	scvi_rf	0.0500	0.0000
+Human	unknown_fraction	SMC	scvi_rf	0.1000	0.0000
+Human	unknown_fraction	SMC	scvi_rf	0.1500	0.0000
+Human	unknown_fraction	SMC	scvi_rf	0.2000	0.0532
+Human	unknown_fraction	SMC	scvi_rf	0.2500	0.1591
+Human	unknown_fraction	SMC	scvi_rf	0.5000	0.5231
+Human	unknown_fraction	SMC	scvi_rf	0.7500	0.8950
+Human	unknown_fraction	SMC	scvi_knn	0.0000	0.0000
+Human	unknown_fraction	SMC	scvi_knn	0.0500	0.0000
+Human	unknown_fraction	SMC	scvi_knn	0.1000	0.0000
+Human	unknown_fraction	SMC	scvi_knn	0.1500	0.0000
+Human	unknown_fraction	SMC	scvi_knn	0.2000	0.0000
+Human	unknown_fraction	SMC	scvi_knn	0.2500	0.0011
+Human	unknown_fraction	SMC	scvi_knn	0.5000	0.1185
+Human	unknown_fraction	SMC	scvi_knn	0.7500	0.2740
+Human	unknown_fraction	SMC	seurat	0.0000	0.0000
+Human	unknown_fraction	SMC	seurat	0.0500	0.0000
+Human	unknown_fraction	SMC	seurat	0.1000	0.0000
+Human	unknown_fraction	SMC	seurat	0.1500	0.0000
+Human	unknown_fraction	SMC	seurat	0.2000	0.0004
+Human	unknown_fraction	SMC	seurat	0.2500	0.0008
+Human	unknown_fraction	SMC	seurat	0.5000	0.1785
+Human	unknown_fraction	SMC	seurat	0.7500	0.5425
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.0000	0.9437
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.0500	0.9437
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.1000	0.9437
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.1500	0.9435
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.2000	0.9368
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.2500	0.9016
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.5000	0.4577
+Mouse	f1	Cortical glutamatergic	scvi_rf	0.7500	0.0948
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.0000	0.7518
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.0500	0.7518
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.1000	0.7518
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.1500	0.7518
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.2000	0.7518
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.2500	0.7498
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.5000	0.6120
+Mouse	f1	Cortical glutamatergic	scvi_knn	0.7500	0.3741
+Mouse	f1	Cortical glutamatergic	seurat	0.0000	0.9960
+Mouse	f1	Cortical glutamatergic	seurat	0.0500	0.9960
+Mouse	f1	Cortical glutamatergic	seurat	0.1000	0.9960
+Mouse	f1	Cortical glutamatergic	seurat	0.1500	0.9960
+Mouse	f1	Cortical glutamatergic	seurat	0.2000	0.9960
+Mouse	f1	Cortical glutamatergic	seurat	0.2500	0.9960
+Mouse	f1	Cortical glutamatergic	seurat	0.5000	0.9745
+Mouse	f1	Cortical glutamatergic	seurat	0.7500	0.8822
+Mouse	f1	DG	scvi_rf	0.0000	0.8412
+Mouse	f1	DG	scvi_rf	0.0500	0.8412
+Mouse	f1	DG	scvi_rf	0.1000	0.8412
+Mouse	f1	DG	scvi_rf	0.1500	0.8412
+Mouse	f1	DG	scvi_rf	0.2000	0.8399
+Mouse	f1	DG	scvi_rf	0.2500	0.8321
+Mouse	f1	DG	scvi_rf	0.5000	0.4982
+Mouse	f1	DG	scvi_rf	0.7500	0.1332
+Mouse	f1	DG	scvi_knn	0.0000	0.9578
+Mouse	f1	DG	scvi_knn	0.0500	0.9578
+Mouse	f1	DG	scvi_knn	0.1000	0.9578
+Mouse	f1	DG	scvi_knn	0.1500	0.9578
+Mouse	f1	DG	scvi_knn	0.2000	0.9578
+Mouse	f1	DG	scvi_knn	0.2500	0.9578
+Mouse	f1	DG	scvi_knn	0.5000	0.9516
+Mouse	f1	DG	scvi_knn	0.7500	0.8873
+Mouse	f1	DG	seurat	0.0000	0.9912
+Mouse	f1	DG	seurat	0.0500	0.9912
+Mouse	f1	DG	seurat	0.1000	0.9912
+Mouse	f1	DG	seurat	0.1500	0.9912
+Mouse	f1	DG	seurat	0.2000	0.9912
+Mouse	f1	DG	seurat	0.2500	0.9912
+Mouse	f1	DG	seurat	0.5000	0.9908
+Mouse	f1	DG	seurat	0.7500	0.9883
+Mouse	f1	CA3	scvi_rf	0.0000	0.6841
+Mouse	f1	CA3	scvi_rf	0.0500	0.6841
+Mouse	f1	CA3	scvi_rf	0.1000	0.6841
+Mouse	f1	CA3	scvi_rf	0.1500	0.6819
+Mouse	f1	CA3	scvi_rf	0.2000	0.6645
+Mouse	f1	CA3	scvi_rf	0.2500	0.6159
+Mouse	f1	CA3	scvi_rf	0.5000	0.3826
+Mouse	f1	CA3	scvi_rf	0.7500	0.1072
+Mouse	f1	CA3	scvi_knn	0.0000	0.6191
+Mouse	f1	CA3	scvi_knn	0.0500	0.6191
+Mouse	f1	CA3	scvi_knn	0.1000	0.6191
+Mouse	f1	CA3	scvi_knn	0.1500	0.6191
+Mouse	f1	CA3	scvi_knn	0.2000	0.6191
+Mouse	f1	CA3	scvi_knn	0.2500	0.6166
+Mouse	f1	CA3	scvi_knn	0.5000	0.5073
+Mouse	f1	CA3	scvi_knn	0.7500	0.3154
+Mouse	f1	CA3	seurat	0.0000	0.8845
+Mouse	f1	CA3	seurat	0.0500	0.8845
+Mouse	f1	CA3	seurat	0.1000	0.8845
+Mouse	f1	CA3	seurat	0.1500	0.8845
+Mouse	f1	CA3	seurat	0.2000	0.8845
+Mouse	f1	CA3	seurat	0.2500	0.8845
+Mouse	f1	CA3	seurat	0.5000	0.8767
+Mouse	f1	CA3	seurat	0.7500	0.7660
+Mouse	f1	CA1-ProS	scvi_rf	0.0000	0.7260
+Mouse	f1	CA1-ProS	scvi_rf	0.0500	0.7260
+Mouse	f1	CA1-ProS	scvi_rf	0.1000	0.7260
+Mouse	f1	CA1-ProS	scvi_rf	0.1500	0.7260
+Mouse	f1	CA1-ProS	scvi_rf	0.2000	0.7297
+Mouse	f1	CA1-ProS	scvi_rf	0.2500	0.7261
+Mouse	f1	CA1-ProS	scvi_rf	0.5000	0.2669
+Mouse	f1	CA1-ProS	scvi_rf	0.7500	0.0178
+Mouse	f1	CA1-ProS	scvi_knn	0.0000	0.6896
+Mouse	f1	CA1-ProS	scvi_knn	0.0500	0.6896
+Mouse	f1	CA1-ProS	scvi_knn	0.1000	0.6896
+Mouse	f1	CA1-ProS	scvi_knn	0.1500	0.6896
+Mouse	f1	CA1-ProS	scvi_knn	0.2000	0.6896
+Mouse	f1	CA1-ProS	scvi_knn	0.2500	0.6903
+Mouse	f1	CA1-ProS	scvi_knn	0.5000	0.5421
+Mouse	f1	CA1-ProS	scvi_knn	0.7500	0.2470
+Mouse	f1	CA1-ProS	seurat	0.0000	0.7188
+Mouse	f1	CA1-ProS	seurat	0.0500	0.7188
+Mouse	f1	CA1-ProS	seurat	0.1000	0.7188
+Mouse	f1	CA1-ProS	seurat	0.1500	0.7188
+Mouse	f1	CA1-ProS	seurat	0.2000	0.7188
+Mouse	f1	CA1-ProS	seurat	0.2500	0.7188
+Mouse	f1	CA1-ProS	seurat	0.5000	0.6975
+Mouse	f1	CA1-ProS	seurat	0.7500	0.6293
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.0000	0.4213
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.0500	0.4213
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.1000	0.4213
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.1500	0.4398
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.2000	0.4332
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.2500	0.3923
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.5000	0.3022
+Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.7500	0.0556
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.0000	0.5679
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.0500	0.5679
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.1000	0.5679
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.1500	0.5679
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.2000	0.5679
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.2500	0.5679
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.5000	0.3887
+Mouse	f1	Hippocampal glutamatergic	scvi_knn	0.7500	0.2675
+Mouse	f1	Hippocampal glutamatergic	seurat	0.0000	0.4514
+Mouse	f1	Hippocampal glutamatergic	seurat	0.0500	0.4514
+Mouse	f1	Hippocampal glutamatergic	seurat	0.1000	0.4514
+Mouse	f1	Hippocampal glutamatergic	seurat	0.1500	0.4514
+Mouse	f1	Hippocampal glutamatergic	seurat	0.2000	0.4514
+Mouse	f1	Hippocampal glutamatergic	seurat	0.2500	0.4514
+Mouse	f1	Hippocampal glutamatergic	seurat	0.5000	0.3265
+Mouse	f1	Hippocampal glutamatergic	seurat	0.7500	0.0886
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.0000	0.2171
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.0500	0.2171
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.1000	0.2171
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.1500	0.2210
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.2000	0.2085
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.2500	0.2011
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.5000	0.1357
+Mouse	f1	Cajal-Retzius cell	scvi_rf	0.7500	0.0214
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.0000	0.2380
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.0500	0.2380
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.1000	0.2380
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.1500	0.2380
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.2000	0.2380
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.2500	0.2380
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.5000	0.2112
+Mouse	f1	Cajal-Retzius cell	scvi_knn	0.7500	0.1843
+Mouse	f1	Cajal-Retzius cell	seurat	0.0000	0.4815
+Mouse	f1	Cajal-Retzius cell	seurat	0.0500	0.4815
+Mouse	f1	Cajal-Retzius cell	seurat	0.1000	0.4815
+Mouse	f1	Cajal-Retzius cell	seurat	0.1500	0.4815
+Mouse	f1	Cajal-Retzius cell	seurat	0.2000	0.4815
+Mouse	f1	Cajal-Retzius cell	seurat	0.2500	0.4815
+Mouse	f1	Cajal-Retzius cell	seurat	0.5000	0.4487
+Mouse	f1	Cajal-Retzius cell	seurat	0.7500	0.2974
+Mouse	f1	GABAergic	scvi_rf	0.0000	0.8239
+Mouse	f1	GABAergic	scvi_rf	0.0500	0.8239
+Mouse	f1	GABAergic	scvi_rf	0.1000	0.8239
+Mouse	f1	GABAergic	scvi_rf	0.1500	0.8251
+Mouse	f1	GABAergic	scvi_rf	0.2000	0.8183
+Mouse	f1	GABAergic	scvi_rf	0.2500	0.8029
+Mouse	f1	GABAergic	scvi_rf	0.5000	0.5242
+Mouse	f1	GABAergic	scvi_rf	0.7500	0.2118
+Mouse	f1	GABAergic	scvi_knn	0.0000	0.8842
+Mouse	f1	GABAergic	scvi_knn	0.0500	0.8842
+Mouse	f1	GABAergic	scvi_knn	0.1000	0.8842
+Mouse	f1	GABAergic	scvi_knn	0.1500	0.8842
+Mouse	f1	GABAergic	scvi_knn	0.2000	0.8833
+Mouse	f1	GABAergic	scvi_knn	0.2500	0.8831
+Mouse	f1	GABAergic	scvi_knn	0.5000	0.8510
+Mouse	f1	GABAergic	scvi_knn	0.7500	0.7385
+Mouse	f1	GABAergic	seurat	0.0000	0.9363
+Mouse	f1	GABAergic	seurat	0.0500	0.9363
+Mouse	f1	GABAergic	seurat	0.1000	0.9363
+Mouse	f1	GABAergic	seurat	0.1500	0.9363
+Mouse	f1	GABAergic	seurat	0.2000	0.9363
+Mouse	f1	GABAergic	seurat	0.2500	0.9361
+Mouse	f1	GABAergic	seurat	0.5000	0.8989
+Mouse	f1	GABAergic	seurat	0.7500	0.7489
+Mouse	f1	Astrocyte	scvi_rf	0.0000	0.8962
+Mouse	f1	Astrocyte	scvi_rf	0.0500	0.8962
+Mouse	f1	Astrocyte	scvi_rf	0.1000	0.8962
+Mouse	f1	Astrocyte	scvi_rf	0.1500	0.8920
+Mouse	f1	Astrocyte	scvi_rf	0.2000	0.8716
+Mouse	f1	Astrocyte	scvi_rf	0.2500	0.8293
+Mouse	f1	Astrocyte	scvi_rf	0.5000	0.6196
+Mouse	f1	Astrocyte	scvi_rf	0.7500	0.3593
+Mouse	f1	Astrocyte	scvi_knn	0.0000	0.9262
+Mouse	f1	Astrocyte	scvi_knn	0.0500	0.9262
+Mouse	f1	Astrocyte	scvi_knn	0.1000	0.9262
+Mouse	f1	Astrocyte	scvi_knn	0.1500	0.9262
+Mouse	f1	Astrocyte	scvi_knn	0.2000	0.9262
+Mouse	f1	Astrocyte	scvi_knn	0.2500	0.9263
+Mouse	f1	Astrocyte	scvi_knn	0.5000	0.9119
+Mouse	f1	Astrocyte	scvi_knn	0.7500	0.8685
+Mouse	f1	Astrocyte	seurat	0.0000	0.9177
+Mouse	f1	Astrocyte	seurat	0.0500	0.9177
+Mouse	f1	Astrocyte	seurat	0.1000	0.9177
+Mouse	f1	Astrocyte	seurat	0.1500	0.9177
+Mouse	f1	Astrocyte	seurat	0.2000	0.9177
+Mouse	f1	Astrocyte	seurat	0.2500	0.9177
+Mouse	f1	Astrocyte	seurat	0.5000	0.9198
+Mouse	f1	Astrocyte	seurat	0.7500	0.9181
+Mouse	f1	Oligodendrocyte	scvi_rf	0.0000	0.8242
+Mouse	f1	Oligodendrocyte	scvi_rf	0.0500	0.8242
+Mouse	f1	Oligodendrocyte	scvi_rf	0.1000	0.8242
+Mouse	f1	Oligodendrocyte	scvi_rf	0.1500	0.8246
+Mouse	f1	Oligodendrocyte	scvi_rf	0.2000	0.8151
+Mouse	f1	Oligodendrocyte	scvi_rf	0.2500	0.7893
+Mouse	f1	Oligodendrocyte	scvi_rf	0.5000	0.5522
+Mouse	f1	Oligodendrocyte	scvi_rf	0.7500	0.3238
+Mouse	f1	Oligodendrocyte	scvi_knn	0.0000	0.8869
+Mouse	f1	Oligodendrocyte	scvi_knn	0.0500	0.8869
+Mouse	f1	Oligodendrocyte	scvi_knn	0.1000	0.8869
+Mouse	f1	Oligodendrocyte	scvi_knn	0.1500	0.8869
+Mouse	f1	Oligodendrocyte	scvi_knn	0.2000	0.8869
+Mouse	f1	Oligodendrocyte	scvi_knn	0.2500	0.8871
+Mouse	f1	Oligodendrocyte	scvi_knn	0.5000	0.8838
+Mouse	f1	Oligodendrocyte	scvi_knn	0.7500	0.8644
+Mouse	f1	Oligodendrocyte	seurat	0.0000	0.8766
+Mouse	f1	Oligodendrocyte	seurat	0.0500	0.8766
+Mouse	f1	Oligodendrocyte	seurat	0.1000	0.8766
+Mouse	f1	Oligodendrocyte	seurat	0.1500	0.8766
+Mouse	f1	Oligodendrocyte	seurat	0.2000	0.8766
+Mouse	f1	Oligodendrocyte	seurat	0.2500	0.8766
+Mouse	f1	Oligodendrocyte	seurat	0.5000	0.8772
+Mouse	f1	Oligodendrocyte	seurat	0.7500	0.8785
+Mouse	f1	OPC	scvi_rf	0.0000	0.6011
+Mouse	f1	OPC	scvi_rf	0.0500	0.6011
+Mouse	f1	OPC	scvi_rf	0.1000	0.6011
+Mouse	f1	OPC	scvi_rf	0.1500	0.5989
+Mouse	f1	OPC	scvi_rf	0.2000	0.5628
+Mouse	f1	OPC	scvi_rf	0.2500	0.4958
+Mouse	f1	OPC	scvi_rf	0.5000	0.2856
+Mouse	f1	OPC	scvi_rf	0.7500	0.2307
+Mouse	f1	OPC	scvi_knn	0.0000	0.8040
+Mouse	f1	OPC	scvi_knn	0.0500	0.8040
+Mouse	f1	OPC	scvi_knn	0.1000	0.8040
+Mouse	f1	OPC	scvi_knn	0.1500	0.8040
+Mouse	f1	OPC	scvi_knn	0.2000	0.8040
+Mouse	f1	OPC	scvi_knn	0.2500	0.8040
+Mouse	f1	OPC	scvi_knn	0.5000	0.7920
+Mouse	f1	OPC	scvi_knn	0.7500	0.7698
+Mouse	f1	OPC	seurat	0.0000	0.5506
+Mouse	f1	OPC	seurat	0.0500	0.5506
+Mouse	f1	OPC	seurat	0.1000	0.5506
+Mouse	f1	OPC	seurat	0.1500	0.5506
+Mouse	f1	OPC	seurat	0.2000	0.5506
+Mouse	f1	OPC	seurat	0.2500	0.5506
+Mouse	f1	OPC	seurat	0.5000	0.5307
+Mouse	f1	OPC	seurat	0.7500	0.3397
+Mouse	f1	Microglia	scvi_rf	0.0000	0.6523
+Mouse	f1	Microglia	scvi_rf	0.0500	0.6523
+Mouse	f1	Microglia	scvi_rf	0.1000	0.6523
+Mouse	f1	Microglia	scvi_rf	0.1500	0.6523
+Mouse	f1	Microglia	scvi_rf	0.2000	0.6527
+Mouse	f1	Microglia	scvi_rf	0.2500	0.6435
+Mouse	f1	Microglia	scvi_rf	0.5000	0.5556
+Mouse	f1	Microglia	scvi_rf	0.7500	0.2530
+Mouse	f1	Microglia	scvi_knn	0.0000	0.6324
+Mouse	f1	Microglia	scvi_knn	0.0500	0.6324
+Mouse	f1	Microglia	scvi_knn	0.1000	0.6324
+Mouse	f1	Microglia	scvi_knn	0.1500	0.6324
+Mouse	f1	Microglia	scvi_knn	0.2000	0.6324
+Mouse	f1	Microglia	scvi_knn	0.2500	0.6322
+Mouse	f1	Microglia	scvi_knn	0.5000	0.6272
+Mouse	f1	Microglia	scvi_knn	0.7500	0.5823
+Mouse	f1	Microglia	seurat	0.0000	0.5948
+Mouse	f1	Microglia	seurat	0.0500	0.5948
+Mouse	f1	Microglia	seurat	0.1000	0.5948
+Mouse	f1	Microglia	seurat	0.1500	0.5948
+Mouse	f1	Microglia	seurat	0.2000	0.5948
+Mouse	f1	Microglia	seurat	0.2500	0.5948
+Mouse	f1	Microglia	seurat	0.5000	0.5947
+Mouse	f1	Microglia	seurat	0.7500	0.4940
+Mouse	f1	Macrophage	scvi_rf	0.0000	0.0835
+Mouse	f1	Macrophage	scvi_rf	0.0500	0.0835
+Mouse	f1	Macrophage	scvi_rf	0.1000	0.0835
+Mouse	f1	Macrophage	scvi_rf	0.1500	0.0829
+Mouse	f1	Macrophage	scvi_rf	0.2000	0.0735
+Mouse	f1	Macrophage	scvi_rf	0.2500	0.0573
+Mouse	f1	Macrophage	scvi_rf	0.5000	0.0261
+Mouse	f1	Macrophage	scvi_rf	0.7500	0.0015
+Mouse	f1	Macrophage	scvi_knn	0.0000	0.0823
+Mouse	f1	Macrophage	scvi_knn	0.0500	0.0823
+Mouse	f1	Macrophage	scvi_knn	0.1000	0.0823
+Mouse	f1	Macrophage	scvi_knn	0.1500	0.0823
+Mouse	f1	Macrophage	scvi_knn	0.2000	0.0823
+Mouse	f1	Macrophage	scvi_knn	0.2500	0.0823
+Mouse	f1	Macrophage	scvi_knn	0.5000	0.0763
+Mouse	f1	Macrophage	scvi_knn	0.7500	0.0552
+Mouse	f1	Macrophage	seurat	0.0000	0.0542
+Mouse	f1	Macrophage	seurat	0.0500	0.0542
+Mouse	f1	Macrophage	seurat	0.1000	0.0542
+Mouse	f1	Macrophage	seurat	0.1500	0.0542
+Mouse	f1	Macrophage	seurat	0.2000	0.0542
+Mouse	f1	Macrophage	seurat	0.2500	0.0542
+Mouse	f1	Macrophage	seurat	0.5000	0.0493
+Mouse	f1	Macrophage	seurat	0.7500	0.0273
+Mouse	f1	Endothelial	scvi_rf	0.0000	0.9675
+Mouse	f1	Endothelial	scvi_rf	0.0500	0.9675
+Mouse	f1	Endothelial	scvi_rf	0.1000	0.9675
+Mouse	f1	Endothelial	scvi_rf	0.1500	0.9663
+Mouse	f1	Endothelial	scvi_rf	0.2000	0.9595
+Mouse	f1	Endothelial	scvi_rf	0.2500	0.9475
+Mouse	f1	Endothelial	scvi_rf	0.5000	0.7919
+Mouse	f1	Endothelial	scvi_rf	0.7500	0.4499
+Mouse	f1	Endothelial	scvi_knn	0.0000	0.9703
+Mouse	f1	Endothelial	scvi_knn	0.0500	0.9703
+Mouse	f1	Endothelial	scvi_knn	0.1000	0.9703
+Mouse	f1	Endothelial	scvi_knn	0.1500	0.9703
+Mouse	f1	Endothelial	scvi_knn	0.2000	0.9703
+Mouse	f1	Endothelial	scvi_knn	0.2500	0.9703
+Mouse	f1	Endothelial	scvi_knn	0.5000	0.9647
+Mouse	f1	Endothelial	scvi_knn	0.7500	0.9325
+Mouse	f1	Endothelial	seurat	0.0000	0.9677
+Mouse	f1	Endothelial	seurat	0.0500	0.9677
+Mouse	f1	Endothelial	seurat	0.1000	0.9677
+Mouse	f1	Endothelial	seurat	0.1500	0.9677
+Mouse	f1	Endothelial	seurat	0.2000	0.9677
+Mouse	f1	Endothelial	seurat	0.2500	0.9677
+Mouse	f1	Endothelial	seurat	0.5000	0.9662
+Mouse	f1	Endothelial	seurat	0.7500	0.9017
+Mouse	f1	Vascular	scvi_rf	0.0000	0.8986
+Mouse	f1	Vascular	scvi_rf	0.0500	0.8986
+Mouse	f1	Vascular	scvi_rf	0.1000	0.8986
+Mouse	f1	Vascular	scvi_rf	0.1500	0.8958
+Mouse	f1	Vascular	scvi_rf	0.2000	0.8742
+Mouse	f1	Vascular	scvi_rf	0.2500	0.8245
+Mouse	f1	Vascular	scvi_rf	0.5000	0.4687
+Mouse	f1	Vascular	scvi_rf	0.7500	0.1749
+Mouse	f1	Vascular	scvi_knn	0.0000	0.8763
+Mouse	f1	Vascular	scvi_knn	0.0500	0.8763
+Mouse	f1	Vascular	scvi_knn	0.1000	0.8763
+Mouse	f1	Vascular	scvi_knn	0.1500	0.8763
+Mouse	f1	Vascular	scvi_knn	0.2000	0.8763
+Mouse	f1	Vascular	scvi_knn	0.2500	0.8761
+Mouse	f1	Vascular	scvi_knn	0.5000	0.8562
+Mouse	f1	Vascular	scvi_knn	0.7500	0.7439
+Mouse	f1	Vascular	seurat	0.0000	0.8324
+Mouse	f1	Vascular	seurat	0.0500	0.8324
+Mouse	f1	Vascular	seurat	0.1000	0.8324
+Mouse	f1	Vascular	seurat	0.1500	0.8324
+Mouse	f1	Vascular	seurat	0.2000	0.8324
+Mouse	f1	Vascular	seurat	0.2500	0.8323
+Mouse	f1	Vascular	seurat	0.5000	0.8190
+Mouse	f1	Vascular	seurat	0.7500	0.7051
+Mouse	f1	Pericyte	scvi_rf	0.0000	0.5667
+Mouse	f1	Pericyte	scvi_rf	0.0500	0.5667
+Mouse	f1	Pericyte	scvi_rf	0.1000	0.5667
+Mouse	f1	Pericyte	scvi_rf	0.1500	0.5667
+Mouse	f1	Pericyte	scvi_rf	0.2000	0.5667
+Mouse	f1	Pericyte	scvi_rf	0.2500	0.5667
+Mouse	f1	Pericyte	scvi_rf	0.5000	0.4056
+Mouse	f1	Pericyte	scvi_rf	0.7500	0.0833
+Mouse	f1	Pericyte	scvi_knn	0.0000	0.8056
+Mouse	f1	Pericyte	scvi_knn	0.0500	0.8056
+Mouse	f1	Pericyte	scvi_knn	0.1000	0.8056
+Mouse	f1	Pericyte	scvi_knn	0.1500	0.8056
+Mouse	f1	Pericyte	scvi_knn	0.2000	0.8056
+Mouse	f1	Pericyte	scvi_knn	0.2500	0.8056
+Mouse	f1	Pericyte	scvi_knn	0.5000	0.6222
+Mouse	f1	Pericyte	scvi_knn	0.7500	0.4519
+Mouse	f1	Pericyte	seurat	0.0000	0.6000
+Mouse	f1	Pericyte	seurat	0.0500	0.6000
+Mouse	f1	Pericyte	seurat	0.1000	0.6000
+Mouse	f1	Pericyte	seurat	0.1500	0.6000
+Mouse	f1	Pericyte	seurat	0.2000	0.6000
+Mouse	f1	Pericyte	seurat	0.2500	0.6000
+Mouse	f1	Pericyte	seurat	0.5000	0.5648
+Mouse	f1	Pericyte	seurat	0.7500	0.3815
+Mouse	f1	Neural stem cell	scvi_rf	0.0000	0.4439
+Mouse	f1	Neural stem cell	scvi_rf	0.0500	0.4439
+Mouse	f1	Neural stem cell	scvi_rf	0.1000	0.4439
+Mouse	f1	Neural stem cell	scvi_rf	0.1500	0.4522
+Mouse	f1	Neural stem cell	scvi_rf	0.2000	0.4956
+Mouse	f1	Neural stem cell	scvi_rf	0.2500	0.5652
+Mouse	f1	Neural stem cell	scvi_rf	0.5000	0.4847
+Mouse	f1	Neural stem cell	scvi_rf	0.7500	0.1663
+Mouse	f1	Neural stem cell	scvi_knn	0.0000	0.5732
+Mouse	f1	Neural stem cell	scvi_knn	0.0500	0.5732
+Mouse	f1	Neural stem cell	scvi_knn	0.1000	0.5732
+Mouse	f1	Neural stem cell	scvi_knn	0.1500	0.5732
+Mouse	f1	Neural stem cell	scvi_knn	0.2000	0.5732
+Mouse	f1	Neural stem cell	scvi_knn	0.2500	0.5732
+Mouse	f1	Neural stem cell	scvi_knn	0.5000	0.5663
+Mouse	f1	Neural stem cell	scvi_knn	0.7500	0.4330
+Mouse	f1	Neural stem cell	seurat	0.0000	0.2403
+Mouse	f1	Neural stem cell	seurat	0.0500	0.2403
+Mouse	f1	Neural stem cell	seurat	0.1000	0.2403
+Mouse	f1	Neural stem cell	seurat	0.1500	0.2403
+Mouse	f1	Neural stem cell	seurat	0.2000	0.2403
+Mouse	f1	Neural stem cell	seurat	0.2500	0.2406
+Mouse	f1	Neural stem cell	seurat	0.5000	0.1979
+Mouse	f1	Neural stem cell	seurat	0.7500	0.0964
+Mouse	f1	Neuron	scvi_rf	0.0000	0.8566
+Mouse	f1	Neuron	scvi_rf	0.0500	0.8566
+Mouse	f1	Neuron	scvi_rf	0.1000	0.8566
+Mouse	f1	Neuron	scvi_rf	0.1500	0.8434
+Mouse	f1	Neuron	scvi_rf	0.2000	0.7706
+Mouse	f1	Neuron	scvi_rf	0.2500	0.6625
+Mouse	f1	Neuron	scvi_rf	0.5000	0.0940
+Mouse	f1	Neuron	scvi_rf	0.7500	0.0008
+Mouse	f1	Neuron	scvi_knn	0.0000	0.8537
+Mouse	f1	Neuron	scvi_knn	0.0500	0.8537
+Mouse	f1	Neuron	scvi_knn	0.1000	0.8537
+Mouse	f1	Neuron	scvi_knn	0.1500	0.8537
+Mouse	f1	Neuron	scvi_knn	0.2000	0.8529
+Mouse	f1	Neuron	scvi_knn	0.2500	0.8496
+Mouse	f1	Neuron	scvi_knn	0.5000	0.6787
+Mouse	f1	Neuron	scvi_knn	0.7500	0.3249
+Mouse	f1	Neuron	seurat	0.0000	0.8221
+Mouse	f1	Neuron	seurat	0.0500	0.8221
+Mouse	f1	Neuron	seurat	0.1000	0.8221
+Mouse	f1	Neuron	seurat	0.1500	0.8221
+Mouse	f1	Neuron	seurat	0.2000	0.8221
+Mouse	f1	Neuron	seurat	0.2500	0.8223
+Mouse	f1	Neuron	seurat	0.5000	0.7430
+Mouse	f1	Neuron	seurat	0.7500	0.4925
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.1500	0.0035
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.2000	0.0262
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.2500	0.1033
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.5000	0.6560
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.7500	0.9428
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.2000	0.0001
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.2500	0.0045
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.5000	0.3232
+Mouse	unknown_fraction	Cortical glutamatergic	scvi_knn	0.7500	0.6854
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.5000	0.0413
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.7500	0.1762
+Mouse	unknown_fraction	DG	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	DG	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	DG	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	DG	scvi_rf	0.1500	0.0000
+Mouse	unknown_fraction	DG	scvi_rf	0.2000	0.0058
+Mouse	unknown_fraction	DG	scvi_rf	0.2500	0.0371
+Mouse	unknown_fraction	DG	scvi_rf	0.5000	0.5453
+Mouse	unknown_fraction	DG	scvi_rf	0.7500	0.8781
+Mouse	unknown_fraction	DG	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	DG	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	DG	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	DG	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	DG	scvi_knn	0.2000	0.0000
+Mouse	unknown_fraction	DG	scvi_knn	0.2500	0.0000
+Mouse	unknown_fraction	DG	scvi_knn	0.5000	0.0296
+Mouse	unknown_fraction	DG	scvi_knn	0.7500	0.1903
+Mouse	unknown_fraction	DG	seurat	0.0000	0.0000
+Mouse	unknown_fraction	DG	seurat	0.0500	0.0000
+Mouse	unknown_fraction	DG	seurat	0.1000	0.0000
+Mouse	unknown_fraction	DG	seurat	0.1500	0.0000
+Mouse	unknown_fraction	DG	seurat	0.2000	0.0000
+Mouse	unknown_fraction	DG	seurat	0.2500	0.0000
+Mouse	unknown_fraction	DG	seurat	0.5000	0.0054
+Mouse	unknown_fraction	DG	seurat	0.7500	0.0582
+Mouse	unknown_fraction	CA3	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	CA3	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	CA3	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	CA3	scvi_rf	0.1500	0.0159
+Mouse	unknown_fraction	CA3	scvi_rf	0.2000	0.1266
+Mouse	unknown_fraction	CA3	scvi_rf	0.2500	0.2912
+Mouse	unknown_fraction	CA3	scvi_rf	0.5000	0.7025
+Mouse	unknown_fraction	CA3	scvi_rf	0.7500	0.9444
+Mouse	unknown_fraction	CA3	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	CA3	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	CA3	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	CA3	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	CA3	scvi_knn	0.2000	0.0019
+Mouse	unknown_fraction	CA3	scvi_knn	0.2500	0.0064
+Mouse	unknown_fraction	CA3	scvi_knn	0.5000	0.3100
+Mouse	unknown_fraction	CA3	scvi_knn	0.7500	0.6659
+Mouse	unknown_fraction	CA3	seurat	0.0000	0.0000
+Mouse	unknown_fraction	CA3	seurat	0.0500	0.0000
+Mouse	unknown_fraction	CA3	seurat	0.1000	0.0000
+Mouse	unknown_fraction	CA3	seurat	0.1500	0.0000
+Mouse	unknown_fraction	CA3	seurat	0.2000	0.0000
+Mouse	unknown_fraction	CA3	seurat	0.2500	0.0000
+Mouse	unknown_fraction	CA3	seurat	0.5000	0.0722
+Mouse	unknown_fraction	CA3	seurat	0.7500	0.3348
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.1500	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.2000	0.0246
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.2500	0.0965
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.5000	0.7391
+Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.7500	0.9713
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.2000	0.0000
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.2500	0.0012
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.5000	0.2516
+Mouse	unknown_fraction	CA1-ProS	scvi_knn	0.7500	0.6204
+Mouse	unknown_fraction	CA1-ProS	seurat	0.0000	0.0000
+Mouse	unknown_fraction	CA1-ProS	seurat	0.0500	0.0000
+Mouse	unknown_fraction	CA1-ProS	seurat	0.1000	0.0000
+Mouse	unknown_fraction	CA1-ProS	seurat	0.1500	0.0000
+Mouse	unknown_fraction	CA1-ProS	seurat	0.2000	0.0000
+Mouse	unknown_fraction	CA1-ProS	seurat	0.2500	0.0000
+Mouse	unknown_fraction	CA1-ProS	seurat	0.5000	0.0639
+Mouse	unknown_fraction	CA1-ProS	seurat	0.7500	0.2732
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.1500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.2000	0.0583
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.2500	0.3208
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.5000	0.7472
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.7500	0.9542
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.2000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.2500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.5000	0.2833
+Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_knn	0.7500	0.6931
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.5000	0.1958
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.7500	0.4833
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.1500	0.0369
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.2000	0.2615
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.2500	0.4788
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.5000	0.8724
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.7500	0.9840
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.2000	0.0077
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.2500	0.0125
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.5000	0.4378
+Mouse	unknown_fraction	Cajal-Retzius cell	scvi_knn	0.7500	0.7151
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.5000	0.2583
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.7500	0.6426
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.1500	0.0098
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.2000	0.0778
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.2500	0.1592
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.5000	0.5366
+Mouse	unknown_fraction	GABAergic	scvi_rf	0.7500	0.8453
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.2000	0.0016
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.2500	0.0030
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.5000	0.1111
+Mouse	unknown_fraction	GABAergic	scvi_knn	0.7500	0.3321
+Mouse	unknown_fraction	GABAergic	seurat	0.0000	0.0000
+Mouse	unknown_fraction	GABAergic	seurat	0.0500	0.0000
+Mouse	unknown_fraction	GABAergic	seurat	0.1000	0.0000
+Mouse	unknown_fraction	GABAergic	seurat	0.1500	0.0000
+Mouse	unknown_fraction	GABAergic	seurat	0.2000	0.0000
+Mouse	unknown_fraction	GABAergic	seurat	0.2500	0.0002
+Mouse	unknown_fraction	GABAergic	seurat	0.5000	0.0721
+Mouse	unknown_fraction	GABAergic	seurat	0.7500	0.3129
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.1500	0.0184
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.2000	0.0865
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.2500	0.1700
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.5000	0.4408
+Mouse	unknown_fraction	Astrocyte	scvi_rf	0.7500	0.7091
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.2000	0.0001
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.2500	0.0019
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.5000	0.0662
+Mouse	unknown_fraction	Astrocyte	scvi_knn	0.7500	0.1517
+Mouse	unknown_fraction	Astrocyte	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Astrocyte	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Astrocyte	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Astrocyte	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Astrocyte	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Astrocyte	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Astrocyte	seurat	0.5000	0.0074
+Mouse	unknown_fraction	Astrocyte	seurat	0.7500	0.0415
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.1500	0.0086
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.2000	0.0730
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.2500	0.1690
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.5000	0.5154
+Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.7500	0.7474
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.2000	0.0005
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.2500	0.0005
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.5000	0.0268
+Mouse	unknown_fraction	Oligodendrocyte	scvi_knn	0.7500	0.0909
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.5000	0.0038
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.7500	0.0322
+Mouse	unknown_fraction	OPC	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	OPC	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	OPC	scvi_rf	0.1000	0.0001
+Mouse	unknown_fraction	OPC	scvi_rf	0.1500	0.0285
+Mouse	unknown_fraction	OPC	scvi_rf	0.2000	0.1679
+Mouse	unknown_fraction	OPC	scvi_rf	0.2500	0.3316
+Mouse	unknown_fraction	OPC	scvi_rf	0.5000	0.7383
+Mouse	unknown_fraction	OPC	scvi_rf	0.7500	0.8437
+Mouse	unknown_fraction	OPC	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	OPC	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	OPC	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	OPC	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	OPC	scvi_knn	0.2000	0.0006
+Mouse	unknown_fraction	OPC	scvi_knn	0.2500	0.0078
+Mouse	unknown_fraction	OPC	scvi_knn	0.5000	0.1328
+Mouse	unknown_fraction	OPC	scvi_knn	0.7500	0.2721
+Mouse	unknown_fraction	OPC	seurat	0.0000	0.0000
+Mouse	unknown_fraction	OPC	seurat	0.0500	0.0000
+Mouse	unknown_fraction	OPC	seurat	0.1000	0.0000
+Mouse	unknown_fraction	OPC	seurat	0.1500	0.0000
+Mouse	unknown_fraction	OPC	seurat	0.2000	0.0000
+Mouse	unknown_fraction	OPC	seurat	0.2500	0.0003
+Mouse	unknown_fraction	OPC	seurat	0.5000	0.0611
+Mouse	unknown_fraction	OPC	seurat	0.7500	0.2962
+Mouse	unknown_fraction	Microglia	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Microglia	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Microglia	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Microglia	scvi_rf	0.1500	0.0046
+Mouse	unknown_fraction	Microglia	scvi_rf	0.2000	0.0194
+Mouse	unknown_fraction	Microglia	scvi_rf	0.2500	0.0427
+Mouse	unknown_fraction	Microglia	scvi_rf	0.5000	0.2758
+Mouse	unknown_fraction	Microglia	scvi_rf	0.7500	0.6964
+Mouse	unknown_fraction	Microglia	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Microglia	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Microglia	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Microglia	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Microglia	scvi_knn	0.2000	0.0000
+Mouse	unknown_fraction	Microglia	scvi_knn	0.2500	0.0006
+Mouse	unknown_fraction	Microglia	scvi_knn	0.5000	0.0251
+Mouse	unknown_fraction	Microglia	scvi_knn	0.7500	0.1296
+Mouse	unknown_fraction	Microglia	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Microglia	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Microglia	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Microglia	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Microglia	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Microglia	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Microglia	seurat	0.5000	0.0066
+Mouse	unknown_fraction	Microglia	seurat	0.7500	0.1902
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.1500	0.0092
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.2000	0.0608
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.2500	0.1605
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.5000	0.4987
+Mouse	unknown_fraction	Macrophage	scvi_rf	0.7500	0.8458
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.2000	0.0026
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.2500	0.0046
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.5000	0.1332
+Mouse	unknown_fraction	Macrophage	scvi_knn	0.7500	0.3061
+Mouse	unknown_fraction	Macrophage	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Macrophage	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Macrophage	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Macrophage	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Macrophage	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Macrophage	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Macrophage	seurat	0.5000	0.1001
+Mouse	unknown_fraction	Macrophage	seurat	0.7500	0.3315
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.1000	0.0001
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.1500	0.0060
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.2000	0.0315
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.2500	0.0632
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.5000	0.2875
+Mouse	unknown_fraction	Endothelial	scvi_rf	0.7500	0.6468
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.2000	0.0001
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.2500	0.0004
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.5000	0.0300
+Mouse	unknown_fraction	Endothelial	scvi_knn	0.7500	0.0942
+Mouse	unknown_fraction	Endothelial	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Endothelial	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Endothelial	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Endothelial	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Endothelial	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Endothelial	seurat	0.2500	0.0001
+Mouse	unknown_fraction	Endothelial	seurat	0.5000	0.0088
+Mouse	unknown_fraction	Endothelial	seurat	0.7500	0.1016
+Mouse	unknown_fraction	Vascular	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Vascular	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Vascular	scvi_rf	0.1000	0.0005
+Mouse	unknown_fraction	Vascular	scvi_rf	0.1500	0.0187
+Mouse	unknown_fraction	Vascular	scvi_rf	0.2000	0.0883
+Mouse	unknown_fraction	Vascular	scvi_rf	0.2500	0.1973
+Mouse	unknown_fraction	Vascular	scvi_rf	0.5000	0.6548
+Mouse	unknown_fraction	Vascular	scvi_rf	0.7500	0.8882
+Mouse	unknown_fraction	Vascular	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Vascular	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Vascular	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Vascular	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Vascular	scvi_knn	0.2000	0.0001
+Mouse	unknown_fraction	Vascular	scvi_knn	0.2500	0.0013
+Mouse	unknown_fraction	Vascular	scvi_knn	0.5000	0.0624
+Mouse	unknown_fraction	Vascular	scvi_knn	0.7500	0.2824
+Mouse	unknown_fraction	Vascular	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Vascular	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Vascular	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Vascular	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Vascular	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Vascular	seurat	0.2500	0.0005
+Mouse	unknown_fraction	Vascular	seurat	0.5000	0.0763
+Mouse	unknown_fraction	Vascular	seurat	0.7500	0.3160
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.1000	0.0278
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.1500	0.1111
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.2000	0.2222
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.2500	0.3472
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.5000	0.6574
+Mouse	unknown_fraction	Pericyte	scvi_rf	0.7500	0.9491
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.2000	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.2500	0.0000
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.5000	0.2315
+Mouse	unknown_fraction	Pericyte	scvi_knn	0.7500	0.4769
+Mouse	unknown_fraction	Pericyte	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.5000	0.1898
+Mouse	unknown_fraction	Pericyte	seurat	0.7500	0.5602
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.1500	0.0232
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.2000	0.1213
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.2500	0.2967
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.5000	0.7638
+Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.7500	0.9314
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.2000	0.0008
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.2500	0.0111
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.5000	0.3081
+Mouse	unknown_fraction	Neural stem cell	scvi_knn	0.7500	0.6616
+Mouse	unknown_fraction	Neural stem cell	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Neural stem cell	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Neural stem cell	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Neural stem cell	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Neural stem cell	seurat	0.2000	0.0005
+Mouse	unknown_fraction	Neural stem cell	seurat	0.2500	0.0044
+Mouse	unknown_fraction	Neural stem cell	seurat	0.5000	0.3760
+Mouse	unknown_fraction	Neural stem cell	seurat	0.7500	0.7918
+Mouse	unknown_fraction	Neuron	scvi_rf	0.0000	0.0000
+Mouse	unknown_fraction	Neuron	scvi_rf	0.0500	0.0000
+Mouse	unknown_fraction	Neuron	scvi_rf	0.1000	0.0000
+Mouse	unknown_fraction	Neuron	scvi_rf	0.1500	0.0298
+Mouse	unknown_fraction	Neuron	scvi_rf	0.2000	0.1777
+Mouse	unknown_fraction	Neuron	scvi_rf	0.2500	0.3701
+Mouse	unknown_fraction	Neuron	scvi_rf	0.5000	0.9335
+Mouse	unknown_fraction	Neuron	scvi_rf	0.7500	0.9991
+Mouse	unknown_fraction	Neuron	scvi_knn	0.0000	0.0000
+Mouse	unknown_fraction	Neuron	scvi_knn	0.0500	0.0000
+Mouse	unknown_fraction	Neuron	scvi_knn	0.1000	0.0000
+Mouse	unknown_fraction	Neuron	scvi_knn	0.1500	0.0000
+Mouse	unknown_fraction	Neuron	scvi_knn	0.2000	0.0018
+Mouse	unknown_fraction	Neuron	scvi_knn	0.2500	0.0124
+Mouse	unknown_fraction	Neuron	scvi_knn	0.5000	0.3366
+Mouse	unknown_fraction	Neuron	scvi_knn	0.7500	0.7583
+Mouse	unknown_fraction	Neuron	seurat	0.0000	0.0000
+Mouse	unknown_fraction	Neuron	seurat	0.0500	0.0000
+Mouse	unknown_fraction	Neuron	seurat	0.1000	0.0000
+Mouse	unknown_fraction	Neuron	seurat	0.1500	0.0000
+Mouse	unknown_fraction	Neuron	seurat	0.2000	0.0002
+Mouse	unknown_fraction	Neuron	seurat	0.2500	0.0017
+Mouse	unknown_fraction	Neuron	seurat	0.5000	0.2300
+Mouse	unknown_fraction	Neuron	seurat	0.7500	0.6012
