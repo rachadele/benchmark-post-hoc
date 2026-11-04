@@ -1,8 +1,8 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py",
- "script_sha256": "1f24745240e0687b6cfbee2fa4e2615655191472693121cccb0b1d2bb484ca28",
+ "script_sha256": "cf9dc84f5e8e08cee7804a5c8187671407b015cfdc13f71f9444f5de5dae286c",
  "command": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py --png /space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.png",
- "timestamp": "2026-11-03T13:33:18-07:00",
+ "timestamp": "2026-11-04T10:52:42-07:00",
  "data_version": "census 2024-07-01; subclass, 100 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy",
  "inputs_sha256": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ranking.tsv": "2a5a8eccd0fc17f512f4a6b877e3169c1513476c5427962cc652a75f25354422",
@@ -12,7 +12,7 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
  },
  "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.png",
- "output_sha256": "8f7dcdea93955ce547db967774b99956d0e61a1359fc4270a86e48e9ca7aec65",
+ "output_sha256": "e76897d647cc784c5453986af15aeadf59354a368977c2bdd73987f36014fe1f",
  "layout_qa": {
   "n_text": 66,
   "width_mm": 183.0,
