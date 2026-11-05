@@ -7,20 +7,20 @@ scvi_knn	Microglia	1	0.04
 scvi_rf	OPC	1048	99.34
 scvi_rf	Oligodendrocyte	6	0.57
 scvi_rf	Cortical glutamatergic	1	0.09
-seurat	OPC	1424	98.89
-seurat	Vascular	6	0.42
-seurat	Astrocyte	4	0.28
-seurat	Oligodendrocyte	3	0.21
-seurat	GABAergic	1	0.07
-seurat	Macrophage	1	0.07
-seurat	Microglia	1	0.07
-all_classifiers	OPC	4739	96.38
-all_classifiers	Oligodendrocyte	152	3.09
-all_classifiers	Endothelial	9	0.18
-all_classifiers	Vascular	6	0.12
-all_classifiers	Astrocyte	4	0.08
-all_classifiers	Macrophage	3	0.06
-all_classifiers	Microglia	2	0.04
+seurat	OPC	2250	98.3
+seurat	Oligodendrocyte	20	0.87
+seurat	Vascular	9	0.39
+seurat	Astrocyte	7	0.31
+seurat	GABAergic	1	0.04
+seurat	Macrophage	1	0.04
+seurat	Microglia	1	0.04
+all_classifiers	OPC	5565	96.51
+all_classifiers	Oligodendrocyte	169	2.93
+all_classifiers	Endothelial	9	0.16
+all_classifiers	Vascular	9	0.16
+all_classifiers	Astrocyte	7	0.12
+all_classifiers	Macrophage	3	0.05
+all_classifiers	Microglia	2	0.03
 all_classifiers	GABAergic	1	0.02
 all_classifiers	Cortical glutamatergic	1	0.02
 deployed_scvi_rf_aggregated_500	OPC	204	100.0

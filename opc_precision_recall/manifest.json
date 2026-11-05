@@ -2,17 +2,17 @@
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/opc_precision_recall.py",
  "script_sha256": "c2f762acfcb8af55df3fec84e8a8cf062bff85e8dfe35819dfb48e390fad0b00",
  "data_version": "census 2024-07-01; subclass, cutoff 0; mus_musculus_split_taxonomy label_results; predictions annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs",
- "timestamp": "2026-11-05T14:01:38-07:00",
+ "timestamp": "2026-11-05T15:47:03-07:00",
  "inputs_sha256": {
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "a774a50749029e908d52003656b1ed5a5a8ce9e4e31cf215758f3d892015010f",
-  "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs (1224 predictions.0.0.tsv.gz files for ['Aggregated', 'Motor Cortex Atlas']; sha256 of their sha256s)": "d2f7ac01d3d74edbf7e2774f5ed7501cbd4b5b15b655fee63febc24a4af0a132"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "0524407e13c223108baf096db3f5ab143cdcce467b93947a1a250f7e5cbf9a34",
+  "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs (1224 predictions.0.0.tsv.gz files for ['Aggregated', 'Motor Cortex Atlas']; sha256 of their sha256s)": "48d70660ff91210e5bcfa515db702f88e48e71f4bad0d0232726787c5b8a3f39"
  },
  "outputs_sha256": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/metrics.tsv": "adf48faa46ce4aea74386b8817b3b9d2d2311353d5c8a90ca0670cf541e00ab9",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/recall_by_study.tsv": "ec1790547f9ca66c92fc979143817ef90c214c32c95cb193b534b66ef17bd269",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/recall_by_reference.tsv": "d059b92321b47ab02ebd53f30f702319c978ead2f9848b7de24b446f66ec1d3d",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/recall_by_size.tsv": "5055b0e3bc9f1b2bdfcfc08bfe9c2774b4e3bd3a498eda9412f0395c98520e1c",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/destinations.tsv": "2349f3336b69efbd14e33647c05cad9dbbf1d2e896c85d411d91ee5d6fa2644c",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/purity.tsv": "318cde4f0ce10dada8ebd5c8e3f05f3b757ab14c12c6ceb166767f9bdd82fbc9"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/metrics.tsv": "0cd7e820aec33327c7eef630945a5e6276f52a4e622e6aea6ea073ad6a5e3e4d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/recall_by_study.tsv": "c9949f485939bb83c8afc3a304ffd4dc7f783666a26c4d3fd48c6e26c1f31984",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/recall_by_reference.tsv": "784f1e463473dc781ac20ef5943f6e918bbeecedc5914a127c1fd2f23c52be50",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/recall_by_size.tsv": "137415c1bd5e2c6c72449648ad16944b09b1425621ae7363bc08c3d5a251f4b5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/destinations.tsv": "00547c72477a48c50eef0a21c679767dad93eafd3709e0ad36e42ca830ecf7d7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/purity.tsv": "1680d512b7593c25215b01be768c6b06e54a3c1371c11ff96326443e286a0304"
  }
 }

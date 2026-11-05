@@ -1,0 +1,54 @@
+study	author_label	subclass
+CMC	L5_ET	L5 ET
+CMC	L5/6_NP	L5/6 NP
+CMC	L6_CT	L6 CT
+CMC	L6b	L6b
+DevBrain	L5_ET	L5 ET
+DevBrain	L5/6_NP	L5/6 NP
+DevBrain	L6_CT	L6 CT
+DevBrain	L6b	L6b
+GSE144136	Ex_1_L5_6	L5/6 NP
+GSE144136	Ex_2_L5	L5 ET
+GSE144136	Ex_4_L_6	L6 CT
+GSE144136	Ex_5_L5	L5 ET
+GSE144136	Ex_8_L5_6	L5/6 NP
+GSE144136	Ex_9_L5_6	L5/6 NP
+GSE174332	Ex.L5	L5 ET
+GSE174332	Ex.L5b_UMN_PT	L5 ET
+GSE174332	Ex.L5b_UMN_CT	L5 ET
+GSE174332	Ex.L5_L6	L5/6 NP
+GSE174332	Ex.L6b	L6b
+GSE180928.1	Glut_SEMA3E	L5 ET
+GSE180928.1	Glut_THEMIS	L5 ET
+Ling-2024	glutamatergic_L5ET	L5 ET
+Ling-2024	glutamatergic_L56NP	L5/6 NP
+Ling-2024	glutamatergic_L6b	L6b
+Ling-2024	glutamatergic_L6CT	L6 CT
+Mathys-2023	Exc L5/6 NP	L5/6 NP
+Mathys-2023	Exc L5 ET	L5 ET
+Mathys-2023	Exc L6b	L6b
+Mathys-2023	Exc L6 CT	L6 CT
+MultiomeBrain	L5_ET	L5 ET
+MultiomeBrain	L5/6_NP	L5/6 NP
+MultiomeBrain	L6_CT	L6 CT
+MultiomeBrain	L6b	L6b
+PTSDBrainomics	L5_ET	L5 ET
+PTSDBrainomics	L5/6_NP	L5/6 NP
+PTSDBrainomics	L6_CT	L6 CT
+PTSDBrainomics	L6b	L6b
+SZBDMulti-Seq	L5_ET	L5 ET
+SZBDMulti-Seq	L5/6_NP	L5/6 NP
+SZBDMulti-Seq	L6_CT	L6 CT
+SZBDMulti-Seq	L6b	L6b
+UCLA-ASD	L5_ET	L5 ET
+UCLA-ASD	L5/6_NP	L5/6 NP
+UCLA-ASD	L6_CT	L6 CT
+UCLA-ASD	L6b	L6b
+Velmeshev-2019.1	L5_ET	L5 ET
+Velmeshev-2019.1	L5/6_NP	L5/6 NP
+Velmeshev-2019.1	L6_CT	L6 CT
+Velmeshev-2019.1	L6b	L6b
+Velmeshev-2019.2	L5_ET	L5 ET
+Velmeshev-2019.2	L5/6_NP	L5/6 NP
+Velmeshev-2019.2	L6_CT	L6 CT
+Velmeshev-2019.2	L6b	L6b

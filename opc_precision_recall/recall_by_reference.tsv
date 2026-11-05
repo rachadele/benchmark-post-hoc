@@ -3,8 +3,8 @@ recall_mean	recall_sd	precision_skip_mean	n_rows	setting	reference
 0.7312	0.3025	0.9372	171	scvi_knn	Aggregated
 0.4781	0.3576	0.9838	171	scvi_rf	Motor Cortex Atlas
 0.3594	0.3609	1.0	171	scvi_rf	Aggregated
-0.3999	0.4105	0.9928	171	seurat	Motor Cortex Atlas
-0.5253	0.4408	0.9916	171	seurat	Aggregated
-0.5454	0.3852	0.9662	513	all_classifiers	Motor Cortex Atlas
-0.5386	0.4016	0.9717	513	all_classifiers	Aggregated
+0.6529	0.3478	0.9832	171	seurat	Motor Cortex Atlas
+0.8064	0.2718	0.9862	171	seurat	Aggregated
+0.6297	0.3497	0.9662	513	all_classifiers	Motor Cortex Atlas
+0.6323	0.3694	0.9722	513	all_classifiers	Aggregated
 0.4601	0.3465	1.0	57	deployed_scvi_rf_aggregated_500	Aggregated

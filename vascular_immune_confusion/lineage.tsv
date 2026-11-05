@@ -1,0 +1,17 @@
+setting	author_label	n_cells	n_misassigned	pct_misassigned	within_lineage_pct_of_errors	cross_lineage_pct_of_errors	within_lineage_pct_of_cells
+deployed_scvi_rf_aggregated_500	Endothelial	668	251	37.57	86.45	13.55	32.49
+deployed_scvi_rf_aggregated_500	Pericyte	144	76	52.78	100.0	0.0	52.78
+deployed_scvi_rf_aggregated_500	SMC	42	7	16.67	85.71	14.29	14.29
+deployed_scvi_rf_aggregated_500	VLMC	44	0	0.0			0.0
+deployed_scvi_rf_aggregated_500	Vascular	175	26	14.86	0.0	100.0	0.0
+deployed_scvi_rf_aggregated_500	Microglia	3114	757	24.31	96.96	3.04	23.57
+deployed_scvi_rf_aggregated_500	T Cell	63	5	7.94	100.0	0.0	7.94
+deployed_scvi_rf_aggregated_500	Immune	37	21	56.76	95.24	4.76	54.05
+pooled_refs_with_type	Endothelial	66132	21108	31.92	66.99	33.01	21.38
+pooled_refs_with_type	Pericyte	3888	972	25.0	83.13	16.87	20.78
+pooled_refs_with_type	SMC	756	202	26.72	79.21	20.79	21.16
+pooled_refs_with_type	VLMC	4356	962	22.08	6.24	93.76	1.38
+pooled_refs_with_type	Vascular	17325	5101	29.44	0.0	100.0	0.0
+pooled_refs_with_type	Microglia	308286	24396	7.91	79.18	20.82	6.27
+pooled_refs_with_type	T Cell	1134	229	20.19	92.14	7.86	18.61
+pooled_refs_with_type	Immune	666	306	45.95	94.12	5.88	43.24

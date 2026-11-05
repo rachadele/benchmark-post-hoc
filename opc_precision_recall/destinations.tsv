@@ -19,26 +19,26 @@ scvi_rf	Cajal-Retzius cell	85	2.55
 scvi_rf	Vascular	18	0.54
 scvi_rf	CNS macrophage	6	0.18
 scvi_rf	Hippocampal glutamatergic	5	0.15
-seurat	OPC	1424	42.69
-seurat	Oligodendrocyte	838	25.12
-seurat	Cortical glutamatergic	447	13.4
-seurat	Neural stem cell	320	9.59
-seurat	Astrocyte	235	7.04
-seurat	Vascular	23	0.69
-seurat	GABAergic	21	0.63
-seurat	CNS macrophage	20	0.6
-seurat	Hippocampal glutamatergic	7	0.21
-seurat	Cajal-Retzius cell	1	0.03
-all_classifiers	OPC	4739	47.35
-all_classifiers	Oligodendrocyte	2207	22.05
-all_classifiers	Neural stem cell	1636	16.35
-all_classifiers	Cortical glutamatergic	625	6.25
-all_classifiers	Astrocyte	392	3.92
-all_classifiers	GABAergic	147	1.47
-all_classifiers	Cajal-Retzius cell	133	1.33
-all_classifiers	Vascular	57	0.57
-all_classifiers	Hippocampal glutamatergic	43	0.43
-all_classifiers	CNS macrophage	29	0.29
+seurat	OPC	2250	67.45
+seurat	Oligodendrocyte	465	13.94
+seurat	Cortical glutamatergic	352	10.55
+seurat	Astrocyte	129	3.87
+seurat	Neural stem cell	95	2.85
+seurat	Vascular	24	0.72
+seurat	Hippocampal glutamatergic	9	0.27
+seurat	GABAergic	6	0.18
+seurat	CNS macrophage	4	0.12
+seurat	Cajal-Retzius cell	2	0.06
+all_classifiers	OPC	5565	55.61
+all_classifiers	Oligodendrocyte	1834	18.33
+all_classifiers	Neural stem cell	1411	14.1
+all_classifiers	Cortical glutamatergic	530	5.3
+all_classifiers	Astrocyte	286	2.86
+all_classifiers	Cajal-Retzius cell	134	1.34
+all_classifiers	GABAergic	132	1.32
+all_classifiers	Vascular	58	0.58
+all_classifiers	Hippocampal glutamatergic	45	0.45
+all_classifiers	CNS macrophage	13	0.13
 deployed_scvi_rf_aggregated_500	OPC	204	36.69
 deployed_scvi_rf_aggregated_500	Oligodendrocyte	162	29.14
 deployed_scvi_rf_aggregated_500	Neural stem cell	92	16.55

@@ -1215,14 +1215,14 @@ Mouse	f1	Cortical glutamatergic	scvi_knn	0.2000	0.7518
 Mouse	f1	Cortical glutamatergic	scvi_knn	0.2500	0.7498
 Mouse	f1	Cortical glutamatergic	scvi_knn	0.5000	0.6120
 Mouse	f1	Cortical glutamatergic	scvi_knn	0.7500	0.3741
-Mouse	f1	Cortical glutamatergic	seurat	0.0000	0.9960
-Mouse	f1	Cortical glutamatergic	seurat	0.0500	0.9960
-Mouse	f1	Cortical glutamatergic	seurat	0.1000	0.9960
-Mouse	f1	Cortical glutamatergic	seurat	0.1500	0.9960
-Mouse	f1	Cortical glutamatergic	seurat	0.2000	0.9960
-Mouse	f1	Cortical glutamatergic	seurat	0.2500	0.9960
-Mouse	f1	Cortical glutamatergic	seurat	0.5000	0.9745
-Mouse	f1	Cortical glutamatergic	seurat	0.7500	0.8822
+Mouse	f1	Cortical glutamatergic	seurat	0.0000	0.9963
+Mouse	f1	Cortical glutamatergic	seurat	0.0500	0.9963
+Mouse	f1	Cortical glutamatergic	seurat	0.1000	0.9963
+Mouse	f1	Cortical glutamatergic	seurat	0.1500	0.9963
+Mouse	f1	Cortical glutamatergic	seurat	0.2000	0.9963
+Mouse	f1	Cortical glutamatergic	seurat	0.2500	0.9963
+Mouse	f1	Cortical glutamatergic	seurat	0.5000	0.9733
+Mouse	f1	Cortical glutamatergic	seurat	0.7500	0.8772
 Mouse	f1	DG	scvi_rf	0.0000	0.8412
 Mouse	f1	DG	scvi_rf	0.0500	0.8412
 Mouse	f1	DG	scvi_rf	0.1000	0.8412
@@ -1239,14 +1239,14 @@ Mouse	f1	DG	scvi_knn	0.2000	0.9578
 Mouse	f1	DG	scvi_knn	0.2500	0.9578
 Mouse	f1	DG	scvi_knn	0.5000	0.9516
 Mouse	f1	DG	scvi_knn	0.7500	0.8873
-Mouse	f1	DG	seurat	0.0000	0.9912
-Mouse	f1	DG	seurat	0.0500	0.9912
-Mouse	f1	DG	seurat	0.1000	0.9912
-Mouse	f1	DG	seurat	0.1500	0.9912
-Mouse	f1	DG	seurat	0.2000	0.9912
-Mouse	f1	DG	seurat	0.2500	0.9912
-Mouse	f1	DG	seurat	0.5000	0.9908
-Mouse	f1	DG	seurat	0.7500	0.9883
+Mouse	f1	DG	seurat	0.0000	0.9917
+Mouse	f1	DG	seurat	0.0500	0.9917
+Mouse	f1	DG	seurat	0.1000	0.9917
+Mouse	f1	DG	seurat	0.1500	0.9917
+Mouse	f1	DG	seurat	0.2000	0.9917
+Mouse	f1	DG	seurat	0.2500	0.9917
+Mouse	f1	DG	seurat	0.5000	0.9913
+Mouse	f1	DG	seurat	0.7500	0.9886
 Mouse	f1	CA3	scvi_rf	0.0000	0.6841
 Mouse	f1	CA3	scvi_rf	0.0500	0.6841
 Mouse	f1	CA3	scvi_rf	0.1000	0.6841
@@ -1270,7 +1270,7 @@ Mouse	f1	CA3	seurat	0.1500	0.8845
 Mouse	f1	CA3	seurat	0.2000	0.8845
 Mouse	f1	CA3	seurat	0.2500	0.8845
 Mouse	f1	CA3	seurat	0.5000	0.8767
-Mouse	f1	CA3	seurat	0.7500	0.7660
+Mouse	f1	CA3	seurat	0.7500	0.7649
 Mouse	f1	CA1-ProS	scvi_rf	0.0000	0.7260
 Mouse	f1	CA1-ProS	scvi_rf	0.0500	0.7260
 Mouse	f1	CA1-ProS	scvi_rf	0.1000	0.7260
@@ -1287,14 +1287,14 @@ Mouse	f1	CA1-ProS	scvi_knn	0.2000	0.6896
 Mouse	f1	CA1-ProS	scvi_knn	0.2500	0.6903
 Mouse	f1	CA1-ProS	scvi_knn	0.5000	0.5421
 Mouse	f1	CA1-ProS	scvi_knn	0.7500	0.2470
-Mouse	f1	CA1-ProS	seurat	0.0000	0.7188
-Mouse	f1	CA1-ProS	seurat	0.0500	0.7188
-Mouse	f1	CA1-ProS	seurat	0.1000	0.7188
-Mouse	f1	CA1-ProS	seurat	0.1500	0.7188
-Mouse	f1	CA1-ProS	seurat	0.2000	0.7188
-Mouse	f1	CA1-ProS	seurat	0.2500	0.7188
+Mouse	f1	CA1-ProS	seurat	0.0000	0.7179
+Mouse	f1	CA1-ProS	seurat	0.0500	0.7179
+Mouse	f1	CA1-ProS	seurat	0.1000	0.7179
+Mouse	f1	CA1-ProS	seurat	0.1500	0.7179
+Mouse	f1	CA1-ProS	seurat	0.2000	0.7179
+Mouse	f1	CA1-ProS	seurat	0.2500	0.7179
 Mouse	f1	CA1-ProS	seurat	0.5000	0.6975
-Mouse	f1	CA1-ProS	seurat	0.7500	0.6293
+Mouse	f1	CA1-ProS	seurat	0.7500	0.6287
 Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.0000	0.4213
 Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.0500	0.4213
 Mouse	f1	Hippocampal glutamatergic	scvi_rf	0.1000	0.4213
@@ -1317,7 +1317,7 @@ Mouse	f1	Hippocampal glutamatergic	seurat	0.1000	0.4514
 Mouse	f1	Hippocampal glutamatergic	seurat	0.1500	0.4514
 Mouse	f1	Hippocampal glutamatergic	seurat	0.2000	0.4514
 Mouse	f1	Hippocampal glutamatergic	seurat	0.2500	0.4514
-Mouse	f1	Hippocampal glutamatergic	seurat	0.5000	0.3265
+Mouse	f1	Hippocampal glutamatergic	seurat	0.5000	0.3500
 Mouse	f1	Hippocampal glutamatergic	seurat	0.7500	0.0886
 Mouse	f1	Cajal-Retzius cell	scvi_rf	0.0000	0.2171
 Mouse	f1	Cajal-Retzius cell	scvi_rf	0.0500	0.2171
@@ -1335,14 +1335,14 @@ Mouse	f1	Cajal-Retzius cell	scvi_knn	0.2000	0.2380
 Mouse	f1	Cajal-Retzius cell	scvi_knn	0.2500	0.2380
 Mouse	f1	Cajal-Retzius cell	scvi_knn	0.5000	0.2112
 Mouse	f1	Cajal-Retzius cell	scvi_knn	0.7500	0.1843
-Mouse	f1	Cajal-Retzius cell	seurat	0.0000	0.4815
-Mouse	f1	Cajal-Retzius cell	seurat	0.0500	0.4815
-Mouse	f1	Cajal-Retzius cell	seurat	0.1000	0.4815
-Mouse	f1	Cajal-Retzius cell	seurat	0.1500	0.4815
-Mouse	f1	Cajal-Retzius cell	seurat	0.2000	0.4815
-Mouse	f1	Cajal-Retzius cell	seurat	0.2500	0.4815
-Mouse	f1	Cajal-Retzius cell	seurat	0.5000	0.4487
-Mouse	f1	Cajal-Retzius cell	seurat	0.7500	0.2974
+Mouse	f1	Cajal-Retzius cell	seurat	0.0000	0.5218
+Mouse	f1	Cajal-Retzius cell	seurat	0.0500	0.5218
+Mouse	f1	Cajal-Retzius cell	seurat	0.1000	0.5218
+Mouse	f1	Cajal-Retzius cell	seurat	0.1500	0.5218
+Mouse	f1	Cajal-Retzius cell	seurat	0.2000	0.5218
+Mouse	f1	Cajal-Retzius cell	seurat	0.2500	0.5218
+Mouse	f1	Cajal-Retzius cell	seurat	0.5000	0.4836
+Mouse	f1	Cajal-Retzius cell	seurat	0.7500	0.3166
 Mouse	f1	GABAergic	scvi_rf	0.0000	0.8239
 Mouse	f1	GABAergic	scvi_rf	0.0500	0.8239
 Mouse	f1	GABAergic	scvi_rf	0.1000	0.8239
@@ -1359,14 +1359,14 @@ Mouse	f1	GABAergic	scvi_knn	0.2000	0.8833
 Mouse	f1	GABAergic	scvi_knn	0.2500	0.8831
 Mouse	f1	GABAergic	scvi_knn	0.5000	0.8510
 Mouse	f1	GABAergic	scvi_knn	0.7500	0.7385
-Mouse	f1	GABAergic	seurat	0.0000	0.9363
-Mouse	f1	GABAergic	seurat	0.0500	0.9363
-Mouse	f1	GABAergic	seurat	0.1000	0.9363
-Mouse	f1	GABAergic	seurat	0.1500	0.9363
-Mouse	f1	GABAergic	seurat	0.2000	0.9363
-Mouse	f1	GABAergic	seurat	0.2500	0.9361
-Mouse	f1	GABAergic	seurat	0.5000	0.8989
-Mouse	f1	GABAergic	seurat	0.7500	0.7489
+Mouse	f1	GABAergic	seurat	0.0000	0.9392
+Mouse	f1	GABAergic	seurat	0.0500	0.9392
+Mouse	f1	GABAergic	seurat	0.1000	0.9392
+Mouse	f1	GABAergic	seurat	0.1500	0.9392
+Mouse	f1	GABAergic	seurat	0.2000	0.9392
+Mouse	f1	GABAergic	seurat	0.2500	0.9392
+Mouse	f1	GABAergic	seurat	0.5000	0.8992
+Mouse	f1	GABAergic	seurat	0.7500	0.7468
 Mouse	f1	Astrocyte	scvi_rf	0.0000	0.8962
 Mouse	f1	Astrocyte	scvi_rf	0.0500	0.8962
 Mouse	f1	Astrocyte	scvi_rf	0.1000	0.8962
@@ -1383,14 +1383,14 @@ Mouse	f1	Astrocyte	scvi_knn	0.2000	0.9262
 Mouse	f1	Astrocyte	scvi_knn	0.2500	0.9263
 Mouse	f1	Astrocyte	scvi_knn	0.5000	0.9119
 Mouse	f1	Astrocyte	scvi_knn	0.7500	0.8685
-Mouse	f1	Astrocyte	seurat	0.0000	0.9177
-Mouse	f1	Astrocyte	seurat	0.0500	0.9177
-Mouse	f1	Astrocyte	seurat	0.1000	0.9177
-Mouse	f1	Astrocyte	seurat	0.1500	0.9177
-Mouse	f1	Astrocyte	seurat	0.2000	0.9177
-Mouse	f1	Astrocyte	seurat	0.2500	0.9177
-Mouse	f1	Astrocyte	seurat	0.5000	0.9198
-Mouse	f1	Astrocyte	seurat	0.7500	0.9181
+Mouse	f1	Astrocyte	seurat	0.0000	0.9260
+Mouse	f1	Astrocyte	seurat	0.0500	0.9260
+Mouse	f1	Astrocyte	seurat	0.1000	0.9260
+Mouse	f1	Astrocyte	seurat	0.1500	0.9260
+Mouse	f1	Astrocyte	seurat	0.2000	0.9260
+Mouse	f1	Astrocyte	seurat	0.2500	0.9261
+Mouse	f1	Astrocyte	seurat	0.5000	0.9275
+Mouse	f1	Astrocyte	seurat	0.7500	0.9232
 Mouse	f1	Oligodendrocyte	scvi_rf	0.0000	0.8242
 Mouse	f1	Oligodendrocyte	scvi_rf	0.0500	0.8242
 Mouse	f1	Oligodendrocyte	scvi_rf	0.1000	0.8242
@@ -1407,14 +1407,14 @@ Mouse	f1	Oligodendrocyte	scvi_knn	0.2000	0.8869
 Mouse	f1	Oligodendrocyte	scvi_knn	0.2500	0.8871
 Mouse	f1	Oligodendrocyte	scvi_knn	0.5000	0.8838
 Mouse	f1	Oligodendrocyte	scvi_knn	0.7500	0.8644
-Mouse	f1	Oligodendrocyte	seurat	0.0000	0.8766
-Mouse	f1	Oligodendrocyte	seurat	0.0500	0.8766
-Mouse	f1	Oligodendrocyte	seurat	0.1000	0.8766
-Mouse	f1	Oligodendrocyte	seurat	0.1500	0.8766
-Mouse	f1	Oligodendrocyte	seurat	0.2000	0.8766
-Mouse	f1	Oligodendrocyte	seurat	0.2500	0.8766
-Mouse	f1	Oligodendrocyte	seurat	0.5000	0.8772
-Mouse	f1	Oligodendrocyte	seurat	0.7500	0.8785
+Mouse	f1	Oligodendrocyte	seurat	0.0000	0.8865
+Mouse	f1	Oligodendrocyte	seurat	0.0500	0.8865
+Mouse	f1	Oligodendrocyte	seurat	0.1000	0.8865
+Mouse	f1	Oligodendrocyte	seurat	0.1500	0.8865
+Mouse	f1	Oligodendrocyte	seurat	0.2000	0.8865
+Mouse	f1	Oligodendrocyte	seurat	0.2500	0.8866
+Mouse	f1	Oligodendrocyte	seurat	0.5000	0.8868
+Mouse	f1	Oligodendrocyte	seurat	0.7500	0.8848
 Mouse	f1	OPC	scvi_rf	0.0000	0.6011
 Mouse	f1	OPC	scvi_rf	0.0500	0.6011
 Mouse	f1	OPC	scvi_rf	0.1000	0.6011
@@ -1431,14 +1431,14 @@ Mouse	f1	OPC	scvi_knn	0.2000	0.8040
 Mouse	f1	OPC	scvi_knn	0.2500	0.8040
 Mouse	f1	OPC	scvi_knn	0.5000	0.7920
 Mouse	f1	OPC	scvi_knn	0.7500	0.7698
-Mouse	f1	OPC	seurat	0.0000	0.5506
-Mouse	f1	OPC	seurat	0.0500	0.5506
-Mouse	f1	OPC	seurat	0.1000	0.5506
-Mouse	f1	OPC	seurat	0.1500	0.5506
-Mouse	f1	OPC	seurat	0.2000	0.5506
-Mouse	f1	OPC	seurat	0.2500	0.5506
-Mouse	f1	OPC	seurat	0.5000	0.5307
-Mouse	f1	OPC	seurat	0.7500	0.3397
+Mouse	f1	OPC	seurat	0.0000	0.8497
+Mouse	f1	OPC	seurat	0.0500	0.8497
+Mouse	f1	OPC	seurat	0.1000	0.8497
+Mouse	f1	OPC	seurat	0.1500	0.8497
+Mouse	f1	OPC	seurat	0.2000	0.8497
+Mouse	f1	OPC	seurat	0.2500	0.8497
+Mouse	f1	OPC	seurat	0.5000	0.8275
+Mouse	f1	OPC	seurat	0.7500	0.5920
 Mouse	f1	Microglia	scvi_rf	0.0000	0.6523
 Mouse	f1	Microglia	scvi_rf	0.0500	0.6523
 Mouse	f1	Microglia	scvi_rf	0.1000	0.6523
@@ -1455,14 +1455,14 @@ Mouse	f1	Microglia	scvi_knn	0.2000	0.6324
 Mouse	f1	Microglia	scvi_knn	0.2500	0.6322
 Mouse	f1	Microglia	scvi_knn	0.5000	0.6272
 Mouse	f1	Microglia	scvi_knn	0.7500	0.5823
-Mouse	f1	Microglia	seurat	0.0000	0.5948
-Mouse	f1	Microglia	seurat	0.0500	0.5948
-Mouse	f1	Microglia	seurat	0.1000	0.5948
-Mouse	f1	Microglia	seurat	0.1500	0.5948
-Mouse	f1	Microglia	seurat	0.2000	0.5948
-Mouse	f1	Microglia	seurat	0.2500	0.5948
-Mouse	f1	Microglia	seurat	0.5000	0.5947
-Mouse	f1	Microglia	seurat	0.7500	0.4940
+Mouse	f1	Microglia	seurat	0.0000	0.7486
+Mouse	f1	Microglia	seurat	0.0500	0.7486
+Mouse	f1	Microglia	seurat	0.1000	0.7486
+Mouse	f1	Microglia	seurat	0.1500	0.7486
+Mouse	f1	Microglia	seurat	0.2000	0.7486
+Mouse	f1	Microglia	seurat	0.2500	0.7486
+Mouse	f1	Microglia	seurat	0.5000	0.7488
+Mouse	f1	Microglia	seurat	0.7500	0.6526
 Mouse	f1	Macrophage	scvi_rf	0.0000	0.0835
 Mouse	f1	Macrophage	scvi_rf	0.0500	0.0835
 Mouse	f1	Macrophage	scvi_rf	0.1000	0.0835
@@ -1479,14 +1479,14 @@ Mouse	f1	Macrophage	scvi_knn	0.2000	0.0823
 Mouse	f1	Macrophage	scvi_knn	0.2500	0.0823
 Mouse	f1	Macrophage	scvi_knn	0.5000	0.0763
 Mouse	f1	Macrophage	scvi_knn	0.7500	0.0552
-Mouse	f1	Macrophage	seurat	0.0000	0.0542
-Mouse	f1	Macrophage	seurat	0.0500	0.0542
-Mouse	f1	Macrophage	seurat	0.1000	0.0542
-Mouse	f1	Macrophage	seurat	0.1500	0.0542
-Mouse	f1	Macrophage	seurat	0.2000	0.0542
-Mouse	f1	Macrophage	seurat	0.2500	0.0542
-Mouse	f1	Macrophage	seurat	0.5000	0.0493
-Mouse	f1	Macrophage	seurat	0.7500	0.0273
+Mouse	f1	Macrophage	seurat	0.0000	0.0388
+Mouse	f1	Macrophage	seurat	0.0500	0.0388
+Mouse	f1	Macrophage	seurat	0.1000	0.0388
+Mouse	f1	Macrophage	seurat	0.1500	0.0388
+Mouse	f1	Macrophage	seurat	0.2000	0.0388
+Mouse	f1	Macrophage	seurat	0.2500	0.0388
+Mouse	f1	Macrophage	seurat	0.5000	0.0319
+Mouse	f1	Macrophage	seurat	0.7500	0.0114
 Mouse	f1	Endothelial	scvi_rf	0.0000	0.9675
 Mouse	f1	Endothelial	scvi_rf	0.0500	0.9675
 Mouse	f1	Endothelial	scvi_rf	0.1000	0.9675
@@ -1503,14 +1503,14 @@ Mouse	f1	Endothelial	scvi_knn	0.2000	0.9703
 Mouse	f1	Endothelial	scvi_knn	0.2500	0.9703
 Mouse	f1	Endothelial	scvi_knn	0.5000	0.9647
 Mouse	f1	Endothelial	scvi_knn	0.7500	0.9325
-Mouse	f1	Endothelial	seurat	0.0000	0.9677
-Mouse	f1	Endothelial	seurat	0.0500	0.9677
-Mouse	f1	Endothelial	seurat	0.1000	0.9677
-Mouse	f1	Endothelial	seurat	0.1500	0.9677
-Mouse	f1	Endothelial	seurat	0.2000	0.9677
-Mouse	f1	Endothelial	seurat	0.2500	0.9677
-Mouse	f1	Endothelial	seurat	0.5000	0.9662
-Mouse	f1	Endothelial	seurat	0.7500	0.9017
+Mouse	f1	Endothelial	seurat	0.0000	0.9652
+Mouse	f1	Endothelial	seurat	0.0500	0.9652
+Mouse	f1	Endothelial	seurat	0.1000	0.9652
+Mouse	f1	Endothelial	seurat	0.1500	0.9652
+Mouse	f1	Endothelial	seurat	0.2000	0.9652
+Mouse	f1	Endothelial	seurat	0.2500	0.9651
+Mouse	f1	Endothelial	seurat	0.5000	0.9638
+Mouse	f1	Endothelial	seurat	0.7500	0.9001
 Mouse	f1	Vascular	scvi_rf	0.0000	0.8986
 Mouse	f1	Vascular	scvi_rf	0.0500	0.8986
 Mouse	f1	Vascular	scvi_rf	0.1000	0.8986
@@ -1527,14 +1527,14 @@ Mouse	f1	Vascular	scvi_knn	0.2000	0.8763
 Mouse	f1	Vascular	scvi_knn	0.2500	0.8761
 Mouse	f1	Vascular	scvi_knn	0.5000	0.8562
 Mouse	f1	Vascular	scvi_knn	0.7500	0.7439
-Mouse	f1	Vascular	seurat	0.0000	0.8324
-Mouse	f1	Vascular	seurat	0.0500	0.8324
-Mouse	f1	Vascular	seurat	0.1000	0.8324
-Mouse	f1	Vascular	seurat	0.1500	0.8324
-Mouse	f1	Vascular	seurat	0.2000	0.8324
-Mouse	f1	Vascular	seurat	0.2500	0.8323
-Mouse	f1	Vascular	seurat	0.5000	0.8190
-Mouse	f1	Vascular	seurat	0.7500	0.7051
+Mouse	f1	Vascular	seurat	0.0000	0.8332
+Mouse	f1	Vascular	seurat	0.0500	0.8332
+Mouse	f1	Vascular	seurat	0.1000	0.8332
+Mouse	f1	Vascular	seurat	0.1500	0.8332
+Mouse	f1	Vascular	seurat	0.2000	0.8332
+Mouse	f1	Vascular	seurat	0.2500	0.8332
+Mouse	f1	Vascular	seurat	0.5000	0.8204
+Mouse	f1	Vascular	seurat	0.7500	0.7110
 Mouse	f1	Pericyte	scvi_rf	0.0000	0.5667
 Mouse	f1	Pericyte	scvi_rf	0.0500	0.5667
 Mouse	f1	Pericyte	scvi_rf	0.1000	0.5667
@@ -1558,7 +1558,7 @@ Mouse	f1	Pericyte	seurat	0.1500	0.6000
 Mouse	f1	Pericyte	seurat	0.2000	0.6000
 Mouse	f1	Pericyte	seurat	0.2500	0.6000
 Mouse	f1	Pericyte	seurat	0.5000	0.5648
-Mouse	f1	Pericyte	seurat	0.7500	0.3815
+Mouse	f1	Pericyte	seurat	0.7500	0.3370
 Mouse	f1	Neural stem cell	scvi_rf	0.0000	0.4439
 Mouse	f1	Neural stem cell	scvi_rf	0.0500	0.4439
 Mouse	f1	Neural stem cell	scvi_rf	0.1000	0.4439
@@ -1575,14 +1575,14 @@ Mouse	f1	Neural stem cell	scvi_knn	0.2000	0.5732
 Mouse	f1	Neural stem cell	scvi_knn	0.2500	0.5732
 Mouse	f1	Neural stem cell	scvi_knn	0.5000	0.5663
 Mouse	f1	Neural stem cell	scvi_knn	0.7500	0.4330
-Mouse	f1	Neural stem cell	seurat	0.0000	0.2403
-Mouse	f1	Neural stem cell	seurat	0.0500	0.2403
-Mouse	f1	Neural stem cell	seurat	0.1000	0.2403
-Mouse	f1	Neural stem cell	seurat	0.1500	0.2403
-Mouse	f1	Neural stem cell	seurat	0.2000	0.2403
-Mouse	f1	Neural stem cell	seurat	0.2500	0.2406
-Mouse	f1	Neural stem cell	seurat	0.5000	0.1979
-Mouse	f1	Neural stem cell	seurat	0.7500	0.0964
+Mouse	f1	Neural stem cell	seurat	0.0000	0.2908
+Mouse	f1	Neural stem cell	seurat	0.0500	0.2908
+Mouse	f1	Neural stem cell	seurat	0.1000	0.2908
+Mouse	f1	Neural stem cell	seurat	0.1500	0.2908
+Mouse	f1	Neural stem cell	seurat	0.2000	0.2908
+Mouse	f1	Neural stem cell	seurat	0.2500	0.2908
+Mouse	f1	Neural stem cell	seurat	0.5000	0.2420
+Mouse	f1	Neural stem cell	seurat	0.7500	0.1142
 Mouse	f1	Neuron	scvi_rf	0.0000	0.8566
 Mouse	f1	Neuron	scvi_rf	0.0500	0.8566
 Mouse	f1	Neuron	scvi_rf	0.1000	0.8566
@@ -1599,14 +1599,14 @@ Mouse	f1	Neuron	scvi_knn	0.2000	0.8529
 Mouse	f1	Neuron	scvi_knn	0.2500	0.8496
 Mouse	f1	Neuron	scvi_knn	0.5000	0.6787
 Mouse	f1	Neuron	scvi_knn	0.7500	0.3249
-Mouse	f1	Neuron	seurat	0.0000	0.8221
-Mouse	f1	Neuron	seurat	0.0500	0.8221
-Mouse	f1	Neuron	seurat	0.1000	0.8221
-Mouse	f1	Neuron	seurat	0.1500	0.8221
-Mouse	f1	Neuron	seurat	0.2000	0.8221
-Mouse	f1	Neuron	seurat	0.2500	0.8223
-Mouse	f1	Neuron	seurat	0.5000	0.7430
-Mouse	f1	Neuron	seurat	0.7500	0.4925
+Mouse	f1	Neuron	seurat	0.0000	0.8231
+Mouse	f1	Neuron	seurat	0.0500	0.8231
+Mouse	f1	Neuron	seurat	0.1000	0.8231
+Mouse	f1	Neuron	seurat	0.1500	0.8231
+Mouse	f1	Neuron	seurat	0.2000	0.8233
+Mouse	f1	Neuron	seurat	0.2500	0.8237
+Mouse	f1	Neuron	seurat	0.5000	0.7403
+Mouse	f1	Neuron	seurat	0.7500	0.4913
 Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Cortical glutamatergic	scvi_rf	0.1000	0.0000
@@ -1628,9 +1628,9 @@ Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.0500	0.0000
 Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.2000	0.0000
-Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.5000	0.0413
-Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.7500	0.1762
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.2500	0.0001
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.5000	0.0433
+Mouse	unknown_fraction	Cortical glutamatergic	seurat	0.7500	0.1833
 Mouse	unknown_fraction	DG	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	DG	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	DG	scvi_rf	0.1000	0.0000
@@ -1653,8 +1653,8 @@ Mouse	unknown_fraction	DG	seurat	0.1000	0.0000
 Mouse	unknown_fraction	DG	seurat	0.1500	0.0000
 Mouse	unknown_fraction	DG	seurat	0.2000	0.0000
 Mouse	unknown_fraction	DG	seurat	0.2500	0.0000
-Mouse	unknown_fraction	DG	seurat	0.5000	0.0054
-Mouse	unknown_fraction	DG	seurat	0.7500	0.0582
+Mouse	unknown_fraction	DG	seurat	0.5000	0.0065
+Mouse	unknown_fraction	DG	seurat	0.7500	0.0713
 Mouse	unknown_fraction	CA3	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	CA3	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	CA3	scvi_rf	0.1000	0.0000
@@ -1677,8 +1677,8 @@ Mouse	unknown_fraction	CA3	seurat	0.1000	0.0000
 Mouse	unknown_fraction	CA3	seurat	0.1500	0.0000
 Mouse	unknown_fraction	CA3	seurat	0.2000	0.0000
 Mouse	unknown_fraction	CA3	seurat	0.2500	0.0000
-Mouse	unknown_fraction	CA3	seurat	0.5000	0.0722
-Mouse	unknown_fraction	CA3	seurat	0.7500	0.3348
+Mouse	unknown_fraction	CA3	seurat	0.5000	0.0753
+Mouse	unknown_fraction	CA3	seurat	0.7500	0.3113
 Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	CA1-ProS	scvi_rf	0.1000	0.0000
@@ -1702,7 +1702,7 @@ Mouse	unknown_fraction	CA1-ProS	seurat	0.1500	0.0000
 Mouse	unknown_fraction	CA1-ProS	seurat	0.2000	0.0000
 Mouse	unknown_fraction	CA1-ProS	seurat	0.2500	0.0000
 Mouse	unknown_fraction	CA1-ProS	seurat	0.5000	0.0639
-Mouse	unknown_fraction	CA1-ProS	seurat	0.7500	0.2732
+Mouse	unknown_fraction	CA1-ProS	seurat	0.7500	0.2527
 Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Hippocampal glutamatergic	scvi_rf	0.1000	0.0000
@@ -1725,8 +1725,8 @@ Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.5000	0.1958
-Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.7500	0.4833
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.5000	0.1708
+Mouse	unknown_fraction	Hippocampal glutamatergic	seurat	0.7500	0.4792
 Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Cajal-Retzius cell	scvi_rf	0.1000	0.0000
@@ -1749,8 +1749,8 @@ Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.5000	0.2583
-Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.7500	0.6426
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.5000	0.2699
+Mouse	unknown_fraction	Cajal-Retzius cell	seurat	0.7500	0.6606
 Mouse	unknown_fraction	GABAergic	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	GABAergic	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	GABAergic	scvi_rf	0.1000	0.0000
@@ -1771,10 +1771,10 @@ Mouse	unknown_fraction	GABAergic	seurat	0.0000	0.0000
 Mouse	unknown_fraction	GABAergic	seurat	0.0500	0.0000
 Mouse	unknown_fraction	GABAergic	seurat	0.1000	0.0000
 Mouse	unknown_fraction	GABAergic	seurat	0.1500	0.0000
-Mouse	unknown_fraction	GABAergic	seurat	0.2000	0.0000
-Mouse	unknown_fraction	GABAergic	seurat	0.2500	0.0002
-Mouse	unknown_fraction	GABAergic	seurat	0.5000	0.0721
-Mouse	unknown_fraction	GABAergic	seurat	0.7500	0.3129
+Mouse	unknown_fraction	GABAergic	seurat	0.2000	0.0002
+Mouse	unknown_fraction	GABAergic	seurat	0.2500	0.0003
+Mouse	unknown_fraction	GABAergic	seurat	0.5000	0.0736
+Mouse	unknown_fraction	GABAergic	seurat	0.7500	0.3164
 Mouse	unknown_fraction	Astrocyte	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Astrocyte	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Astrocyte	scvi_rf	0.1000	0.0000
@@ -1797,8 +1797,8 @@ Mouse	unknown_fraction	Astrocyte	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Astrocyte	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Astrocyte	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Astrocyte	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Astrocyte	seurat	0.5000	0.0074
-Mouse	unknown_fraction	Astrocyte	seurat	0.7500	0.0415
+Mouse	unknown_fraction	Astrocyte	seurat	0.5000	0.0069
+Mouse	unknown_fraction	Astrocyte	seurat	0.7500	0.0395
 Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Oligodendrocyte	scvi_rf	0.1000	0.0000
@@ -1821,8 +1821,8 @@ Mouse	unknown_fraction	Oligodendrocyte	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Oligodendrocyte	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Oligodendrocyte	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Oligodendrocyte	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Oligodendrocyte	seurat	0.5000	0.0038
-Mouse	unknown_fraction	Oligodendrocyte	seurat	0.7500	0.0322
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.5000	0.0036
+Mouse	unknown_fraction	Oligodendrocyte	seurat	0.7500	0.0329
 Mouse	unknown_fraction	OPC	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	OPC	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	OPC	scvi_rf	0.1000	0.0001
@@ -1845,8 +1845,8 @@ Mouse	unknown_fraction	OPC	seurat	0.1000	0.0000
 Mouse	unknown_fraction	OPC	seurat	0.1500	0.0000
 Mouse	unknown_fraction	OPC	seurat	0.2000	0.0000
 Mouse	unknown_fraction	OPC	seurat	0.2500	0.0003
-Mouse	unknown_fraction	OPC	seurat	0.5000	0.0611
-Mouse	unknown_fraction	OPC	seurat	0.7500	0.2962
+Mouse	unknown_fraction	OPC	seurat	0.5000	0.0461
+Mouse	unknown_fraction	OPC	seurat	0.7500	0.2525
 Mouse	unknown_fraction	Microglia	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Microglia	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Microglia	scvi_rf	0.1000	0.0000
@@ -1869,8 +1869,8 @@ Mouse	unknown_fraction	Microglia	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Microglia	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Microglia	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Microglia	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Microglia	seurat	0.5000	0.0066
-Mouse	unknown_fraction	Microglia	seurat	0.7500	0.1902
+Mouse	unknown_fraction	Microglia	seurat	0.5000	0.0061
+Mouse	unknown_fraction	Microglia	seurat	0.7500	0.2145
 Mouse	unknown_fraction	Macrophage	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Macrophage	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Macrophage	scvi_rf	0.1000	0.0000
@@ -1893,8 +1893,8 @@ Mouse	unknown_fraction	Macrophage	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Macrophage	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Macrophage	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Macrophage	seurat	0.2500	0.0000
-Mouse	unknown_fraction	Macrophage	seurat	0.5000	0.1001
-Mouse	unknown_fraction	Macrophage	seurat	0.7500	0.3315
+Mouse	unknown_fraction	Macrophage	seurat	0.5000	0.1042
+Mouse	unknown_fraction	Macrophage	seurat	0.7500	0.3456
 Mouse	unknown_fraction	Endothelial	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Endothelial	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Endothelial	scvi_rf	0.1000	0.0001
@@ -1912,13 +1912,13 @@ Mouse	unknown_fraction	Endothelial	scvi_knn	0.2500	0.0004
 Mouse	unknown_fraction	Endothelial	scvi_knn	0.5000	0.0300
 Mouse	unknown_fraction	Endothelial	scvi_knn	0.7500	0.0942
 Mouse	unknown_fraction	Endothelial	seurat	0.0000	0.0000
-Mouse	unknown_fraction	Endothelial	seurat	0.0500	0.0000
-Mouse	unknown_fraction	Endothelial	seurat	0.1000	0.0000
-Mouse	unknown_fraction	Endothelial	seurat	0.1500	0.0000
-Mouse	unknown_fraction	Endothelial	seurat	0.2000	0.0000
-Mouse	unknown_fraction	Endothelial	seurat	0.2500	0.0001
-Mouse	unknown_fraction	Endothelial	seurat	0.5000	0.0088
-Mouse	unknown_fraction	Endothelial	seurat	0.7500	0.1016
+Mouse	unknown_fraction	Endothelial	seurat	0.0500	0.0028
+Mouse	unknown_fraction	Endothelial	seurat	0.1000	0.0028
+Mouse	unknown_fraction	Endothelial	seurat	0.1500	0.0028
+Mouse	unknown_fraction	Endothelial	seurat	0.2000	0.0028
+Mouse	unknown_fraction	Endothelial	seurat	0.2500	0.0029
+Mouse	unknown_fraction	Endothelial	seurat	0.5000	0.0117
+Mouse	unknown_fraction	Endothelial	seurat	0.7500	0.1027
 Mouse	unknown_fraction	Vascular	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Vascular	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Vascular	scvi_rf	0.1000	0.0005
@@ -1941,8 +1941,8 @@ Mouse	unknown_fraction	Vascular	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Vascular	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Vascular	seurat	0.2000	0.0000
 Mouse	unknown_fraction	Vascular	seurat	0.2500	0.0005
-Mouse	unknown_fraction	Vascular	seurat	0.5000	0.0763
-Mouse	unknown_fraction	Vascular	seurat	0.7500	0.3160
+Mouse	unknown_fraction	Vascular	seurat	0.5000	0.0756
+Mouse	unknown_fraction	Vascular	seurat	0.7500	0.3106
 Mouse	unknown_fraction	Pericyte	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Pericyte	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Pericyte	scvi_rf	0.1000	0.0278
@@ -1964,9 +1964,9 @@ Mouse	unknown_fraction	Pericyte	seurat	0.0500	0.0000
 Mouse	unknown_fraction	Pericyte	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Pericyte	seurat	0.1500	0.0000
 Mouse	unknown_fraction	Pericyte	seurat	0.2000	0.0000
-Mouse	unknown_fraction	Pericyte	seurat	0.2500	0.0000
+Mouse	unknown_fraction	Pericyte	seurat	0.2500	0.0278
 Mouse	unknown_fraction	Pericyte	seurat	0.5000	0.1898
-Mouse	unknown_fraction	Pericyte	seurat	0.7500	0.5602
+Mouse	unknown_fraction	Pericyte	seurat	0.7500	0.5787
 Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Neural stem cell	scvi_rf	0.1000	0.0000
@@ -1987,10 +1987,10 @@ Mouse	unknown_fraction	Neural stem cell	seurat	0.0000	0.0000
 Mouse	unknown_fraction	Neural stem cell	seurat	0.0500	0.0000
 Mouse	unknown_fraction	Neural stem cell	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Neural stem cell	seurat	0.1500	0.0000
-Mouse	unknown_fraction	Neural stem cell	seurat	0.2000	0.0005
-Mouse	unknown_fraction	Neural stem cell	seurat	0.2500	0.0044
-Mouse	unknown_fraction	Neural stem cell	seurat	0.5000	0.3760
-Mouse	unknown_fraction	Neural stem cell	seurat	0.7500	0.7918
+Mouse	unknown_fraction	Neural stem cell	seurat	0.2000	0.0010
+Mouse	unknown_fraction	Neural stem cell	seurat	0.2500	0.0072
+Mouse	unknown_fraction	Neural stem cell	seurat	0.5000	0.3868
+Mouse	unknown_fraction	Neural stem cell	seurat	0.7500	0.7981
 Mouse	unknown_fraction	Neuron	scvi_rf	0.0000	0.0000
 Mouse	unknown_fraction	Neuron	scvi_rf	0.0500	0.0000
 Mouse	unknown_fraction	Neuron	scvi_rf	0.1000	0.0000
@@ -2011,7 +2011,7 @@ Mouse	unknown_fraction	Neuron	seurat	0.0000	0.0000
 Mouse	unknown_fraction	Neuron	seurat	0.0500	0.0000
 Mouse	unknown_fraction	Neuron	seurat	0.1000	0.0000
 Mouse	unknown_fraction	Neuron	seurat	0.1500	0.0000
-Mouse	unknown_fraction	Neuron	seurat	0.2000	0.0002
-Mouse	unknown_fraction	Neuron	seurat	0.2500	0.0017
-Mouse	unknown_fraction	Neuron	seurat	0.5000	0.2300
-Mouse	unknown_fraction	Neuron	seurat	0.7500	0.6012
+Mouse	unknown_fraction	Neuron	seurat	0.2000	0.0000
+Mouse	unknown_fraction	Neuron	seurat	0.2500	0.0026
+Mouse	unknown_fraction	Neuron	seurat	0.5000	0.2430
+Mouse	unknown_fraction	Neuron	seurat	0.7500	0.6058

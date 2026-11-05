@@ -33,5 +33,5 @@ mus_musculus	seurat	500	support	516	51	0.314	2.874475692583672e-13
 mus_musculus	seurat	500	ref_support	516	7	0.09	0.0410959104965735
 mus_musculus	seurat	100	support	516	51	0.383	1.7699260847039265e-19
 mus_musculus	seurat	100	ref_support	516	4	0.0743	0.09187801458216699
-mus_musculus	seurat	all	support	1548	51	0.3659	3.0216526433708465e-50
-mus_musculus	seurat	all	ref_support	1548	14	0.2479	4.1871315684653747e-23
+mus_musculus	seurat	all	support	1548	51	0.3353	5.6737566344930447e-42
+mus_musculus	seurat	all	ref_support	1548	14	0.0778	0.0021793006799069644

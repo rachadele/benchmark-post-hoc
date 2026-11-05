@@ -1,0 +1,40 @@
+{
+ "script": "f1_vs_prevalence/f1_vs_prevalence.py",
+ "script_sha256": "c6c951bb9f5ee81345108ec7b2b770922620c7b52dc160cffe1cef39ff7e549d",
+ "data_version": "census 2024-07-01",
+ "mouse_label_results": "current",
+ "run_at": "2026-11-05T15:48:43-07:00",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
+   "mtime": "2026-10-26T16:49:50.572498"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map/census_terms_homo_sapiens_2024-07-01.tsv": {
+   "sha256": "e8aae1c747d4aef60bd9a638ae04c7218e224bfea34fa7fe0f21d0d699b00d5d"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_human.tsv": {
+   "sha256": "dfb07b6acdfdc7129a8ca438af835aaaf0f29e423fd4617b04cd0cf5f9b322bf"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "5d704cb29e23a13d3cf0331052bb246f2e32ba394b999b90e35808f28f1c8fb8"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "0524407e13c223108baf096db3f5ab143cdcce467b93947a1a250f7e5cbf9a34",
+   "mtime": "2026-11-05T15:14:58.376440"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_info/2024-07-01/mus_musculus_cell_type_info.tsv": {
+   "sha256": "6b7bc2b284002183716d71252f6403ce3fd9edab60461cc1f6985ff429d59cfc"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": {
+   "sha256": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.ref_counts.tsv": {
+   "sha256": "3102210dceaaa8e2f73e10bb5052eae682c52cef45e507fd559c67c1dc27485c"
+  }
+ },
+ "outputs": {
+  "celltype_f1_predictors.tsv": "0b4226666dd0c1e373b920e5c420c92b53190726ac4e39fc8800b943b0a0a8c6",
+  "spearman.tsv": "b1e4a015751f7e58e2f22f0de3e49fa80ae9de7f470cc516cf7336b99ac01095",
+  "fig_f1_vs_prevalence.png": "ee623340acf4f524a528cbf3571f8824d23b3c4a47025d7bb7a94143feabbecf"
+ }
+}
