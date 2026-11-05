@@ -321,7 +321,7 @@ def panel_g(pg, x, y, w, h, org, oname, show_y):
     ax.set_xticks([1, 10, 100]); ax.set_xticklabels(["1", "10", "100"]); ax.minorticks_off()
     ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1])
     ax.set_yticklabels(["0", "0.5", "1"] if show_y else [])
-    ax.set_xlabel("Cells of the type in the sample")
+    ax.set_xlabel("Cell type count per sample (log)")
     if show_y:
         ax.set_ylabel("Subclass F1")
     ax.set_title(oname, fontsize=fs.AX, fontweight="bold")
