@@ -1,23 +1,22 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py",
- "script_sha256": "157749d7191b79b59f52aada81f4c2cde223171adf718b3345f931ceb33ff0ad",
+ "script_sha256": "907df8e0b4e6eb7c8d0902ccf51755ef0122802526e87af6e99b592fe86530be",
  "command": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py --png /space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.png",
- "timestamp": "2026-11-05T11:54:53-07:00",
+ "timestamp": "2026-11-05T12:44:50-07:00",
  "data_version": "census 2024-07-01; subclass, 100 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy",
  "inputs_sha256": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ranking.tsv": "2a5a8eccd0fc17f512f4a6b877e3169c1513476c5427962cc652a75f25354422",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/ranking.tsv": "7cb20e2045e7a8830c40a0d4edb23d1dfe4edd26deb56248c624fba5732f83b3",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/destinations.tsv": "cd57a91d3986be5a7d08ae356a6126270d0d341be525e449e3387782766c3e1b",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/microglia_by_reference.tsv": "21c60477b4f0cfb64ba90348edbc9e7dbf2835993bea5d0b2559a439dcafd521",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
  },
  "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.png",
- "output_sha256": "78363c9ea45685a7b3fc7bdf4f01acc823dabe1d2c7fb7188ee22d4df806cbcc",
+ "output_sha256": "99008c86f6eab959b106063cf0cea1ad9bfc2cb60a3bed071f4d8a54f76d31cb",
  "layout_qa": {
-  "n_text": 79,
+  "n_text": 68,
   "width_mm": 183.0,
-  "height_mm": 172.0,
+  "height_mm": 140.0,
   "failures": []
  }
 }
