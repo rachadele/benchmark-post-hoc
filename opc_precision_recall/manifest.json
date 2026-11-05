@@ -1,0 +1,15 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/opc_precision_recall.py",
+ "script_sha256": "e974d2496a17c980635a81ae234332d1b74d09d52d24010ee4ac6558cb485924",
+ "data_version": "census 2024-07-01; subclass, cutoff 0; mus_musculus_split_taxonomy label_results; predictions annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs",
+ "timestamp": "2026-11-05T13:50:54-07:00",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "a774a50749029e908d52003656b1ed5a5a8ce9e4e31cf215758f3d892015010f",
+  "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs (1224 predictions.0.0.tsv.gz files for ['Aggregated', 'Motor Cortex Atlas']; sha256 of their sha256s)": "d2f7ac01d3d74edbf7e2774f5ed7501cbd4b5b15b655fee63febc24a4af0a132"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/metrics.tsv": "9277d9f858b92cb92b1e757b0bc58bf1e469212c1ac207268ef17525aaf9dd88",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/destinations.tsv": "2349f3336b69efbd14e33647c05cad9dbbf1d2e896c85d411d91ee5d6fa2644c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_precision_recall/purity.tsv": "318cde4f0ce10dada8ebd5c8e3f05f3b757ab14c12c6ceb166767f9bdd82fbc9"
+ }
+}

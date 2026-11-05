@@ -1,0 +1,6 @@
+setting	n_rows	n_samples	n_studies	precision_skip_mean	precision_skip_sd	precision_skip_study_weighted	precision_skip_sd_across_studies	precision_zero_mean	precision_zero_sd	precision_zero_study_weighted	precision_zero_sd_across_studies	recall_mean	recall_sd	recall_study_weighted	recall_sd_across_studies	f1_score_mean	f1_score_sd	f1_score_study_weighted	f1_score_sd_across_studies	n_rows_no_opc_predictions
+scvi_knn	342	57	6	0.9356	0.1879	0.9264	0.1204	0.9164	0.2284	0.8616	0.1681	0.7446	0.292	0.7921	0.1539	0.79	0.2498	0.804	0.1318	7
+scvi_rf	342	57	6	0.9912	0.086	0.9596	0.0892	0.8144	0.3879	0.8142	0.1585	0.4188	0.3636	0.5413	0.2515	0.4975	0.3661	0.6011	0.2125	61
+seurat	342	57	6	0.9922	0.0355	0.9936	0.0057	0.6092	0.4845	0.6126	0.1233	0.4626	0.4299	0.5265	0.1454	0.5022	0.4386	0.5506	0.1325	132
+all_classifiers	1026	57	6	0.9689	0.1337	0.9473	0.0965	0.78	0.4023	0.7628	0.1301	0.542	0.3933	0.62	0.1537	0.5966	0.3848	0.6519	0.1317	200
+deployed_scvi_rf_aggregated_500	57	57	6	1.0	0.0	1.0	0.0	0.8772	0.3311	0.8209	0.2637	0.4601	0.3465	0.5311	0.2488	0.5511	0.3451	0.6031	0.229	7
