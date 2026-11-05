@@ -6,13 +6,14 @@ Figure 3 (fig3.png), human block over mouse block, panels in reading order:
          classifier x threshold (0 to 0.75); beside it the spread of each cell type: SD among
          studies (median over the 24 classifier x threshold columns as a point, range as a bar)
          and SD across the 24 columns of the heatmap row (open square)
+         and the number of studies with the type (n)
   B / D  fraction of cells labelled unknown, same rows and columns, mean over studies
-  E      per-sample scVI RF F1 against cells of the type in the sample (as the former Figure 3C,
-         f1_vs_support/fig_fig3c.py: log2 bins, median line, IQR band, Spearman rho)
 Figure S3 (figS3.png):
   A / C  share of F1 variance per cell type from study, classifier, reference, reference size,
          threshold and their interactions, with the total SD
   B / D  fraction labelled unknown, as in Figure 3B / D
+  E      per-sample scVI RF F1 against cells of the type in the sample (as the former Figure 3C,
+         f1_vs_support/fig_fig3c.py: log2 bins, median line, IQR band, Spearman rho)
 
 Inputs
   study_config_f1.tsv.gz         prep.py: mean subclass F1 over each study's samples per
@@ -252,7 +253,7 @@ F1_CMAP, F1_NORM = mpl.colormaps["viridis"], mpl.colors.Normalize(0, 1)
 
 # ---------------------------------------------------------------- Figure 3
 def panel_e(pg, x, y, w, h):
-    """Former Figure 3C (f1_vs_support/fig_fig3c.py), drawn in place."""
+    """F1 against cells of the type per sample (from f1_vs_support), Figure S3E."""
     edges = np.array([1, 2, 4, 8, 16, 32, 64, 101])
     pts = pd.read_csv(PTS_IN, sep="\t")
     pts = pts[pts.method == "scvi_rf"]
@@ -288,7 +289,8 @@ def fig3(blocks, fam_col, fam_order):
     hx = xl + 4.5
     SW = 13.0
     sx = hx + HEAT_W + 2.5
-    ux = sx + SW + 7
+    nx = sx + SW + 1.5
+    ux = nx + 11
     right = ux + HEAT_W + 6
     hh, hm_ = block_height(blocks["Human"]), block_height(blocks["Mouse"])
     H = hh + hm_ + 2
@@ -315,6 +317,9 @@ def fig3(blocks, fam_col, fam_order):
         ax.set_xlim(0, 0.5); ax.set_xticks([0, 0.4]); ax.set_xticklabels(["0", "0.4"])
         ax.set_xlabel("SD of F1", labelpad=2)
         pg.text(sx + SW / 2, y0 - 3.2, "Spread", ha="center", va="bottom")
+        pg.text(nx + 2, y0 - 3.2, "n", ha="center", va="bottom", fontweight="bold")
+        for i, l in enumerate(b["labs"]):
+            pg.text(nx + 2, y0 + (i + 0.5) * ROW, f"{int(s.loc[l].n_studies)}", ha="center", va="center")
         title_axes.append(ax)
         pg.letter(ux - 6, y + 0.5, letters[1])
         heat(pg, b, b["um"], ux, y0, UNK_CMAP, UNK_NORM, "Threshold")
@@ -329,13 +334,9 @@ def fig3(blocks, fam_col, fam_order):
     a = pg.ax(rx, y + 7.0, 6, 3.6); a.set_axis_off(); a.set_xlim(0, 1); a.set_ylim(0, 1)
     a.scatter([0.5], [0.5], s=13, marker="s", facecolor="white", edgecolor=SETTING_SD_COL, lw=1.0)
     pg.text(rx + 7.5, y + 8.8, "among settings", va="center")
-    family_legend(pg, rx, y + 16, blocks, fam_col, fam_order)
-    # panel E beside the mouse block
-    ym = ys["Mouse"]
-    pg.letter(rx - 6, ym + 0.5, "E")
-    axe, extra = panel_e(pg, rx + 9, ym + HEAD, W - rx - 11, 42)
-    title_axes.append(axe)
-    return pg.fig, title_axes, {"sd_summary": pd.concat(sds)}, extra
+    pg.text(rx, y + 16, "n = studies with\nthe cell type", va="center", linespacing=0.95)
+    family_legend(pg, rx, y + 25, blocks, fam_col, fam_order)
+    return pg.fig, title_axes, {"sd_summary": pd.concat(sds)}, {}
 
 
 # ---------------------------------------------------------------- Figure S3
@@ -387,7 +388,12 @@ def figS3(blocks, fam_col, fam_order):
     y += 4.4 * 7 + 2
     y = colorbar(pg, rx, y, W - rx - 3, UNK_CMAP, UNK_NORM, "Fraction unknown")
     family_legend(pg, rx, y, blocks, fam_col, fam_order)
-    return pg.fig, title_axes, {"variance_decomposition": pd.concat(decs)}, {}
+    # panel E beside the mouse block
+    ym = ys["Mouse"]
+    pg.letter(rx - 6, ym + 0.5, "E")
+    axe, extra = panel_e(pg, rx + 9, ym + HEAD, W - rx - 11, 42)
+    title_axes.append(axe)
+    return pg.fig, title_axes, {"variance_decomposition": pd.concat(decs)}, extra
 
 
 def main():
@@ -414,7 +420,7 @@ def main():
     outs[png] = None
     outs = {p: sha256(p) for p in outs}
     ins = [F1_IN, UNK_IN, *MAPS.values(), fs.PALETTE_TSV, os.path.join(BPH, "figstyle.py")]
-    if a.figure == "fig3":
+    if a.figure == "figS3":
         ins += [PTS_IN, RHO_IN]
     prep = json.load(open(os.path.join(HERE, "prep_manifest.json")))
     unk = json.load(open(os.path.join(HERE, "unknown_extract_manifest.json")))
