@@ -9,7 +9,9 @@ with the SD across the same rows. Study-weighted means (samples -> studies -> me
 Precision is undefined when a sample has no OPC predictions; precision_skip drops those rows, precision_zero
 counts them as 0. Settings: each classifier, all classifiers pooled, and deployed (scvi_rf, aggregated, 500).
 Per-cell predictions give where author OPCs went (destinations) and what predicted OPCs were (purity).
-Writes metrics.tsv, destinations.tsv, purity.tsv and manifest.json.
+metrics.tsv also gives author OPCs per sample and the share of rows with recall 0 or 1; recall_by_study.tsv
+recall_by_reference.tsv and recall_by_size.tsv split recall by study, reference and reference size. Writes those, destinations.tsv, purity.tsv
+and manifest.json.
 """
 import hashlib, json
 from concurrent.futures import ThreadPoolExecutor
@@ -58,7 +60,7 @@ def main():
     t["reference_dir"] = t.reference.str.replace(" ", "_")
     assert set(t.reference_dir) == set(REFS), set(t.reference_dir)
     t["precision_skip"], t["precision_zero"] = t.precision, t.precision.fillna(0)
-    rows = []
+    rows, by_study, by_ref, by_size = [], [], [], []
     for name, x in settings(t):
         r = {"setting": name, "n_rows": len(x), "n_samples": x["query"].nunique(), "n_studies": x.study.nunique()}
         for m in M:
@@ -66,8 +68,28 @@ def main():
             r |= {f"{m}_mean": x[m].mean(), f"{m}_sd": x[m].std(), f"{m}_study_weighted": st.mean(),
                   f"{m}_sd_across_studies": st.std()}
         r["n_rows_no_opc_predictions"] = int(x.precision.isna().sum())
+        sup = x.groupby("query").support.first()  # author OPCs per sample (same in every row of a sample)
+        r |= {"opc_per_sample_min": sup.min(), "opc_per_sample_median": sup.median(), "opc_per_sample_max": sup.max(),
+              "share_rows_recall_0": (x.recall == 0).mean(), "share_rows_recall_1": (x.recall == 1).mean()}
+        st = x.groupby("study").recall.mean()  # plain mean over each study's rows
+        r |= {"recall_study_rowmean_mean": st.mean(), "recall_study_rowmean_sd": st.std()}
         rows.append(r)
+        by_study.append(x.groupby("study").agg(recall_mean=("recall", "mean"), recall_sd=("recall", "std"),
+                                               n_rows=("recall", "size"), n_samples=("query", "nunique"),
+                                               opc_per_sample_median=("support", "median"))
+                        .reset_index().assign(setting=name))
+        by_ref.append(x.groupby("reference_dir").agg(recall_mean=("recall", "mean"), recall_sd=("recall", "std"),
+                                                     precision_skip_mean=("precision_skip", "mean"),
+                                                     n_rows=("recall", "size"))
+                      .reset_index().assign(setting=name, reference=lambda d: d.reference_dir.map(REFS))
+                      .drop(columns="reference_dir"))
+        by_size.append(x.groupby("subsample_ref").agg(recall_mean=("recall", "mean"), recall_sd=("recall", "std"),
+                                                      share_rows_recall_0=("recall", lambda v: (v == 0).mean()),
+                                                      n_rows=("recall", "size")).reset_index().assign(setting=name))
     pd.DataFrame(rows).round(4).to_csv(HERE / "metrics.tsv", sep="\t", index=False)
+    pd.concat(by_size).round(4).to_csv(HERE / "recall_by_size.tsv", sep="\t", index=False)
+    pd.concat(by_study).round(4).to_csv(HERE / "recall_by_study.tsv", sep="\t", index=False)
+    pd.concat(by_ref).round(4).to_csv(HERE / "recall_by_reference.tsv", sep="\t", index=False)
 
     files = sorted(PRED.glob("ref_*/cutoff_0/*/*/*/*/predicted_meta/*.predictions.0.0.tsv.gz"))
     files = [f for f in files if f.parts[-4] in REFS]
@@ -93,7 +115,9 @@ def main():
     for f in files:
         h.update(sha256(f).encode())
     me = Path(__file__).resolve()
-    outs = [HERE / f for f in ("metrics.tsv", "destinations.tsv", "purity.tsv")]
+    outs = [HERE / f for f in ("metrics.tsv", "recall_by_study.tsv", "recall_by_reference.tsv", "recall_by_size.tsv",
+                              "destinations.tsv",
+                              "purity.tsv")]
     json.dump({"script": str(me), "script_sha256": sha256(me), "data_version": DATA_VERSION,
                "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
                "inputs_sha256": {str(LR): sha256(LR),
