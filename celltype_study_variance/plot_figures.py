@@ -6,7 +6,7 @@ Figure 3 (fig3.png), human block over mouse block, panels in reading order:
          classifier x threshold (0 to 0.75); beside it the spread of each cell type: SD among
          studies (median over the 24 classifier x threshold columns as a point, range as a bar)
          and SD across the 24 columns of the heatmap row (open square)
-         and the number of studies with the type (n)
+         and the total number of author cells of the type over all samples (bar, log scale)
   B / D  fraction of cells labelled unknown, same rows and columns, mean over studies
 Figure S3 (figS3.png):
   A / C  share of F1 variance per cell type from study, classifier, reference, reference size,
@@ -71,7 +71,7 @@ COMP = {"study": ("Study", "#EE7733"), "method": ("Classifier", "#0077BB"),
         "cutoff": ("Threshold", "#33BBEE"), "resid": ("Interactions", "#BBBBBB")}
 SETTING_SD_COL = "#D55E00"
 ROW = 4.2                       # mm per cell-type row
-HW, HG = 11.5, 1.0              # heatmap block width and gap per classifier (mm)
+HW, HG = 10.5, 1.0              # heatmap block width and gap per classifier (mm)
 HEAT_W = 3 * HW + 2 * HG
 HEAD = 13.0                     # organism title + classifier header above the rows
 FOOT = 15.0                     # ticks + axis title below the rows
@@ -107,7 +107,10 @@ def load():
         miss = [l for l in labs if um.loc[l].isna().all()]
         if miss:
             sys.exit(f"{org}: no unknown-fraction counts for {miss}")
-        blocks[org] = dict(d=x, st=st, hm=hm, um=um, us=us, labs=labs, fams=fams,
+        # total author cells of each type over all samples (each sample x label counted once)
+        cells = (u[u.organism == org].drop_duplicates(["query", "label"])
+                 .groupby("label").n_cells.sum().reindex(labs))
+        blocks[org] = dict(d=x, st=st, hm=hm, um=um, us=us, labs=labs, fams=fams, cells=cells,
                            studies=sorted(x.study.unique()))
     return blocks, fam_col, fam_order
 
@@ -207,8 +210,12 @@ def heat(pg, b, mat, x, y0, cmap, norm, xlabel):
         for k in fam_breaks(b):
             ax.axhline(k - 0.5, color="white", lw=1.2)
         ax.set_yticks([])
-        ax.set_xticks([-0.5, len(CUTS) - 0.5]); ax.set_xticklabels(["0", f"{CUTS[-1]:g}"])
-        tl = ax.get_xticklabels(); tl[0].set_ha("left"); tl[1].set_ha("right")
+        ax.set_xticks([-0.5, len(CUTS) - 0.5])
+        if j == 0:  # tick labels on the first classifier block only; the others share the scale
+            ax.set_xticklabels(["0", f"{CUTS[-1]:g}"])
+            tl = ax.get_xticklabels(); tl[0].set_ha("left"); tl[1].set_ha("right")
+        else:
+            ax.set_xticklabels([])
         ax.tick_params(axis="x", length=0, pad=2)
         for s in ax.spines.values():
             s.set_visible(False)
@@ -287,11 +294,12 @@ def fig3(blocks, fam_col, fam_order):
     lw = label_width(blocks)
     xl = 1 + lw
     hx = xl + 4.5
-    SW = 13.0
-    sx = hx + HEAT_W + 2.5
-    nx = sx + SW + 1.5
-    ux = nx + 11
-    right = ux + HEAT_W + 6
+    SW = 11.0
+    sx = hx + HEAT_W + 4
+    nx = sx + SW + 3.5
+    NW = 10.0
+    ux = nx + NW + 6.5
+    right = ux + HEAT_W + 4.5
     hh, hm_ = block_height(blocks["Human"]), block_height(blocks["Mouse"])
     H = hh + hm_ + 2
     pg = Page(W, H)
@@ -317,9 +325,13 @@ def fig3(blocks, fam_col, fam_order):
         ax.set_xlim(0, 0.5); ax.set_xticks([0, 0.4]); ax.set_xticklabels(["0", "0.4"])
         ax.set_xlabel("SD of F1", labelpad=2)
         pg.text(sx + SW / 2, y0 - 3.2, "Spread", ha="center", va="bottom")
-        pg.text(nx + 2, y0 - 3.2, "n", ha="center", va="bottom", fontweight="bold")
-        for i, l in enumerate(b["labs"]):
-            pg.text(nx + 2, y0 + (i + 0.5) * ROW, f"{int(s.loc[l].n_studies)}", ha="center", va="center")
+        s["total_cells"] = b["cells"]; sds[-1] = s.reset_index()
+        axn = pg.ax(nx, y0, NW, len(b["labs"]) * ROW)
+        axn.barh(range(len(b["labs"])), b["cells"].values, height=0.7, color="#888888", lw=0)
+        rows_axis(axn, b)
+        axn.set_xscale("log"); axn.set_xlim(1, 1e5); axn.minorticks_off()
+        axn.set_xticks([10, 1e4]); axn.set_xticklabels(["10", "10⁴"])
+        pg.text(nx + NW / 2, y0 - 3.2, "Cells", ha="center", va="bottom")
         title_axes.append(ax)
         pg.letter(ux - 6, y + 0.5, letters[1])
         heat(pg, b, b["um"], ux, y0, UNK_CMAP, UNK_NORM, "Threshold")
@@ -334,8 +346,7 @@ def fig3(blocks, fam_col, fam_order):
     a = pg.ax(rx, y + 7.0, 6, 3.6); a.set_axis_off(); a.set_xlim(0, 1); a.set_ylim(0, 1)
     a.scatter([0.5], [0.5], s=13, marker="s", facecolor="white", edgecolor=SETTING_SD_COL, lw=1.0)
     pg.text(rx + 7.5, y + 8.8, "among settings", va="center")
-    pg.text(rx, y + 16, "n = studies with\nthe cell type", va="center", linespacing=0.95)
-    family_legend(pg, rx, y + 25, blocks, fam_col, fam_order)
+    family_legend(pg, rx, y + 16, blocks, fam_col, fam_order)
     return pg.fig, title_axes, {"sd_summary": pd.concat(sds)}, {}
 
 

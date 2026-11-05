@@ -1,10 +1,10 @@
 {
  "script": "celltype_study_variance/plot_figures.py",
  "figure": "figS3",
- "git_commit": "3737680e3314",
+ "git_commit": "3c65ea735094",
  "data_version": "census 2024-07-01",
  "runs": "homo_sapiens_three_classifier_cmc_only, mus_musculus_split_taxonomy",
- "run_at": "2026-11-05T11:20:13-07:00",
+ "run_at": "2026-11-05T11:27:50-07:00",
  "label_results": {
   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
    "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
@@ -31,7 +31,7 @@
  "outputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/variance_decomposition.tsv": "4dc0fb2ce6896dee635e74a2ee350fc4fdcc64cb153955fc64b87e25b663c479",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/celltype_heatmap.tsv": "41dbb8528244f229001890f0e5f69e8b29428da3d3e4fd5a7dc26f1906034cb8",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/figS3.png": "aa042da2888797655bc0e5047a808bda5d4fca9fa8a4c19da4951bdae837b901"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/figS3.png": "944e3191aff855f6c40e25d9956c6133ed40fb519de6559fc8ea9f969e29f21e"
  },
  "size_mm": [
   183.0,
