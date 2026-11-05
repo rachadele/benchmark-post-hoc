@@ -1,0 +1,21 @@
+setting	level	label	study	precision_skip	precision_zero	recall	f1_score	n_samples	n_studies
+deployed_scvi_rf_500	study	Macrophage	GSE247339.1	0.0385	0.0294	0.0294	0.0294	17	
+deployed_scvi_rf_500	study	Macrophage	GSE247339.2	0.0639	0.0599	0.1146	0.0688	16	
+deployed_scvi_rf_500	study	Microglia	GSE124952	1.0	1.0	0.9078	0.9376	11	
+deployed_scvi_rf_500	study	Microglia	GSE181021.2	1.0	1.0	0.5125	0.6556	4	
+deployed_scvi_rf_500	study	Microglia	GSE185454	1.0	1.0	0.4653	0.5667	4	
+deployed_scvi_rf_500	study	Microglia	GSE214244.1	1.0	0.6667	0.1083	0.1852	3	
+deployed_scvi_rf_500	study	Microglia	GSE247339.1	0.8166	0.8166	0.856	0.827	19	
+deployed_scvi_rf_500	study	Microglia	GSE247339.2	0.9072	0.9072	0.8678	0.8841	18	
+deployed_scvi_rf_500	overall	Macrophage	all	0.0512	0.0447	0.072	0.0491	33	2.0
+deployed_scvi_rf_500	overall	Microglia	all	0.954	0.8984	0.6196	0.676	59	6.0
+all_classifiers_ref_sizes	study	Macrophage	GSE247339.1	0.0381	0.0233	0.0669	0.0322	17	
+all_classifiers_ref_sizes	study	Macrophage	GSE247339.2	0.0213	0.0143	0.0619	0.0205	16	
+all_classifiers_ref_sizes	study	Microglia	GSE124952	1.0	0.9394	0.7708	0.8157	11	
+all_classifiers_ref_sizes	study	Microglia	GSE181021.2	1.0	0.7778	0.4523	0.5378	4	
+all_classifiers_ref_sizes	study	Microglia	GSE185454	1.0	0.7222	0.3403	0.422	4	
+all_classifiers_ref_sizes	study	Microglia	GSE214244.1	0.9881	0.4021	0.1821	0.2274	3	
+all_classifiers_ref_sizes	study	Microglia	GSE247339.1	0.8317	0.8154	0.7905	0.7868	19	
+all_classifiers_ref_sizes	study	Microglia	GSE247339.2	0.9102	0.904	0.8192	0.8413	18	
+all_classifiers_ref_sizes	overall	Macrophage	all	0.0297	0.0188	0.0644	0.0264	33	2.0
+all_classifiers_ref_sizes	overall	Microglia	all	0.955	0.7602	0.5592	0.6052	59	6.0

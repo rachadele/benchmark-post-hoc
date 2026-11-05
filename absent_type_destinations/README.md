@@ -13,3 +13,5 @@ We asked where query cells of an author subclass that a reference lacks were ass
 Most cells went to a related label (`destinations.tsv`). Pericytes and smooth muscle cells went mostly to VLMC on every human reference that lacked them except DFC, and made up 45% to 59% of VLMC calls on those seven references. Mouse OPCs went mostly to oligodendrocytes and made up 19% to 40% of oligodendrocyte calls on the two isocortex and hippocampus references.
 
 ![](fig_absent_type_destinations.png)
+
+microglia_precision_recall.py computed mouse Microglia and Macrophage precision, recall and F1 with the aggregated reference (subclass, threshold 0; samples averaged within studies, then over studies) for the deployed setting and over all classifiers and reference sizes (microglia_precision_recall.tsv, manifest_microglia_pr.json).
