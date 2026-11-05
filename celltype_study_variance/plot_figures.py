@@ -13,7 +13,7 @@ Figure S3 (figS3.png):
          threshold and their interactions, with the total SD
   B / E  share of the type's cells from each study (palette study colours, studies sorted)
   C / F  fraction labelled unknown, as in Figure 3B / D
-  G      per-sample scVI RF F1 against cells of the type in the sample (as the former Figure 3C,
+  G      per-sample F1 of each classifier (bottom row, human and mouse) against cells of the type in the sample (as the former Figure 3C,
          f1_vs_support/fig_fig3c.py: log2 bins, median line, IQR band, Spearman rho)
 
 Inputs
@@ -298,6 +298,37 @@ def panel_e(pg, x, y, w, h, compact=False):
     return ax, {"rho": {k: float(v) for k, v in rho.items()}}
 
 
+def panel_g(pg, x, y, w, h, org, oname, show_y):
+    """F1 against cells of the type per sample for the three classifiers in one organism (Figure S3G)."""
+    edges = np.array([1, 2, 4, 8, 16, 32, 64, 101])
+    pts = pd.read_csv(PTS_IN, sep="\t")
+    pts = pts[pts.organism == org]
+    rho = pd.read_csv(RHO_IN, sep="\t")
+    rho = rho[(rho.organism == org) & (rho.subsample_ref.astype(str) == "500")
+              & (rho.predictor == "support")].set_index("method").rho
+    ax = pg.ax(x, y, w, h)
+    for k, m in enumerate(METHODS):
+        g = pts[pts.method == m]
+        c = fs.METHOD_COLORS[m]
+        bi = np.digitize(g.support, edges) - 1
+        rr = np.array([(np.sqrt(edges[i] * (edges[i + 1] - 1)) * 1.04 ** (k - 1), g.f1_score[bi == i].median(),
+                        g.f1_score[bi == i].quantile(.25), g.f1_score[bi == i].quantile(.75))
+                       for i in range(len(edges) - 1) if (bi == i).sum() >= 10])
+        ax.fill_between(rr[:, 0], rr[:, 2], rr[:, 3], color=c, alpha=0.15, lw=0)
+        ax.plot(rr[:, 0], rr[:, 1], "-", marker="o", color=c, ms=3.5, lw=1.4,
+                label=f"{fs.METHOD_NAMES[m]} (ρ = {rho[m]:.2f})".replace("-", "−"))
+    ax.set_xscale("log"); ax.set_xlim(0.8, 140)
+    ax.set_xticks([1, 10, 100]); ax.set_xticklabels(["1", "10", "100"]); ax.minorticks_off()
+    ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1])
+    ax.set_yticklabels(["0", "0.5", "1"] if show_y else [])
+    ax.set_xlabel("Cells of the type in the sample")
+    if show_y:
+        ax.set_ylabel("Subclass F1")
+    ax.set_title(oname, fontsize=fs.AX, fontweight="bold")
+    ax.legend(loc="lower right", handlelength=1.4, frameon=False, borderaxespad=0.2)
+    return ax, {m: float(v) for m, v in rho.items()}
+
+
 def fig3(blocks, fam_col, fam_order):
     global HEAD
     HEAD = 18.0  # room for the organism title above the two-line classifier headers
@@ -374,7 +405,8 @@ def figS3(blocks, fam_col, fam_order):
     pal = pd.read_csv(fs.PALETTE_TSV, sep="\t")
     st_hex = list(pal[pal.level == "study"].hex)
     hh, hm_ = block_height(blocks["Human"]), block_height(blocks["Mouse"])
-    H = hh + hm_ + 12  # room for the panel G legend
+    GH = 62.0                  # bottom row: panel G
+    H = hh + hm_ + 2 + GH
     pg = Page(W, H)
     title_axes, decs, ys, stc = [], [], {"Human": 0, "Mouse": hh + 2}, {}
     for org, letters in (("Human", "ABC"), ("Mouse", "DEF")):
@@ -437,9 +469,14 @@ def figS3(blocks, fam_col, fam_order):
     # mouse block: F1 vs cells, then mouse studies
     ym = ys["Mouse"]
     study_legend(pg, rx, ym + 3, "Mouse study", stc["Mouse"], LS)
-    pg.letter(rx - 6, ym + 38, "G")
-    axe, extra = panel_e(pg, rx + 7, ym + 44, W - rx - 9, 26, compact=True)
-    title_axes.append(axe)
+    # bottom row: F1 against cells per sample, human and mouse, three classifiers
+    yg = hh + hm_ + 2
+    pg.letter(0, yg + 0.5, "G")
+    extra = {"rho": {}}
+    gw = (W - 22 - 8) / 2
+    for k, (org, oname) in enumerate([("homo_sapiens", "Human"), ("mus_musculus", "Mouse")]):
+        axg, rh = panel_g(pg, 16 + k * (gw + 8), yg + 8, gw, GH - 26, org, oname, show_y=(k == 0))
+        title_axes.append(axg); extra["rho"][oname] = rh
     return pg.fig, title_axes, {"variance_decomposition": pd.concat(decs)}, extra
 
 

@@ -1,10 +1,10 @@
 {
  "script": "celltype_study_variance/plot_figures.py",
  "figure": "figS3",
- "git_commit": "f4c5fa7f6020",
+ "git_commit": "f2503490dfce",
  "data_version": "census 2024-07-01",
  "runs": "homo_sapiens_three_classifier_cmc_only, mus_musculus_split_taxonomy",
- "run_at": "2026-11-05T11:33:45-07:00",
+ "run_at": "2026-11-05T11:46:51-07:00",
  "label_results": {
   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
    "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
@@ -31,14 +31,22 @@
  "outputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/variance_decomposition.tsv": "4dc0fb2ce6896dee635e74a2ee350fc4fdcc64cb153955fc64b87e25b663c479",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/celltype_heatmap.tsv": "41dbb8528244f229001890f0e5f69e8b29428da3d3e4fd5a7dc26f1906034cb8",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/figS3.png": "d30770571361b8a24d22599bfbc678843c4843a5b529d65fac392fe8723f7456"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/figS3.png": "91907f3caf88c61f440741710f5827a53cba2dc8789c7a8ff616ad050a636c52"
  },
  "size_mm": [
   183.0,
-  244.4
+  296.4
  ],
  "rho": {
-  "homo_sapiens": 0.0033,
-  "mus_musculus": 0.323
+  "Human": {
+   "scvi_knn": -0.087,
+   "scvi_rf": 0.0033,
+   "seurat": 0.0382
+  },
+  "Mouse": {
+   "scvi_knn": 0.2458,
+   "scvi_rf": 0.323,
+   "seurat": 0.314
+  }
  }
 }
