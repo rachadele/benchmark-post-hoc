@@ -1,0 +1,68 @@
+method	reference	predicted_label	n_cells	n_type	pct	ref_has_microglia	ref_has_macrophage
+scvi_knn	AITAEAOMPMCCT	Macrophage	612	634	96.53	True	True
+scvi_knn	AITAEAOMPMCCT	Oligodendrocyte	17	634	2.681	True	True
+scvi_knn	AITAEAOMPMCCT	L2/3-6 IT	2	634	0.3155	True	True
+scvi_knn	AITAEAOMPMCCT	PVALB	1	634	0.1577	True	True
+scvi_knn	AITAEAOMPMCCT	Vascular	1	634	0.1577	True	True
+scvi_knn	AITAEAOMPMCCT	deep layer non-IT	1	634	0.1577	True	True
+scvi_rf	AITAEAOMPMCCT	Macrophage	623	634	98.26	True	True
+scvi_rf	AITAEAOMPMCCT	L2/3-6 IT	3	634	0.4732	True	True
+scvi_rf	AITAEAOMPMCCT	Microglia	2	634	0.3155	True	True
+scvi_rf	AITAEAOMPMCCT	Neural stem cell	2	634	0.3155	True	True
+scvi_rf	AITAEAOMPMCCT	Oligodendrocyte	1	634	0.1577	True	True
+scvi_rf	AITAEAOMPMCCT	PVALB	1	634	0.1577	True	True
+scvi_rf	AITAEAOMPMCCT	Vascular	1	634	0.1577	True	True
+scvi_rf	AITAEAOMPMCCT	deep layer non-IT	1	634	0.1577	True	True
+seurat	AITAEAOMPMCCT	Microglia	535	634	84.38	True	True
+seurat	AITAEAOMPMCCT	Macrophage	96	634	15.14	True	True
+seurat	AITAEAOMPMCCT	L2/3-6 IT	1	634	0.1577	True	True
+seurat	AITAEAOMPMCCT	Vascular	1	634	0.1577	True	True
+seurat	AITAEAOMPMCCT	deep layer non-IT	1	634	0.1577	True	True
+scvi_knn	SRFACHR1	Microglia	627	634	98.9	True	False
+scvi_knn	SRFACHR1	Oligodendrocyte	4	634	0.6309	True	False
+scvi_knn	SRFACHR1	Hippocampal neuron	1	634	0.1577	True	False
+scvi_knn	SRFACHR1	L2/3-6 IT	1	634	0.1577	True	False
+scvi_knn	SRFACHR1	Vascular	1	634	0.1577	True	False
+scvi_rf	SRFACHR1	Microglia	630	634	99.37	True	False
+scvi_rf	SRFACHR1	Hippocampal neuron	1	634	0.1577	True	False
+scvi_rf	SRFACHR1	L2/3-6 IT	1	634	0.1577	True	False
+scvi_rf	SRFACHR1	PVALB	1	634	0.1577	True	False
+scvi_rf	SRFACHR1	Vascular	1	634	0.1577	True	False
+seurat	SRFACHR1	Microglia	630	634	99.37	True	False
+seurat	SRFACHR1	Hippocampal neuron	2	634	0.3155	True	False
+seurat	SRFACHR1	L2/3-6 IT	1	634	0.1577	True	False
+seurat	SRFACHR1	Vascular	1	634	0.1577	True	False
+scvi_knn	SRFACHRSV	Microglia	623	634	98.26	True	False
+scvi_knn	SRFACHRSV	Hippocampal neuron	8	634	1.262	True	False
+scvi_knn	SRFACHRSV	PVALB	1	634	0.1577	True	False
+scvi_knn	SRFACHRSV	Vascular	1	634	0.1577	True	False
+scvi_knn	SRFACHRSV	deep layer non-IT	1	634	0.1577	True	False
+scvi_rf	SRFACHRSV	Microglia	629	634	99.21	True	False
+scvi_rf	SRFACHRSV	L2/3-6 IT	2	634	0.3155	True	False
+scvi_rf	SRFACHRSV	Hippocampal neuron	1	634	0.1577	True	False
+scvi_rf	SRFACHRSV	PVALB	1	634	0.1577	True	False
+scvi_rf	SRFACHRSV	Vascular	1	634	0.1577	True	False
+seurat	SRFACHRSV	Microglia	581	634	91.64	True	False
+seurat	SRFACHRSV	deep layer non-IT	50	634	7.886	True	False
+seurat	SRFACHRSV	Hippocampal neuron	1	634	0.1577	True	False
+seurat	SRFACHRSV	PVALB	1	634	0.1577	True	False
+seurat	SRFACHRSV	Vascular	1	634	0.1577	True	False
+scvi_knn	WC	Microglia	537	634	84.7	True	True
+scvi_knn	WC	Macrophage	85	634	13.41	True	True
+scvi_knn	WC	Oligodendrocyte	6	634	0.9464	True	True
+scvi_knn	WC	Hippocampal neuron	2	634	0.3155	True	True
+scvi_knn	WC	deep layer non-IT	2	634	0.3155	True	True
+scvi_knn	WC	L2/3-6 IT	1	634	0.1577	True	True
+scvi_knn	WC	Vascular	1	634	0.1577	True	True
+scvi_rf	WC	Microglia	562	634	88.64	True	True
+scvi_rf	WC	Macrophage	63	634	9.937	True	True
+scvi_rf	WC	Oligodendrocyte	3	634	0.4732	True	True
+scvi_rf	WC	Hippocampal neuron	2	634	0.3155	True	True
+scvi_rf	WC	L2/3-6 IT	2	634	0.3155	True	True
+scvi_rf	WC	PVALB	1	634	0.1577	True	True
+scvi_rf	WC	Vascular	1	634	0.1577	True	True
+seurat	WC	Microglia	454	634	71.61	True	True
+seurat	WC	Macrophage	176	634	27.76	True	True
+seurat	WC	Neural stem cell	2	634	0.3155	True	True
+seurat	WC	Hippocampal neuron	1	634	0.1577	True	True
+seurat	WC	Vascular	1	634	0.1577	True	True

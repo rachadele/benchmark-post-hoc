@@ -1,0 +1,13 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/microglia_destinations.py",
+ "script_sha256": "6eabb0c75245694186c1032505527ae8dbcdbd6126cb8363d58cfdf364a48d9c",
+ "data_version": "census 2024-07-01; ref_100, cutoff 0, subclass; mus_musculus_split_taxonomy (predictions annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs)",
+ "timestamp": "2026-11-05T11:53:42-07:00",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": "3a5f723f4976a819a640e08c7796a804ee0a9b098aa6b9570f620da4752e1157",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "a2b12295d5e65f9b34fe456bbceb3e4613f577cddea24fc81c275ac2f637696e",
+  "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_100/cutoff_0 (708 predictions.0.0.tsv.gz files; sha256 of their sha256s)": "d0c319c9491ea14609341c9e92489a223b485ab6bfd20fdca24dc1f59b6d8716"
+ },
+ "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/microglia_by_reference.tsv",
+ "output_sha256": "21c60477b4f0cfb64ba90348edbc9e7dbf2835993bea5d0b2559a439dcafd521"
+}

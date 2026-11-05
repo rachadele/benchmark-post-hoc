@@ -8,7 +8,9 @@ A  References ordered by mean coverage-penalty score across classifiers. Mean su
 B  For each author type missing from at least one reference, the percent of its cells given each predicted label,
    averaged over the references lacking it and the three classifiers (absent_type_destinations/destinations.tsv);
    the top two labels are named if they hold at least MIN_SEG percent; grey is every other predicted label
-   (at threshold 0 no cell is unknown, so grey holds no unknown calls).
+   (at threshold 0 no cell is unknown, so grey holds no unknown calls). Bottom block: the same for mouse
+   author-labelled microglia with each mouse reference (absent_type_destinations/microglia_by_reference.tsv),
+   rows in panel A order; labels at or above MIN_SEG_MG percent are named.
 
 Writes the PNG given by --png (default: sc-manuscript/assets/images/drafts/figS5_combined.png) and manifest.json here.
 """
@@ -31,6 +33,7 @@ from matplotlib.patches import Patch  # noqa: E402
 RANK_HS = BPH / "reference_coverage/ranking.tsv"
 RANK_MM = BPH / "reference_coverage/mouse_split_taxonomy/ranking.tsv"
 DEST = BPH / "absent_type_destinations/destinations.tsv"
+MG = BPH / "absent_type_destinations/microglia_by_reference.tsv"
 DEFAULT_PNG = Path("/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS5_combined.png")
 DATA_VERSION = ("census 2024-07-01; subclass, 100 reference cells per type, threshold 0; human "
                 "homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy")
@@ -45,9 +48,10 @@ LABEL_NAMES = {"Oligodendrocyte": "Oligo.", "Cortical glutamatergic": "Cortical 
 TYPE_ORDER = {"homo_sapiens": ["Pericyte", "SMC", "Immune", "T Cell", "Chandelier", "SNCG", "PAX6"],
               "mus_musculus": ["OPC", "Macrophage", "Neural stem cell", "Pericyte", "CA1-ProS", "CA3", "DG",
                                "Hippocampal glutamatergic"]}
+MIN_SEG_MG = 5  # microglia block: name macrophage calls down to this percent
 MIN_SEG = 20  # percent of a type's cells: the top two labels at or above this are named, the rest is grey
 GREY = "#E6E6E6"
-SHORT_NAMES = {"L2/3-6 IT": "IT"}
+SHORT_NAMES = {"L2/3-6 IT": "IT", "Macrophage": "Mφ"}
 VASCULAR = {"VLMC", "Endothelial", "Pericyte", "SMC"}
 
 
@@ -85,9 +89,19 @@ def main():
     rk = rk[(rk.key == "subclass") & (rk.subsample_ref == 100) & rk.scheme.isin(["baseline", "penalized"])]
     dest = pd.read_csv(DEST, sep="\t")
 
-    W, H = fs.FULL_W, 140 * fs.MM
+    mg = pd.read_csv(MG, sep="\t")
+    W, H = fs.FULL_W, 172 * fs.MM
     fig = plt.figure(figsize=(W, H))
     top, bottom, gap_org = 0.42, 0.62, 0.32
+
+    # mean over classifiers, then over the references lacking the type (labels a reference never gave count as 0)
+    w = dest.pivot_table(index=["organism", "absent_type", "reference", "method"], columns="predicted_label",
+                         values="pct", aggfunc="sum", fill_value=0)
+    mB = w.groupby(level=["organism", "absent_type"]).mean().stack()
+    mB = mB[mB > 0]
+    rowsB = [(org, t) for org in ["homo_sapiens", "mus_musculus"] for t in TYPE_ORDER[org]
+             if (org, t) in mB.index.droplevel(2)]
+    row_hB = (H - top - bottom - 2 * gap_org) / (len(rowsB) + mg.reference.nunique())
 
     # ---- A: reference performance ------------------------------------------------------------
     orders = {}
@@ -95,9 +109,9 @@ def main():
         # order: mean coverage-penalty score across classifiers, highest first
         b = rk[(rk.organism == org) & (rk.scheme == "penalized")].groupby("reference").mean_macro_f1.mean()
         orders[org] = list(b.sort_values(ascending=False).index)
-    n_rows = sum(len(o) for o in orders.values())
-    avail = H - top - bottom - gap_org
-    row_h = avail / n_rows
+    n_mg = mg.reference.nunique()
+    availB = H - top - bottom - 2 * gap_org
+    row_h = row_hB
     axA_left, axA_w = 1.55, 1.75
     y_top = H - top
     axesA = []
@@ -131,27 +145,23 @@ def main():
         y_top -= h + gap_org
 
     # ---- B: where cells of missing types went -------------------------------------------------
-    # mean over classifiers, then over the references lacking the type (labels a reference never gave count as 0)
-    w = dest.pivot_table(index=["organism", "absent_type", "reference", "method"], columns="predicted_label",
-                         values="pct", aggfunc="sum", fill_value=0)
-    m = w.groupby(level=["organism", "absent_type"]).mean().stack()
-    m = m[m > 0]
-    rowsB = [(org, t) for org in ["homo_sapiens", "mus_musculus"] for t in TYPE_ORDER[org]
-             if (org, t) in m.index.droplevel(2)]
-    nB = {org: sum(r[0] == org for r in rowsB) for org in ["homo_sapiens", "mus_musculus"]}
-    row_hB = avail / sum(nB.values())
+    mgm = (mg.pivot_table(index=["reference", "method"], columns="predicted_label", values="pct", fill_value=0)
+           .groupby(level="reference").mean())
+    blocks = [("Human", [(TYPE_NAMES.get(t, t), mB.loc[(o, t)]) for o, t in rowsB if o == "homo_sapiens"], MIN_SEG),
+              ("Mouse", [(TYPE_NAMES.get(t, t), mB.loc[(o, t)]) for o, t in rowsB if o == "mus_musculus"], MIN_SEG),
+              ("Mouse microglia by reference",
+               [(REF_NAMES[r], mgm.loc[r]) for r in orders["mus_musculus"]], MIN_SEG_MG)]
     axB_left = 4.55
     axB_w = W - axB_left - 0.16
     y_top = H - top
     axesB = []
-    for org in ["homo_sapiens", "mus_musculus"]:
-        rows = [r for r in rowsB if r[0] == org]
+    for bi, (title, rows, min_seg) in enumerate(blocks):
         h = len(rows) * row_hB
         ax = fig.add_axes([axB_left / W, (y_top - h) / H, axB_w / W, h / H])
         rend = fig.canvas.get_renderer()
-        for y, (_, t) in enumerate(rows):
-            s = m.loc[(org, t)].sort_values(ascending=False)
-            segs = [(lab, v) for lab, v in s.head(2).items() if v >= MIN_SEG]  # the rest is grey
+        for y, (t, s) in enumerate(rows):
+            s = s[s > 0].sort_values(ascending=False)
+            segs = [(lab, v) for lab, v in s.head(2).items() if v >= min_seg]  # the rest is grey
             x0 = 0
             for lab, v in segs:
                 col = label_color(lab)
@@ -168,22 +178,22 @@ def main():
                     raise RuntimeError(f"no label fits the {lab} segment of {t} ({v:.1f}%)")
                 x0 += v
             ax.barh(y, 100 - x0, left=x0, height=0.72, color=GREY, edgecolor="white", lw=0.6)
-        if org == "mus_musculus":
+        if bi == 1:
             ax.legend(handles=[Patch(color=GREY, label="All other predicted labels")], loc="lower right",
                       bbox_to_anchor=(1.0, 1.0), borderaxespad=0, borderpad=0, handlelength=0.9,
                       handletextpad=0.3)
         ax.set_xlim(0, 100)
         ax.set_ylim(len(rows) - 0.5, -0.5)
-        ax.set_yticks(range(len(rows)), [TYPE_NAMES.get(t, t) for _, t in rows])
+        ax.set_yticks(range(len(rows)), [t for t, _ in rows])
         ax.tick_params(axis="y", length=0)
-        ax.text(0, 1.0, "Human" if org == "homo_sapiens" else "Mouse", transform=ax.transAxes, ha="left",
+        ax.text(0, 1.0, title, transform=ax.transAxes, ha="left",
                 va="bottom", fontsize=fs.TXT, fontweight="bold")
         for sp in ["left"]:
             ax.spines[sp].set_visible(False)
-        if org == "homo_sapiens":
+        ax.set_xticks([0, 50, 100])
+        if bi < len(blocks) - 1:
             ax.tick_params(labelbottom=False)
         else:
-            ax.set_xticks([0, 50, 100])
             ax.set_xlabel("Cells given each label (%)", fontsize=fs.AX)
         axesB.append(ax)
         y_top -= h + gap_org
@@ -198,7 +208,7 @@ def main():
     a.png.parent.mkdir(parents=True, exist_ok=True)
     qa = fs.save(fig, a.png, qa_json=HERE / "fig_layout_qa.json", title_axes=axesA + axesB)
     me = Path(__file__).resolve()
-    ins = [RANK_HS, RANK_MM, DEST, BPH / "figstyle.py", BPH / "manuscript_palette.tsv"]
+    ins = [RANK_HS, RANK_MM, DEST, MG, BPH / "figstyle.py", BPH / "manuscript_palette.tsv"]
     json.dump({"script": str(me), "script_sha256": sha256(me), "command": " ".join(sys.argv),
                "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"), "data_version": DATA_VERSION,
                "inputs_sha256": {str(f): sha256(f) for f in ins}, "output": str(a.png), "output_sha256": sha256(a.png),
