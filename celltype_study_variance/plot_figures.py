@@ -9,10 +9,11 @@ Figure 3 (fig3.png), human block over mouse block, panels in reading order:
          and the total number of author cells of the type over all samples (bar, log scale)
   B / D  fraction of cells labelled unknown, same rows and columns, mean over studies
 Figure S3 (figS3.png):
-  A / C  share of F1 variance per cell type from study, classifier, reference, reference size,
+  A / D  share of F1 variance per cell type from study, classifier, reference, reference size,
          threshold and their interactions, with the total SD
-  B / D  fraction labelled unknown, as in Figure 3B / D
-  E      per-sample scVI RF F1 against cells of the type in the sample (as the former Figure 3C,
+  B / E  share of the type's cells from each study (palette study colours, studies sorted)
+  C / F  fraction labelled unknown, as in Figure 3B / D
+  G      per-sample scVI RF F1 against cells of the type in the sample (as the former Figure 3C,
          f1_vs_support/fig_fig3c.py: log2 bins, median line, IQR band, Spearman rho)
 
 Inputs
@@ -108,9 +109,11 @@ def load():
         if miss:
             sys.exit(f"{org}: no unknown-fraction counts for {miss}")
         # total author cells of each type over all samples (each sample x label counted once)
-        cells = (u[u.organism == org].drop_duplicates(["query", "label"])
-                 .groupby("label").n_cells.sum().reindex(labs))
-        blocks[org] = dict(d=x, st=st, hm=hm, um=um, us=us, labs=labs, fams=fams, cells=cells,
+        uq = u[u.organism == org].drop_duplicates(["query", "label"]).copy()
+        uq["study"] = uq.study.str.split().str[0]
+        cells = uq.groupby("label").n_cells.sum().reindex(labs)
+        by_study = uq.groupby(["label", "study"]).n_cells.sum().unstack(fill_value=0).reindex(labs)
+        blocks[org] = dict(d=x, st=st, hm=hm, um=um, us=us, labs=labs, fams=fams, cells=cells, by_study=by_study,
                            studies=sorted(x.study.unique()))
     return blocks, fam_col, fam_order
 
@@ -238,16 +241,16 @@ def colorbar(pg, x, y, w, cmap, norm, title):
     return y + 14
 
 
-def family_legend(pg, x, y, blocks, fam_col, fam_order):
+def family_legend(pg, x, y, blocks, fam_col, fam_order, step=4.4):
     used = set(blocks["Human"]["fams"]) | set(blocks["Mouse"]["fams"])
     pg.text(x, y, "Family", fontweight="bold", va="center")
     seen, k = set(), 0
     for f in fam_order:
         if f in used and fam_col[f] not in seen:
             seen.add(fam_col[f]); k += 1
-            pg.swatch(x, y + 4.4 * k, fam_col[f])
-            pg.text(x + 4.4, y + 4.4 * k, SHORT.get(f, f), va="center")
-    return y + 4.4 * (k + 1)
+            pg.swatch(x, y + step * k, fam_col[f])
+            pg.text(x + 4.4, y + step * k, SHORT.get(f, f), va="center")
+    return y + step * (k + 1)
 
 
 def block_height(b):
@@ -259,7 +262,7 @@ F1_CMAP, F1_NORM = mpl.colormaps["viridis"], mpl.colors.Normalize(0, 1)
 
 
 # ---------------------------------------------------------------- Figure 3
-def panel_e(pg, x, y, w, h):
+def panel_e(pg, x, y, w, h, compact=False):
     """F1 against cells of the type per sample (from f1_vs_support), Figure S3E."""
     edges = np.array([1, 2, 4, 8, 16, 32, 64, 101])
     pts = pd.read_csv(PTS_IN, sep="\t")
@@ -283,8 +286,15 @@ def panel_e(pg, x, y, w, h):
     ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1]); ax.set_yticklabels(["0", "0.5", "1"])
     ax.set_xlabel("Cells of the type\nin the sample")
     ax.set_ylabel("Subclass F1")
-    ax.legend(loc="upper left", bbox_to_anchor=(-0.42, -0.42), title="scVI RF", alignment="left",
-              handlelength=1.8)
+    if compact:  # narrow column: one-line axis titles, legend under the axes from the column's left edge
+        ax.set_xlabel("Cells per\nsample", linespacing=0.95); ax.set_ylabel("F1")
+        for t, org in zip(ax.get_legend_handles_labels()[0], ("Human", "Mouse")):
+            t.set_label(t.get_label().replace(" (", " ").replace(")", ""))
+        ax.legend(loc="upper left", bbox_to_anchor=(-7 / w, -0.85), title="scVI RF", alignment="left",
+                  handlelength=1.7, handletextpad=0.3, borderaxespad=0, frameon=False)
+    else:
+        ax.legend(loc="upper left", bbox_to_anchor=(-0.42, -0.42), title="scVI RF", alignment="left",
+                  handlelength=1.8)
     return ax, {"rho": {k: float(v) for k, v in rho.items()}}
 
 
@@ -355,56 +365,90 @@ def figS3(blocks, fam_col, fam_order):
     lw = label_width(blocks)
     xl = 1 + lw
     bx = xl + 4.5
-    BW = 38.0
-    ux = bx + BW + 19
-    right = ux + HEAT_W + 6
+    BW = 27.0
+    cx = bx + BW + 13          # cells by study
+    CW = 20.0
+    ux = cx + CW + 7.5
+    right = ux + HEAT_W + 4
+    LS = 4.0                   # legend line spacing (mm)
+    pal = pd.read_csv(fs.PALETTE_TSV, sep="\t")
+    st_hex = list(pal[pal.level == "study"].hex)
     hh, hm_ = block_height(blocks["Human"]), block_height(blocks["Mouse"])
-    H = hh + hm_ + 2
+    H = hh + hm_ + 12  # room for the panel G legend
     pg = Page(W, H)
-    title_axes, decs, ys = [], [], {"Human": 0, "Mouse": hh + 2}
-    for org, letters in (("Human", "AB"), ("Mouse", "CD")):
+    title_axes, decs, ys, stc = [], [], {"Human": 0, "Mouse": hh + 2}, {}
+    for org, letters in (("Human", "ABC"), ("Mouse", "DEF")):
         b, y = blocks[org], ys[org]
         y0 = y + HEAD
+        n = len(b["labs"])
         pg.text(6, y + 1.2, f"{org}, {len(b['studies'])} studies", va="top", fontweight="bold",
                 fontsize=fs.AX)
         pg.letter(0, y + 0.5, letters[0])
         label_column(pg, b, xl, y0, fam_col)
         dec = decompose(b, org); decs.append(dec); dd = dec.set_index("label")
-        ax = pg.ax(bx, y0, BW, len(b["labs"]) * ROW)
+        ax = pg.ax(bx, y0, BW, n * ROW)
         for i, l in enumerate(b["labs"]):
-            r = dd.loc[l]
-            if not r.estimable:
+            rr = dd.loc[l]
+            if not rr.estimable:
                 ax.text(0.02, i, "1 study", va="center", fontsize=fs.TXT, color="#555555")
             else:
                 left = 0.0
                 for k in FACTORS + ["resid"]:
-                    v = max(r[k], 0)
+                    v = max(rr[k], 0)
                     ax.barh(i, v, left=left, height=0.8, color=COMP[k][1], lw=0)
                     left += v
-            ax.text(1.04, i, f"{r.total_sd:.2f}", va="center", fontsize=fs.TXT,
+            ax.text(1.04, i, f"{rr.total_sd:.2f}", va="center", fontsize=fs.TXT,
                     transform=ax.get_yaxis_transform())
         pg.text(bx + BW * 1.04, y0 - 0.6, "Total\nSD", fontweight="bold", va="bottom", linespacing=0.95)
         rows_axis(ax, b, line="white")
         ax.set_xlim(0, 1); ax.set_xticks([0, 0.5, 1]); ax.set_xticklabels(["0", "0.5", "1"])
-        ax.set_xlabel("Share of F1 variance", labelpad=2)
+        ax.set_xlabel("Variance share", labelpad=2)
         title_axes.append(ax)
-        pg.letter(ux - 6, y + 0.5, letters[1])
+        # share of the type's cells from each study
+        pg.letter(cx - 5, y + 0.5, letters[1])
+        sc = {st: st_hex[k % len(st_hex)] for k, st in enumerate(b["studies"])}
+        stc[org] = sc
+        bs = b["by_study"].reindex(columns=b["studies"], fill_value=0)
+        frac = bs.div(bs.sum(axis=1), axis=0)
+        axc = pg.ax(cx, y0, CW, n * ROW)
+        left = np.zeros(n)
+        for st in b["studies"]:
+            v = frac[st].values
+            axc.barh(range(n), v, left=left, height=0.8, color=sc[st], lw=0.3, edgecolor="white")
+            left += v
+        rows_axis(axc, b, line="white")
+        axc.set_xlim(0, 1); axc.set_xticks([0, 1]); axc.set_xticklabels(["0", "1"])
+        axc.set_xlabel("Cell share", labelpad=2)
+        pg.text(cx + CW / 2, y0 - 0.6, "Study", fontweight="bold", ha="center", va="bottom")
+        title_axes.append(axc)
+        pg.letter(ux - 5, y + 0.5, letters[2])
         heat(pg, b, b["um"], ux, y0, UNK_CMAP, UNK_NORM, "Threshold")
     rx = right
+    # human block legends
     y = 3
     pg.text(rx, y, "Source of variance", fontweight="bold", va="center")
     for k, key in enumerate(FACTORS + ["resid"]):
-        pg.swatch(rx, y + 4.4 * (k + 1), COMP[key][1])
-        pg.text(rx + 4.4, y + 4.4 * (k + 1), COMP[key][0], va="center")
-    y += 4.4 * 7 + 2
+        pg.swatch(rx, y + LS * (k + 1), COMP[key][1])
+        pg.text(rx + 4.4, y + LS * (k + 1), COMP[key][0], va="center")
+    y += LS * 7 + 2
     y = colorbar(pg, rx, y, W - rx - 3, UNK_CMAP, UNK_NORM, "Fraction unknown")
-    family_legend(pg, rx, y, blocks, fam_col, fam_order)
-    # panel E beside the mouse block
+    y = family_legend(pg, rx, y, blocks, fam_col, fam_order, step=LS)
+    y = study_legend(pg, rx, y + 1, "Human study", stc["Human"], LS)
+    # mouse block: F1 vs cells, then mouse studies
     ym = ys["Mouse"]
-    pg.letter(rx - 6, ym + 0.5, "E")
-    axe, extra = panel_e(pg, rx + 9, ym + HEAD, W - rx - 11, 42)
+    study_legend(pg, rx, ym + 3, "Mouse study", stc["Mouse"], LS)
+    pg.letter(rx - 6, ym + 38, "G")
+    axe, extra = panel_e(pg, rx + 7, ym + 44, W - rx - 9, 26, compact=True)
     title_axes.append(axe)
     return pg.fig, title_axes, {"variance_decomposition": pd.concat(decs)}, extra
+
+
+def study_legend(pg, x, y, title, sc, step):
+    pg.text(x, y, title, fontweight="bold", va="center")
+    for k, (st, c) in enumerate(sc.items()):
+        pg.swatch(x, y + step * (k + 1), c)
+        pg.text(x + 4.4, y + step * (k + 1), st, va="center")
+    return y + step * (len(sc) + 1)
 
 
 def main():
