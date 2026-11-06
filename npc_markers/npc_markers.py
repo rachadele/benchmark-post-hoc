@@ -83,17 +83,22 @@ def main():
         x = pd.read_csv(p, sep="\t", usecols=["subclass", "predicted_subclass"])
         x = x[(x.subclass == "Neural stem cell") | (x.predicted_subclass == "Neural stem cell")]
         q = Path(p).parts
-        return x.assign(size=q[-8], method=q[-6], study=q[-5], reference=q[-4])
+        return x.assign(size=q[-8], method=q[-6], study=q[-5], reference=q[-4], sample=q[-3])
     with ThreadPoolExecutor(8) as ex:
         a = pd.concat(ex.map(rd, pf), ignore_index=True)
     # precision and recall of Neural stem cell (author NPC) per configuration, and author labels of false positives
     a["tp"] = (a.subclass == "Neural stem cell") & (a.predicted_subclass == "Neural stem cell")
     a["fn"] = (a.subclass == "Neural stem cell") & (a.predicted_subclass != "Neural stem cell")
     a["fp"] = (a.subclass != "Neural stem cell") & (a.predicted_subclass == "Neural stem cell")
+    # per sample, then mean over the samples of each configuration (as in the manuscript's per-sample metrics);
+    # a sample with no author NPC has no recall and one with no NPC prediction has no precision (left out of that mean)
     k = ["size", "method", "reference", "study"]
-    m = a.groupby(k)[["tp", "fn", "fp"]].sum().reset_index()
-    m["recall"] = m.tp / (m.tp + m.fn)
-    m["precision"] = m.tp / (m.tp + m.fp)
+    s = a.groupby(k + ["sample"])[["tp", "fn", "fp"]].sum().reset_index()
+    s["recall"] = s.tp / (s.tp + s.fn)
+    s["precision"] = s.tp / (s.tp + s.fp)
+    s.round(3).to_csv(HERE / "precision_recall_per_sample.tsv", sep="\t", index=False)
+    m = s.groupby(k).agg(tp=("tp", "sum"), fn=("fn", "sum"), fp=("fp", "sum"), n_samples=("sample", "size"),
+                         recall=("recall", "mean"), precision=("precision", "mean")).reset_index()
     m["deployed"] = (m["size"] == "ref_500") & (m.method == "scvi_rf") & (m.reference == "whole_cortex")
     m.round(3).to_csv(HERE / "precision_recall.tsv", sep="\t", index=False)
     fpc = (a[a.fp].groupby(k).subclass.value_counts().rename("n_cells").reset_index()
@@ -114,7 +119,7 @@ def main():
                "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
                "inputs_sha256": {f"{len(files)} query h5ad + {len(pf)} prediction files (sha256 of sha256s)": h.hexdigest(),
                                  REF: sha256(REF)},
-               "outputs_sha256": {str(HERE / o): sha256(HERE / o) for o in ("markers.tsv", "predictions.tsv", "precision_recall.tsv", "false_positives.tsv")}},
+               "outputs_sha256": {str(HERE / o): sha256(HERE / o) for o in ("markers.tsv", "predictions.tsv", "precision_recall.tsv", "precision_recall_per_sample.tsv", "false_positives.tsv")}},
               open(HERE / "manifest.json", "w"), indent=1)
 
 
