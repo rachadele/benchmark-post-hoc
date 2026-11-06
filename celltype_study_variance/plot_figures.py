@@ -301,8 +301,26 @@ def panel_e(pg, x, y, w, h, compact=False):
     return ax, {"rho": {k: float(v) for k, v in rho.items()}}
 
 
-def panel_g(pg, x, y, w, h, org, oname, show_y):
-    """Study-level F1 of each cell type against its median per-sample share, one organism (Figure S3G)."""
+G_MARKERS = ["o", "s", "^", "D", "v", "P", "X", "p"]
+
+
+def type_styles(b, fam_col):
+    """One (colour, marker) per cell type: the Figure 3 family hue, shaded dark to light within
+    the family, with a different marker for each type of the family. Keyed by label, in row order."""
+    out = {}
+    for f in dict.fromkeys(b["fams"]):
+        labs = [l for l, g in zip(b["labs"], b["fams"]) if g == f]
+        base = np.array(mpl.colors.to_rgb(fam_col[f]))
+        for i, l in enumerate(labs):
+            t = 0.0 if len(labs) == 1 else -0.35 + 0.8 * i / (len(labs) - 1)  # <0 toward black, >0 toward white
+            c = base * (1 + t) if t < 0 else base + (1 - base) * t
+            out[l] = (mpl.colors.to_hex(np.clip(c, 0, 1)), G_MARKERS[i % len(G_MARKERS)])
+    return out
+
+
+def panel_g(pg, x, y, w, h, org, oname, show_y, b, fam_col, ly, LS=4.2):
+    """Study-level F1 of each cell type against its median per-sample share, one organism, with a
+    per-type colour/marker legend below (Figure S3G)."""
     d = pd.read_csv(PREV_IN, sep="\t")
     d = d[(d.organism == org) & (d.variant == "all")]
     r = pd.read_csv(PREV_RHO_IN, sep="\t")
@@ -317,14 +335,10 @@ def panel_g(pg, x, y, w, h, org, oname, show_y):
     band = stats.t.ppf(0.975, n - 2) * se * np.sqrt(1 / n + (gx - lx.mean()) ** 2 / ((lx - lx.mean()) ** 2).sum())
     ax.fill_between(10 ** gx, b0 + b1 * gx - band, b0 + b1 * gx + band, color="#888888", alpha=0.2, lw=0)
     ax.plot(10 ** gx, b0 + b1 * gx, "-", color="#444444", lw=1.2)
-    ax.scatter(d.median_share, d.f1, s=22, color=fs.ORGANISM_COLORS[org], edgecolor="white", lw=0.4, zorder=3)
-    low = d.nsmallest(2, "f1").sort_values("f1").reset_index(drop=True)  # label the two lowest-F1 types
-    gap = low.f1.diff().fillna(1).values
-    for i, q in low.iterrows():
-        close_next = i + 1 < len(low) and gap[i + 1] < 0.08
-        va, dy = ("top", -1) if close_next else (("bottom", 1) if gap[i] < 0.08 else ("center", 0))
-        ax.annotate(fs.display(q.label), (q.median_share, q.f1), xytext=(5, dy), textcoords="offset points",
-                    fontsize=fs.TXT, va=va)
+    sty = type_styles(b, fam_col)
+    for q in d.itertuples():
+        c, m = sty[q.label]
+        ax.scatter(q.median_share, q.f1, s=34, color=c, marker=m, edgecolor="#333333", lw=0.4, zorder=3)
     ax.set_xscale("log"); ax.set_xlim(0.006, 1)
     ax.set_xticks([0.01, 0.1, 1]); ax.set_xticklabels(["0.01", "0.1", "1"]); ax.minorticks_off()
     ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1])
@@ -333,7 +347,17 @@ def panel_g(pg, x, y, w, h, org, oname, show_y):
     if show_y:
         ax.set_ylabel("Subclass F1")
     ax.set_title(f"{oname} (ρ = {r.rho:.2f}, {int(r.n_types)} types)", fontsize=fs.AX, fontweight="bold")
-    return ax, {"rho": float(r.rho), "p": float(r.p), "n_types": int(r.n_types)}
+    # legend: two columns in Figure 3 row order
+    labs = [l for l in b["labs"] if l in set(d.label)]
+    nr = int(np.ceil(len(labs) / 2))
+    la = pg.ax(x, ly - LS / 2, w, nr * LS)
+    la.set_xlim(0, w); la.set_ylim(nr * LS, 0); la.set_axis_off()
+    for i, l in enumerate(labs):
+        cx, cy = (i // nr) * w / 2, (i % nr) * LS + LS / 2
+        c, m = sty[l]
+        la.scatter(cx + 1.8, cy, s=34, color=c, marker=m, edgecolor="#333333", lw=0.4, clip_on=False)
+        pg.text(x + cx + 4.4, ly + (i % nr) * LS, SHORT.get(l, l), va="center")
+    return ax, {"rho": float(r.rho), "p": float(r.p), "n_types": int(r.n_types)}, ly + nr * LS
 
 
 def fig3(blocks, fam_col, fam_order):
@@ -412,7 +436,7 @@ def figS3(blocks, fam_col, fam_order):
     pal = pd.read_csv(fs.PALETTE_TSV, sep="\t")
     st_hex = list(pal[pal.level == "study"].hex)
     hh, hm_ = block_height(blocks["Human"]), block_height(blocks["Mouse"])
-    GH = 62.0                  # bottom row: panel G
+    GH = 118.0                 # bottom row: panel G (scatter, then a per-type legend)
     H = hh + hm_ + 2 + GH
     pg = Page(W, H)
     title_axes, decs, ys, stc = [], [], {"Human": 0, "Mouse": hh + 2}, {}
@@ -482,7 +506,8 @@ def figS3(blocks, fam_col, fam_order):
     extra = {"rho": {}}
     gw = (W - 22 - 8) / 2
     for k, (org, oname) in enumerate([("homo_sapiens", "Human"), ("mus_musculus", "Mouse")]):
-        axg, rh = panel_g(pg, 16 + k * (gw + 8), yg + 8, gw, GH - 26, org, oname, show_y=(k == 0))
+        axg, rh, _ = panel_g(pg, 16 + k * (gw + 8), yg + 8, gw, 36, org, oname, show_y=(k == 0),
+                             b=blocks[oname], fam_col=fam_col, ly=yg + 8 + 36 + 17)
         title_axes.append(axg); extra["rho"][oname] = rh
     return pg.fig, title_axes, {"variance_decomposition": pd.concat(decs)}, extra
 
