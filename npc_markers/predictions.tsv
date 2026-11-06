@@ -1,0 +1,43 @@
+method	reference	study	predicted_subclass	share	n_cells
+scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.1	Neural stem cell	0.867	45
+scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.1	Neuron	0.133	45
+scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.2	Neural stem cell	0.893	243
+scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.2	Neuron	0.107	243
+scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.1	Neuron	1.0	45
+scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.2	Neuron	1.0	243
+scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.1	Neuron	1.0	45
+scvi_knn	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.2	Neuron	1.0	243
+scvi_knn	whole_cortex	GSE247339.1	Neuron	0.622	45
+scvi_knn	whole_cortex	GSE247339.1	Neural stem cell	0.378	45
+scvi_knn	whole_cortex	GSE247339.2	Neural stem cell	0.733	243
+scvi_knn	whole_cortex	GSE247339.2	Neuron	0.267	243
+scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.1	Neural stem cell	0.822	45
+scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.1	Neuron	0.178	45
+scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.2	Neural stem cell	0.938	243
+scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.2	Neuron	0.062	243
+scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.1	Neuron	1.0	45
+scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.2	Neuron	0.996	243
+scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.2	Non-neuron	0.004	243
+scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.1	Neuron	1.0	45
+scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.2	Neuron	0.984	243
+scvi_rf	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.2	Non-neuron	0.016	243
+scvi_rf	whole_cortex	GSE247339.1	Neural stem cell	0.667	45
+scvi_rf	whole_cortex	GSE247339.1	Neuron	0.333	45
+scvi_rf	whole_cortex	GSE247339.2	Neural stem cell	0.848	243
+scvi_rf	whole_cortex	GSE247339.2	Neuron	0.148	243
+scvi_rf	whole_cortex	GSE247339.2	Non-neuron	0.004	243
+seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.1	Neuron	0.778	45
+seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.1	Neural stem cell	0.222	45
+seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.2	Neuron	0.601	243
+seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	GSE247339.2	Neural stem cell	0.399	243
+seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.1	Neuron	1.0	45
+seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.2	Neuron	0.975	243
+seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	GSE247339.2	Non-neuron	0.025	243
+seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.1	Neuron	1.0	45
+seurat	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	GSE247339.2	Neuron	1.0	243
+seurat	whole_cortex	GSE247339.1	Neuron	0.489	45
+seurat	whole_cortex	GSE247339.1	Neural stem cell	0.422	45
+seurat	whole_cortex	GSE247339.1	Non-neuron	0.089	45
+seurat	whole_cortex	GSE247339.2	Neuron	0.7	243
+seurat	whole_cortex	GSE247339.2	Neural stem cell	0.177	243
+seurat	whole_cortex	GSE247339.2	Non-neuron	0.123	243
