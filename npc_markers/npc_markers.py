@@ -6,7 +6,8 @@ Markers: share of cells with count > 0, for author NPC vs the same study's astro
 formation, GSE247339.2 cerebral cortex) and treatment (TBI, T4, sham); all cells of every sample (no subsampling).
 Reference: Prog/IP vs astrocytes in the motor cortex atlas 500-cell cache (census-map-fixes). Predictions: per-cell
 calls for author Neural stem cell (= NPC) at threshold 0, all classifiers, references and sizes (score_split_allcutoffs).
-Writes markers.tsv, predictions.tsv, manifest.json.
+Also precision and recall of Neural stem cell per configuration (precision_recall.tsv) and author labels of false positives
+(false_positives.tsv). Writes markers.tsv, predictions.tsv, precision_recall.tsv, false_positives.tsv, manifest.json.
 """
 import glob, hashlib, json
 from concurrent.futures import ThreadPoolExecutor
@@ -80,11 +81,25 @@ def main():
 
     def rd(p):
         x = pd.read_csv(p, sep="\t", usecols=["subclass", "predicted_subclass"])
-        x = x[x.subclass == "Neural stem cell"]
+        x = x[(x.subclass == "Neural stem cell") | (x.predicted_subclass == "Neural stem cell")]
         q = Path(p).parts
         return x.assign(size=q[-8], method=q[-6], study=q[-5], reference=q[-4])
     with ThreadPoolExecutor(8) as ex:
-        c = pd.concat(ex.map(rd, pf), ignore_index=True)
+        a = pd.concat(ex.map(rd, pf), ignore_index=True)
+    # precision and recall of Neural stem cell (author NPC) per configuration, and author labels of false positives
+    a["tp"] = (a.subclass == "Neural stem cell") & (a.predicted_subclass == "Neural stem cell")
+    a["fn"] = (a.subclass == "Neural stem cell") & (a.predicted_subclass != "Neural stem cell")
+    a["fp"] = (a.subclass != "Neural stem cell") & (a.predicted_subclass == "Neural stem cell")
+    k = ["size", "method", "reference", "study"]
+    m = a.groupby(k)[["tp", "fn", "fp"]].sum().reset_index()
+    m["recall"] = m.tp / (m.tp + m.fn)
+    m["precision"] = m.tp / (m.tp + m.fp)
+    m["deployed"] = (m["size"] == "ref_500") & (m.method == "scvi_rf") & (m.reference == "whole_cortex")
+    m.round(3).to_csv(HERE / "precision_recall.tsv", sep="\t", index=False)
+    fpc = (a[a.fp].groupby(k).subclass.value_counts().rename("n_cells").reset_index()
+           .rename(columns={"subclass": "author_subclass"}))
+    fpc.to_csv(HERE / "false_positives.tsv", sep="\t", index=False)
+    c = a[a.subclass == "Neural stem cell"]
     pr = (c.groupby(["method", "reference", "study"]).predicted_subclass.value_counts(normalize=True)
           .rename("share").reset_index())
     pr = pr.merge(c.groupby(["method", "reference", "study"]).size().rename("n_cells").reset_index())
@@ -99,7 +114,7 @@ def main():
                "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
                "inputs_sha256": {f"{len(files)} query h5ad + {len(pf)} prediction files (sha256 of sha256s)": h.hexdigest(),
                                  REF: sha256(REF)},
-               "outputs_sha256": {str(HERE / o): sha256(HERE / o) for o in ("markers.tsv", "predictions.tsv")}},
+               "outputs_sha256": {str(HERE / o): sha256(HERE / o) for o in ("markers.tsv", "predictions.tsv", "precision_recall.tsv", "false_positives.tsv")}},
               open(HERE / "manifest.json", "w"), indent=1)
 
 

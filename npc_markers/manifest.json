@@ -1,14 +1,16 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/npc_markers/npc_markers.py",
- "script_sha256": "b12e0c78d8da6cf8fee217009291ff236f3a1abd6650673bfcc22ab3b5296b8f",
+ "script_sha256": "ae0ef5927aa21d774c89974f7019374bf4e414d6ee2bcfe21ac680af50a2915b",
  "data_version": "census 2024-07-01; GSE247339 Gemma h5ad (author labels); census-map-fixes MOp ref sub_500; annotation-benchmark-mm-probs-2026-10-28 score_split_allcutoffs cutoff 0 (post Seurat 50 fix)",
- "timestamp": "2026-11-06T12:53:28-07:00",
+ "timestamp": "2026-11-06T13:18:19-07:00",
  "inputs_sha256": {
   "37 query h5ad + 1332 prediction files (sha256 of sha256s)": "6a3b55d2a7f0510cfde340966960655d97ce3acc9f6e63292e937a1ea8dcdcfb",
   "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.h5ad": "549628e8f06c82b87e5df52f2046dd58091fd7bf3ee3ee87feffaeb8cc2deec3"
  },
  "outputs_sha256": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/npc_markers/markers.tsv": "d218bce39754d5408d60410dabc3a8da3e1aab67a71ef06cbbeae6140022f9c1",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/npc_markers/predictions.tsv": "9f9767139a2ea152ac1928ded37d293eeef74dcce50b2a7ca51bd7147af09601"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/npc_markers/predictions.tsv": "9f9767139a2ea152ac1928ded37d293eeef74dcce50b2a7ca51bd7147af09601",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/npc_markers/precision_recall.tsv": "49fcc8d4b764f733c187742363a5daab771ed13f2ce55911a1a6cadfa0a2e66f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/npc_markers/false_positives.tsv": "7d70c992ff97c9b79649ce3c7ccdf1d631aad78b3b774ef0850f16ab006ce045"
  }
 }
