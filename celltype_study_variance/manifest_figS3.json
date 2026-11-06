@@ -1,10 +1,10 @@
 {
  "script": "celltype_study_variance/plot_figures.py",
  "figure": "figS3",
- "git_commit": "0728ce0d0bb7",
+ "git_commit": "def2cfa3a855",
  "data_version": "census 2024-07-01",
  "runs": "homo_sapiens_three_classifier_cmc_only, mus_musculus_split_taxonomy",
- "run_at": "2026-11-06T13:26:52-07:00",
+ "run_at": "2026-11-06T13:43:15-07:00",
  "label_results": {
   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
    "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
@@ -25,13 +25,13 @@
   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/assets/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/f1_vs_support_points.tsv.gz": "57a395de9f4da7d4e088bf682db05b6ea0b876e51a6b820571d13e53fe84bba2",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_support/f1_vs_support_spearman.tsv": "f540355f086ebfceae2f4b05b0e14b27692edab0ad53897857c8fa35cb2c7ed5"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_prevalence/celltype_f1_predictors.tsv": "0b4226666dd0c1e373b920e5c420c92b53190726ac4e39fc8800b943b0a0a8c6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/f1_vs_prevalence/spearman.tsv": "b1e4a015751f7e58e2f22f0de3e49fa80ae9de7f470cc516cf7336b99ac01095"
  },
  "outputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/variance_decomposition.tsv": "c9d52658632b75eb57e9d71da3b0d52b94ee05d1b2c1a11edd77490a2037cb71",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/celltype_heatmap.tsv": "bfdd1e696e9410ee80685fe385ce9abff44fbd52fbd861cc463f98fa75477af9",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/figS3.png": "9cf314496f97bd0cc1a56ade4eb686b3c0070f6d531efd466315e7202b133521"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/celltype_study_variance/figS3.png": "89faf772f058a0f04b0e44cd0e8d22a5c8a8333935171bcd3958eeff3d9b63e9"
  },
  "size_mm": [
   183.0,
@@ -39,14 +39,14 @@
  ],
  "rho": {
   "Human": {
-   "scvi_knn": -0.087,
-   "scvi_rf": 0.0033,
-   "seurat": 0.0382
+   "rho": 0.582,
+   "p": 0.0022892213730793,
+   "n_types": 25
   },
   "Mouse": {
-   "scvi_knn": 0.2458,
-   "scvi_rf": 0.323,
-   "seurat": 0.314
+   "rho": 0.752,
+   "p": 0.0005002514854409,
+   "n_types": 17
   }
  }
 }

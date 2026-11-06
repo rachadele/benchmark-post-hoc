@@ -13,8 +13,9 @@ Figure S3 (figS3.png):
          threshold and their interactions, with the total SD
   B / E  share of the type's cells from each study (palette study colours, studies sorted)
   C / F  fraction labelled unknown, as in Figure 3B / D
-  G      per-sample F1 of each classifier (bottom row, human and mouse) against cells of the type in the sample (as the former Figure 3C,
-         f1_vs_support/fig_fig3c.py: log2 bins, median line, IQR band, Spearman rho)
+  G      study-level subclass F1 of each cell type (all classifiers pooled, threshold 0) against its median share of a
+         sample's labelled cells (log scale), human and mouse, with an OLS line on log10 share and Spearman rho; the two lowest-F1 types labelled
+         (f1_vs_prevalence/celltype_f1_predictors.tsv, spearman.tsv; variant "all", types "all_types")
 
 Inputs
   study_config_f1.tsv.gz         prep.py: mean subclass F1 over each study's samples per
@@ -62,6 +63,7 @@ F1_IN = os.path.join(HERE, "study_config_f1.tsv.gz")
 UNK_IN = os.path.join(HERE, "unknown_by_celltype_counts.tsv.gz")
 FVS = os.path.join(BPH, "f1_vs_support")
 PTS_IN, RHO_IN = f"{FVS}/f1_vs_support_points.tsv.gz", f"{FVS}/f1_vs_support_spearman.tsv"
+PREV_IN, PREV_RHO_IN = f"{BPH}/f1_vs_prevalence/celltype_f1_predictors.tsv", f"{BPH}/f1_vs_prevalence/spearman.tsv"
 MAPS = {"Human": f"{ESN}/2024-07-01/homo_sapiens_three_classifier_cmc_only/census_map_human.HEAD_852f62e5.tsv",
         "Mouse": f"{ESN}/assets/census_map_mouse_author.tsv"}
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
@@ -300,34 +302,38 @@ def panel_e(pg, x, y, w, h, compact=False):
 
 
 def panel_g(pg, x, y, w, h, org, oname, show_y):
-    """F1 against cells of the type per sample for the three classifiers in one organism (Figure S3G)."""
-    edges = np.array([1, 2, 4, 8, 16, 32, 64, 101])
-    pts = pd.read_csv(PTS_IN, sep="\t")
-    pts = pts[pts.organism == org]
-    rho = pd.read_csv(RHO_IN, sep="\t")
-    rho = rho[(rho.organism == org) & (rho.subsample_ref.astype(str) == "500")
-              & (rho.predictor == "support")].set_index("method").rho
+    """Study-level F1 of each cell type against its median per-sample share, one organism (Figure S3G)."""
+    d = pd.read_csv(PREV_IN, sep="\t")
+    d = d[(d.organism == org) & (d.variant == "all")]
+    r = pd.read_csv(PREV_RHO_IN, sep="\t")
+    r = r[(r.organism == org) & (r.variant == "all") & (r.types == "all_types") & (r.predictor == "median_share")].iloc[0]
     ax = pg.ax(x, y, w, h)
-    for k, m in enumerate(METHODS):
-        g = pts[pts.method == m]
-        c = fs.METHOD_COLORS[m]
-        bi = np.digitize(g.support, edges) - 1
-        rr = np.array([(np.sqrt(edges[i] * (edges[i + 1] - 1)) * 1.04 ** (k - 1), g.f1_score[bi == i].median(),
-                        g.f1_score[bi == i].quantile(.25), g.f1_score[bi == i].quantile(.75))
-                       for i in range(len(edges) - 1) if (bi == i).sum() >= 10])
-        ax.fill_between(rr[:, 0], rr[:, 2], rr[:, 3], color=c, alpha=0.15, lw=0)
-        ax.plot(rr[:, 0], rr[:, 1], "-", marker="o", color=c, ms=3.5, lw=1.4,
-                label=f"{fs.METHOD_NAMES[m]} (ρ = {rho[m]:.2f})".replace("-", "−"))
-    ax.set_xscale("log"); ax.set_xlim(0.8, 140)
-    ax.set_xticks([1, 10, 100]); ax.set_xticklabels(["1", "10", "100"]); ax.minorticks_off()
+    lx = np.log10(d.median_share.values)
+    b1, b0 = np.polyfit(lx, d.f1.values, 1)
+    n = len(lx); res = d.f1.values - (b0 + b1 * lx)
+    se = np.sqrt((res ** 2).sum() / (n - 2))
+    gx = np.linspace(lx.min(), lx.max(), 50)
+    from scipy import stats
+    band = stats.t.ppf(0.975, n - 2) * se * np.sqrt(1 / n + (gx - lx.mean()) ** 2 / ((lx - lx.mean()) ** 2).sum())
+    ax.fill_between(10 ** gx, b0 + b1 * gx - band, b0 + b1 * gx + band, color="#888888", alpha=0.2, lw=0)
+    ax.plot(10 ** gx, b0 + b1 * gx, "-", color="#444444", lw=1.2)
+    ax.scatter(d.median_share, d.f1, s=22, color=fs.ORGANISM_COLORS[org], edgecolor="white", lw=0.4, zorder=3)
+    low = d.nsmallest(2, "f1").sort_values("f1").reset_index(drop=True)  # label the two lowest-F1 types
+    gap = low.f1.diff().fillna(1).values
+    for i, q in low.iterrows():
+        close_next = i + 1 < len(low) and gap[i + 1] < 0.08
+        va, dy = ("top", -1) if close_next else (("bottom", 1) if gap[i] < 0.08 else ("center", 0))
+        ax.annotate(fs.display(q.label), (q.median_share, q.f1), xytext=(5, dy), textcoords="offset points",
+                    fontsize=fs.TXT, va=va)
+    ax.set_xscale("log"); ax.set_xlim(0.006, 1)
+    ax.set_xticks([0.01, 0.1, 1]); ax.set_xticklabels(["0.01", "0.1", "1"]); ax.minorticks_off()
     ax.set_ylim(0, 1.02); ax.set_yticks([0, 0.5, 1])
     ax.set_yticklabels(["0", "0.5", "1"] if show_y else [])
-    ax.set_xlabel("Cell type count per sample (log)")
+    ax.set_xlabel("Median share of sample (log)")
     if show_y:
         ax.set_ylabel("Subclass F1")
-    ax.set_title(oname, fontsize=fs.AX, fontweight="bold")
-    ax.legend(loc="lower right", handlelength=1.4, frameon=False, borderaxespad=0.2)
-    return ax, {m: float(v) for m, v in rho.items()}
+    ax.set_title(f"{oname} (ρ = {r.rho:.2f}, {int(r.n_types)} types)", fontsize=fs.AX, fontweight="bold")
+    return ax, {"rho": float(r.rho), "p": float(r.p), "n_types": int(r.n_types)}
 
 
 def fig3(blocks, fam_col, fam_order):
@@ -514,7 +520,7 @@ def main():
     outs = {p: sha256(p) for p in outs}
     ins = [F1_IN, UNK_IN, *MAPS.values(), fs.PALETTE_TSV, os.path.join(BPH, "figstyle.py")]
     if a.figure == "figS3":
-        ins += [PTS_IN, RHO_IN]
+        ins += [PREV_IN, PREV_RHO_IN]
     prep = json.load(open(os.path.join(HERE, "prep_manifest.json")))
     unk = json.load(open(os.path.join(HERE, "unknown_extract_manifest.json")))
     commit = subprocess.run(["git", "-C", HERE, "rev-parse", "--short=12", "HEAD"],
