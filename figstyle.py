@@ -58,6 +58,14 @@ def color(label, level=None):
     raise KeyError(f"{label!r} not in {PALETTE_TSV} (level={level})")
 
 
+# Display names for cell types whose census label is misleading (labels in data and palette stay unchanged)
+DISPLAY_NAMES = {"Neural stem cell": "Neural progenitor"}
+
+
+def display(label):
+    return DISPLAY_NAMES.get(label, label)
+
+
 METHOD_NAMES = {"scvi_rf": "scVI RF", "scvi_knn": "scVI kNN", "seurat": "Seurat"}
 METHOD_COLORS = {k: PALETTE["classifier"][v] for k, v in METHOD_NAMES.items()}
 FAMILY_COLORS = dict(PALETTE["family"])

@@ -73,7 +73,7 @@ EDGE = "0.35"  # thin outline so the lightest shades separate from white
 ROW_ORDER = ["Cortical glutamatergic", "GABAergic", "Neuron", "Neural stem cell", "Astrocyte", "OPC",
              "Oligodendrocyte", "Microglia", "Macrophage", "Endothelial", "Vascular"]
 ROW_LABEL = {"Cortical glutamatergic": "Excitatory", "GABAergic": "Inhibitory", "Neuron": "Neuron (unspec.)",
-             "Oligodendrocyte": "Oligodendro.", "Neural stem cell": "Neural stem"}
+             "Oligodendrocyte": "Oligodendro.", "Neural stem cell": "Neural progenitor"}
 TXT, AX, LET = 10, 12, 14
 MM = 1 / 25.4
 mpl.rcParams.update({

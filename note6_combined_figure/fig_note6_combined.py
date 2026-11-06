@@ -39,7 +39,8 @@ REF_NAMES = {"DAGA": "AnG", "DACCA": "ACC", "DDPCD": "DFC", "DPAC": "A1", "DPSCS
              "HMCAS": "MCA (SMART-seq)", "WT-DSADAS": "SEA-AD DLPFC", "WT-MSADAS": "SEA-AD MTG",
              "STDFTD": "dlPFC (snRNA)", "AITAEAOMPMCCT": "Motor Cortex Atlas", "SRFACHR1": "Ctx & Hippo (10x)",
              "SRFACHRSV": "Ctx & Hippo (SS v4)", "WC": "Aggregated"}
-TYPE_NAMES = {"T Cell": "T cell", "SMC": "Smooth muscle", "Hippocampal glutamatergic": "Hippocampal glut."}
+TYPE_NAMES = {"T Cell": "T cell", "SMC": "Smooth muscle", "Hippocampal glutamatergic": "Hippocampal glut.",
+              "Neural stem cell": "Neural progenitor"}
 LABEL_NAMES = {"Oligodendrocyte": "Oligo.", "Cortical glutamatergic": "Cortical glut.", "L2/3-6 IT": "L2/3-6 IT",
                "Endothelial": "Endoth."}
 TYPE_ORDER = {"homo_sapiens": ["Pericyte", "SMC", "Immune", "T Cell", "Chandelier", "SNCG", "PAX6"],

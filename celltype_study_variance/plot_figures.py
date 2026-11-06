@@ -48,6 +48,7 @@ sys.path.insert(0, f"{ESN}/bin/standalone")
 from plot_celltype_cutoff_heatmap import family_map, row_order, sha256, SHORT  # noqa: E402
 sys.path.insert(0, BPH)
 import figstyle as fs  # noqa: E402  (sets rcParams after the import above)
+SHORT = {**SHORT, **fs.DISPLAY_NAMES}  # display-only renames (Neural stem cell -> Neural progenitor)
 
 import matplotlib as mpl  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
