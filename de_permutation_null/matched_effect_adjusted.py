@@ -11,15 +11,16 @@ pairs at the mean la and lb of the arm's pairs, averaged with equal weight over 
 covariance of that linear combination, normal 95% CI (as the coefficient CIs).
 Output rows (one per test, arm, model, group): group "matched - mismatched" holds the matched coefficient; groups
 "matched" and "mismatched" with model "adjusted_mean" hold the marginal means; model "observed_mean" the raw means.
-Cells per donor: CMC QC-masked pseudobulk cell counts (psychENCODE-reanalysis results_v2.1.2_limma/pseudobulks/
-<scheme>/ct_pseudobulks/cell_counts.tsv), median n_kept over all CMC donors with zeros included, as support() in
-psychENCODE-reanalysis/bin/de_agreement_vs_annotation.py; the author and pipeline-subclass values are asserted equal
-to its celltype_summary.tsv. Pipeline class values are built the same way from pavlab_class.
+Cells per donor: log10_cells of psychENCODE-reanalysis results_v2.1.2_limma/de_agreement_vs_annotation/
+celltype_f1_cells.tsv, the one F1 / cells-per-donor table of Figure 4 (median n_kept over every donor in the DE of
+that cell type, all eight cohorts, zeros excluded; psychENCODE-reanalysis/docs/DE_AGREEMENT_DECISIONS.md), scheme
+author, pipeline_subclass or pipeline_class. The values are re-derived here from the cell_counts.tsv files and
+asserted equal to the table.
 Cell type of each side:
-  labels/subclass            celltype = author type (author counts), compared_to = pipeline subclass (subclass counts)
+  labels/subclass            celltype = author type (author rows), compared_to = pipeline subclass (subclass rows)
   published/<arm>            celltype = published (Emani et al.) author type. The published cell counts are not
-                             available, so its abundance is proxied by our CMC author-label count of the same author
-                             type (names matched after lower-casing and dropping non-alphanumerics: L2.3.IT = L2.3_IT).
+                             available, so its abundance is proxied by the same table's value for our author type of
+                             that name (names matched after lower-casing and dropping non-alphanumerics: L2.3.IT = L2.3_IT).
                              compared_to = our author type (author_labels), subclass label or class label.
 Every pair must map; the script fails otherwise. Output: matched_effect_adjusted.tsv; adds its entry to manifest.json.
 """
@@ -33,9 +34,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REA = "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.1.2_limma"
 COUNTS = {s: f"{REA}/pseudobulks/{d}/ct_pseudobulks/cell_counts.tsv"
           for s, d in [("author", "author"), ("subclass", "pavlab_subclass"), ("class", "pavlab_class")]}
-SUMMARY = f"{REA}/de_agreement_vs_annotation/celltype_summary.tsv"
+TABLE = f"{REA}/de_agreement_vs_annotation/celltype_f1_cells.tsv"
+META = "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/gemma/metadata"
 PAIRS = f"{HERE}/pairs.tsv"
-STUDY = "CMC"
+SCHEME = {"author": "author", "subclass": "pipeline_subclass", "class": "pipeline_class"}
 
 
 def sha(p):
@@ -46,22 +48,23 @@ def norm(s):
     return re.sub(r"[^a-z0-9]", "", str(s).lower())
 
 
-def log_cells(path):
-    """log10(median cells per donor + 1) per cell type, keyed by normalised name."""
-    cc = pd.read_csv(path, sep="\t")
-    wide = cc[cc["study"] == STUDY].pivot_table(index="sample", columns="ct", values="n_kept",
-                                                aggfunc="sum").fillna(0)
-    return {norm(k): v for k, v in np.log10(wide.median() + 1).items()}
+def check_table(t, ids):
+    """re-derive log10(median cells per donor + 1) over the DE donors (metadata, nonzero library) and compare."""
+    for s, path in COUNTS.items():
+        cc = pd.read_csv(path, sep="\t", dtype={"sample": str})
+        cc = cc[(cc["lib_size"] > 0) & cc["sample"].isin(ids)]
+        v = np.log10(cc.groupby("ct")["n_kept"].median() + 1)
+        tt = t[t["scheme"] == SCHEME[s]].set_index("celltype")["log10_cells"]
+        assert np.allclose(v.reindex(tt.index).values, tt.values, atol=1e-6), f"{s}: table differs from cell_counts"
 
 
 def main():
-    lc = {s: log_cells(p) for s, p in COUNTS.items()}
-    # agree with the Figure 4 producer
-    t = pd.read_csv(SUMMARY, sep="\t")
-    for col, key, s in [("log10_author_median_cells", "ct_author", "author"),
-                        ("log10_pipeline_median_cells", "pipeline_label", "subclass")]:
-        d = np.array([lc[s][norm(k)] for k in t[key]]) - t[col].values
-        assert np.allclose(d, 0, atol=1e-12), f"{s} cells per donor differ from celltype_summary.tsv"
+    import glob
+    t = pd.read_csv(TABLE, sep="\t")
+    ids = set(pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in glob.glob(f"{META}/*_sample_meta.tsv")])["Individual_ID"])
+    check_table(t, ids)
+    lc = {s: {norm(k): v for k, v in t[t["scheme"] == SCHEME[s]].set_index("celltype")["log10_cells"].items()}
+          for s in SCHEME}
 
     pairs = pd.read_csv(PAIRS, sep="\t")
     pairs["matched"] = pairs["matched"].astype(str) == "True"
@@ -107,7 +110,7 @@ def main():
     print(out[["test", "arm", "model", "group", "estimate", "ci_low", "ci_high", "p", "n_pairs"]].round(4).to_string(index=False))
 
     man = json.load(open(f"{HERE}/manifest.json"))
-    ins = [PAIRS, SUMMARY, *COUNTS.values()]
+    ins = [PAIRS, TABLE, *COUNTS.values()]
     man["matched_effect_adjusted"] = {
         "script": "de_permutation_null/matched_effect_adjusted.py", "script_sha256": sha(os.path.abspath(__file__)),
         "run_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),

@@ -2,24 +2,24 @@ test	arm	n_pairs	n_matched	n_clusters	model	group	estimate	formula	ci_low	ci_hig
 published	author_labels	1308	72	20	observed_mean	matched	0.491804							
 published	author_labels	1308	72	20	observed_mean	mismatched	0.239422							
 published	author_labels	1308	72	20	unadjusted	matched - mismatched	0.252382	rho ~ matched	0.23056	0.274204	9.20205e-114			
-published	author_labels	1308	72	20	adjusted	matched - mismatched	0.250359	rho ~ matched + la + lb + C(contrast)	0.228497	0.272222	1.44113e-111	0.0577838	0.0530162	
-published	author_labels	1308	72	20	adjusted_mean	matched	0.493269	rho ~ matched + la + lb + C(contrast)	0.457854	0.528684				0.0180692
-published	author_labels	1308	72	20	adjusted_mean	mismatched	0.24291	rho ~ matched + la + lb + C(contrast)	0.21402	0.2718				0.0147402
+published	author_labels	1308	72	20	adjusted	matched - mismatched	0.250359	rho ~ matched + la + lb + C(contrast)	0.229815	0.270904	4.46577e-126	0.0340307	0.0273571	
+published	author_labels	1308	72	20	adjusted_mean	matched	0.493478	rho ~ matched + la + lb + C(contrast)	0.45685	0.530106				0.018688
+published	author_labels	1308	72	20	adjusted_mean	mismatched	0.243119	rho ~ matched + la + lb + C(contrast)	0.212528	0.273709				0.0156076
 published	pipeline_subclass	978	72	20	observed_mean	matched	0.465345							
 published	pipeline_subclass	978	72	20	observed_mean	mismatched	0.217579							
 published	pipeline_subclass	978	72	20	unadjusted	matched - mismatched	0.247766	rho ~ matched	0.221908	0.273625	1.10466e-78			
-published	pipeline_subclass	978	72	20	adjusted	matched - mismatched	0.236586	rho ~ matched + la + lb + C(contrast)	0.212266	0.260905	4.73862e-81	0.0458333	0.0359631	
-published	pipeline_subclass	978	72	20	adjusted_mean	matched	0.457884	rho ~ matched + la + lb + C(contrast)	0.425971	0.489797				0.0162822
-published	pipeline_subclass	978	72	20	adjusted_mean	mismatched	0.221298	rho ~ matched + la + lb + C(contrast)	0.197332	0.245264				0.0122279
+published	pipeline_subclass	978	72	20	adjusted	matched - mismatched	0.244942	rho ~ matched + la + lb + C(contrast)	0.218759	0.271126	4.34142e-75	0.0269553	0.00614468	
+published	pipeline_subclass	978	72	20	adjusted_mean	matched	0.465713	rho ~ matched + la + lb + C(contrast)	0.427849	0.503577				0.0193188
+published	pipeline_subclass	978	72	20	adjusted_mean	mismatched	0.220771	rho ~ matched + la + lb + C(contrast)	0.195948	0.245594				0.0126651
 published	pipeline_class	864	72	20	observed_mean	matched	0.45529							
 published	pipeline_class	864	72	20	observed_mean	mismatched	0.213605							
 published	pipeline_class	864	72	20	unadjusted	matched - mismatched	0.241685	rho ~ matched	0.214584	0.268787	2.09073e-68			
-published	pipeline_class	864	72	20	adjusted	matched - mismatched	0.22554	rho ~ matched + la + lb + C(contrast)	0.200908	0.250172	5.15272e-72	0.0471808	0.0628281	
-published	pipeline_class	864	72	20	adjusted_mean	matched	0.442773	rho ~ matched + la + lb + C(contrast)	0.415146	0.4704				0.0140958
-published	pipeline_class	864	72	20	adjusted_mean	mismatched	0.217233	rho ~ matched + la + lb + C(contrast)	0.194104	0.240363				0.0118009
+published	pipeline_class	864	72	20	adjusted	matched - mismatched	0.23408	rho ~ matched + la + lb + C(contrast)	0.210769	0.257392	3.16638e-86	0.0294232	0.0334548	
+published	pipeline_class	864	72	20	adjusted_mean	matched	0.450663	rho ~ matched + la + lb + C(contrast)	0.417967	0.48336				0.0166822
+published	pipeline_class	864	72	20	adjusted_mean	mismatched	0.216583	rho ~ matched + la + lb + C(contrast)	0.192687	0.240479				0.012192
 labels	subclass	4536	216	27	observed_mean	matched	0.826597							
 labels	subclass	4536	216	27	observed_mean	mismatched	0.340616							
 labels	subclass	4536	216	27	unadjusted	matched - mismatched	0.485981	rho ~ matched	0.433338	0.538624	3.57502e-73			
-labels	subclass	4536	216	27	adjusted	matched - mismatched	0.467869	rho ~ matched + la + lb + C(contrast)	0.406958	0.528779	3.19964e-51	0.0751331	0.0641102	
-labels	subclass	4536	216	27	adjusted_mean	matched	0.809347	rho ~ matched + la + lb + C(contrast)	0.748742	0.869953				0.0309218
-labels	subclass	4536	216	27	adjusted_mean	mismatched	0.341479	rho ~ matched + la + lb + C(contrast)	0.311952	0.371005				0.0150649
+labels	subclass	4536	216	27	adjusted	matched - mismatched	0.471905	rho ~ matched + la + lb + C(contrast)	0.41472	0.529089	7.66121e-59	0.0729727	0.054627	
+labels	subclass	4536	216	27	adjusted_mean	matched	0.813192	rho ~ matched + la + lb + C(contrast)	0.754021	0.872362				0.0301896
+labels	subclass	4536	216	27	adjusted_mean	mismatched	0.341287	rho ~ matched + la + lb + C(contrast)	0.309565	0.373008				0.0161847
