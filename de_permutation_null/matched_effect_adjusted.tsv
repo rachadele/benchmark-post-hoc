@@ -1,0 +1,9 @@
+test	arm	model	formula	coef	ci_low	ci_high	p	n_pairs	n_matched	n_clusters	coef_la	coef_lb
+published	author_labels	unadjusted	rho ~ matched	0.252382	0.23056	0.274204	9.20205e-114	1308	72	20		
+published	author_labels	adjusted	rho ~ matched + la + lb + C(contrast)	0.250359	0.228497	0.272222	1.44113e-111	1308	72	20	0.0577838	0.0530162
+published	pipeline_subclass	unadjusted	rho ~ matched	0.247766	0.221908	0.273625	1.10466e-78	978	72	20		
+published	pipeline_subclass	adjusted	rho ~ matched + la + lb + C(contrast)	0.236586	0.212266	0.260905	4.73862e-81	978	72	20	0.0458333	0.0359631
+published	pipeline_class	unadjusted	rho ~ matched	0.241685	0.214584	0.268787	2.09073e-68	864	72	20		
+published	pipeline_class	adjusted	rho ~ matched + la + lb + C(contrast)	0.22554	0.200908	0.250172	5.15272e-72	864	72	20	0.0471808	0.0628281
+labels	subclass	unadjusted	rho ~ matched	0.485981	0.433338	0.538624	3.57502e-73	4536	216	27		
+labels	subclass	adjusted	rho ~ matched + la + lb + C(contrast)	0.467869	0.406958	0.528779	3.19964e-51	4536	216	27	0.0751331	0.0641102
