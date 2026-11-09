@@ -1,0 +1,9 @@
+test	arm	n_pairs	observed_mean	observed_sd	null	n_perm	null_mean	null_sd	empirical_p	n_mismatched_pairs	mismatched_pair_mean	mismatched_pair_sd	frac_mismatched_pairs_ge_observed
+published	author_labels	72	0.491804	0.156357	mismatched_celltype	10000	0.25537	0.00975244	9.999e-05	1236	0.239422	0.167067	0.0736246
+published	author_labels	72	0.491804	0.156357	gene_shuffle	1000	2.81572e-05	0.00101543	0.000999001				
+published	pipeline_subclass	72	0.465346	0.152991	mismatched_celltype	10000	0.264001	0.0100053	9.999e-05	906	0.217579	0.158546	0.0662252
+published	pipeline_subclass	72	0.465346	0.152991	gene_shuffle	1000	2.87234e-05	0.000999958	0.000999001				
+published	pipeline_class	72	0.455291	0.151886	mismatched_celltype	10000	0.268796	0.00987698	9.999e-05	792	0.213605	0.15942	0.0795455
+published	pipeline_class	72	0.455291	0.151886	gene_shuffle	1000	-1.3235e-05	0.00102619	0.000999001				
+labels	subclass	216	0.826597	0.212768	mismatched_celltype	10000	0.380333	0.0136958	9.999e-05	4320	0.340616	0.295706	0.0101852
+labels	subclass	216	0.826597	0.212768	gene_shuffle	1000	9.74427e-06	0.000484398	0.000999001				

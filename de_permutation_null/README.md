@@ -1,0 +1,15 @@
+# Chance-level null for DE agreement correlations
+
+## Aim
+
+We estimated the DE agreement expected by chance (sc-manuscript DE section, Supplementary Note 8).
+
+## Methods
+
+de_permutation_null.py read the limma-voom results of psychENCODE-reanalysis/results_v2.1.2_limma and the published DEGs of Emani et al. (2024). It recomputed two sets of matched correlations and asserted that each one equalled its source table. In the first set, we correlated our moderated t statistics with the published signed Wald statistics (72 cell type × contrast pairs per arm: author labels, pipeline subclass, pipeline class). In the second, we correlated log2 fold changes from author-label DE with those from pipeline-label DE at the subclass level (216 pairs). The observed statistic was the mean ρ over matched pairs, without pooling genes or weighting.
+
+For the mismatched cell type null, we permuted within each contrast which table of the second analysis each cell type was paired with, then averaged ρ over all pairs (10,000 permutations, seed 42). We also summarized ρ over all mismatched pairs. For the gene-shuffle null, we permuted gene labels within each matched pair (1,000 permutations). Empirical p was (1 + count of null means ≥ observed) / (1 + permutations).
+
+## Results
+
+Matched means exceeded every permuted mean in both nulls (null_summary.tsv). Under the mismatched null, the mean ρ was 0.26 ± 0.01 against the published results for author labels (observed 0.49) and 0.38 ± 0.01 between author-label and pipeline-label DE (observed 0.83). Gene-shuffled means were 0.00. Mismatched cell types still correlated with a mean ρ of 0.24 against the published results and 0.34 between our two analyses (pairs.tsv). This indicates that about half of the agreement with the published results reflects disease or covariate signal shared across cell types. Permutation means are in null_means.tsv.gz. manifest.json records input and output sha256.
