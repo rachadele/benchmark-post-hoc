@@ -6,6 +6,11 @@ For each (test, arm) of pairs.tsv, OLS of per-pair Spearman rho on matched (0/1)
 by the first cell type of the pair (pairs.tsv celltype):
   unadjusted  rho ~ matched                              (coef = mean matched - mean mismatched rho)
   adjusted    rho ~ matched + la + lb + C(contrast)      la, lb = log10(median cells per donor + 1) of the two types
+Adjusted means (emmeans-style marginal means of the adjusted model): predicted rho for matched and for mismatched
+pairs at the mean la and lb of the arm's pairs, averaged with equal weight over contrasts; SE from the clustered
+covariance of that linear combination, normal 95% CI (as the coefficient CIs).
+Output rows (one per test, arm, model, group): group "matched - mismatched" holds the matched coefficient; groups
+"matched" and "mismatched" with model "adjusted_mean" hold the marginal means; model "observed_mean" the raw means.
 Cells per donor: CMC QC-masked pseudobulk cell counts (psychENCODE-reanalysis results_v2.1.2_limma/pseudobulks/
 <scheme>/ct_pseudobulks/cell_counts.tsv), median n_kept over all CMC donors with zeros included, as support() in
 psychENCODE-reanalysis/bin/de_agreement_vs_annotation.py; the author and pipeline-subclass values are asserted equal
@@ -69,17 +74,37 @@ def main():
         g["lb"] = g["compared_to"].map(lambda c: lc[side_b[(test, arm)]].get(norm(c), np.nan))
         miss = g.loc[g["la"].isna(), "celltype"].unique().tolist() + g.loc[g["lb"].isna(), "compared_to"].unique().tolist()
         assert not miss, f"{test}/{arm}: no cells per donor for {miss}"
+        base = {"test": test, "arm": arm, "n_pairs": len(g), "n_matched": int(g["matched"].sum()),
+                "n_clusters": g["celltype"].nunique()}
+        for grp, v in (("matched", g.loc[g["matched"], "rho"]), ("mismatched", g.loc[~g["matched"], "rho"])):
+            rows.append({**base, "model": "observed_mean", "group": grp, "estimate": v.mean()})
         for model, f in [("unadjusted", "rho ~ matched"), ("adjusted", "rho ~ matched + la + lb + C(contrast)")]:
             m = smf.ols(f, g).fit(cov_type="cluster", cov_kwds={"groups": g["celltype"]})
             k = "matched[T.True]"
             lo, hi = m.conf_int().loc[k]
-            rows.append({"test": test, "arm": arm, "model": model, "formula": f, "coef": m.params[k],
-                         "ci_low": lo, "ci_high": hi, "p": m.pvalues[k], "n_pairs": len(g),
-                         "n_matched": int(g["matched"].sum()), "n_clusters": g["celltype"].nunique(),
+            rows.append({**base, "model": model, "group": "matched - mismatched", "formula": f,
+                         "estimate": m.params[k], "ci_low": lo, "ci_high": hi, "p": m.pvalues[k],
                          "coef_la": m.params.get("la", np.nan), "coef_lb": m.params.get("lb", np.nan)})
+            if model != "adjusted":
+                continue
+            # marginal means: mean la, lb; contrast terms averaged over levels (reference level = 0)
+            names = m.params.index
+            levels = sorted(g["contrast"].unique())
+            for grp, mv in (("matched", 1.0), ("mismatched", 0.0)):
+                L = np.zeros(len(names))
+                L[names.get_loc("Intercept")] = 1
+                L[names.get_loc(k)] = mv
+                L[names.get_loc("la")] = g["la"].mean()
+                L[names.get_loc("lb")] = g["lb"].mean()
+                for lev in levels[1:]:
+                    L[names.get_loc(f"C(contrast)[T.{lev}]")] = 1 / len(levels)
+                est = float(L @ m.params.values)
+                se = float(np.sqrt(L @ m.cov_params().values @ L))
+                rows.append({**base, "model": "adjusted_mean", "group": grp, "formula": f, "estimate": est,
+                             "ci_low": est - 1.959964 * se, "ci_high": est + 1.959964 * se, "se": se})
     out = pd.DataFrame(rows)
     out.to_csv(f"{HERE}/matched_effect_adjusted.tsv", sep="\t", index=False, float_format="%.6g")
-    print(out[["test", "arm", "model", "coef", "ci_low", "ci_high", "p", "n_pairs", "n_matched"]].round(4).to_string(index=False))
+    print(out[["test", "arm", "model", "group", "estimate", "ci_low", "ci_high", "p", "n_pairs"]].round(4).to_string(index=False))
 
     man = json.load(open(f"{HERE}/manifest.json"))
     ins = [PAIRS, SUMMARY, *COUNTS.values()]

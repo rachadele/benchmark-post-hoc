@@ -1782,8 +1782,8 @@
  },
  "matched_effect_adjusted": {
   "script": "de_permutation_null/matched_effect_adjusted.py",
-  "script_sha256": "c379d77ba81e3f2922f438e829ee340fb9a2860546c0c1a17fcef9554ed63d64",
-  "run_at": "2026-11-09T13:18:48-07:00",
+  "script_sha256": "efd0d2f92203ebe1def2f2eae51f9a355440393c6b9d7970c01ac3ef51552bb6",
+  "run_at": "2026-11-09T13:47:00-07:00",
   "inputs": {
    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/de_permutation_null/pairs.tsv": {
     "sha256": "48c460f4be901cfcacc0ed9914a57a280c8619636a6ff7e8ca299424165dd7ac",
@@ -1791,7 +1791,7 @@
    },
    "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.1.2_limma/de_agreement_vs_annotation/celltype_summary.tsv": {
     "sha256": "502d23ca6516f8051b49631a6a22371869c99fd3b45c658db6e84df253c57e78",
-    "mtime": "2026-11-09T13:05:15.630535"
+    "mtime": "2026-11-09T13:21:07.864777"
    },
    "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.1.2_limma/pseudobulks/author/ct_pseudobulks/cell_counts.tsv": {
     "sha256": "8adc74f2ec8c1c274fb860067409792b9245abad9cae8ebbabbf9850f1b0c13e",
@@ -1807,7 +1807,7 @@
    }
   },
   "outputs": {
-   "matched_effect_adjusted.tsv": "7c967bdec17158e80fa32f8fbc30c5fe3ae4193b477ee9f7b36fd98db1387b7c"
+   "matched_effect_adjusted.tsv": "1ebcb8d619c23cc865d1d9439b16bad40ffdd2a2ca16458c12daf1f396b248a9"
   }
  }
 }
