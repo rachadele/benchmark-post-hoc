@@ -21,4 +21,4 @@ it5n moved cells from other types to L2/3-6 IT in RF and, to a lesser extent, Se
 it5n_vs_base_by_type.png (it5n_vs_base_by_type.py; manifest_it5n_vs_base_by_type.json):
 Change in subclass F1 (it5n minus baseline) per author cell type in two mouse queries (GSE124952 PFC, 15 samples; GSE185454 hippocampus, four samples), per-sample means averaged over three references, cutoff 0.
 In A, colour gives the change by classifier and N, printed where |ΔF1| >= 0.05, parentheses give mean cells per sample, and n/a marks an author label with no it5n score. In B, hollow (baseline) and filled (it5n) points give the share of each type's cells called L2/3-6 IT at N = 500, coloured by classifier.
-it5n increased kNN cortical glutamatergic F1 at every N, whereas RF decreased DG F1 at every N as DG cells moved to L2/3-6 IT. Seurat decreased CA3 and CA1-ProS at N = 50 and 100, a result from four hippocampal samples.
+it5n increased kNN cortical glutamatergic F1 at every N, whereas RF decreased DG F1 at every N as DG cells moved to L2/3-6 IT. Seurat decreased CA3 F1 at N = 50 and 100 and CA1-ProS F1 at N = 50, a result from four hippocampal samples.
