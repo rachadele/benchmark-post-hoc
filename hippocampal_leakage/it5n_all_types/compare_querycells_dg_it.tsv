@@ -1,0 +1,7 @@
+N	method	dg_to_it_baseline_q100	dg_to_it_it5n_q100	dg_to_it_baseline_q500	dg_to_it_it5n_q500
+100	scvi_knn	0.0125	0.0617	0.0100	0.0768
+100	scvi_rf	0.0891	0.5075	0.1156	0.5462
+100	seurat	0.0070	0.0281	0.0017	0.0217
+500	scvi_knn	0.0168	0.0257	0.0103	0.0428
+500	scvi_rf	0.1179	0.3912	0.1398	0.4451
+500	seurat	0.0099	0.0056	0.0079	0.0107
