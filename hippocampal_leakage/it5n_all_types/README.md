@@ -18,7 +18,9 @@ it5n moved cells from other types to L2/3-6 IT in RF and, to a lesser extent, Se
 
 ## Figure
 
-it5n_vs_base_by_type.png (it5n_vs_base_by_type.py; manifest_it5n_vs_base_by_type.json):
+it5n_vs_base_by_type.png (it5n_vs_base_by_type.py; manifest_it5n_vs_base_by_type.json; tests in it5n_vs_base_by_type_wilcoxon.tsv):
 Per-sample subclass F1 (mean over three references) at N = 500 for baseline and it5n, by author cell type and classifier, in GSE124952 PFC (15 samples) and GSE185454 hippocampus (four samples), cutoff 0.
-Hollow boxes show baseline and filled boxes it5n, with one grey point per sample; parentheses give mean cells per sample, and Hippocampal glutamatergic is omitted because it5n gave it no score.
-it5n increased kNN cortical glutamatergic F1 and decreased RF DG F1, whereas other types changed little at N = 500 (the Seurat CA3 and CA1-ProS decreases occurred only at N = 50 and 100; metrics_base_vs_it5n.tsv).
+Hollow boxes show baseline and filled boxes it5n, with one grey point per sample; parentheses give mean cells per sample. Asterisks mark paired Wilcoxon signed-rank tests with Benjamini-Hochberg q < 0.05 (*), < 0.01 (**) or < 0.001 (***) over all 45 tests. With four samples the smallest exact two-sided p is 0.125, so no hippocampal row can reach significance. Hippocampal glutamatergic is omitted because it5n gave it no score.
+it5n increased cortical glutamatergic F1 for kNN and RF (q = 0.001 each), whereas no other PFC type changed significantly (the Seurat CA3 and CA1-ProS decreases occurred only at N = 50 and 100; metrics_base_vs_it5n.tsv).
+
+In the hippocampus, median per-sample differences (it5n minus baseline) were -0.22 for RF DG, -0.04 to -0.05 for RF CA1-ProS, CA3 and oligodendrocytes, -0.02 for kNN CA3 and +0.05 for Seurat CA1-ProS. All other hippocampal rows were within 0.02 of zero (it5n_vs_base_by_type_wilcoxon.tsv).
