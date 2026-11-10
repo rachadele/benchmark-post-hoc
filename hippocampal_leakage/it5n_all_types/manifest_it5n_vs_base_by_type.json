@@ -1,48 +1,75 @@
 {
- "generated": "2026-11-10T18:22:37.303669+00:00",
+ "generated": "2026-11-10T19:20:51.746750+00:00",
  "script": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type.py": "6a9b26ebc984f4885564dd2a9f280517a60b16ac09daaabfcad547e701b2c37b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type.py": "43c8da0c616a8adca449189dda78bb402e2bb32893b9c97f86950225c7484911",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
  },
  "data_version": {
-  "census_version": "2024-07-01",
-  "baseline_run": "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28",
-  "it5n_run": "/cosmos/data/nextflow-eval-pipeline/results/fine_type_pilot_2026-11-09/score/it5n",
-  "baseline_predict_code": "annotation-benchmark 7f62bc6",
-  "pilot_manifest": "/cosmos/data/nextflow-eval-pipeline/results/fine_type_pilot_2026-11-09/manifest.json",
-  "pilot_manifest_sha256": "02bfc6909e752abb6dfe84fe8086a04a0f11b4c81b09b451ff6d28c9921c7e0b"
+  "query_cells_100": {
+   "census_version": "2024-07-01",
+   "baseline_run": "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28",
+   "it5n_run": "/cosmos/data/nextflow-eval-pipeline/results/fine_type_pilot_2026-11-09/score/it5n",
+   "baseline_predict_code": "annotation-benchmark 7f62bc6",
+   "pilot_manifest": "/cosmos/data/nextflow-eval-pipeline/results/fine_type_pilot_2026-11-09/manifest.json",
+   "pilot_manifest_sha256": "02bfc6909e752abb6dfe84fe8086a04a0f11b4c81b09b451ff6d28c9921c7e0b"
+  },
+  "query_cells_500": {
+   "census_version": "2024-07-01",
+   "run": "/cosmos/data/nextflow-eval-pipeline/results/it5n_query_cells_2026-11-10",
+   "subsample_query": 500,
+   "run_manifest": "/cosmos/data/nextflow-eval-pipeline/results/it5n_query_cells_2026-11-10/manifest.json",
+   "run_manifest_sha256": "27f5ace51fdf06e072ca6398ea41bb6b784e7b5561b3ad7c2fafc76b74cde3b9",
+   "predict_code": "annotation-benchmark c7422c6 (bin scripts, unmodified)"
+  }
  },
  "ingest_timestamps": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/per_sample_metrics.tsv.gz": "2026-11-10T18:06:26.440634+00:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/metrics_base_vs_it5n.tsv": "2026-11-10T18:06:26.647647+00:00",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "2026-10-29T19:19:17.529655+00:00"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/per_sample_metrics_querycells.tsv.gz": "2026-11-10T19:09:52.691310+00:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/metrics_base_vs_it5n_querycells.tsv": "2026-11-10T19:09:52.881322+00:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "2026-10-29T19:19:17.529655+00:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/manifest.json": "2026-11-10T18:06:26.952667+00:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/manifest_querycells.json": "2026-11-10T19:09:53.703374+00:00"
  },
  "inputs_sha256": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/per_sample_metrics.tsv.gz": "1a0ec2ec86b213dc2d0d72a3d746ba0d4539c798cc7363979821aecf3e33bf19",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/metrics_base_vs_it5n.tsv": "bc78d658b991d3c67156d07839c278618f8982031a84595a3f0098936272a7fe",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/per_sample_metrics_querycells.tsv.gz": "55110135ff1b98c5dea84556690a119730547daa49bfb797b369fccb74064c06",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/metrics_base_vs_it5n_querycells.tsv": "5125f712c9031c0ba9ab353edb533a0d37d726bcf228158c5664769e19be5937",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
  },
- "upstream_manifest_sha256": "c3bfbcc7045c92b5f374b30f1428d038ce7888365149db8c870d3d55a0df7bb7",
+ "upstream_manifests_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/manifest.json": "c3bfbcc7045c92b5f374b30f1428d038ce7888365149db8c870d3d55a0df7bb7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/manifest_querycells.json": "e4a241073668bd0f65396b88c3ee0fa68931a49516cb5d75811955e4d219d028"
+ },
  "params": {
   "N": 500,
+  "query_cells": [
+   100,
+   500
+  ],
   "key": "subclass",
   "reference_averaging": "mean over 3 references within sample",
   "n_samples": {
    "GSE124952": 15,
    "GSE185454": 4
   },
-  "max_dev_vs_metrics_table": 4.781818181820441e-05,
-  "test": "scipy.stats.wilcoxon paired by sample, two-sided, default zero_method; BH over all tests"
+  "max_dev_vs_metrics_table": {
+   "100": 4.781818181820441e-05,
+   "500": 4.783333333335804e-05
+  },
+  "row_label_counts": "mean cells per sample at 100 / 500 query cells (baseline support)",
+  "test": "scipy.stats.wilcoxon paired by sample, two-sided, default zero_method; BH within each query size"
  },
  "outputs": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type.png": "2aaa6a81a20c18a65e35562eef8f55eaeca242a1c4e5e2a5ceb72d58b630fdae",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type_layout_qa.json": "0d50eca135c11cb63404b930b99399872d41ff7aebe2cbcd365ab241af668a5b",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type_wilcoxon.tsv": "1f21cbcce105ef66e218a6c3988fe9c14c64e1dcab8fde29366e46d0419e6a87"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type.png": "211ac4ee0b39fe41dde3b00cb3d41ff5aafc1815848c568fd837d153fbcb5aaf",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type_layout_qa.json": "a69313eb3a5a715fb335ef1436ec73fe3d2749e49fca8e11f3d700328d33f493",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/it5n_vs_base_by_type_wilcoxon.tsv": "226d620e768f526350d5cb7f3d0c18a0121e1f7abccc32273a792242bd23f71a"
  },
  "layout_qa": {
-  "n_text": 34,
+  "n_text": 39,
   "width_mm": 183.0,
-  "height_mm": 175.0,
+  "height_mm": 235.0,
   "failures": []
  }
 }
