@@ -7,7 +7,10 @@ over the three references within each sample, the same reference averaging as me
 sc-annotation-pipeline subsample_ref default. Paired Wilcoxon signed-rank per row (BH q) in it5n_vs_base_by_type_wilcoxon.tsv. One facet per classifier; rows are author cell types by query.
 
 Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python it5n_vs_base_by_type.py
+500-query-cells rerun: add --per_sample per_sample_metrics_querycells.tsv.gz --metrics metrics_base_vs_it5n_querycells.tsv
+  --upstream_manifest manifest_querycells.json --suffix _querycells
 """
+import argparse
 import hashlib
 import json
 import sys
@@ -24,17 +27,24 @@ sys.path.insert(0, str(HERE.parent.parent))
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 
-N = 500  # sc-annotation-pipeline-rachel-dev/nextflow.config subsample_ref
+ap = argparse.ArgumentParser()
+ap.add_argument("--per_sample", default=str(HERE / "per_sample_metrics.tsv.gz"))
+ap.add_argument("--metrics", default=str(HERE / "metrics_base_vs_it5n.tsv"))
+ap.add_argument("--upstream_manifest", default=str(HERE / "manifest.json"))
+ap.add_argument("--suffix", default="", help="appended to every output file name")
+ap.add_argument("--N", type=int, default=500)  # sc-annotation-pipeline-rachel-dev/nextflow.config subsample_ref
+args = ap.parse_args()
+N = args.N
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 STUDIES = {"GSE124952": "PFC", "GSE185454": "Hippocampus"}
 SCHEMES = ["baseline", "it5n"]
 SHORT = {"Cortical glutamatergic": "Cortical glut.", "Oligodendrocyte": "Oligodendro."}
-INPUTS = [HERE / "per_sample_metrics.tsv.gz", HERE / "metrics_base_vs_it5n.tsv",
-          HERE.parent.parent / "manuscript_palette.tsv"]
-PNG = HERE / "it5n_vs_base_by_type.png"
-QA = HERE / "it5n_vs_base_by_type_layout_qa.json"
-TESTS = HERE / "it5n_vs_base_by_type_wilcoxon.tsv"
-MANIFEST = HERE / "manifest_it5n_vs_base_by_type.json"
+INPUTS = [Path(args.per_sample), Path(args.metrics), HERE.parent.parent / "manuscript_palette.tsv"]
+UPSTREAM = Path(args.upstream_manifest)
+PNG = HERE / f"it5n_vs_base_by_type{args.suffix}.png"
+QA = HERE / f"it5n_vs_base_by_type{args.suffix}_layout_qa.json"
+TESTS = HERE / f"it5n_vs_base_by_type{args.suffix}_wilcoxon.tsv"
+MANIFEST = HERE / f"manifest_it5n_vs_base_by_type{args.suffix}.json"
 
 
 def sha(p):
@@ -128,7 +138,7 @@ fig.legend(handles=[Patch(facecolor="white", edgecolor="#404040", label="baselin
            loc="upper center", bbox_to_anchor=(0.6, 1.0), ncol=2, columnspacing=1.2)
 qa = fs.save(fig, PNG, qa_json=QA, title_axes=list(axes))
 
-up = json.loads((HERE / "manifest.json").read_text())
+up = json.loads(UPSTREAM.read_text())
 man = {"generated": datetime.now(timezone.utc).isoformat(),
        "script": {str(Path(__file__).resolve()): sha(__file__), str(HERE.parent.parent / "figstyle.py"):
                   sha(HERE.parent.parent / "figstyle.py")},
@@ -136,7 +146,7 @@ man = {"generated": datetime.now(timezone.utc).isoformat(),
        "ingest_timestamps": {str(p): datetime.fromtimestamp(p.stat().st_mtime, timezone.utc).isoformat()
                              for p in INPUTS},
        "inputs_sha256": {str(p): sha(p) for p in INPUTS},
-       "upstream_manifest_sha256": sha(HERE / "manifest.json"),
+       "upstream_manifest": str(UPSTREAM), "upstream_manifest_sha256": sha(UPSTREAM),
        "params": {"N": N, "key": "subclass", "reference_averaging": "mean over 3 references within sample",
                   "n_samples": {k: int(v) for k, v in nsamp.items()},
                   "max_dev_vs_metrics_table": max_dev,
