@@ -1,0 +1,11 @@
+{
+ "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/querycells_100_vs_500.png",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage/it5n_all_types/compare_querycells.tsv": "b35f40536ab7a24448f505bebae1b1fcc49ae7bac78a5ff6b3324bffb1c23b25"
+ },
+ "script_sha256": "c1fddfaaa7d9bdfdb8957aa79328fdc0f27140115de46b148914b127bec4231e",
+ "data_version": "it5n_query_cells_2026-11-10 vs fine_type_pilot_2026-11-09",
+ "created": "2026-11-10T19:15:28.490704+00:00",
+ "n_points": 90,
+ "labelled_abs_change_ge": 0.05
+}
