@@ -1,0 +1,17 @@
+label	f1_mean_per_sample	f1_n_samples
+Astrocyte	1.000	64
+Chandelier	1.000	27
+Endothelial	1.000	26
+GABAergic	1.000	52
+L2/3-6 IT	0.787	63
+L5 ET	0.096	61
+L5/6 NP	0.000	54
+L6b	0.639	57
+Microglia	0.961	62
+OPC	1.000	64
+Oligodendrocyte	1.000	66
+PVALB	0.907	53
+SST	0.961	49
+T Cell	1.000	6
+VIP	1.000	44
+Vascular	1.000	20

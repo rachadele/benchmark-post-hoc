@@ -1,0 +1,48 @@
+{
+ "study": "GSE180928.1",
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/check_study.py",
+ "script_sha256": "05873d4920f0edb038973bb2f3413f3776cf5693eff242eef88e64eaa355599e",
+ "data_version": "census 2024-07-01; predictions knn-and-ma-et-al scvi_rf ref_500 cutoff_0 whole_cortex; evaluation_summary homo_sapiens_three_classifier_cmc_only; Gemma h5ads all_homo_sapiens_samples",
+ "timestamp": "2026-11-19T14:35:36-07:00",
+ "min_cells_per_sample_cluster": 3,
+ "missing_markers": [],
+ "input_mtimes": {
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE180928.1_relabel.tsv": "2026-10-02T11:30:30-07:00",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "2026-11-06T18:00:17-07:00"
+ },
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE180928.1_relabel.tsv": "4e5f112dcfc336f6794e3943d2b70446c6176d95a952ea73f506cc179a6f8782",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "be99e576e530aadfc088c1447801843cd8aa01fdf4523df8e02d66f8b17d40b0",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343061_H5493Cin/predicted_meta/GSE180928.1_1343061_H5493Cin_whole_cortex.predictions.0.0.tsv.gz": "dfd0ac480b10e03817983aac045ab96fceaecca3de6a20924d80f2c4a801d1db",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343062_C5382Cin/predicted_meta/GSE180928.1_1343062_C5382Cin_whole_cortex.predictions.0.0.tsv.gz": "7cfd7892e760e26a4f56a8b446b52e28babfc93e76f180d4c789a68751108dd4",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343063_H4161Cin/predicted_meta/GSE180928.1_1343063_H4161Cin_whole_cortex.predictions.0.0.tsv.gz": "cab1d3e0fe1f41b4a30eee7e4cbf0e85323242b445ad22efba289a8813b53c0c",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343064_C5596Cin/predicted_meta/GSE180928.1_1343064_C5596Cin_whole_cortex.predictions.0.0.tsv.gz": "2c9088bd030baf8f44572b89801d4b54ac747bbe9a243a031dad74f95895b1b3",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343065_H5109Cin/predicted_meta/GSE180928.1_1343065_H5109Cin_whole_cortex.predictions.0.0.tsv.gz": "37acb550abf0057bd0719e8c0bcfab955e1917fd2256d2b956239420a9d58203",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343066_C5404Cin/predicted_meta/GSE180928.1_1343066_C5404Cin_whole_cortex.predictions.0.0.tsv.gz": "fc6319bb42047d3af557ce1dfbe578214b8369042aaade742ea612186c95e6a8",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343067_H5608Cin/predicted_meta/GSE180928.1_1343067_H5608Cin_whole_cortex.predictions.0.0.tsv.gz": "0bb66d4349d1afabd5929e397a07de9dc08b05b252c0eb509f79b863c8ea1bb7",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343068_C5227Cin/predicted_meta/GSE180928.1_1343068_C5227Cin_whole_cortex.predictions.0.0.tsv.gz": "fc1f3ca2438e61bf7804f293ca6ead324ab3f39bd526cecc864ce0727ec6fe7b",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343069_H5263Cin/predicted_meta/GSE180928.1_1343069_H5263Cin_whole_cortex.predictions.0.0.tsv.gz": "e85f760e3e16fcb3cc07a4ff54e2a49485f83ab4e9ccf1dee14abbb8024c6e38",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343070_H5286Cin/predicted_meta/GSE180928.1_1343070_H5286Cin_whole_cortex.predictions.0.0.tsv.gz": "7d8ed827bfb464624ae141e421b760777cc0c06a59ee04c99f81860680180154",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343071_C5700Cin/predicted_meta/GSE180928.1_1343071_C5700Cin_whole_cortex.predictions.0.0.tsv.gz": "7305b7e90c451ca2ef29e78a1a50ba54006a582e8dce7b7c433067bafb776c6f",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE180928.1/whole_cortex/GSE180928.1_1343072_H5575Cin/predicted_meta/GSE180928.1_1343072_H5575Cin_whole_cortex.predictions.0.0.tsv.gz": "d3f6c97fe89f475ee9e108091a707b394ed78fa9f22d73bce9446fd190a63d4c",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343061_H5493Cin.h5ad": "1112ecd501052d51514a57b972b40c953a334c5dd6178fdc613cba55557128fd",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343062_C5382Cin.h5ad": "58280ffccbd3544773e20d92b29b2f2b85785298513371662a30c48f0e963b0e",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343063_H4161Cin.h5ad": "aec3fdb4bb2d1a3c8139696a538e4a0de7eed9fad7472649bfc198659f404397",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343064_C5596Cin.h5ad": "e0bb822d1b25e6bcbd15a24be1b803b969ba15e8e3758ddd9fce5d5100a87351",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343065_H5109Cin.h5ad": "31f747fe606332e0d2224f3a7fa1dccc734836816751dd6e799e247d072bcc99",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343066_C5404Cin.h5ad": "be7f9e9fcb8f860ba3a46480dcfdacf2368b48f13f209096776a5f3822648515",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343067_H5608Cin.h5ad": "4a7a4c09e76f8e4712b41d5158fe751b8668f15ba8d6b87b57d8ef10270d4513",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343068_C5227Cin.h5ad": "4ba933e1747806f803a15d5cbe7714356d9a64e332e4381fac37d182bf951db7",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343069_H5263Cin.h5ad": "a24aa766a2f0d1f67b43a9c9f530dd240f6fd654dff528c616816e51a4d6b690",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343070_H5286Cin.h5ad": "13f8be1c88e9a00783dd0f9dd4e15e703690336af231813aae2c25bfdb9e6e3b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343071_C5700Cin.h5ad": "63e11fbb44cc35805f3b6ad03b81b45d4ec0c2efd854a8e287b01233a395da9b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343072_H5575Cin.h5ad": "57ad7cec223dbe8f82f24100a0d86fae1b268367fb08cacb8eb7067a32a8c0b9"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE180928.1/mapping_table.tsv": "c880f2a330ae6fdb089e59812c5ac3a956aedf316ea7c89a8fd6ba1f3765b9dc",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE180928.1/prediction_shares_long.tsv": "dcb13e4bb94e07d1a823b4162080e2ca79fe310e453ebce8cb77e96f344b9781",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE180928.1/f1_whole_cortex_scvi_rf.tsv": "ca623132474f246ce6f3597302b0715536650aee8c8d062d4897b37bb28185a0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE180928.1/markers_per_sample.tsv": "a850a8863ff0e7b43f87f49c79fff65602f723574b1241093684033963bd1fa7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE180928.1/markers_mean_over_samples.tsv": "4284ec2dd36d23d4e1ecf3ba5bb0a3457ca74cfa6a6b06d78a167f4d6e244209"
+ }
+}

@@ -1,0 +1,13 @@
+label	f1_mean_per_sample	f1_n_samples
+Astrocyte	0.831	12
+Endothelial	0.000	10
+GABAergic	0.617	12
+Glutamatergic	0.661	12
+L2/3-6 IT	0.811	8
+L5 ET	0.000	8
+Microglia	0.551	8
+OPC	0.701	10
+Oligodendrocyte	0.829	12
+PVALB	0.250	4
+SST	0.933	3
+Vascular	0.000	7

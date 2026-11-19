@@ -1,0 +1,29 @@
+cell_type	predicted_subclass	mean_share_per_sample	pooled_share
+Astrocyte	Astrocyte	1.0000	1.0000
+Endothelial	Endothelial	1.0000	1.0000
+Ex.L2_L3	L2/3-6 IT	1.0000	1.0000
+Ex.L3_L5	Immune	0.0015	0.0030
+Ex.L3_L5	L2/3-6 IT	0.9985	0.9970
+Ex.L5	L2/3-6 IT	0.9942	0.9966
+Ex.L5	L5 ET	0.0058	0.0034
+Ex.L5_L6	L2/3-6 IT	1.0000	1.0000
+Ex.L5b_UMN_CT	L5/6 NP	1.0000	1.0000
+Ex.L5b_UMN_PT	L5 ET	1.0000	1.0000
+Ex.L6b	L6 CT	0.4439	0.4254
+Ex.L6b	L6b	0.5561	0.5746
+Fibroblast	Vascular	1.0000	1.0000
+In.5HT3aR_VIPneg	GABAergic	1.0000	1.0000
+In.5HT3aR_VIPpos	VIP	1.0000	1.0000
+In.Basket_PVALB	PVALB	0.9050	0.9524
+In.Basket_PVALB	SST	0.0950	0.0476
+In.Chandelier_PVALB	Chandelier	1.0000	1.0000
+In.Rosehip	GABAergic	1.0000	1.0000
+In.SST_NPYneg	PVALB	0.0186	0.0310
+In.SST_NPYneg	SST	0.9814	0.9690
+In.SST_NPYpos	SST	1.0000	1.0000
+Microglia	Immune	0.0597	0.0652
+Microglia	Microglia	0.9403	0.9348
+Mural	Vascular	1.0000	1.0000
+OPC	OPC	1.0000	1.0000
+Oligodendrocyte	Oligodendrocyte	1.0000	1.0000
+T_Cell	T Cell	1.0000	1.0000

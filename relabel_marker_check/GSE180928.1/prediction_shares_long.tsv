@@ -1,0 +1,93 @@
+cell_type	predicted_subclass	mean_share_per_sample	pooled_share
+Astro_1	Astrocyte	0.8967	0.8000
+Astro_1	Glutamatergic	0.0250	0.0400
+Astro_1	Vascular	0.0783	0.1600
+Astro_2	Astrocyte	0.7381	0.7209
+Astro_2	Glutamatergic	0.1528	0.1395
+Astro_2	Oligodendrocyte	0.0466	0.0698
+Astro_2	Vascular	0.0625	0.0698
+Astro_3	Vascular	1.0000	1.0000
+Astro_4	Astrocyte	0.9173	0.8077
+Astro_4	Glutamatergic	0.0489	0.1154
+Astro_4	Immune	0.0104	0.0256
+Astro_4	Vascular	0.0234	0.0513
+Endothelial	Astrocyte	0.0341	0.0625
+Endothelial	L2/3-6 IT	0.0882	0.1250
+Endothelial	Macrophage	0.0091	0.0312
+Endothelial	Oligodendrocyte	0.8395	0.7188
+Endothelial	SMC	0.0291	0.0625
+Ependymal_1	Astrocyte	0.2222	0.4000
+Ependymal_1	GABAergic	0.3333	0.2000
+Ependymal_1	Glutamatergic	0.4444	0.4000
+Ependymal_2	Astrocyte	0.9583	0.9091
+Ependymal_2	Oligodendrocyte	0.0417	0.0909
+GABA_CCK	GABAergic	1.0000	1.0000
+GABA_CRH	GABAergic	0.5000	0.5000
+GABA_CRH	Glutamatergic	0.5000	0.5000
+GABA_NPY	GABAergic	1.0000	1.0000
+GABA_PVALB_GRIK3	L2/3-6 IT	0.1250	0.1667
+GABA_PVALB_GRIK3	Microglia	0.3750	0.3333
+GABA_PVALB_GRIK3	PVALB	0.2500	0.1667
+GABA_PVALB_GRIK3	deep layer non-IT	0.2500	0.3333
+GABA_SST_RSPO3	L2/3-6 IT	0.1111	0.1667
+GABA_SST_RSPO3	SST	0.8889	0.8333
+Glut_CTGF	Glutamatergic	1.0000	1.0000
+Glut_CUX2	L2/3-6 IT	0.9922	0.9859
+Glut_CUX2	deep layer non-IT	0.0078	0.0141
+Glut_EYA1	GABAergic	0.1689	0.0923
+Glut_EYA1	Glutamatergic	0.8311	0.9077
+Glut_GUCY1B3	GABAergic	0.0208	0.0267
+Glut_GUCY1B3	Glutamatergic	0.9792	0.9733
+Glut_HTR2C	Glutamatergic	1.0000	1.0000
+Glut_NWD2	Glutamatergic	0.7758	0.8293
+Glut_NWD2	Non-neuron	0.2242	0.1707
+Glut_RORB	L2/3-6 IT	1.0000	1.0000
+Glut_SEMA3E	L2/3-6 IT	0.5021	0.4571
+Glut_SEMA3E	L6 CT	0.3187	0.3143
+Glut_SEMA3E	L6b	0.1333	0.1714
+Glut_SEMA3E	Microglia	0.0458	0.0571
+Glut_THEMIS	L2/3-6 IT	1.0000	1.0000
+Microglia_1	Glutamatergic	0.1000	0.1176
+Microglia_1	Immune	0.3552	0.4118
+Microglia_1	Microglia	0.5292	0.4412
+Microglia_1	Vascular	0.0156	0.0294
+N_ex5	Glutamatergic	1.0000	1.0000
+N_inh1_D1	GABAergic	0.5000	0.5000
+N_inh1_D1	Non-neuron	0.5000	0.5000
+N_inh2	GABAergic	1.0000	1.0000
+N_inh3_D1	GABAergic	0.7000	0.6250
+N_inh3_D1	Glutamatergic	0.3000	0.3750
+N_inh4	GABAergic	0.1131	0.1386
+N_inh4	Glutamatergic	0.8308	0.8218
+N_inh4	Non-neuron	0.0561	0.0396
+N_inh5_NPY	GABAergic	0.7508	0.7463
+N_inh5_NPY	Glutamatergic	0.1712	0.1791
+N_inh5_NPY	Non-neuron	0.0780	0.0746
+N_inh6	GABAergic	0.1667	0.2500
+N_inh6	Glutamatergic	0.5000	0.5000
+N_inh6	Non-neuron	0.3333	0.2500
+N_inh7	GABAergic	0.3333	0.3333
+N_inh7	Glutamatergic	0.6667	0.6667
+N_inh8_D1	Glutamatergic	1.0000	1.0000
+oligo_1	Glutamatergic	0.0264	0.0429
+oligo_1	OPC	0.0175	0.0286
+oligo_1	Oligodendrocyte	0.9457	0.9143
+oligo_1	Vascular	0.0104	0.0143
+oligo_2	GABAergic	0.0833	0.0238
+oligo_2	Oligodendrocyte	0.8750	0.9524
+oligo_2	Vascular	0.0417	0.0238
+oligo_3	Glutamatergic	0.1071	0.2069
+oligo_3	Immune	0.0179	0.0345
+oligo_3	Oligodendrocyte	0.8750	0.7586
+oligo_4	Oligodendrocyte	1.0000	1.0000
+oligo_5	Astrocyte	0.0833	0.0833
+oligo_5	Glutamatergic	0.0833	0.0833
+oligo_5	OPC	0.8333	0.8333
+oligo_6	OPC	1.0000	1.0000
+oligo_7	GABAergic	0.0597	0.0714
+oligo_7	Glutamatergic	0.2419	0.3571
+oligo_7	Immune	0.0444	0.0476
+oligo_7	OPC	0.3784	0.3571
+oligo_7	Oligodendrocyte	0.2000	0.0238
+oligo_7	Vascular	0.0756	0.1429
+oligo_8	Oligodendrocyte	1.0000	1.0000
