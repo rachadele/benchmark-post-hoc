@@ -10,7 +10,9 @@ B  For each author type missing from at least one reference, the percent of its 
    the top two labels are named if they hold at least MIN_SEG percent; grey is every other predicted label
    (at threshold 0 no cell is unknown, so grey holds no unknown calls).
 
-Writes the PNG given by --png (default: sc-manuscript/assets/images/drafts/figS5_combined.png) and manifest.json here.
+Writes the PNG given by --png (default at ref 100: sc-manuscript/assets/images/drafts/figS5_combined.png; otherwise
+<out_dir>/fig_note6_combined.png) and manifest.json in --out_dir (default here). --ref_size N reads ranking rows with
+subsample_ref N and absent_type_destinations/ref<N>/destinations.tsv.
 """
 import argparse, hashlib, json, sys
 from datetime import datetime
@@ -78,13 +80,28 @@ def text_color(hexcol):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--png", type=Path, default=DEFAULT_PNG)
+    p.add_argument("--png", type=Path, default=None,
+                   help="output PNG; default sc-manuscript drafts/figS5_combined.png at ref 100, <out_dir>/fig_note6_combined.png otherwise")
+    p.add_argument("--ref_size", type=int, default=100, help="reference cells per type; default 100")
+    p.add_argument("--out_dir", type=Path, default=HERE,
+                   help="folder for manifest.json and fig_layout_qa.json; default this script's folder")
     a = p.parse_args()
+    global DEST, DATA_VERSION
+    if a.ref_size != 100:
+        # destinations from absent_type_destinations.py --ref_size N --out_dir ref<N> (cutoff column, use 0)
+        DEST = BPH / f"absent_type_destinations/ref{a.ref_size}/destinations.tsv"
+        DATA_VERSION = DATA_VERSION.replace("100 reference cells", f"{a.ref_size} reference cells")
+    if a.png is None:
+        a.png = DEFAULT_PNG if a.ref_size == 100 else a.out_dir / "fig_note6_combined.png"
+    assert a.ref_size == 100 or "sc-manuscript" not in str(a.png.resolve()), "non-default ref size must not write to sc-manuscript"
+    a.out_dir.mkdir(parents=True, exist_ok=True)
 
     rk = pd.concat([pd.read_csv(RANK_HS, sep="\t").query("organism == 'homo_sapiens'"),
                     pd.read_csv(RANK_MM, sep="\t")])
-    rk = rk[(rk.key == "subclass") & (rk.subsample_ref == 100) & rk.scheme.isin(["baseline", "penalized"])]
+    rk = rk[(rk.key == "subclass") & (rk.subsample_ref == a.ref_size) & rk.scheme.isin(["baseline", "penalized"])]
     dest = pd.read_csv(DEST, sep="\t")
+    if "cutoff" in dest:
+        dest = dest[dest.cutoff == 0].drop(columns="cutoff")
 
     W, H = fs.FULL_W, 140 * fs.MM
     fig = plt.figure(figsize=(W, H))
@@ -119,8 +136,12 @@ def main():
         ax.set_ylim(len(order) - 0.5, -0.5)
         ax.set_yticks(range(len(order)), [REF_NAMES[x] for x in order])
         ax.tick_params(axis="y", length=0)
-        ax.set_xlim(0.69, 0.94)
-        ax.set_xticks([0.7, 0.8, 0.9])
+        # 0.69 to 0.94 holds every 100-cell value; widen only when a value falls outside (e.g. 500-cell Seurat DFC)
+        vmin, vmax = rk.mean_macro_f1.min(), rk.mean_macro_f1.max()
+        xlo = 0.69 if vmin >= 0.69 else vmin - 0.015
+        xhi = 0.94 if vmax <= 0.94 else vmax + 0.01
+        ax.set_xlim(xlo, xhi)
+        ax.set_xticks([t for t in (0.6, 0.7, 0.8, 0.9) if xlo <= t <= xhi])
         ax.grid(axis="x", lw=0.5, alpha=0.35)
         ax.text(-0.02, 1.0, "Human" if org == "homo_sapiens" else "Mouse", transform=ax.transAxes,
                 ha="right", va="bottom", fontsize=fs.TXT, fontweight="bold")
@@ -197,13 +218,15 @@ def main():
     fs.letter(fig, 0.02, H - 0.36, "A")
     fs.letter(fig, axB_left - 1.2, H - 0.36, "B")
     a.png.parent.mkdir(parents=True, exist_ok=True)
-    qa = fs.save(fig, a.png, qa_json=HERE / "fig_layout_qa.json", title_axes=axesA + axesB)
+    qa = fs.save(fig, a.png, qa_json=a.out_dir / "fig_layout_qa.json", title_axes=axesA + axesB)
     me = Path(__file__).resolve()
     ins = [RANK_HS, RANK_MM, DEST, BPH / "figstyle.py", BPH / "manuscript_palette.tsv"]
     json.dump({"script": str(me), "script_sha256": sha256(me), "command": " ".join(sys.argv),
                "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"), "data_version": DATA_VERSION,
-               "inputs_sha256": {str(f): sha256(f) for f in ins}, "output": str(a.png), "output_sha256": sha256(a.png),
-               "layout_qa": qa}, open(HERE / "manifest.json", "w"), indent=1)
+               "inputs_sha256": {str(f): sha256(f) for f in ins},
+               "inputs_ingested": {str(f): datetime.fromtimestamp(f.stat().st_mtime).astimezone().isoformat(timespec="seconds")
+                                   for f in ins}, "output": str(a.png), "output_sha256": sha256(a.png),
+               "layout_qa": qa}, open(a.out_dir / "manifest.json", "w"), indent=1)
 
 
 if __name__ == "__main__":
