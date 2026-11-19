@@ -7,10 +7,17 @@ author_unlabeled cells dropped.
 
 Rows: study x author cell type, whole_cortex reference (s5_calls.tsv, from s5_calls.py).
 A: per-sample percent of cells called a hippocampal subclass, by method (samples with >= 3 cells of the type).
-B: hippocampal calls split by predicted subclass (percent of the row's hippocampal calls), one
-   column per method.
-C: median top probability of hippocampal calls (filled) vs other cells of the row (open), per method (open
-   only where the method made no hippocampal call).
+B: hippocampal calls split by predicted subclass: per sample, percent of that sample's hippocampal calls; then
+   the mean over samples with >= 1 hippocampal call. One column per method.
+C: median top probability of hippocampal calls (filled) vs other cells of the row (open), per method: median per
+   sample, then the mean over samples with >= 1 such cell (open only where the method made no hippocampal call).
+D: fraction of cortical excitatory cells called hippocampal vs cortical glutamatergic F1 (leakage_vs_f1.tsv), one point
+   per study x reference x subsample x classifier x cutoff, studies D_STUDIES (only GSE124952 and GSE181021.2 have
+   cortical excitatory author labels); colour classifier, filled cutoff 0, open cutoff 0.5; Pearson r over all points.
+E: fraction of GSE185454 hippocampal excitatory cells called cortical vs hippocampal glutamatergic F1, same points,
+   colour reference (the MOp atlas has no hippocampal types, so its F1 is undefined and it drops out).
+Row labels: mean cells per sample (all samples of the study with cells of that author type).
+Cells are never pooled across samples for plotted values; pooled values stay in fig_s5_values.tsv for comparison.
 The earlier panels (author-group percents over references, QC comparisons, per-sample excitatory percents) are no
 longer drawn; their numbers stay in fig_s5_values.tsv (panels "groups", "qc", "samples") because Note 7 quotes them.
 
@@ -74,6 +81,13 @@ ROW_ORDER = ["Cortical glutamatergic", "GABAergic", "Neuron", "Neural stem cell"
              "Oligodendrocyte", "Microglia", "Macrophage", "Endothelial", "Vascular"]
 ROW_LABEL = {"Cortical glutamatergic": "Excitatory", "GABAergic": "Inhibitory", "Neuron": "Neuron (unspec.)",
              "Oligodendrocyte": "Oligodendro.", "Neural stem cell": "Neural progenitor"}
+D_STUDIES = ["GSE124952", "GSE181021.2", "GSE199460.2", "GSE247339.2"]
+E_STUDY = "GSE185454"
+HIP = "Hippocampal glutamatergic"
+# no reference level in manuscript_palette.tsv; Tol colours distinct from the classifier hues, plus REFS markers
+REF_COL = {"whole_cortex": "#332288",
+           "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x": "#117733",
+           "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4": "#CC6677"}
 TXT, AX, LET = 10, 12, 14
 MM = 1 / 25.4
 mpl.rcParams.update({
@@ -239,6 +253,31 @@ def main():
     r_, p_ = sst.pearsonr(lf.leak, lf.f1)
     val("text", "pearson_r_leak_vs_cortical_f1", r_, n=len(lf), p=p_, f1_range=f"{lf.f1.min():.3f}-{lf.f1.max():.3f}")
 
+    # ---------- D and E: leakage vs F1 of the true family ----------
+    lfa = pd.read_csv(paths["leakage_vs_f1.tsv"], sep="\t")
+    dd = lfa[(lfa.truth_family == CTX) & lfa.study.isin(D_STUDIES)].dropna(subset=["f1"])
+    de = lfa[(lfa.truth_family == HIP) & (lfa.study == E_STUDY)].dropna(subset=["f1"])
+    assert set(de.reference) <= set(REF_COL), set(de.reference)
+    fits = {}
+    for pan, d_, xcol in (("D", dd, "frac_pred_hippocampal"), ("E", de, "frac_pred_cortical")):
+        fits[pan] = sst.pearsonr(d_[xcol], d_.f1)
+        val(pan, "pearson_r_leak_vs_f1", fits[pan][0], n=len(d_), p=fits[pan][1], cutoff="all",
+            studies=",".join(sorted(d_.study.unique())))
+        for c in sorted(d_.cutoff.unique()):
+            dc = d_[d_.cutoff == c]
+            rc, pc = sst.pearsonr(dc[xcol], dc.f1)
+            val(pan, "pearson_r_leak_vs_f1", rc, n=len(dc), p=pc, cutoff=c)
+            if c == 0:
+                fits[pan + "0"] = (rc, pc, len(dc))
+        # partial r of x vs F1 controlling for the unknown fraction (residuals of OLS on [1, frac_unknown])
+        Z = np.column_stack([np.ones(len(d_)), d_.frac_unknown.values])
+        res = lambda v: v - Z @ np.linalg.lstsq(Z, v, rcond=None)[0]
+        rp = np.corrcoef(res(d_[xcol].values), res(d_.f1.values))[0, 1]
+        dfp = len(d_) - 3
+        pp = 2 * sst.t.sf(abs(rp) * np.sqrt(dfp / (1 - rp ** 2)), dfp)
+        fits[pan + "p"] = (rp, pp, len(d_))
+        val(pan, "partial_r_leak_vs_f1_given_frac_unknown", rp, n=len(d_), p=pp, cutoff="all")
+
     # ================= figure =================
     calls = pd.read_csv(paths["s5_calls.tsv"], sep="\t")
     rows = calls.drop_duplicates(["study", "author_subclass"])[["study", "author_subclass"]]
@@ -253,6 +292,16 @@ def main():
     ps = ps[ps.n >= MIN_SAMPLE_CELLS]
     ps["pct"] = 100 * ps.h / ps.n
     tp = calls.groupby(["study", "author_subclass", "method", "hippocampal"]).top_prob.agg(["median", "size"])
+    # per sample first, then the mean over samples (no pooling of cells across samples)
+    cps = one.groupby(["study", "author_subclass", "sample_id"]).size()
+    ncells_ps = cps.groupby(["study", "author_subclass"]).agg(["mean", "size"])
+    hc = calls[calls.hippocampal]
+    shb = hc.groupby(["study", "author_subclass", "method", "sample_id"]).predicted_subclass.value_counts(normalize=True)
+    shb = (100 * shb).unstack(fill_value=0)     # samples with >= 1 hippocampal call; absent subclasses = 0
+    compm = shb.groupby(["study", "author_subclass", "method"]).mean()
+    compm_n = shb.groupby(["study", "author_subclass", "method"]).size()
+    tps = calls.groupby(["study", "author_subclass", "method", "hippocampal", "sample_id"]).top_prob.median()
+    tpm = tps.groupby(["study", "author_subclass", "method", "hippocampal"]).agg(["mean", "size"])
     for s, g in rows:
         for m in METHODS:
             n, h = pooled.loc[(s, g, m)]
@@ -265,14 +314,24 @@ def main():
                 k = comp.get((s, g, m, sub), 0)
                 if k:
                     val("B", "pct_called_subclass", 100 * k / n, study=s, group=g, method=m, subclass=sub, n=n, n_called=k)
+                    val("B", "pct_of_hippocampal_calls_pooled", 100 * k / h, study=s, group=g, method=m, subclass=sub,
+                        n=h, n_called=k)
+                if (s, g, m) in compm.index and sub in compm.columns and compm.loc[(s, g, m), sub] > 0:
+                    val("B", "pct_of_hippocampal_calls_mean_over_samples", compm.loc[(s, g, m), sub], study=s, group=g,
+                        method=m, subclass=sub, n_samples=compm_n.loc[(s, g, m)])
             for hh in (True, False):
                 if (s, g, m, hh) in tp.index:
                     val("C", "median_top_prob", tp.loc[(s, g, m, hh), "median"], study=s, group=g, method=m,
                         called="hippocampal" if hh else "other", n=tp.loc[(s, g, m, hh), "size"])
+                    val("C", "median_top_prob_mean_over_samples", tpm.loc[(s, g, m, hh), "mean"], study=s, group=g,
+                        method=m, called="hippocampal" if hh else "other", n_samples=tpm.loc[(s, g, m, hh), "size"])
+        val("rows", "mean_cells_per_sample", ncells_ps.loc[(s, g), "mean"], study=s, group=g,
+            n_samples=ncells_ps.loc[(s, g), "size"], n_cells_pooled=ncells[(s, g)])
     pd.DataFrame(vals).to_csv(f"{OUT}/fig_s5_values.tsv", sep="\t", index=False)
 
     th = 0.27                                   # row height (in)
-    top_pad, bot = 1.15, 0.85
+    top_pad, de_h = 1.15, 3.6                   # de_h: band for panels D and E under A-C
+    bot = 0.85 + de_h
     W, H = 183 * MM, (nr * th + top_pad + bot)
     fig = plt.figure(figsize=(W, H))
     fx, fy = (lambda v: v / W), (lambda v: v / H)
@@ -303,7 +362,7 @@ def main():
     single = {rows[a_][0] for a_, b_ in zip(starts[:-1], starts[1:]) if b_ - a_ == 1}
     for i, (s, g) in enumerate(rows):
         lab = g[:4] + "." if s in single else ROW_LABEL.get(g, g)
-        fig.text(fx(xa - 0.06), fy(lab_y(i)), f"{lab} ({ncells[(s, g)]})", va="center", ha="right",
+        fig.text(fx(xa - 0.06), fy(lab_y(i)), f"{lab} ({ncells_ps.loc[(s, g), 'mean']:.0f})", va="center", ha="right",
                  fontsize=TXT)
     for i in seps:
         yy = fy(yb + bh - i * th)
@@ -323,16 +382,15 @@ def main():
     ax_a.set_xticks([0, 50, 100])
     ax_a.set_xlabel("Called hippocampal\nper sample (%)")
 
-    # ---- B: pooled % by predicted subclass, one column per method ----
+    # ---- B: % by predicted subclass, per sample then mean over samples, one column per method ----
     axes_b = []
     for j, (m, (lab, col)) in enumerate(METHODS.items()):
         ax = fig.add_axes([fx(xb + j * (wb + gb)), fy(yb), fx(wb), fy(bh)])
         frame(ax)
         for i, (s, g) in enumerate(rows):
-            h = pooled.loc[(s, g, m), "h"]
             left = 0
             for sub, sc in HIPPO.items():
-                v = 100 * comp.get((s, g, m, sub), 0) / h if h else 0
+                v = compm.loc[(s, g, m), sub] if (s, g, m) in compm.index and sub in compm.columns else 0
                 if v:
                     ax.barh(i, v, left=left, height=0.7, color=sc, edgecolor=EDGE, lw=0.4, zorder=3)
                     left += v
@@ -350,15 +408,15 @@ def main():
     for i, (s, g) in enumerate(rows):
         for m, (_, col) in METHODS.items():
             y = i + off[m]
-            yo = tp.loc[(s, g, m, False), "median"]
+            yo = tpm.loc[(s, g, m, False), "mean"]
             ax_c.scatter([yo], [y], s=22, facecolors="white", edgecolors=col, linewidths=1.2, zorder=3)
-            if (s, g, m, True) in tp.index:
-                yh = tp.loc[(s, g, m, True), "median"]
+            if (s, g, m, True) in tpm.index:
+                yh = tpm.loc[(s, g, m, True), "mean"]
                 ax_c.plot([yh, yo], [y, y], color=col, lw=1.2, zorder=2)
                 ax_c.scatter([yh], [y], s=22, facecolors=col, edgecolors="0.15", linewidths=0.4, zorder=4)
     ax_c.set_xlim(0, 1.06)
     ax_c.set_xticks([0, 0.5, 1], ["0", "0.5", "1"])
-    ax_c.set_xlabel("Median top\nprobability")
+    ax_c.set_xlabel("Median top\nprobability\n(mean over\nsamples)")
 
     # ---- legends and panel letters ----
     from matplotlib.patches import Patch
@@ -377,7 +435,49 @@ def main():
     for x_, t in ((xa - 0.3, "A"), (xb - 0.2, "B"), (xc - 0.2, "C")):
         fig.text(fx(x_), fy(yb + bh + 0.08), t, fontsize=LET, fontweight="bold", va="bottom")
 
-    qa = check_layout(fig, [ax_a, ax_c] + axes_b)
+    # ---- D and E: leakage vs F1 of the true family ----
+    ye, he, we = 0.8, 2.0, 2.1
+    xd, xe = 0.62, 0.62 + we + 1.0
+    ax_d = fig.add_axes([fx(xd), fy(ye), fx(we), fy(he)])
+    ax_e = fig.add_axes([fx(xe), fy(ye), fx(we), fy(he)])
+    panels = ((ax_d, dd, "frac_pred_hippocampal", "method", "Cortical excitatory\ncalled hippocampal",
+               "Cortical glut. F1", "D"),
+              (ax_e, de, "frac_pred_cortical", "reference", "Hippocampal excitatory\ncalled cortical",
+               "Hippocampal glut. F1", "E"))
+    for ax, d_, xcol, by, xl, yl, let in panels:
+        for k, g in d_.groupby(by):
+            col = METHODS[k][1] if by == "method" else REF_COL[k]
+            mk = "o" if by == "method" else REFS[k][1]
+            for c, gg in g.groupby("cutoff"):
+                ax.scatter(gg[xcol], gg.f1, s=20, marker=mk, facecolors=col if c == 0 else "white",
+                           edgecolors=col, linewidths=0.9, alpha=0.85, zorder=3)
+        d0 = d_[d_.cutoff == 0]
+        b, a0 = np.polyfit(d0[xcol], d0.f1, 1)
+        xx = np.array([d0[xcol].min(), d0[xcol].max()])
+        ax.plot(xx, a0 + b * xx, color="0.3", lw=1.0, ls="--", zorder=2)
+        r0, _, n0 = fits[let + "0"]
+        rp, _, npp = fits[let + "p"]
+        ax.text(1.0, 1.03,
+                f"all: r = {fits[let][0]:.2f} (n = {len(d_)})\ncutoff 0: r = {r0:.2f} (n = {n0})", transform=ax.transAxes,
+                ha="right", va="bottom", fontsize=TXT)
+        ax.set_ylim(0, 1.04)
+        ax.set_yticks([0, 0.5, 1], ["0", "0.5", "1"])
+        ax.set_xlabel(xl)
+        ax.set_ylabel(yl)
+        fig.text(fx((xd if let == "D" else xe) - 0.55), fy(ye + he + 0.12), let, fontsize=LET, fontweight="bold",
+                 va="bottom")
+    ax_d.set_xlim(-0.03, 0.9)
+    ax_d.set_xticks([0, 0.4, 0.8], ["0", "0.4", "0.8"])
+    ax_e.set_xlim(-0.01, 0.37)
+    ax_e.set_xticks([0, 0.15, 0.3], ["0", "0.15", "0.3"])
+    hcut = [mlines.Line2D([], [], ls="", marker="o", ms=6, color="0.4", label="Cutoff 0"),
+            mlines.Line2D([], [], ls="", marker="o", ms=6, mfc="white", mec="0.4", mew=0.9, label="Cutoff 0.5")]
+    he_ = [mlines.Line2D([], [], ls="", marker=REFS[k][1], ms=6, color=c, label=REFS[k][0].replace("Isocortex-HPF ", ""))
+           for k, c in REF_COL.items()]
+    ax_e.legend(handles=he_ + hcut, loc="upper left", bbox_to_anchor=(1.03, 1.08), handletextpad=0.2,
+                borderaxespad=0.0, labelspacing=0.3, title="Reference", alignment="left")
+
+    qa = check_layout(fig, [ax_a, ax_c, ax_d, ax_e] + axes_b)
     json.dump(qa, open(f"{OUT}/fig_s5_layout_qa.json", "w"), indent=1)
     if qa["failures"]:
         print("\n".join(qa["failures"]), file=sys.stderr)
@@ -391,6 +491,16 @@ def main():
                "data_version": f"annotation-benchmark-mm-probs-2026-10-28 (predict main 7f62bc6; ref_{args.ref_size}, cutoff 0; "
                                "split hierarchy for truth)",
                "scope": "mouse studies except " + ", ".join(sorted(EXCLUDE)),
+               "panels_D_E": "leakage_vs_f1.tsv; one point per study x reference x subsample x classifier x cutoff "
+                             "(0 and 0.5). D: Cortical glutamatergic truth in " + ", ".join(D_STUDIES) + " (rows present: "
+                             + ", ".join(sorted(dd.study.unique())) + "). E: Hippocampal glutamatergic truth in "
+                             + E_STUDY + " (MOp atlas F1 undefined, dropped). F1 is the mean over samples.",
+               "aggregation": "A: percent per sample (>= 3 cells). B: per-sample share of that sample's hippocampal "
+                              "calls by subclass, mean over samples with >= 1 hippocampal call. C: per-sample median "
+                              "top probability, mean over samples with >= 1 such cell. Row-label numbers: mean cells "
+                              "per sample (previously pooled cell totals). No cells pooled across samples.",
+               "inputs_ingested": {p: datetime.fromtimestamp(os.path.getmtime(p), timezone.utc).isoformat()
+                                   for p in [*paths.values(), PALETTE_TSV]},
                "inputs_sha256": {p: sha(p) for p in [*paths.values(), PALETTE_TSV]},
                "outputs_sha256": {f: sha(f"{OUT}/{f}") for f in ("fig_s5_leakage.png", "fig_s5_values.tsv")}
                | ({OUT_MS: sha(OUT_MS)} if write_ms and os.path.exists(OUT_MS) else {})},
