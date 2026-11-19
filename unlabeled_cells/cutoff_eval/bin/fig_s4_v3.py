@@ -140,11 +140,12 @@ if a.mad:
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
         cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
         cm = cm.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index().iloc[0]  # nmads 1: curve end
-        pa = R(f"{o}/mad_auc").query("study == 'pooled_fig_s4' and metric == 'combined'").auc_unlabeled_higher.iloc[0]
+        # mean of per-study AUCs over the Figure S4 studies (each study weighted equally), not the pooled-cell AUC
+        pa = R(f"{o}/mad_auc").query("in_fig_s4 and study != 'pooled_fig_s4' and metric == 'combined'").auc_unlabeled_higher.mean()
         mad_ends.append((cm.tpr_unlabeled_flagged, cm.fpr_labeled_flagged, f"{ABBR[o]} {pa:.2f}", MCOL["combined"]))
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
     auc_labels(axD, mad_ends)
-    axD.text(0.98, 0.04, "pooled AUC", fontsize=fs.TXT, ha="right", va="bottom")
+    axD.text(0.98, 0.04, "mean AUC\nover studies", fontsize=fs.TXT, ha="right", va="bottom")
     axD.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
     axD.set_xlabel("Labeled cells\nflagged by QC"); axD.set_ylabel("Unlabeled cells\nflagged by QC")
     letter(axD, L["mad"], axD.get_position().x0 * W / fs.MM - 22)
