@@ -1,0 +1,34 @@
+author_label	mapped_subclass	relabel_ref	n_cells_deposited	n_samples_deposited	n_cells_benchmark	n_samples_benchmark	top1	top1_share	top2	top2_share	share_to_mapped	pooled_top1	pooled_top1_share	pooled_top2	pooled_top2_share	f1_mapped_mean_per_sample
+Inhib_1	GABAergic	GSE144136_relabel.tsv:2	2066	34	95	31	GABAergic	0.923	Glutamatergic	0.077	0.923	GABAergic	0.937	Glutamatergic	0.063	0.926
+Inhib_2_VIP	VIP	GSE144136_relabel.tsv:3	4197	34	189	34	VIP	0.779	SNCG	0.109	0.779	VIP	0.788	SNCG	0.116	0.847
+Inhib_3_SST	SST	GSE144136_relabel.tsv:4	883	32	39	23	LAMP5	0.510	PAX6	0.272	0.043	LAMP5	0.436	PAX6	0.385	0.655
+Inhib_4_SST	SST	GSE144136_relabel.tsv:5	191	4	5	1	PVALB	0.600	SST	0.200	0.200	PVALB	0.600	SST	0.200	0.655
+Inhib_5	GABAergic	GSE144136_relabel.tsv:6	3255	34	149	30	GABAergic	0.997	Glutamatergic	0.003	0.997	GABAergic	0.993	Glutamatergic	0.007	0.926
+Inhib_6_SST	SST	GSE144136_relabel.tsv:7	2118	33	75	25	SST	0.967	L2/3-6 IT	0.020	0.967	SST	0.973	L2/3-6 IT	0.013	0.655
+Inhib_7_PVALB	PVALB	GSE144136_relabel.tsv:8	1227	33	51	21	PVALB	0.869	SST	0.048	0.869	PVALB	0.882	deep layer non-IT	0.039	0.525
+Inhib_8_PVALB	PVALB	GSE144136_relabel.tsv:9	670	33	33	20	Chandelier	0.900	L2/3-6 IT	0.100	0.000	Chandelier	0.939	L2/3-6 IT	0.061	0.525
+Ex_1_L5_6	L5/6 NP	GSE144136_relabel.tsv:10	732	32	33	19	L5/6 NP	0.864	L2/3-6 IT	0.053	0.864	L5/6 NP	0.879	L5 ET	0.061	0.336
+Ex_10_L2_4	L2/3-6 IT	GSE144136_relabel.tsv:11	23517	34	978	34	L2/3-6 IT	0.981	deep layer non-IT	0.011	0.981	L2/3-6 IT	0.987	deep layer non-IT	0.006	0.909
+Ex_2_L5	L5 ET	GSE144136_relabel.tsv:12	2120	32	84	25	L2/3-6 IT	0.943	L5 ET	0.057	0.057	L2/3-6 IT	0.940	L5 ET	0.060	0.033
+Ex_3_L4_5	L2/3-6 IT	GSE144136_relabel.tsv:13	5919	34	256	29	L2/3-6 IT	0.963	deep layer non-IT	0.023	0.963	L2/3-6 IT	0.977	deep layer non-IT	0.016	0.909
+Ex_4_L_6	L6 CT	GSE144136_relabel.tsv:14	617	30	27	15	L2/3-6 IT	0.944	Erythroid	0.033	0.000	L2/3-6 IT	0.926	Erythroid	0.037	0.000
+Ex_5_L5	L5 ET	GSE144136_relabel.tsv:15	3663	34	135	30	L2/3-6 IT	0.907	T Cell	0.073	0.000	L2/3-6 IT	0.904	T Cell	0.067	0.033
+Ex_6_L4_6	L2/3-6 IT	GSE144136_relabel.tsv:16	2470	34	103	28	L2/3-6 IT	1.000	Astrocyte	0.000	1.000	L2/3-6 IT	1.000	Astrocyte	0.000	0.909
+Ex_7_L4_6	L2/3-6 IT	GSE144136_relabel.tsv:17	3810	34	154	29	L2/3-6 IT	1.000	Astrocyte	0.000	1.000	L2/3-6 IT	1.000	Astrocyte	0.000	0.909
+Ex_8_L5_6	L5/6 NP	GSE144136_relabel.tsv:18	1890	33	79	26	L6 CT	0.492	L6b	0.449	0.000	L6b	0.519	L6 CT	0.418	0.336
+Ex_9_L5_6	L5/6 NP	GSE144136_relabel.tsv:19	238	32	6	5	L5 ET	0.600	L2/3-6 IT	0.400	0.000	L5 ET	0.667	L2/3-6 IT	0.333	0.336
+Astros_1	Astrocyte	GSE144136_relabel.tsv:20	234	2	9	1	Astrocyte	1.000	Chandelier	0.000	1.000	Astrocyte	1.000	Chandelier	0.000	0.846
+Astros_2	Astrocyte	GSE144136_relabel.tsv:21	2729	33	159	26	Astrocyte	0.764	Glutamatergic	0.188	0.764	Astrocyte	0.730	Glutamatergic	0.182	0.846
+Astros_3	Astrocyte	GSE144136_relabel.tsv:22	1094	28	36	16	Astrocyte	0.839	Microglia	0.083	0.839	Astrocyte	0.889	Microglia	0.056	0.846
+Endo	Endothelial	GSE144136_relabel.tsv:23	340	34	17	12	Endothelial	0.819	SMC	0.097	0.819	Endothelial	0.765	SMC	0.176	0.847
+Micro/Macro	Microglia	GSE144136_relabel.tsv:24	1327	32	59	20	Immune	0.537	Microglia	0.336	0.336	Immune	0.508	Microglia	0.322	0.418
+Oligos_1	Oligodendrocyte	GSE144136_relabel.tsv:25	303	25	16	10	Oligodendrocyte	0.950	GABAergic	0.050	0.950	Oligodendrocyte	0.938	GABAergic	0.062	0.684
+Oligos_2	Oligodendrocyte	GSE144136_relabel.tsv:26	48	23	0	0					0.000					0.684
+Oligos_3	Oligodendrocyte	GSE144136_relabel.tsv:27	5543	34	237	33	Oligodendrocyte	0.764	Glutamatergic	0.119	0.764	Oligodendrocyte	0.789	Glutamatergic	0.135	0.684
+OPCs_1	Oligodendrocyte	GSE144136_relabel.tsv:28	1773	34	87	28	OPC	0.745	Glutamatergic	0.183	0.000	OPC	0.747	Glutamatergic	0.172	0.684
+OPCs_2	OPC	GSE144136_relabel.tsv:29	490	29	24	13	OPC	1.000	Astrocyte	0.000	1.000	OPC	1.000	Astrocyte	0.000	0.672
+Mix_1	unknown	GSE144136_relabel.tsv:30	250	25	0	0					0.000					
+Mix_2	unknown	GSE144136_relabel.tsv:31	2271	33	0	0					0.000					
+Mix_3	unknown	GSE144136_relabel.tsv:32	416	33	0	0					0.000					
+Mix_4	unknown	GSE144136_relabel.tsv:33	544	33	0	0					0.000					
+Mix_5	unknown	GSE144136_relabel.tsv:34	1941	34	0	0					0.000					

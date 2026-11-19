@@ -1,0 +1,313 @@
+reference	subclass	n_cells	marker	frac_gt0	mean_lognorm
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	TLE4	0.7220	0.4708
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	TOX	0.7040	0.8220
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	PCP4	0.3400	0.1724
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	HTR2C	0.0540	0.0152
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	RORB	0.6160	0.9459
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	CUX2	0.7720	1.2510
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	RASGRF2	0.8980	1.2950
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	FEZF2	0.0600	0.0177
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	POU3F1	0.1460	0.0438
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	LRATD2	0.0200	0.0038
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	SYT6	0.0380	0.0099
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	FOXP2	0.4660	0.5530
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	THEMIS	0.2420	0.1686
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	TLE4	0.8080	0.3828
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	TOX	1.0000	1.9743
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	PCP4	0.8320	0.4799
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	HTR2C	0.0640	0.0133
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	RORB	0.2080	0.0489
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	CUX2	0.3320	0.0740
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	RASGRF2	0.9600	1.2566
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	FEZF2	0.7920	0.2638
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	POU3F1	0.8220	0.3189
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	LRATD2	0.4540	0.0987
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	SYT6	0.0240	0.0036
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	FOXP2	0.2260	0.0627
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	THEMIS	0.0820	0.0201
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	TLE4	0.9960	1.9580
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	TOX	0.9960	2.3114
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	PCP4	0.8600	0.8831
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	HTR2C	0.9620	2.4461
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	RORB	0.1520	0.0644
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	CUX2	0.2380	0.0861
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	RASGRF2	0.6100	0.4618
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	FEZF2	0.5420	0.2593
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	POU3F1	0.0020	0.0006
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	LRATD2	0.0020	0.0006
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	SYT6	0.1540	0.0626
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	FOXP2	0.9920	1.6992
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	THEMIS	0.0300	0.0093
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	TLE4	0.9900	1.7814
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	TOX	0.9880	1.8803
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	PCP4	0.2340	0.1163
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	HTR2C	0.0560	0.0296
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	RORB	0.1480	0.0514
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	CUX2	0.2240	0.0832
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	RASGRF2	0.8900	1.2726
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	FEZF2	0.4700	0.1896
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	POU3F1	0.0040	0.0012
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	LRATD2	0.0240	0.0057
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	SYT6	0.5580	0.2742
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	FOXP2	0.9920	1.9956
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	THEMIS	0.1080	0.0440
+SEA-AD DLPFC (Census, ref_500)	L6b	500	TLE4	0.9940	1.9434
+SEA-AD DLPFC (Census, ref_500)	L6b	500	TOX	0.4680	0.5332
+SEA-AD DLPFC (Census, ref_500)	L6b	500	PCP4	0.2060	0.1052
+SEA-AD DLPFC (Census, ref_500)	L6b	500	HTR2C	0.0540	0.0151
+SEA-AD DLPFC (Census, ref_500)	L6b	500	RORB	0.1280	0.0411
+SEA-AD DLPFC (Census, ref_500)	L6b	500	CUX2	0.2660	0.0704
+SEA-AD DLPFC (Census, ref_500)	L6b	500	RASGRF2	0.9620	1.3888
+SEA-AD DLPFC (Census, ref_500)	L6b	500	FEZF2	0.4640	0.1506
+SEA-AD DLPFC (Census, ref_500)	L6b	500	POU3F1	0.0100	0.0022
+SEA-AD DLPFC (Census, ref_500)	L6b	500	LRATD2	0.0280	0.0082
+SEA-AD DLPFC (Census, ref_500)	L6b	500	SYT6	0.0720	0.0212
+SEA-AD DLPFC (Census, ref_500)	L6b	500	FOXP2	0.7600	1.1535
+SEA-AD DLPFC (Census, ref_500)	L6b	500	THEMIS	0.0640	0.0204
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	TLE4	0.7660	0.6027
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	TOX	0.7100	1.0268
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	PCP4	0.1980	0.0891
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	HTR2C	0.0880	0.0590
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	RORB	0.6400	1.0620
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	CUX2	0.6180	1.0091
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	RASGRF2	0.7900	1.0451
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	FEZF2	0.0520	0.0177
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	POU3F1	0.0480	0.0110
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	LRATD2	0.0240	0.0073
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	SYT6	0.0280	0.0120
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	FOXP2	0.5440	0.7640
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	THEMIS	0.2240	0.1607
+SEA-AD MTG (Census, ref_500)	L5 ET	500	TLE4	0.6900	0.2890
+SEA-AD MTG (Census, ref_500)	L5 ET	500	TOX	1.0000	2.1613
+SEA-AD MTG (Census, ref_500)	L5 ET	500	PCP4	0.6860	0.2756
+SEA-AD MTG (Census, ref_500)	L5 ET	500	HTR2C	0.6200	0.7834
+SEA-AD MTG (Census, ref_500)	L5 ET	500	RORB	0.1700	0.0376
+SEA-AD MTG (Census, ref_500)	L5 ET	500	CUX2	0.3700	0.1369
+SEA-AD MTG (Census, ref_500)	L5 ET	500	RASGRF2	0.9560	1.0660
+SEA-AD MTG (Census, ref_500)	L5 ET	500	FEZF2	0.7560	0.2512
+SEA-AD MTG (Census, ref_500)	L5 ET	500	POU3F1	0.7680	0.2739
+SEA-AD MTG (Census, ref_500)	L5 ET	500	LRATD2	0.2660	0.0438
+SEA-AD MTG (Census, ref_500)	L5 ET	500	SYT6	0.0180	0.0049
+SEA-AD MTG (Census, ref_500)	L5 ET	500	FOXP2	0.1840	0.0437
+SEA-AD MTG (Census, ref_500)	L5 ET	500	THEMIS	0.0260	0.0039
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	TLE4	0.9920	1.8754
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	TOX	0.9960	2.2965
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	PCP4	0.7620	0.6770
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	HTR2C	0.9900	3.0284
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	RORB	0.1480	0.0746
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	CUX2	0.1440	0.0568
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	RASGRF2	0.5640	0.5346
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	FEZF2	0.5020	0.2275
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	POU3F1	0.0020	0.0002
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	LRATD2	0.0020	0.0001
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	SYT6	0.1740	0.0746
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	FOXP2	0.9800	1.6904
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	THEMIS	0.0180	0.0063
+SEA-AD MTG (Census, ref_500)	L6 CT	500	TLE4	0.9940	1.6893
+SEA-AD MTG (Census, ref_500)	L6 CT	500	TOX	0.9360	1.3950
+SEA-AD MTG (Census, ref_500)	L6 CT	500	PCP4	0.0600	0.0169
+SEA-AD MTG (Census, ref_500)	L6 CT	500	HTR2C	0.1680	0.1330
+SEA-AD MTG (Census, ref_500)	L6 CT	500	RORB	0.1320	0.0373
+SEA-AD MTG (Census, ref_500)	L6 CT	500	CUX2	0.1880	0.0469
+SEA-AD MTG (Census, ref_500)	L6 CT	500	RASGRF2	0.9140	1.0513
+SEA-AD MTG (Census, ref_500)	L6 CT	500	FEZF2	0.4880	0.1826
+SEA-AD MTG (Census, ref_500)	L6 CT	500	POU3F1	0.0020	0.0003
+SEA-AD MTG (Census, ref_500)	L6 CT	500	LRATD2	0.0180	0.0053
+SEA-AD MTG (Census, ref_500)	L6 CT	500	SYT6	0.3480	0.1270
+SEA-AD MTG (Census, ref_500)	L6 CT	500	FOXP2	0.9980	2.0662
+SEA-AD MTG (Census, ref_500)	L6 CT	500	THEMIS	0.1040	0.0441
+SEA-AD MTG (Census, ref_500)	L6b	500	TLE4	0.9960	1.8348
+SEA-AD MTG (Census, ref_500)	L6b	500	TOX	0.3700	0.3463
+SEA-AD MTG (Census, ref_500)	L6b	500	PCP4	0.2300	0.1088
+SEA-AD MTG (Census, ref_500)	L6b	500	HTR2C	0.0740	0.0203
+SEA-AD MTG (Census, ref_500)	L6b	500	RORB	0.1820	0.0442
+SEA-AD MTG (Census, ref_500)	L6b	500	CUX2	0.2200	0.0546
+SEA-AD MTG (Census, ref_500)	L6b	500	RASGRF2	0.9560	1.2228
+SEA-AD MTG (Census, ref_500)	L6b	500	FEZF2	0.4960	0.1516
+SEA-AD MTG (Census, ref_500)	L6b	500	POU3F1	0.0100	0.0023
+SEA-AD MTG (Census, ref_500)	L6b	500	LRATD2	0.0440	0.0085
+SEA-AD MTG (Census, ref_500)	L6b	500	SYT6	0.0760	0.0147
+SEA-AD MTG (Census, ref_500)	L6b	500	FOXP2	0.9000	1.4062
+SEA-AD MTG (Census, ref_500)	L6b	500	THEMIS	0.0800	0.0378
+whole cortex (Census, ref_500)	L2/3-6 IT	500	TLE4	0.6800	0.4970
+whole cortex (Census, ref_500)	L2/3-6 IT	500	TOX	0.6520	0.9069
+whole cortex (Census, ref_500)	L2/3-6 IT	500	PCP4	0.3320	0.2660
+whole cortex (Census, ref_500)	L2/3-6 IT	500	HTR2C	0.0640	0.0278
+whole cortex (Census, ref_500)	L2/3-6 IT	500	RORB	0.6600	1.1168
+whole cortex (Census, ref_500)	L2/3-6 IT	500	CUX2	0.6900	1.1071
+whole cortex (Census, ref_500)	L2/3-6 IT	500	RASGRF2	0.7680	0.9871
+whole cortex (Census, ref_500)	L2/3-6 IT	500	FEZF2	0.0720	0.0258
+whole cortex (Census, ref_500)	L2/3-6 IT	500	POU3F1	0.0960	0.0345
+whole cortex (Census, ref_500)	L2/3-6 IT	500	LRATD2	0.0100	0.0034
+whole cortex (Census, ref_500)	L2/3-6 IT	500	SYT6	0.0240	0.0100
+whole cortex (Census, ref_500)	L2/3-6 IT	500	FOXP2	0.5820	0.7653
+whole cortex (Census, ref_500)	L2/3-6 IT	500	THEMIS	0.2680	0.2316
+whole cortex (Census, ref_500)	L5 ET	500	TLE4	0.6640	0.3129
+whole cortex (Census, ref_500)	L5 ET	500	TOX	0.9920	2.1565
+whole cortex (Census, ref_500)	L5 ET	500	PCP4	0.7300	0.4363
+whole cortex (Census, ref_500)	L5 ET	500	HTR2C	0.2720	0.2364
+whole cortex (Census, ref_500)	L5 ET	500	RORB	0.1400	0.0452
+whole cortex (Census, ref_500)	L5 ET	500	CUX2	0.2780	0.0977
+whole cortex (Census, ref_500)	L5 ET	500	RASGRF2	0.9080	0.9634
+whole cortex (Census, ref_500)	L5 ET	500	FEZF2	0.7520	0.3321
+whole cortex (Census, ref_500)	L5 ET	500	POU3F1	0.7280	0.3181
+whole cortex (Census, ref_500)	L5 ET	500	LRATD2	0.3840	0.0957
+whole cortex (Census, ref_500)	L5 ET	500	SYT6	0.0340	0.0063
+whole cortex (Census, ref_500)	L5 ET	500	FOXP2	0.1980	0.0695
+whole cortex (Census, ref_500)	L5 ET	500	THEMIS	0.0760	0.0261
+whole cortex (Census, ref_500)	L5/6 NP	500	TLE4	0.9860	1.9312
+whole cortex (Census, ref_500)	L5/6 NP	500	TOX	0.9960	2.2776
+whole cortex (Census, ref_500)	L5/6 NP	500	PCP4	0.8700	1.0327
+whole cortex (Census, ref_500)	L5/6 NP	500	HTR2C	0.9820	2.7505
+whole cortex (Census, ref_500)	L5/6 NP	500	RORB	0.1300	0.0578
+whole cortex (Census, ref_500)	L5/6 NP	500	CUX2	0.2120	0.1291
+whole cortex (Census, ref_500)	L5/6 NP	500	RASGRF2	0.5500	0.4286
+whole cortex (Census, ref_500)	L5/6 NP	500	FEZF2	0.5520	0.2831
+whole cortex (Census, ref_500)	L5/6 NP	500	POU3F1	0.0000	0.0000
+whole cortex (Census, ref_500)	L5/6 NP	500	LRATD2	0.0080	0.0013
+whole cortex (Census, ref_500)	L5/6 NP	500	SYT6	0.2080	0.1037
+whole cortex (Census, ref_500)	L5/6 NP	500	FOXP2	0.9900	1.7146
+whole cortex (Census, ref_500)	L5/6 NP	500	THEMIS	0.0280	0.0087
+whole cortex (Census, ref_500)	L6 CT	500	TLE4	0.9880	1.8581
+whole cortex (Census, ref_500)	L6 CT	500	TOX	0.8660	1.3732
+whole cortex (Census, ref_500)	L6 CT	500	PCP4	0.3860	0.4655
+whole cortex (Census, ref_500)	L6 CT	500	HTR2C	0.1140	0.0622
+whole cortex (Census, ref_500)	L6 CT	500	RORB	0.0840	0.0227
+whole cortex (Census, ref_500)	L6 CT	500	CUX2	0.1780	0.0479
+whole cortex (Census, ref_500)	L6 CT	500	RASGRF2	0.7480	0.8604
+whole cortex (Census, ref_500)	L6 CT	500	FEZF2	0.5020	0.2065
+whole cortex (Census, ref_500)	L6 CT	500	POU3F1	0.0000	0.0000
+whole cortex (Census, ref_500)	L6 CT	500	LRATD2	0.0220	0.0059
+whole cortex (Census, ref_500)	L6 CT	500	SYT6	0.6660	0.5445
+whole cortex (Census, ref_500)	L6 CT	500	FOXP2	0.9940	2.1138
+whole cortex (Census, ref_500)	L6 CT	500	THEMIS	0.2120	0.1374
+whole cortex (Census, ref_500)	L6b	500	TLE4	0.9960	2.0175
+whole cortex (Census, ref_500)	L6b	500	TOX	0.3800	0.3845
+whole cortex (Census, ref_500)	L6b	500	PCP4	0.2620	0.1749
+whole cortex (Census, ref_500)	L6b	500	HTR2C	0.0560	0.0135
+whole cortex (Census, ref_500)	L6b	500	RORB	0.1160	0.0276
+whole cortex (Census, ref_500)	L6b	500	CUX2	0.1860	0.0505
+whole cortex (Census, ref_500)	L6b	500	RASGRF2	0.9200	1.1147
+whole cortex (Census, ref_500)	L6b	500	FEZF2	0.4720	0.1719
+whole cortex (Census, ref_500)	L6b	500	POU3F1	0.0060	0.0011
+whole cortex (Census, ref_500)	L6b	500	LRATD2	0.0080	0.0025
+whole cortex (Census, ref_500)	L6b	500	SYT6	0.1080	0.0421
+whole cortex (Census, ref_500)	L6b	500	FOXP2	0.8680	1.5089
+whole cortex (Census, ref_500)	L6b	500	THEMIS	0.0940	0.0321
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	TLE4	0.7760	0.6225
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	TOX	0.5680	0.5155
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	PCP4	0.1800	0.0851
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	HTR2C	0.0740	0.0244
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	RORB	0.3980	0.4588
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	CUX2	0.9900	1.8497
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	RASGRF2	0.9900	1.6728
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	FEZF2	0.0060	0.0012
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	POU3F1	0.0720	0.0215
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	LRATD2	0.0020	0.0008
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	SYT6	0.0060	0.0009
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	FOXP2	0.1720	0.0810
+SEA-AD MTG (author release, no dementia)	L2/3 IT	500	THEMIS	0.0480	0.0153
+SEA-AD MTG (author release, no dementia)	L4 IT	500	TLE4	0.8280	0.7995
+SEA-AD MTG (author release, no dementia)	L4 IT	500	TOX	0.9240	2.0110
+SEA-AD MTG (author release, no dementia)	L4 IT	500	PCP4	0.0440	0.0202
+SEA-AD MTG (author release, no dementia)	L4 IT	500	HTR2C	0.0540	0.0171
+SEA-AD MTG (author release, no dementia)	L4 IT	500	RORB	0.9980	2.2067
+SEA-AD MTG (author release, no dementia)	L4 IT	500	CUX2	0.3600	0.2914
+SEA-AD MTG (author release, no dementia)	L4 IT	500	RASGRF2	0.4720	0.3134
+SEA-AD MTG (author release, no dementia)	L4 IT	500	FEZF2	0.0340	0.0112
+SEA-AD MTG (author release, no dementia)	L4 IT	500	POU3F1	0.0080	0.0019
+SEA-AD MTG (author release, no dementia)	L4 IT	500	LRATD2	0.0100	0.0042
+SEA-AD MTG (author release, no dementia)	L4 IT	500	SYT6	0.0720	0.0251
+SEA-AD MTG (author release, no dementia)	L4 IT	500	FOXP2	0.9860	1.8365
+SEA-AD MTG (author release, no dementia)	L4 IT	500	THEMIS	0.1020	0.0485
+SEA-AD MTG (author release, no dementia)	L5 IT	500	TLE4	0.8160	0.5826
+SEA-AD MTG (author release, no dementia)	L5 IT	500	TOX	0.9860	1.8580
+SEA-AD MTG (author release, no dementia)	L5 IT	500	PCP4	0.3400	0.1735
+SEA-AD MTG (author release, no dementia)	L5 IT	500	HTR2C	0.0680	0.0226
+SEA-AD MTG (author release, no dementia)	L5 IT	500	RORB	0.9940	1.9390
+SEA-AD MTG (author release, no dementia)	L5 IT	500	CUX2	0.2100	0.0872
+SEA-AD MTG (author release, no dementia)	L5 IT	500	RASGRF2	0.5160	0.2405
+SEA-AD MTG (author release, no dementia)	L5 IT	500	FEZF2	0.2400	0.0660
+SEA-AD MTG (author release, no dementia)	L5 IT	500	POU3F1	0.0000	0.0000
+SEA-AD MTG (author release, no dementia)	L5 IT	500	LRATD2	0.0100	0.0031
+SEA-AD MTG (author release, no dementia)	L5 IT	500	SYT6	0.0380	0.0095
+SEA-AD MTG (author release, no dementia)	L5 IT	500	FOXP2	0.9900	1.6903
+SEA-AD MTG (author release, no dementia)	L5 IT	500	THEMIS	0.5580	0.3288
+SEA-AD MTG (author release, no dementia)	L6 IT	500	TLE4	0.5620	0.2256
+SEA-AD MTG (author release, no dementia)	L6 IT	500	TOX	0.6600	0.5024
+SEA-AD MTG (author release, no dementia)	L6 IT	500	PCP4	0.0800	0.0161
+SEA-AD MTG (author release, no dementia)	L6 IT	500	HTR2C	0.0820	0.0162
+SEA-AD MTG (author release, no dementia)	L6 IT	500	RORB	0.4860	0.2736
+SEA-AD MTG (author release, no dementia)	L6 IT	500	CUX2	0.1940	0.0392
+SEA-AD MTG (author release, no dementia)	L6 IT	500	RASGRF2	0.8740	0.8267
+SEA-AD MTG (author release, no dementia)	L6 IT	500	FEZF2	0.0400	0.0083
+SEA-AD MTG (author release, no dementia)	L6 IT	500	POU3F1	0.0340	0.0067
+SEA-AD MTG (author release, no dementia)	L6 IT	500	LRATD2	0.0020	0.0005
+SEA-AD MTG (author release, no dementia)	L6 IT	500	SYT6	0.0180	0.0032
+SEA-AD MTG (author release, no dementia)	L6 IT	500	FOXP2	0.6780	0.6384
+SEA-AD MTG (author release, no dementia)	L6 IT	500	THEMIS	0.9040	0.7839
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	TLE4	0.8960	0.7297
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	TOX	0.2340	0.1245
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	PCP4	0.0800	0.0263
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	HTR2C	0.3960	0.5436
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	RORB	0.1520	0.0348
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	CUX2	0.5400	0.7371
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	RASGRF2	0.9620	1.2569
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	FEZF2	0.0300	0.0064
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	POU3F1	0.0020	0.0003
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	LRATD2	0.2360	0.0713
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	SYT6	0.0040	0.0013
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	FOXP2	0.2860	0.2015
+SEA-AD MTG (author release, no dementia)	L6 IT Car3	500	THEMIS	0.8880	0.9181
+SEA-AD MTG (author release, no dementia)	L5 ET	500	TLE4	0.7240	0.2795
+SEA-AD MTG (author release, no dementia)	L5 ET	500	TOX	1.0000	2.1619
+SEA-AD MTG (author release, no dementia)	L5 ET	500	PCP4	0.7480	0.2982
+SEA-AD MTG (author release, no dementia)	L5 ET	500	HTR2C	0.6740	0.8526
+SEA-AD MTG (author release, no dementia)	L5 ET	500	RORB	0.1720	0.0293
+SEA-AD MTG (author release, no dementia)	L5 ET	500	CUX2	0.3480	0.1085
+SEA-AD MTG (author release, no dementia)	L5 ET	500	RASGRF2	0.9720	1.0780
+SEA-AD MTG (author release, no dementia)	L5 ET	500	FEZF2	0.7840	0.2425
+SEA-AD MTG (author release, no dementia)	L5 ET	500	POU3F1	0.7780	0.2613
+SEA-AD MTG (author release, no dementia)	L5 ET	500	LRATD2	0.2780	0.0422
+SEA-AD MTG (author release, no dementia)	L5 ET	500	SYT6	0.0260	0.0056
+SEA-AD MTG (author release, no dementia)	L5 ET	500	FOXP2	0.2020	0.0357
+SEA-AD MTG (author release, no dementia)	L5 ET	500	THEMIS	0.0280	0.0041
+SEA-AD MTG (author release, no dementia)	L6 CT	500	TLE4	0.9960	1.7097
+SEA-AD MTG (author release, no dementia)	L6 CT	500	TOX	0.9300	1.3951
+SEA-AD MTG (author release, no dementia)	L6 CT	500	PCP4	0.0520	0.0168
+SEA-AD MTG (author release, no dementia)	L6 CT	500	HTR2C	0.1500	0.1207
+SEA-AD MTG (author release, no dementia)	L6 CT	500	RORB	0.1460	0.0344
+SEA-AD MTG (author release, no dementia)	L6 CT	500	CUX2	0.2040	0.0422
+SEA-AD MTG (author release, no dementia)	L6 CT	500	RASGRF2	0.9180	1.0520
+SEA-AD MTG (author release, no dementia)	L6 CT	500	FEZF2	0.5720	0.1808
+SEA-AD MTG (author release, no dementia)	L6 CT	500	POU3F1	0.0080	0.0013
+SEA-AD MTG (author release, no dementia)	L6 CT	500	LRATD2	0.0380	0.0072
+SEA-AD MTG (author release, no dementia)	L6 CT	500	SYT6	0.3400	0.1064
+SEA-AD MTG (author release, no dementia)	L6 CT	500	FOXP2	0.9980	2.0903
+SEA-AD MTG (author release, no dementia)	L6 CT	500	THEMIS	0.1480	0.0530
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	TLE4	0.9960	1.8639
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	TOX	0.9960	2.3501
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	PCP4	0.6980	0.5556
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	HTR2C	0.9920	3.0237
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	RORB	0.1440	0.0601
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	CUX2	0.1420	0.0616
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	RASGRF2	0.6760	0.6045
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	FEZF2	0.4500	0.2007
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	POU3F1	0.0000	0.0000
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	LRATD2	0.0040	0.0013
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	SYT6	0.1620	0.0626
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	FOXP2	0.9920	1.7285
+SEA-AD MTG (author release, no dementia)	L5/6 NP	500	THEMIS	0.0100	0.0036
+SEA-AD MTG (author release, no dementia)	L6b	500	TLE4	0.9980	1.8655
+SEA-AD MTG (author release, no dementia)	L6b	500	TOX	0.4100	0.3760
+SEA-AD MTG (author release, no dementia)	L6b	500	PCP4	0.2260	0.1068
+SEA-AD MTG (author release, no dementia)	L6b	500	HTR2C	0.0500	0.0098
+SEA-AD MTG (author release, no dementia)	L6b	500	RORB	0.1640	0.0362
+SEA-AD MTG (author release, no dementia)	L6b	500	CUX2	0.2180	0.0532
+SEA-AD MTG (author release, no dementia)	L6b	500	RASGRF2	0.9780	1.2622
+SEA-AD MTG (author release, no dementia)	L6b	500	FEZF2	0.5380	0.1532
+SEA-AD MTG (author release, no dementia)	L6b	500	POU3F1	0.0020	0.0003
+SEA-AD MTG (author release, no dementia)	L6b	500	LRATD2	0.0280	0.0046
+SEA-AD MTG (author release, no dementia)	L6b	500	SYT6	0.0960	0.0191
+SEA-AD MTG (author release, no dementia)	L6b	500	FOXP2	0.9040	1.3310
+SEA-AD MTG (author release, no dementia)	L6b	500	THEMIS	0.1020	0.0433
