@@ -4,7 +4,8 @@
 Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/fig_s4_v3.py [--png P]
 Every panel uses only studies with author-unlabeled cells (Ling-2024 is left out; bin/s4_restricted_curves.py).
 Reads, per organism, from results/<organism>/:
-  s4_restricted/roc.tsv, auc.tsv                                          (A: unlabeled vs labeled cells called unknown; pooled AUC)
+  s4_restricted/roc.tsv, auc.tsv                                          (A: unlabeled vs labeled cells called unknown)
+  manuscript_figure/auc_vs_delta_f1.tsv                                    (A with --mad: AUC printed = mean of per-study AUCs, cutoff 0)
   s4_restricted/f1_by_threshold.tsv                                       (B: labeled-cell subclass macro F1 by threshold, mean over queries)
   qc_distribution/qc_per_cell.tsv.gz                                      (C: per-cell UMI, genes, % mito; nuclei per study)
 and results/manuscript_figure/optimal_threshold.tsv (Youden-optimal threshold per study; bin/optimal_threshold.py).
@@ -46,6 +47,7 @@ for o in ORGS:
                  "qc": "qc_distribution/qc_per_cell.tsv.gz"}.items():
         INPUTS[f"{o}/{k}"] = f"{ROOT}/results/{o}/{v}"
 INPUTS["opt"] = f"{ROOT}/results/manuscript_figure/optimal_threshold.tsv"
+INPUTS["auc_study"] = f"{ROOT}/results/manuscript_figure/auc_vs_delta_f1.tsv"  # per-study AUC (cutoff 0 rows)
 MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results"
 if a.mad:
     for o in ORGS:
@@ -58,6 +60,9 @@ for o in ORGS:
     D[o]["qc"] = R(f"{o}/qc", usecols=["study", "author_unlabeled", "total_counts", "n_genes", "pct_mito"])
 opt = R("opt").groupby(["organism", "method"]).optimal_threshold.agg(["min", "median", "max"])  # across studies (3 human, 7 mouse)
 ABBR = {"homo_sapiens": "Hs", "mus_musculus": "Mm"}
+# AUC printed in panel A: mean of per-study AUCs (each study weighted equally), not the pooled-cell AUC
+_as = R("auc_study").query("cutoff == 0")
+AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mean() for o in ORGS}
 # panel letters in reading order: with --mad the MAD sweep sits next to the threshold curves as B
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
@@ -81,9 +86,9 @@ LS = {"homo_sapiens": "--", "mus_musculus": "-"}
 gA = row(0, 3, 0.11, 0.97, 0.62, width_ratios=[1, 1, 1.2]) if a.mad else row(0, 2, 0.11, 0.87, 0.34, width_ratios=[1, 1.75])
 # A: caught vs lost as the threshold increases, square at 0.5
 ax = fig.add_subplot(gA[0, 0])
-ends = []  # (end y, end x, label, colour): pooled AUC as a direct label at the end of each curve
+ends = []  # (end y, end x, label, colour): AUC (mean over studies with --mad) as a direct label at the end of each curve
 for o in ORGS:
-    auc = D[o]["conf"].set_index("method").auc_unlabeled_lower
+    auc = AUC_STUDY[o] if a.mad else D[o]["conf"].set_index("method").auc_unlabeled_lower
     for m in METHODS:
         r = D[o]["roc"][D[o]["roc"].method == m]
         if a.mad:  # curves end at the last scored threshold below 1 (at 1 every cell is unknown, the point (1, 1))
@@ -113,7 +118,7 @@ def auc_labels(ax, ends, step=0.075, dx=0.03):
 
 if a.mad:
     auc_labels(ax, ends)
-    ax.text(0.98, 0.04, "pooled AUC", fontsize=fs.TXT, ha="right", va="bottom")
+    ax.text(0.98, 0.04, "mean AUC\nover studies", fontsize=fs.TXT, ha="right", va="bottom")
 ax.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
 ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\ncalled unknown"); letter(ax, L["roc"])
 
