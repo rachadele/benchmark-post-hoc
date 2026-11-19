@@ -1,0 +1,110 @@
+{
+ "timestamp": "2026-11-19T13:35:25",
+ "git_commit": "d7da66fc57bfbf5a0dda2f3fbac1a3da75d3b69e",
+ "script_sha256": "73713efbe36a3eb6c6bafcd30f7fd34d0080ae0df24c216b4b08a31ea85c9c8b",
+ "data_version": {
+  "organism": "mus_musculus",
+  "studies": [
+   "GSE124952",
+   "GSE181021.2",
+   "GSE185454",
+   "GSE199460.2",
+   "GSE214244.1",
+   "GSE247339.1",
+   "GSE247339.2"
+  ],
+  "qc_per_cell_data_version": {
+   "organism": "mus_musculus",
+   "h5ad_dir": "/cosmos/data/nextflow-eval-pipeline/unlabeled_queries/mouse_ratio_native/h5ad",
+   "studies": [
+    "GSE124952",
+    "GSE181021.2",
+    "GSE185454",
+    "GSE199460.2",
+    "GSE214244.1",
+    "GSE247339.1",
+    "GSE247339.2"
+   ]
+  },
+  "qc_per_cell_timestamp": "2026-11-03T13:04:37",
+  "flags_generated_at_utc": {
+   "GSE124952": "2026-11-03T20:39:13.842934+00:00",
+   "GSE181021.2": "2026-11-03T20:37:32.258288+00:00",
+   "GSE185454": "2026-11-03T20:39:26.428133+00:00",
+   "GSE199460.2": "2026-11-03T20:40:04.823586+00:00",
+   "GSE214244.1": "2026-11-03T20:42:36.620472+00:00",
+   "GSE247339.1": "2026-11-03T20:53:09.690746+00:00",
+   "GSE247339.2": "2026-11-03T20:49:40.744312+00:00"
+  }
+ },
+ "doublet_flag": "predicted_doublet from sc.pp.scrublet (automatic threshold), batch_key=sample_id unless a sample had <30 cells",
+ "aggregation": "per sample, mean over samples within study, median over studies",
+ "join": {
+  "GSE124952": {
+   "qc_per_cell": 41615,
+   "flags": 41615,
+   "joined": 41615,
+   "doublet_status": "ok"
+  },
+  "GSE181021.2": {
+   "qc_per_cell": 21749,
+   "flags": 21749,
+   "joined": 21749,
+   "doublet_status": "ok"
+  },
+  "GSE185454": {
+   "qc_per_cell": 18821,
+   "flags": 30323,
+   "joined": 18821,
+   "doublet_status": "ok"
+  },
+  "GSE199460.2": {
+   "qc_per_cell": 40969,
+   "flags": 40969,
+   "joined": 40969,
+   "doublet_status": "ok"
+  },
+  "GSE214244.1": {
+   "qc_per_cell": 45247,
+   "flags": 45247,
+   "joined": 45247,
+   "doublet_status": "ok"
+  },
+  "GSE247339.1": {
+   "qc_per_cell": 156803,
+   "flags": 175606,
+   "joined": 156803,
+   "doublet_status": "ok"
+  },
+  "GSE247339.2": {
+   "qc_per_cell": 119717,
+   "flags": 140868,
+   "joined": 119717,
+   "doublet_status": "ok"
+  }
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep/mad_auc.tsv": "ac9fc6db5477c73844816205bd31489544397c86e93dbafe86df7419a1a9971d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/qc_distribution/qc_per_cell.tsv.gz": "77c78d9c79fedb6a7eef7b57fc6b61669ed9d32078a88a303587e97ed3a36bdd",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/qc_distribution/manifest.json": "19367d48efc06c61c630da950c541af098d6023e1025610bac18ddc4f0f95274",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE124952_cell_flags.tsv.gz": "6e94554d7e6889083974f7822f9faafc8e3f0e8e2a9a39c5b262f63df748f3d5",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE124952_manifest.json": "2a4249544b9b8284ed95881f8bf3589453736e36865313d13fda2f7227cd6a74",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE181021.2_cell_flags.tsv.gz": "02b00a0f8c007a0297da99f7ddb8272bfcb8b6acf5857d6a44a25d7546578442",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE181021.2_manifest.json": "d699253f9eb8d7acba78f7e89d9cdd27eacc65401e82b513d7e73cf0b4681740",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE185454_cell_flags.tsv.gz": "c4da04f7b1ccab244c2eec197c1b0678ba03a0339d1ebb5392daf734a6306bc3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE185454_manifest.json": "3bc915f653a416387ebb3567539de6ae35b36d89c40793a7d8371ef997da1e39",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE199460.2_cell_flags.tsv.gz": "e5f8a814e23f957047be01ac7ad7a54650fca7a96a28084436a7841c11488f3c",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE199460.2_manifest.json": "8e436f03c6ec14fd9130c40c4a5a89113ef9bf20ee875fde14ed40e2a0f6d6c4",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE214244.1_cell_flags.tsv.gz": "55881a025bdf6787b8b2e1a0e0498f44191a37e57491b3a95fc4490f450caa6f",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE214244.1_manifest.json": "60e062967aebc8108fe6654b56f7867773e37a98fcc2b48cea2e5bc1fb15d558",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE247339.1_cell_flags.tsv.gz": "51bd9fb5ece565f18daff107054f35922810b3c4a306c592404e3198860d02f3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE247339.1_manifest.json": "d9222ec788974d3d1ae93b685c7c3d5d93ed7bcb45f3b2c8b01d658aff65b4d9",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE247339.2_cell_flags.tsv.gz": "ffabc90c920be2e99235a1eb892b7d00b29c83a0a9048d2b7a127ab48f40b85d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE247339.2_manifest.json": "26677b809008cf1598fb6b3a5b86ded28eb1119a6985fc042775c0baa890dcfb"
+ },
+ "outputs": {
+  "doublet_fractions.tsv": "895ada5fcbdd1e704390686fc809636d05fee845227dad46b848ee22de281090",
+  "doublet_fractions_per_sample.tsv": "3a85f9b87b7c018bd99c71d18a0a5c21d463ff97bf8111b8cac6bb07fc9a710c",
+  "doublet_fractions_summary.tsv": "3ff3e2bc3822cbbb45f2d113d1740a748ff8eb62da13baecb519226a59e36040"
+ }
+}
