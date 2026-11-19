@@ -3,7 +3,7 @@
 Where do query cells of an author subclass that a reference lacks get assigned, and how much of the
 receiving label do they make up? (sc-manuscript Supplementary Note 6, part 3, and its figure.)
 
-extract  For every (method, study, reference, query) whose subclass F1 table (ref_100, cutoff 0) holds an author
+extract  For every (method, study, reference, query) whose subclass F1 table (ref_<--ref_size, default 100>, cutoff 0) holds an author
          label with query support > 0 and ref_support == 0 ("absent", as in reference_coverage.py), read the per-cell
          predictions and count the predicted subclass of the absent-type cells. Writes destinations.tsv
          (organism, method, reference, absent_type, predicted_label, n_cells, n_type, pct). The per-cell author labels
@@ -28,20 +28,32 @@ ROOT = Path("/space/grp/rschwartz/rschwartz")
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
 RC = ROOT / "benchmark-post-hoc/reference_coverage"
 RES = Path("/cosmos/data/nextflow-eval-pipeline/results")
-ORGS = {
-    "homo_sapiens": dict(
-        summary=SUMMARY / "homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false",
-        pred=RES / "knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_100/cutoff_0",
-        assign=RC / "absent_type_assignments.tsv", contam=RC / "contamination_by_predicted_label.tsv"),
-    "mus_musculus": dict(
-        summary=SUMMARY / "mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false",
-        pred=RES / "annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_100/cutoff_0",
-        assign=RC / "mouse_split_taxonomy/absent_type_assignments.tsv",
-        contam=RC / "mouse_split_taxonomy/contamination_by_predicted_label.tsv"),
-}
-DATA_VERSION = ("census 2024-07-01; ref_100, cutoff 0, subclass; human homo_sapiens_three_classifier_cmc_only "
-                "(predictions knn-and-ma-et-al); mouse mus_musculus_split_taxonomy (predictions "
-                "annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs)")
+
+
+def orgs(ref="100"):
+    """Inputs at <ref> reference cells per type. reference_coverage tables for ref != 100 live in its ref<ref>/ subfolders
+    (absent_type_assignments.py --ref_size <ref>)."""
+    sub = "" if str(ref) == "100" else f"ref{ref}"
+    return {
+        "homo_sapiens": dict(
+            summary=SUMMARY / "homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false",
+            pred=RES / f"knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_{ref}/cutoff_0",
+            assign=RC / sub / "absent_type_assignments.tsv", contam=RC / sub / "contamination_by_predicted_label.tsv"),
+        "mus_musculus": dict(
+            summary=SUMMARY / "mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false",
+            pred=RES / f"annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_{ref}/cutoff_0",
+            assign=RC / "mouse_split_taxonomy" / sub / "absent_type_assignments.tsv",
+            contam=RC / "mouse_split_taxonomy" / sub / "contamination_by_predicted_label.tsv"),
+    }
+
+
+ORGS = orgs()
+
+
+def data_version(ref="100"):
+    return (f"census 2024-07-01; ref_{ref}, cutoff 0, subclass; human homo_sapiens_three_classifier_cmc_only "
+            "(predictions knn-and-ma-et-al); mouse mus_musculus_split_taxonomy (predictions "
+            "annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs)")
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
 # display names as in Figure S5 (reference_coverage.py)
 REF_NAMES = {"DAGA": "AnG", "DACCA": "ACC", "DDPCD": "DFC", "DPAC": "A1", "DPSCS": "S1", "DPVC": "V1",
@@ -51,7 +63,7 @@ REF_NAMES = {"DAGA": "AnG", "DACCA": "ACC", "DDPCD": "DFC", "DPAC": "A1", "DPSCS
 TYPE_NAMES = {"T Cell": "T cell", "SMC": "Smooth\nmuscle", "OPC": "OPC", "Hippocampal glutamatergic": "Hippo. glut.",
               "Neural stem cell": "Neural stem\ncell"}
 LABEL_NAMES = {"Cortical glutamatergic": "Cortical glut.", "Cajal-Retzius cell": "Cajal-Retzius",
-               "Oligodendrocyte": "Oligodendrocyte"}
+               "Oligodendrocyte": "Oligodendrocyte", "deep layer non-IT": "Deep non-IT"}
 TYPE_ORDER = {"homo_sapiens": ["Pericyte", "SMC", "Immune", "T Cell", "Chandelier", "SNCG", "PAX6"],
               "mus_musculus": ["OPC", "Macrophage", "Neural stem cell", "Pericyte", "CA1-ProS", "CA3", "DG",
                                "Hippocampal glutamatergic"]}
@@ -68,15 +80,15 @@ def sha256(p):
 
 def read_pred(args):
     path, tag, labels = args
-    x = pd.read_csv(path, sep="\t", usecols=["subclass", "predicted_subclass"])
+    x = pd.read_csv(path, sep="\t", usecols=["subclass", "predicted_subclass", "confidence"])
     return x[x.subclass.isin(labels)].assign(**tag)
 
 
-def extract(threads):
+def extract(threads, ref_size="100", cutoffs=(0.0,), out_dir=HERE):
     out, inputs = [], {}
     for org, c in ORGS.items():
         sr = c["summary"] / "aggregated_results/files/sample_results.tsv.gz"
-        f1 = c["summary"] / "params_added/ref_100_cutoff_0_f1_results.tsv.gz"
+        f1 = c["summary"] / f"params_added/ref_{ref_size}_cutoff_0_f1_results.tsv.gz"
         acr = pd.read_csv(sr, sep="\t", usecols=["study", "reference", "reference_acronym"]).drop_duplicates()
         acronym = dict(zip(acr.reference.str.replace(" ", "_"), acr.reference_acronym))
         d = pd.read_csv(f1, sep="\t", usecols=["study", "query", "reference", "label", "support", "ref_support",
@@ -100,11 +112,19 @@ def extract(threads):
             h.update(sha256(path).encode())
         inputs[str(sr)], inputs[str(f1)] = sha256(sr), sha256(f1)
         inputs[f"{c['pred']} ({len(jobs)} predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)"] = h.hexdigest()
-        t = (cells.assign(reference=cells.reference.map(acronym))
-             .groupby(["method", "reference", "subclass", "predicted_subclass"]).size().rename("n_cells").reset_index()
-             .rename(columns={"subclass": "absent_type", "predicted_subclass": "predicted_label"}))
-        t["n_type"] = t.groupby(["method", "reference", "absent_type"]).n_cells.transform("sum")
-        t["pct"] = 100 * t.n_cells / t.n_type
+        # a cutoff c turns a call into "unknown" when confidence <= c (annotation-benchmark/score/bin/utils.py)
+        ts = []
+        for cut in cutoffs:
+            x = cells.assign(reference=cells.reference.map(acronym))
+            if cut > 0:
+                x["predicted_subclass"] = x.predicted_subclass.where(x.confidence > cut, "unknown")
+            tc = (x.groupby(["method", "reference", "subclass", "predicted_subclass"]).size().rename("n_cells").reset_index()
+                  .rename(columns={"subclass": "absent_type", "predicted_subclass": "predicted_label"}))
+            tc["n_type"] = tc.groupby(["method", "reference", "absent_type"]).n_cells.transform("sum")
+            tc["pct"] = 100 * tc.n_cells / tc.n_type
+            ts.append(tc.assign(cutoff=cut))
+        t_all = pd.concat(ts, ignore_index=True)
+        t = t_all[t_all.cutoff == 0].drop(columns="cutoff")
         # cross-check with reference_coverage/absent_type_assignments.tsv (top label and cell count)
         a = pd.read_csv(c["assign"], sep="\t")
         a = a[a.organism == org]
@@ -114,14 +134,20 @@ def extract(threads):
         assert (m.n_type == m.n_cells_y).all()
         assert np.allclose(m.pct, m.top1.str.extract(r"\(([\d.]+)%\)")[0].astype(float), atol=0.051)
         inputs[str(c["assign"])] = sha256(c["assign"])
-        out.append(t.assign(organism=org))
+        out.append(t_all.assign(organism=org))
     cols = ["organism", "method", "reference", "absent_type", "predicted_label", "n_cells", "n_type", "pct"]
-    pd.concat(out)[cols].sort_values(cols[:4] + ["pct"], ascending=[True] * 4 + [False]).to_csv(
-        HERE / "destinations.tsv", sep="\t", index=False, float_format="%.4g")
+    res = pd.concat(out)
+    # default (cutoff 0 only) keeps the original destinations.tsv layout; other cutoffs add a cutoff column
+    if list(cutoffs) == [0.0]:
+        res = res[cols].sort_values(cols[:4] + ["pct"], ascending=[True] * 4 + [False])
+    else:
+        cols = ["cutoff"] + cols
+        res = res[cols].sort_values(cols[:5] + ["pct"], ascending=[True] * 5 + [False])
+    res.to_csv(out_dir / "destinations.tsv", sep="\t", index=False, float_format="%.4g")
     return inputs
 
 
-def plot():
+def plot(out_dir=HERE):
     sys.path.insert(0, str(HERE.parent))
     import figstyle as fs
     import matplotlib.pyplot as plt
@@ -129,7 +155,9 @@ def plot():
     from matplotlib.patches import Rectangle
     from matplotlib.lines import Line2D
 
-    dest = pd.read_csv(HERE / "destinations.tsv", sep="\t")
+    dest = pd.read_csv(out_dir / "destinations.tsv", sep="\t")
+    if "cutoff" in dest:
+        dest = dest[dest.cutoff == 0].drop(columns="cutoff")
     con = pd.concat([pd.read_csv(c["contam"], sep="\t").query("organism == @org and cutoff == 0")
                      for org, c in ORGS.items()])
     # mean over the three classifiers of the percent of a type's cells given each label
@@ -233,7 +261,7 @@ def plot():
     fig.legend(handles=[Line2D([], [], color=fs.METHOD_COLORS[m], marker="o", ls="", ms=4, label=fs.METHOD_NAMES[m])
                         for m in METHODS], loc="upper right", bbox_to_anchor=(1 - 0.02 / W, 1 - 0.1 / H), ncol=1,
                borderaxespad=0, handletextpad=0.2, columnspacing=0.8)
-    qa = fs.save(fig, HERE / "fig_absent_type_destinations.png", qa_json=HERE / "fig_layout_qa.json", title_axes=[])
+    qa = fs.save(fig, out_dir / "fig_absent_type_destinations.png", qa_json=out_dir / "fig_layout_qa.json", title_axes=[])
     return qa
 
 
@@ -241,23 +269,33 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--plot_only", action="store_true", help="redraw the figure from destinations.tsv")
     p.add_argument("--threads", type=int, default=8)
+    p.add_argument("--ref_size", default="100", help="reference cells per type (ref_<n>); default 100")
+    p.add_argument("--cutoffs", default="0", help="comma-separated confidence thresholds; default 0. With more than 0, "
+                   "destinations.tsv gains a cutoff column (calls with confidence <= cutoff become 'unknown')")
+    p.add_argument("--out_dir", type=Path, default=HERE, help="output folder; default this script's folder")
     a = p.parse_args()
-    mf = HERE / "manifest.json"
+    global ORGS
+    ORGS = orgs(a.ref_size)
+    cutoffs = [float(c) for c in a.cutoffs.split(",")]
+    assert 0.0 in cutoffs, "cutoff 0 is required (the figure and the cross-check use it)"
+    a.out_dir.mkdir(parents=True, exist_ok=True)
+    HERE_OUT = a.out_dir
+    mf = HERE_OUT / "manifest.json"
     m = json.load(open(mf)) if mf.exists() else {}
     if not a.plot_only:
         m["extract"] = {"timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
-                        "inputs_sha256": extract(a.threads)}
+                        "inputs_sha256": extract(a.threads, a.ref_size, cutoffs, HERE_OUT)}
         json.dump(m, open(mf, "w"), indent=1)
-    plot()
+    plot(HERE_OUT)
     me = Path(__file__).resolve()
-    figins = [HERE / "destinations.tsv", HERE.parent / "figstyle.py", HERE.parent / "manuscript_palette.tsv"] + \
+    figins = [HERE_OUT / "destinations.tsv", HERE.parent / "figstyle.py", HERE.parent / "manuscript_palette.tsv"] + \
              [c["contam"] for c in ORGS.values()]
     m.update({
         "script": str(me), "script_sha256": sha256(me), "command": " ".join(sys.argv),
-        "data_version": DATA_VERSION,
+        "data_version": data_version(a.ref_size), "cutoffs": cutoffs,
         "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
         "plot_inputs_sha256": {str(f): sha256(f) for f in figins},
-        "outputs_sha256": {f: sha256(HERE / f) for f in ["destinations.tsv", "fig_absent_type_destinations.png"]},
+        "outputs_sha256": {f: sha256(HERE_OUT / f) for f in ["destinations.tsv", "fig_absent_type_destinations.png"]},
     })
     json.dump(m, open(mf, "w"), indent=1)
 

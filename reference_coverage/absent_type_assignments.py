@@ -29,7 +29,7 @@ import pandas as pd
 
 ROOT = Path("/space/grp/rschwartz/rschwartz")
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
-PRED = "/cosmos/data/nextflow-eval-pipeline/results/{tree}/2024-07-01/{org}/100/dataset_id/SCT/gap_false/ref_100/cutoff_0"
+PRED = "/cosmos/data/nextflow-eval-pipeline/results/{tree}/2024-07-01/{org}/100/dataset_id/SCT/gap_false/ref_{ref}/cutoff_0"
 ORGS = {
     "homo_sapiens": ("homo_sapiens_three_classifier_cmc_only", "knn-and-ma-et-al", ["WT-DSADAS", "HMCAS", "STDFTD"]),
     "mus_musculus": ("mus_musculus_census_map_fixes", "census-map-fixes", ["SRFACHR1", "SRFACHRSV", "AITAEAOMPMCCT"]),
@@ -58,11 +58,13 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out_dir", type=Path, default=Path(__file__).resolve().parent)
     p.add_argument("--threads", type=int, default=16)
+    p.add_argument("--ref_size", default="100", help="reference cells per type (subsample_ref); default 100")
     a = p.parse_args()
+    a.out_dir.mkdir(parents=True, exist_ok=True)
     rows, crows, inputs, panels = [], [], {}, {}
     for org, (summ, tree, fig_refs) in ORGS.items():
         base = SUMMARY / summ / "100/dataset_id/SCT/gap_false"
-        sr, f1 = base / "aggregated_results/files/sample_results.tsv.gz", base / "params_added/ref_100_cutoff_0_f1_results.tsv.gz"
+        sr, f1 = base / "aggregated_results/files/sample_results.tsv.gz", base / f"params_added/ref_{a.ref_size}_cutoff_0_f1_results.tsv.gz"
         acr = pd.read_csv(sr, sep="\t", usecols=["study", "reference", "reference_acronym"]).drop_duplicates()
         acronym = dict(zip(acr.reference.str.replace(" ", "_"), acr.reference_acronym))
         d = pd.read_csv(f1, sep="\t", usecols=["study", "query", "reference", "label", "support", "ref_support",
@@ -72,7 +74,7 @@ def main():
         absent = d[d.ref_support == 0]
         present = d[d.ref_support > 0].groupby("reference").label.agg(set).to_dict()
         files = d[d.reference.isin(set(absent.reference))][["method", "study", "reference", "query"]].drop_duplicates()
-        root = Path(PRED.format(tree=tree, org=org))
+        root = Path(PRED.format(tree=tree, org=org, ref=a.ref_size))
         jobs = []
         for r in files.itertuples(index=False):
             fdir = root / r.method / r.study / r.reference / r.query / "predicted_meta"
@@ -154,7 +156,7 @@ def main():
             ax.set_xticks(range(t.shape[1]), t.columns, rotation=45, ha="right", fontsize=7)
             ax.set_yticks(range(t.shape[0]), t.index if j == 0 else [])
             ax.set_title(f"{org.replace('_', ' ')}, {ref}, {METHODS[meth]}", loc="left", fontsize=9)
-    fig.supxlabel("Predicted subclass (percent of the absent author type's cells; cutoff 0, ref_100; 'other' = labels under 3% in every method)")
+    fig.supxlabel(f"Predicted subclass (percent of the absent author type's cells; cutoff 0, ref_{a.ref_size}; 'other' = labels under 3% in every method)")
     fig.supylabel("Author subclass absent from the reference")
     fig.tight_layout()
     fig.savefig(a.out_dir / "fig_absent_type_assignments.png", dpi=200)
@@ -179,17 +181,17 @@ def main():
             ax.set_title(f"{org.replace('_', ' ')}, {ref}, {METHODS[meth]}", loc="left", fontsize=9)
     fig.legend(*axes[0, 0].get_legend_handles_labels(), loc="upper center", ncol=3, frameon=False)
     fig.supxlabel("Percent of cells called this subclass whose author type is absent from the reference "
-                  "(all final studies, ref_100; labels with at least 20 calls at cutoff 0)")
+                  f"(all final studies, ref_{a.ref_size}; labels with at least 20 calls at cutoff 0)")
     fig.tight_layout(rect=(0, 0, 1, 0.97))
     fig.savefig(a.out_dir / "fig_absent_type_contamination.png", dpi=200)
 
     mf = a.out_dir / "manifest.json"
-    m = json.load(open(mf))
+    m = json.load(open(mf)) if mf.exists() else {}
     me = Path(__file__).resolve()
     m["absent_type_assignments"] = {
         "script": str(me), "script_sha256": sha256(me), "command": " ".join(sys.argv),
         "timestamp": datetime.now().astimezone().isoformat(timespec="seconds"),
-        "data_version": "census 2024-07-01; per-cell predictions ref_100 cutoff_0 from knn-and-ma-et-al (human) and "
+        "data_version": f"census 2024-07-01; per-cell predictions ref_{a.ref_size} cutoff_0 from knn-and-ma-et-al (human) and "
                         "census-map-fixes (mouse); final studies of the evaluation_summary runs",
         "inputs": {k: {"sha256": v} for k, v in sorted(inputs.items())},
     }

@@ -132,10 +132,27 @@ def fmt_ratio(v):
     return f"{v:.0f}" if v >= 100 else f"{v:.2f}"
 
 
+def parse_args():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--ref_size", default="100", help="reference cells per type of the A-C inputs; default 100")
+    ap.add_argument("--out_dir", default=HERE,
+                    help="folder holding the ref-specific inputs (note7_recheck_*, qc_all_*, s5_calls.tsv) and receiving "
+                         "the outputs; default this script's folder. leakage_probs.tsv and leakage_vs_f1.tsv (all "
+                         "subsamples) are always read from this script's folder. The sc-manuscript copy is written "
+                         "only with the defaults (out_dir = this folder, ref_size 100).")
+    return ap.parse_args()
+
+
 def main():
-    paths = {k: f"{HERE}/{k}" for k in ("note7_recheck_by_label_ref.tsv", "note7_recheck_groups.tsv",
-                                        "note7_recheck_summary.tsv", "qc_all_continuous.tsv", "qc_all_flags.tsv",
-                                        "qc_all_samples.tsv", "qc_all_cells.tsv", "leakage_probs.tsv", "leakage_vs_f1.tsv", "s5_calls.tsv")}
+    args = parse_args()
+    OUT = os.path.abspath(args.out_dir)
+    os.makedirs(OUT, exist_ok=True)
+    write_ms = OUT == HERE and str(args.ref_size) == "100"
+    paths = {k: f"{OUT}/{k}" for k in ("note7_recheck_by_label_ref.tsv", "note7_recheck_groups.tsv",
+                                       "note7_recheck_summary.tsv", "qc_all_continuous.tsv", "qc_all_flags.tsv",
+                                       "qc_all_samples.tsv", "qc_all_cells.tsv", "s5_calls.tsv")}
+    paths.update({k: f"{HERE}/{k}" for k in ("leakage_probs.tsv", "leakage_vs_f1.tsv")})
     vals = []
 
     def val(panel, key, value, **kw):
@@ -252,7 +269,7 @@ def main():
                 if (s, g, m, hh) in tp.index:
                     val("C", "median_top_prob", tp.loc[(s, g, m, hh), "median"], study=s, group=g, method=m,
                         called="hippocampal" if hh else "other", n=tp.loc[(s, g, m, hh), "size"])
-    pd.DataFrame(vals).to_csv(f"{HERE}/fig_s5_values.tsv", sep="\t", index=False)
+    pd.DataFrame(vals).to_csv(f"{OUT}/fig_s5_values.tsv", sep="\t", index=False)
 
     th = 0.27                                   # row height (in)
     top_pad, bot = 1.15, 0.85
@@ -361,24 +378,24 @@ def main():
         fig.text(fx(x_), fy(yb + bh + 0.08), t, fontsize=LET, fontweight="bold", va="bottom")
 
     qa = check_layout(fig, [ax_a, ax_c] + axes_b)
-    json.dump(qa, open(f"{HERE}/fig_s5_layout_qa.json", "w"), indent=1)
+    json.dump(qa, open(f"{OUT}/fig_s5_layout_qa.json", "w"), indent=1)
     if qa["failures"]:
         print("\n".join(qa["failures"]), file=sys.stderr)
-        fig.savefig(f"{HERE}/fig_s5_leakage_FAILED.png", dpi=300, facecolor="white")
+        fig.savefig(f"{OUT}/fig_s5_leakage_FAILED.png", dpi=300, facecolor="white")
         sys.exit(1)
-    out = f"{HERE}/fig_s5_leakage.png"
+    out = f"{OUT}/fig_s5_leakage.png"
     fig.savefig(out, dpi=300, facecolor="white")
-    if os.path.isdir(os.path.dirname(OUT_MS)):
+    if write_ms and os.path.isdir(os.path.dirname(OUT_MS)):
         fig.savefig(OUT_MS, dpi=300, facecolor="white")
     json.dump({"created": datetime.now(timezone.utc).isoformat(), "script": os.path.abspath(__file__),
-               "data_version": "annotation-benchmark-mm-probs-2026-10-28 (predict main 7f62bc6; ref_100, cutoff 0; "
+               "data_version": f"annotation-benchmark-mm-probs-2026-10-28 (predict main 7f62bc6; ref_{args.ref_size}, cutoff 0; "
                                "split hierarchy for truth)",
                "scope": "mouse studies except " + ", ".join(sorted(EXCLUDE)),
                "inputs_sha256": {p: sha(p) for p in [*paths.values(), PALETTE_TSV]},
-               "outputs_sha256": {f: sha(f"{HERE}/{f}") for f in ("fig_s5_leakage.png", "fig_s5_values.tsv")}
-               | ({OUT_MS: sha(OUT_MS)} if os.path.exists(OUT_MS) else {})},
-              open(f"{HERE}/manifest_fig_s5.json", "w"), indent=1)
-    print(f"wrote {out} and {OUT_MS}; rows={nr}")
+               "outputs_sha256": {f: sha(f"{OUT}/{f}") for f in ("fig_s5_leakage.png", "fig_s5_values.tsv")}
+               | ({OUT_MS: sha(OUT_MS)} if write_ms and os.path.exists(OUT_MS) else {})},
+              open(f"{OUT}/manifest_fig_s5.json", "w"), indent=1)
+    print(f"wrote {out}" + (f" and {OUT_MS}" if write_ms else " (sc-manuscript copy not written)") + f"; rows={nr}")
 
 
 if __name__ == "__main__":

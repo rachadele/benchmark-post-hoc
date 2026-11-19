@@ -7,8 +7,11 @@ cells are pooled within a sample, samples averaged within the study, then studie
 label's calls (Note 6) are pooled within study because many samples have no calls of the label.
 
 Run (tmux, ~10 min): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python study_level_values.py
-Writes study_level_values.tsv and manifest.json next to this script.
+Writes study_level_values.tsv and manifest.json next to this script. --ref_size N (default 100) sets the reference
+cells per type of the Note 6 shares (F) and the Note 7 overall and per-classifier hippocampal rates (D); for N != 100
+the outputs are study_level_values_ref<N>.tsv and manifest_ref<N>.json. Other blocks do not depend on it.
 """
+import argparse
 import glob
 import hashlib
 import json
@@ -21,6 +24,10 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
+_ap = argparse.ArgumentParser()
+_ap.add_argument("--ref_size", default="100")
+REF = str(_ap.parse_args().ref_size)
+SFX = "" if REF == "100" else f"_ref{REF}"
 R = Path("/space/grp/rschwartz/rschwartz")
 BPH = R / "benchmark-post-hoc"
 ES = R / "evaluation_summary.nf/2024-07-01"
@@ -28,8 +35,8 @@ RUN = {"human": "homo_sapiens_three_classifier_cmc_only", "mouse": "mus_musculus
 FILES = "100/dataset_id/SCT/gap_false/aggregated_results/files"
 SR = {o: ES / r / FILES / "sample_results.tsv.gz" for o, r in RUN.items()}
 LR = {o: ES / r / FILES / "label_results.tsv.gz" for o, r in RUN.items()}
-F1T = {"human": ES / RUN["human"] / "100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz",
-       "mouse": ES / RUN["mouse"] / "100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz"}
+F1T = {"human": ES / RUN["human"] / f"100/dataset_id/SCT/gap_false/params_added/ref_{REF}_cutoff_0_f1_results.tsv.gz",
+       "mouse": ES / RUN["mouse"] / f"100/dataset_id/SCT/gap_false/params_added/ref_{REF}_cutoff_0_f1_results.tsv.gz"}
 UNK = BPH / "celltype_study_variance/unknown_by_celltype_counts.tsv.gz"
 MGPR = BPH / "absent_type_destinations/microglia_precision_recall.tsv"
 COV_MM = BPH / "reference_coverage/mouse_split_taxonomy/coverage.tsv"
@@ -40,8 +47,8 @@ OPT = UC / "manuscript_figure/optimal_threshold.tsv"
 PROBS = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
 MAP_MM = R / "annotation-benchmark/meta/census_map_mouse_author.tsv"
 PRED_HS = Path("/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/"
-               "gap_false/ref_100/cutoff_0")
-PRED_MM = Path(PROBS + "/score_split_allcutoffs/ref_100/cutoff_0")
+               f"gap_false/ref_{REF}/cutoff_0")
+PRED_MM = Path(PROBS + f"/score_split_allcutoffs/ref_{REF}/cutoff_0")
 NONHIPPO = ["GSE124952", "GSE181021.2", "GSE199460.2", "GSE247339.2"]
 HIPPO_REFS = ["whole_cortex", "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x",
               "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4"]
@@ -154,7 +161,7 @@ def read_probs(args):
 
 
 jobs = []
-for size in ["ref_100", "ref_500"]:
+for size in sorted({"ref_100", "ref_500", f"ref_{REF}"}):
     for path in sorted(glob.glob(f"{PROBS}/predict/{size}/predictions/*/*/*/*/probs.tsv.gz")):
         method, study, ref, q = path.split("/")[-5:-1]
         if study in NONHIPPO and ref in HIPPO_REFS:
@@ -165,19 +172,19 @@ for (path, *_), r in zip(jobs, hp.itertuples()):
     INPUTS[path], INPUTS[r.truth] = r.sha_p, r.sha_t
 hp = hp[hp.n > 0]
 hp["fr"] = hp.n_hippo / hp.n
-h1 = hp[hp["size"] == "ref_100"]
+h1 = hp[hp["size"] == f"ref_{REF}"]
 # overall (all methods and references)
 st = h1.groupby(["study", "method", "reference"]).fr.mean().groupby("study").mean()
 mu, sd, n = mean_sd(st)
-add("hippo_pct_all", "% predictions hippocampal, non-hippocampal studies, ref_100, t0, all methods and 3 references",
-    100 * mu, n, f"{PROBS}/predict/ref_100 probs.tsv.gz", 100 * sd,
+add("hippo_pct_all", f"% predictions hippocampal, non-hippocampal studies, ref_{REF}, t0, all methods and 3 references",
+    100 * mu, n, f"{PROBS}/predict/ref_{REF} probs.tsv.gz", 100 * sd,
     f"pooled {100 * h1.n_hippo.sum() / h1.n.sum():.2f}% ({h1.n_hippo.sum()}/{h1.n.sum()}); per study: "
     + "; ".join(f"{s}={100 * v:.2f}" for s, v in st.items()))
 for meth, x in h1.groupby("method"):
     per_ref = x.groupby(["reference", "study"]).fr.mean().groupby("reference").mean() * 100
     pooled_ref = x.groupby("reference")[["n_hippo", "n"]].sum()
     add(f"hippo_pct_{meth}_range_refs", f"% hippocampal, {meth}, range across 3 references (study-level mean per reference)",
-        None, x.study.nunique(), f"{PROBS}/predict/ref_100", lo=per_ref.min(), hi=per_ref.max(),
+        None, x.study.nunique(), f"{PROBS}/predict/ref_{REF}", lo=per_ref.min(), hi=per_ref.max(),
         extra="per reference: " + "; ".join(f"{k}={v:.2f}" for k, v in per_ref.items())
         + " | pooled: " + "; ".join(f"{k}={100 * r.n_hippo / r.n:.2f}" for k, r in pooled_ref.iterrows()))
 # kNN on excitatory neurons (two PFC studies), samples with >= 3 excitatory cells
@@ -277,12 +284,13 @@ for c, lab in [("tpr_unlabeled_unknown", "unlabeled"), ("fpr_labeled_unknown", "
         100 * o[c].median(), int(o.study.nunique()), OPT, extra="already median over study x classifier")
 
 res = pd.DataFrame(OUT)
-res.to_csv(HERE / "study_level_values.tsv", sep="\t", index=False, float_format="%.4f")
+res.to_csv(HERE / f"study_level_values{SFX}.tsv", sep="\t", index=False, float_format="%.4f")
 me = Path(__file__).resolve()
 json.dump({"script": str(me), "script_sha256": sha256(me),
            "data_version": "census 2024-07-01; evaluation_summary.nf 2024-07-01 homo_sapiens_three_classifier_cmc_only, "
-                           "mus_musculus_split_taxonomy; annotation-benchmark-mm-probs-2026-10-28; knn-and-ma-et-al ref_100 cutoff_0",
+                           "mus_musculus_split_taxonomy; annotation-benchmark-mm-probs-2026-10-28; "
+                           f"knn-and-ma-et-al ref_{REF} cutoff_0",
            "timestamp": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-           "outputs_sha256": {"study_level_values.tsv": sha256(HERE / "study_level_values.tsv")},
-           "n_inputs": len(INPUTS), "inputs_sha256": INPUTS}, open(HERE / "manifest.json", "w"), indent=1)
+           "outputs_sha256": {f"study_level_values{SFX}.tsv": sha256(HERE / f"study_level_values{SFX}.tsv")},
+           "n_inputs": len(INPUTS), "inputs_sha256": INPUTS}, open(HERE / f"manifest{SFX}.json", "w"), indent=1)
 print(res.drop(columns=["detail", "source"]).to_string())

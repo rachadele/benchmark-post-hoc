@@ -9,7 +9,7 @@ annotation-benchmark-mm-probs-2026-10-28 (same queries, same subsample settings)
 Scope as in Note 7: all mouse studies except GSE185454 and GSE247339.1; the three references with hippocampal
 types; 100 reference cells per type; cutoff 0; author_unlabeled cells dropped.
 
-Writes to this script's folder:
+Writes to --out_dir (default this script's folder; --ref_size sets the reference cells per type, default 100):
   note7_recheck_summary.tsv   per run x method x reference: predictions, hippocampal calls, % (and by author group)
   note7_recheck_groups.tsv    hippocampal calls by author group (excitatory, inhibitory, non-neuronal) and run,
                               with cells, median hemoglobin %, % hb outlier, % passing all QC, median top probability
@@ -30,7 +30,7 @@ import pandas as pd
 
 NEW = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
 OLD = ("/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes/2024-07-01/mus_musculus/100/dataset_id/SCT/"
-       "gap_false/ref_100/cutoff_0")
+       "gap_false/ref_{ref}/cutoff_0")
 MAP = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
 HIPPO_STUDIES = {"GSE185454", "GSE247339.1"}
@@ -38,6 +38,14 @@ NOTE7_EXTRA = "GSE214244.1"
 REFS = ["whole_cortex", "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x",
         "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4"]
 QC = ["pct_counts_hb", "hb_outlier", "non_outlier", "predicted_doublet"]
+
+
+def parse_args():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--ref_size", default="100", help="reference cells per type (predict/ref_<n>); default 100")
+    ap.add_argument("--out_dir", default=OUTDIR, help="output folder; default this script's folder")
+    return ap.parse_args()
 
 
 def sha(path):
@@ -59,17 +67,21 @@ def author_group(fam):
 
 
 def main():
+    args = parse_args()
+    R, OUTDIR = args.ref_size, args.out_dir
+    os.makedirs(OUTDIR, exist_ok=True)
+    OLD_R = OLD.format(ref=R)
     m = pd.read_csv(MAP, sep="\t")
     hippo_sub = set(m.loc[m["class"] == "Hippocampal neuron", "subclass"])
     inputs = {MAP: sha(MAP)}
 
     # new run: full-resolution argmax
     rows = []
-    for probs in sorted(glob.glob(f"{NEW}/predict/ref_100/predictions/*/*/*/*/probs.tsv.gz")):
+    for probs in sorted(glob.glob(f"{NEW}/predict/ref_{R}/predictions/*/*/*/*/probs.tsv.gz")):
         method, study, ref, q = probs.split("/")[-5:-1]
         if study in HIPPO_STUDIES or ref not in REFS:
             continue
-        truth_path = f"{NEW}/predict_split/ref_100/predictions/{method}/{study}/{ref}/{q}/{q}.obs.relabel.tsv"
+        truth_path = f"{NEW}/predict_split/ref_{R}/predictions/{method}/{study}/{ref}/{q}/{q}.obs.relabel.tsv"
         t = pd.read_csv(truth_path, sep="\t", usecols=["cell_id", "cell_type", "subclass", "family"] + QC, low_memory=False)
         p = pd.read_csv(probs, sep="\t")
         assert len(p) == len(t), probs
@@ -83,8 +95,8 @@ def main():
 
     # old run: predicted_meta as Note 7 read it
     rows = []
-    for f in sorted(glob.glob(f"{OLD}/*/*/*/*/predicted_meta/*.tsv.gz")):
-        method, study, ref = os.path.relpath(f, OLD).split("/")[:3]
+    for f in sorted(glob.glob(f"{OLD_R}/*/*/*/*/predicted_meta/*.tsv.gz")):
+        method, study, ref = os.path.relpath(f, OLD_R).split("/")[:3]
         if study in HIPPO_STUDIES or ref not in REFS:
             continue
         inputs[f] = sha(f)
@@ -142,8 +154,8 @@ def main():
     outs = ["note7_recheck_summary.tsv", "note7_recheck_by_label.tsv", "note7_recheck_groups.tsv", "note7_recheck_old_collapse.tsv",
             "note7_recheck_by_label_ref.tsv"]
     json.dump({"created": datetime.now(timezone.utc).isoformat(), "script": os.path.abspath(__file__),
-               "data_version": "new: annotation-benchmark-mm-probs-2026-10-28 predict ref_100 (main 7f62bc6); "
-                               "old: census-map-fixes 2024-07-01 ref_100 cutoff_0",
+               "data_version": f"new: annotation-benchmark-mm-probs-2026-10-28 predict ref_{R} (main 7f62bc6); "
+                               f"old: census-map-fixes 2024-07-01 ref_{R} cutoff_0",
                "outputs": {f: sha(f"{OUTDIR}/{f}") for f in outs}, "n_inputs": len(inputs), "inputs_sha256": inputs},
               open(f"{OUTDIR}/manifest_note7.json", "w"), indent=1)
 

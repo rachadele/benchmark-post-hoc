@@ -6,7 +6,7 @@ All mouse studies except GSE185454 and GSE247339.1, whole_cortex reference, 100 
 inhibitory, neuron unspecified, non-neuronal): compare cells called Hippocampal glutamatergic with all other calls.
 (Replaced qc_excitatory_leak.py, which compared excitatory cells called hippocampal vs cortical only.)
 
-Writes to this script's folder:
+Writes to --out_dir (default this script's folder; --ref_size sets the reference cells per type, default 100):
   qc_all_cells.tsv        per cell: study, author group, method, call (hippocampal / other), QC metrics, top_prob
   qc_all_continuous.tsv   per study x author group x method x metric: n, median and IQR per group, ratio of medians,
                           rank-biserial r (positive = higher in hippocampal-called), AUC, two-sided Mann-Whitney
@@ -28,6 +28,14 @@ import pandas as pd
 ROOT = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
 SPLIT_MAP = "/space/grp/rschwartz/rschwartz/annotation-benchmark-split/meta/census_map_mouse_author.tsv"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
+
+
+def parse_args():
+    import argparse
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--ref_size", default="100", help="reference cells per type (predict/ref_<n>); default 100")
+    ap.add_argument("--out_dir", default=OUTDIR, help="output folder; default this script's folder")
+    return ap.parse_args()
 HIPPO_STUDIES = {"GSE185454", "GSE247339.1"}
 REF = "whole_cortex"
 CTX, HIP = "Cortical glutamatergic", "Hippocampal glutamatergic"
@@ -65,15 +73,18 @@ def mwu(x, y):
 
 
 def main():
+    args = parse_args()
+    R, OUTDIR = args.ref_size, args.out_dir
+    os.makedirs(OUTDIR, exist_ok=True)
     m = pd.read_csv(SPLIT_MAP, sep="\t")
     sub2fam = m.drop_duplicates("subclass").set_index("subclass")["family"].to_dict()
     inputs = {SPLIT_MAP: sha(SPLIT_MAP)}
     rows = []
-    for probs in sorted(glob.glob(f"{ROOT}/predict/ref_100/predictions/*/*/{REF}/*/probs.tsv.gz")):
+    for probs in sorted(glob.glob(f"{ROOT}/predict/ref_{R}/predictions/*/*/{REF}/*/probs.tsv.gz")):
             method, study, _, q = probs.split("/")[-5:-1]
             if study in HIPPO_STUDIES:
                 continue
-            truth_path = f"{ROOT}/predict_split/ref_100/predictions/{method}/{study}/{REF}/{q}/{q}.obs.relabel.tsv"
+            truth_path = f"{ROOT}/predict_split/ref_{R}/predictions/{method}/{study}/{REF}/{q}/{q}.obs.relabel.tsv"
             t = pd.read_csv(truth_path, sep="\t", low_memory=False)
             p = pd.read_csv(probs, sep="\t")
             assert len(p) == len(t), probs
@@ -125,7 +136,7 @@ def main():
 
     outs = ["qc_all_cells.tsv", "qc_all_continuous.tsv", "qc_all_flags.tsv", "qc_all_samples.tsv"]
     json.dump({"created": datetime.now(timezone.utc).isoformat(), "script": os.path.abspath(__file__),
-               "data_version": "annotation-benchmark-mm-probs-2026-10-28 predict ref_100 whole_cortex (main 7f62bc6); "
+               "data_version": f"annotation-benchmark-mm-probs-2026-10-28 predict ref_{R} whole_cortex (main 7f62bc6); "
                                "truth and QC from predict_split obs.relabel.tsv",
                "outputs": {f: sha(f"{OUTDIR}/{f}") for f in outs}, "n_inputs": len(inputs), "inputs_sha256": inputs},
               open(f"{OUTDIR}/manifest_qc_all.json", "w"), indent=1)
