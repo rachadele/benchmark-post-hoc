@@ -13,6 +13,8 @@ qc_counts/<study>_cell_flags.tsv.gz files are only read.
 cutoff_eval/results/<organism>/qc_distribution/qc_per_cell.tsv.gz on (study, sample_id, cell_id). AUC of doublet_score,
 unlabeled as the higher class (ties count half), per sample when the sample has at least MIN_CELLS labeled and
 MIN_CELLS unlabeled cells, then the mean over those samples; a study with no such sample gets one AUC over its cells.
+doublet_score_auc_pooled.tsv: one AUC per study over all its cells pooled (as the Figure S4 confidence and MAD AUCs),
+then mean, median, min and max over studies.
 Flag fractions (predicted_doublet) per sample, mean within study, median over studies. Studies: in_fig_s4 in
 results/<organism>/mad_sweep/mad_auc.tsv.
 """
@@ -81,7 +83,7 @@ def summarize(org, studies, out):
     pc["sample_id"] = [x[len(s) + 1:].split("_")[0] for s, x in zip(pc.study, pc["query"])]
     pc["unlabeled"] = pc.author_unlabeled.map({"True": True, "False": False})
     inputs = {str(pc_f): sha(pc_f)}
-    repro, ps, st = [], [], []
+    repro, ps, st, pooled = [], [], [], []
     for s in studies:
         sf, ff = out / f"{s}_doublet_scores.tsv.gz", ROOT / f"results/{org}/qc_counts/{s}_cell_flags.tsv.gz"
         inputs[str(ff)] = sha(ff)
@@ -100,6 +102,8 @@ def summarize(org, studies, out):
                        "auc": auc(t.doublet_score.values, u) if ok else np.nan, "auc_eligible": ok,
                        "frac_labeled_doublet": t.predicted_doublet[~u].mean() if (~u).any() else np.nan,
                        "frac_unlabeled_doublet": t.predicted_doublet[u].mean() if u.any() else np.nan})
+        pooled.append({"organism": org, "study": s, "n_labeled": int((~j.unlabeled).sum()), "n_unlabeled": int(j.unlabeled.sum()),
+                       "n_samples": j.sample_id.nunique(), "auc_pooled": auc(j.doublet_score.values, j.unlabeled.values)})
         p = pd.DataFrame([r for r in ps if r["study"] == s])
         elig = p[p.auc_eligible]
         st.append({"organism": org, "study": s, "n_labeled": int((~j.unlabeled).sum()), "n_unlabeled": int(j.unlabeled.sum()),
@@ -112,7 +116,15 @@ def summarize(org, studies, out):
     summ = pd.DataFrame([{"organism": org, "n_studies": len(st), "mean_auc": st.auc.mean(), "median_auc": st.auc.median(),
                           "median_frac_labeled_doublet": st.frac_labeled_doublet.median(),
                           "median_frac_unlabeled_doublet": st.frac_unlabeled_doublet.median()}])
-    outs = {"scrublet_reproduction.tsv": pd.DataFrame(repro), "doublet_score_auc_per_sample.tsv": pd.DataFrame(ps),
+    # as Fig S4 confidence and MAD AUCs: one AUC per study over all its cells pooled, then mean/median/range over studies
+    pooled = pd.DataFrame(pooled)
+    a_ = pooled.auc_pooled
+    pooled = pd.concat([pooled, pd.DataFrame([{"organism": org, "study": "mean_over_studies", "auc_pooled": a_.mean()},
+                                              {"organism": org, "study": "median_over_studies", "auc_pooled": a_.median()},
+                                              {"organism": org, "study": "min_over_studies", "auc_pooled": a_.min()},
+                                              {"organism": org, "study": "max_over_studies", "auc_pooled": a_.max()}])], ignore_index=True)
+    pooled = pooled.astype({c: "Int64" for c in ("n_labeled", "n_unlabeled", "n_samples")})
+    outs = {"doublet_score_auc_pooled.tsv": pooled, "scrublet_reproduction.tsv": pd.DataFrame(repro), "doublet_score_auc_per_sample.tsv": pd.DataFrame(ps),
             "doublet_score_auc.tsv": st, "doublet_score_summary.tsv": summ}
     for n, df in outs.items():
         df.to_csv(out / n, sep="\t", index=False, float_format="%.5g")
@@ -127,12 +139,13 @@ def summarize(org, studies, out):
            "data_version": {"organism": org, "studies": studies, "mex_dir": ORGANISMS[org]["gemma_dir"] + "/mex",
                             "qc_per_cell_data_version": pcm.get("data_version"), "qc_per_cell_timestamp": pcm.get("timestamp")},
            "scrublet": "sc.pp.scrublet, batch_key=sample_id unless a sample has <30 cells, defaults (random_state=0, automatic threshold)",
+           "auc_pooled": "doublet_score_auc_pooled.tsv: one AUC per study over all its cells, then mean/median/min/max over studies",
            "auc": f"unlabeled higher; per sample if >= {MIN_CELLS} labeled and >= {MIN_CELLS} unlabeled cells, mean within study; else per study",
            "inputs": inputs, "per_study_files": per_cell,
            "files_not_in_git_over_50MB": [n for n, v in per_cell.items() if not v["in_git"]],
            "outputs": {n: sha(out / n) for n in outs}}
     (out / "manifest.json").write_text(json.dumps(man, indent=1))
-    for n in ("scrublet_reproduction.tsv", "doublet_score_auc.tsv", "doublet_score_summary.tsv"):
+    for n in ("scrublet_reproduction.tsv", "doublet_score_auc.tsv", "doublet_score_summary.tsv", "doublet_score_auc_pooled.tsv"):
         print(outs[n].to_string())
 
 

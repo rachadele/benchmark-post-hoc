@@ -1,7 +1,7 @@
 {
- "timestamp": "2026-11-19T15:14:05",
- "git_commit": "2fd258426661b58fdb849d98f5dd2884753a07f2",
- "script_sha256": "04a0c4bc1fef9d49059e8d2b26103324f895a8bbc9c9e67a520815213a259b3b",
+ "timestamp": "2026-11-20T10:54:47",
+ "git_commit": "da02c192d35cf0c9fe47bbc15b946e97f10f2286",
+ "script_sha256": "9a72cd9d1efa4a4e97e9dbc6ad34eed71316ad825c2ecfd91f5db381543bd6f5",
  "data_version": {
   "organism": "homo_sapiens",
   "studies": [
@@ -22,6 +22,7 @@
   "qc_per_cell_timestamp": "2026-11-03T13:05:13"
  },
  "scrublet": "sc.pp.scrublet, batch_key=sample_id unless a sample has <30 cells, defaults (random_state=0, automatic threshold)",
+ "auc_pooled": "doublet_score_auc_pooled.tsv: one AUC per study over all its cells, then mean/median/min/max over studies",
  "auc": "unlabeled higher; per sample if >= 20 labeled and >= 20 unlabeled cells, mean within study; else per study",
  "inputs": {
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/qc_distribution/qc_per_cell.tsv.gz": "d8efa6365ac9d91dae2f125d1baf59983a5c16ba9d59700ca2d9ba620916aac3",
@@ -78,6 +79,7 @@
  },
  "files_not_in_git_over_50MB": [],
  "outputs": {
+  "doublet_score_auc_pooled.tsv": "01d8be1babe1172bf20930a154b9e40e52d9aa8b6b722a88fa049a59b00addb3",
   "scrublet_reproduction.tsv": "65d5e80c730ef3af7c41dba4b418664007bdf86be90adb6bbde86dcf8f58b298",
   "doublet_score_auc_per_sample.tsv": "151d1f98c90f0d9259828f20522fb1d53f07ecd0702b5c5f03ba659a1d5f3106",
   "doublet_score_auc.tsv": "785e0470d1d08c48d10264a48494645bd1c7a25226b49c1fb3748471acf67ff7",

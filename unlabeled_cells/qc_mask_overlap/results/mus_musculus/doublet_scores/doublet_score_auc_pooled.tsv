@@ -1,0 +1,12 @@
+organism	study	n_labeled	n_unlabeled	n_samples	auc_pooled
+mus_musculus	GSE124952	33659	7956	15	0.65635
+mus_musculus	GSE181021.2	8997	12752	4	0.42962
+mus_musculus	GSE185454	14781	4040	4	0.53303
+mus_musculus	GSE199460.2	27920	13049	5	0.39164
+mus_musculus	GSE214244.1	30113	15134	3	0.763
+mus_musculus	GSE247339.1	48639	108164	19	0.40831
+mus_musculus	GSE247339.2	44752	74965	18	0.46541
+mus_musculus	mean_over_studies				0.52105
+mus_musculus	median_over_studies				0.46541
+mus_musculus	min_over_studies				0.39164
+mus_musculus	max_over_studies				0.763

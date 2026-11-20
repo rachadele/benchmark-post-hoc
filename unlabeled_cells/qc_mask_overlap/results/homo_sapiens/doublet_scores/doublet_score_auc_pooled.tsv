@@ -1,0 +1,8 @@
+organism	study	n_labeled	n_unlabeled	n_samples	auc_pooled
+homo_sapiens	GSE157827	169496	9896	21	0.74977
+homo_sapiens	GSE211870	9651	1989	4	0.39538
+homo_sapiens	GSE237718	343632	123562	56	0.76004
+homo_sapiens	mean_over_studies				0.63506
+homo_sapiens	median_over_studies				0.74977
+homo_sapiens	min_over_studies				0.39538
+homo_sapiens	max_over_studies				0.76004
