@@ -1,0 +1,64 @@
+organism	study	family	n_labeled	n_unjoined	pct_flagged	study_pct_labeled_flagged	ratio
+homo_sapiens	GSE157827	Astrocyte	17966	0	0.0055661	0.036579	0.15217
+homo_sapiens	GSE157827	GABAergic	25323	0	0.003949	0.036579	0.10796
+homo_sapiens	GSE157827	Glutamatergic	75726	0	0.07263	0.036579	1.9856
+homo_sapiens	GSE157827	Microglia	7434	0	0	0.036579	0
+homo_sapiens	GSE157827	Oligodendrocyte	40598	0	0.0073895	0.036579	0.20202
+homo_sapiens	GSE157827	Vascular	2449	0	0.081666	0.036579	2.2326
+homo_sapiens	GSE211870	Astrocyte	1188	0	0	0	
+homo_sapiens	GSE211870	GABAergic	766	0	0	0	
+homo_sapiens	GSE211870	Glutamatergic	1757	0	0	0	
+homo_sapiens	GSE211870	Microglia	575	0	0	0	
+homo_sapiens	GSE211870	OPC	516	0	0	0	
+homo_sapiens	GSE211870	Oligodendrocyte	4849	0	0	0	
+homo_sapiens	GSE237718	Astrocyte	24532	0	0.028534	0.031138	0.91638
+homo_sapiens	GSE237718	GABAergic	31669	0	0	0.031138	0
+homo_sapiens	GSE237718	Glutamatergic	115030	0	0.082587	0.031138	2.6523
+homo_sapiens	GSE237718	Microglia	18661	0	0	0.031138	0
+homo_sapiens	GSE237718	OPC	15045	0	0.0066467	0.031138	0.21346
+homo_sapiens	GSE237718	Oligodendrocyte	137409	0	0.002911	0.031138	0.093488
+homo_sapiens	GSE237718	Vascular	1286	0	0	0.031138	0
+mus_musculus	GSE124952	Astrocyte	1566	0	0.76628	0.3684	2.08
+mus_musculus	GSE124952	CNS macrophage	1339	0	0.82151	0.3684	2.2299
+mus_musculus	GSE124952	Cortical glutamatergic	20127	0	0	0.3684	0
+mus_musculus	GSE124952	GABAergic	2123	0	0	0.3684	0
+mus_musculus	GSE124952	OPC	609	0	0	0.3684	0
+mus_musculus	GSE124952	Oligodendrocyte	2541	0	0.47226	0.3684	1.2819
+mus_musculus	GSE124952	Vascular	5354	0	1.6623	0.3684	4.5122
+mus_musculus	GSE181021.2	Astrocyte	554	0	0	0	
+mus_musculus	GSE181021.2	CNS macrophage	482	0	0	0	
+mus_musculus	GSE181021.2	Cortical glutamatergic	2775	0	0	0	
+mus_musculus	GSE181021.2	GABAergic	298	0	0	0	
+mus_musculus	GSE181021.2	OPC	1337	0	0	0	
+mus_musculus	GSE181021.2	Oligodendrocyte	1989	0	0	0	
+mus_musculus	GSE181021.2	Vascular	1562	0	0	0	
+mus_musculus	GSE185454	Astrocyte	758	0	0	0.020296	0
+mus_musculus	GSE185454	CNS macrophage	875	0	0	0.020296	0
+mus_musculus	GSE185454	GABAergic	791	0	0	0.020296	0
+mus_musculus	GSE185454	Hippocampal glutamatergic	10154	0	0.029545	0.020296	1.4557
+mus_musculus	GSE185454	OPC	253	0	0	0.020296	0
+mus_musculus	GSE185454	Oligodendrocyte	1950	0	0	0.020296	0
+mus_musculus	GSE199460.2	Vascular	27920	0	0.18625	0.18625	1
+mus_musculus	GSE214244.1	Astrocyte	5729	0	0.03491	0.033208	1.0512
+mus_musculus	GSE214244.1	CNS macrophage	2301	0	0	0.033208	0
+mus_musculus	GSE214244.1	Cortical glutamatergic	13920	0	0.057471	0.033208	1.7306
+mus_musculus	GSE214244.1	GABAergic	2305	0	0	0.033208	0
+mus_musculus	GSE214244.1	OPC	1201	0	0	0.033208	0
+mus_musculus	GSE214244.1	Oligodendrocyte	3616	0	0	0.033208	0
+mus_musculus	GSE214244.1	Vascular	1041	0	0	0.033208	0
+mus_musculus	GSE247339.1	Astrocyte	5689	0	0	0.0082239	0
+mus_musculus	GSE247339.1	CNS macrophage	5906	0	0	0.0082239	0
+mus_musculus	GSE247339.1	Cajal-Retzius cell	576	0	0	0.0082239	0
+mus_musculus	GSE247339.1	Neural stem cell	444	0	0	0.0082239	0
+mus_musculus	GSE247339.1	Neuron	4086	0	0	0.0082239	0
+mus_musculus	GSE247339.1	OPC	5425	0	0	0.0082239	0
+mus_musculus	GSE247339.1	Oligodendrocyte	12374	0	0	0.0082239	0
+mus_musculus	GSE247339.1	Vascular	14139	0	0.028291	0.0082239	3.4401
+mus_musculus	GSE247339.2	Astrocyte	5830	0	0	0.0067036	0
+mus_musculus	GSE247339.2	CNS macrophage	7614	0	0	0.0067036	0
+mus_musculus	GSE247339.2	Neural stem cell	1894	0	0	0.0067036	0
+mus_musculus	GSE247339.2	Neuron	1903	0	0.15765	0.0067036	23.517
+mus_musculus	GSE247339.2	OPC	4727	0	0	0.0067036	0
+mus_musculus	GSE247339.2	Oligodendrocyte	9816	0	0	0.0067036	0
+mus_musculus	GSE247339.2	Vascular	12599	0	0	0.0067036	0
+mus_musculus	GSE247339.2	unknown	369	0	0	0.0067036	0

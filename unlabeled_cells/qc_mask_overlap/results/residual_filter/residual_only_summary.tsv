@@ -1,0 +1,5 @@
+organism	group	n_studies	median_pct_resid_only	mean_pct_resid_only	min_pct_resid_only	max_pct_resid_only	median_pct_counts_outlier	mean_pct_counts_outlier	min_pct_counts_outlier	max_pct_counts_outlier
+homo_sapiens	labeled	3	0.022291	0.020167	0	0.038209	0.030096	0.023151	0	0.039355
+homo_sapiens	unlabeled	3	0.33871	1.424	0.21797	3.7154	1.2312	3.5652	0.46197	9.0024
+mus_musculus	labeled	7	0.020394	0.058333	0	0.23204	0.020394	0.068211	0	0.27429
+mus_musculus	unlabeled	7	1.0558	1.5884	0.10341	4.3918	3.3673	5.6851	0.19079	16.845

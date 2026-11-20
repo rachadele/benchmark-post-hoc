@@ -1,0 +1,11 @@
+organism	study	n_cells_qc_per_cell	n_cells_saved_flags	n_joined	n_saved_samples_not_in_qc_per_cell	n_flag_recomputed	n_flag_saved	n_disagree	agreement	max_abs_dresid_minus_k_disagreeing
+homo_sapiens	GSE157827	179392	179392	179392	0	614	614	0	1	
+homo_sapiens	GSE211870	11640	11640	11640	0	8	8	0	1	
+homo_sapiens	GSE237718	467194	467194	467194	0	1531	1531	0	1	
+mus_musculus	GSE124952	41615	41615	41615	0	912	912	0	1	
+mus_musculus	GSE181021.2	21749	21749	21749	0	318	318	0	1	
+mus_musculus	GSE185454	18821	30323	18821	2	145	145	0	1	
+mus_musculus	GSE199460.2	40969	40969	40969	0	640	640	0	1	
+mus_musculus	GSE214244.1	45247	45247	45247	0	36	36	0	1	
+mus_musculus	GSE247339.1	156803	175606	156803	2	2625	2628	9	0.99994	0.079061
+mus_musculus	GSE247339.2	119717	140868	119717	2	3453	3449	8	0.99993	0.076357
