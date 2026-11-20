@@ -15,8 +15,8 @@ genes, % mito (chrM genes by Ensembl ID) and their combination, nmads 1 to 5 in 
 studies of the fraction of unlabeled and of labeled cells flagged, on panel A's axes; circles at the pipeline defaults.
 With --mad_full (implies --mad), B draws the full empirical curve instead: qc_mask_overlap/results/<organism>/mad_sweep_full/
 mad_sweep_full.tsv and mad_auc.tsv (bin/mad_sweep.py --full_roc), median over studies at each k of a dense grid from
--inf (every cell flagged, (1, 1)) to +inf (none flagged, (0, 0)); small ticks mark k = 1 to 5 on the combined curve, and
-the mean-over-studies AUC sits beside its k = 1 point. Panel A then also draws each curve's last step, from the last
+-inf (every cell flagged, (1, 1)) to +inf (none flagged, (0, 0)); the combined mean-over-studies AUC sits in the lower
+right (k values are not marked; their median points are printed to stdout). Panel A then also draws each curve's last step, from the last
 threshold below 1 to cutoff 1 (every cell unknown, the point (1, 1)).
 A: curve per classifier and organism, squares at threshold 0.5. B: macro F1 by threshold with each curve's pooled AUC printed
 at its end; the dot marks the median across studies of the Youden-optimal threshold (F1 read off the curve; past the last
@@ -147,11 +147,8 @@ if a.mad:
             sw = t[(t.metric == mt) & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
             med = sw.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index()
             axD.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL[mt], lw=1.6, ls=LS[o])
-            if a.mad_full and mt == "combined":  # ticks at k = 1 to 5 along the combined curve
-                kk = med.loc[[1.0, 2.0, 3.0, 4.0, 5.0]]
-                axD.scatter(kk.fpr_labeled_flagged, kk.tpr_unlabeled_flagged, marker="o", s=10, facecolor="white",
-                            edgecolor="black", lw=0.8, zorder=4)
-                MAD_K[o] = kk
+            if a.mad_full and mt == "combined":  # median points at k = 1 to 5, printed only (not drawn)
+                MAD_K[o] = med.loc[[1.0, 2.0, 3.0, 4.0, 5.0]]
             dft = t[(t.metric == mt) & (t.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
         cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
@@ -169,11 +166,6 @@ if a.mad:
     if a.mad_full:
         for o, kk in MAD_K.items():
             print(o, "combined curve, median over studies at k:", kk.round(4).to_dict("index"))
-        # label k on the mouse curve (solid) where the ticks are apart; k = 3 to 5 crowd the origin
-        kk = MAD_K["mus_musculus"]
-        for k_ in (1.0, 2.0):
-            axD.annotate(f"k={k_:.0f}", (kk.loc[k_].fpr_labeled_flagged, kk.loc[k_].tpr_unlabeled_flagged), xytext=(4, -9),
-                         textcoords="offset points", fontsize=fs.TXT, ha="left", va="top")
     axD.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
     axD.set_xlabel("Labeled cells\nflagged by QC"); axD.set_ylabel("Unlabeled cells\nflagged by QC")
     letter(axD, L["mad"], axD.get_position().x0 * W / fs.MM - 22)
@@ -244,7 +236,6 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label=f"Optimal threshold across studies:\nmedian (dot), min to max (bar) ({L['f1']})"),
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
-      *([Line2D([], [], marker="o", ls="", markerfacecolor="white", markeredgecolor="black", ms=4, label=f"nmads k = 1 to 5, combined ({L.get('mad')})")] if a.mad_full else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
