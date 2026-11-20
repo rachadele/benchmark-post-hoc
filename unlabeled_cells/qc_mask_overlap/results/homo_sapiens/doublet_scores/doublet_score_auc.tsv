@@ -1,0 +1,4 @@
+organism	study	n_labeled	n_unlabeled	n_samples	n_samples_auc	auc	auc_level	frac_labeled_doublet	frac_unlabeled_doublet	n_cells_unjoined
+homo_sapiens	GSE157827	169496	9896	21	21	0.71269	per_sample_mean	0.041793	0.093635	0
+homo_sapiens	GSE211870	9651	1989	4	4	0.40693	per_sample_mean	0.010953	0.0085192	0
+homo_sapiens	GSE237718	343632	123562	56	56	0.76763	per_sample_mean	0.0050643	0.19722	0

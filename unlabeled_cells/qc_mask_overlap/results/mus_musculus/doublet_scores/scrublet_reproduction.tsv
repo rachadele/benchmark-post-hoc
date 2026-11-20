@@ -1,0 +1,8 @@
+organism	study	n_rerun	n_saved	n_joined	agreement	n_disagree	n_doublet_rerun	n_doublet_saved
+mus_musculus	GSE124952	41615	41615	41615	0.99981	8	254	262
+mus_musculus	GSE181021.2	21749	21749	21749	1	0	663	663
+mus_musculus	GSE185454	30323	30323	30323	1	0	946	946
+mus_musculus	GSE199460.2	40969	40969	40969	1	0	50	50
+mus_musculus	GSE214244.1	45247	45247	45247	1	0	853	853
+mus_musculus	GSE247339.1	175606	175606	175606	1	0	14	14
+mus_musculus	GSE247339.2	140868	140868	140868	1	0	87	87
