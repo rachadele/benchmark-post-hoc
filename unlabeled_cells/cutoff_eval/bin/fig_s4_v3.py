@@ -13,6 +13,11 @@ With --mad (the manuscript figure), a MAD QC panel becomes B (F1 becomes C, QC p
 qc_mask_overlap/results/<organism>/mad_sweep/mad_sweep.tsv (bin/mad_sweep.py there): per-sample MAD QC on UMI,
 genes, % mito (chrM genes by Ensembl ID) and their combination, nmads 1 to 5 in steps of 0.5; median over the Figure S4
 studies of the fraction of unlabeled and of labeled cells flagged, on panel A's axes; circles at the pipeline defaults.
+With --mad_full (implies --mad), B draws the full empirical curve instead: qc_mask_overlap/results/<organism>/mad_sweep_full/
+mad_sweep_full.tsv and mad_auc.tsv (bin/mad_sweep.py --full_roc), median over studies at each k of a dense grid from
+-inf (every cell flagged, (1, 1)) to +inf (none flagged, (0, 0)); small ticks mark k = 1 to 5 on the combined curve, and
+the mean-over-studies AUC sits beside its k = 1 point. Panel A then also draws each curve's last step, from the last
+threshold below 1 to cutoff 1 (every cell unknown, the point (1, 1)).
 A: curve per classifier and organism, squares at threshold 0.5. B: macro F1 by threshold with each curve's pooled AUC printed
 at its end; the dot marks the median across studies of the Youden-optimal threshold (F1 read off the curve; past the last
 scored threshold, 0.95, the curve's last value) and the bar its range across studies (3 human, 7 mouse). C: QC per cell, boxes with each study weighted
@@ -35,8 +40,10 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
 ap.add_argument("--png", default="/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS4_v3.png")
 ap.add_argument("--mad", action="store_true", help="add panel D (MAD QC sweep) next to A")
+ap.add_argument("--mad_full", action="store_true", help="with --mad: full empirical MAD curves in B (mad_sweep_full)")
 ap.add_argument("--tag", default="v3", help="suffix of layout_qa_<tag>.json and manifest_<tag>.json")
 a = ap.parse_args()
+a.mad = a.mad or a.mad_full
 
 ORGS = {"homo_sapiens": "Human", "mus_musculus": "Mouse"}
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
@@ -51,8 +58,9 @@ INPUTS["auc_study"] = f"{ROOT}/results/manuscript_figure/auc_vs_delta_f1.tsv"  #
 MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results"
 if a.mad:
     for o in ORGS:
-        INPUTS[f"{o}/mad"] = f"{MAD_ROOT}/{o}/mad_sweep/mad_sweep.tsv"
-        INPUTS[f"{o}/mad_auc"] = f"{MAD_ROOT}/{o}/mad_sweep/mad_auc.tsv"
+        sub, tsv = ("mad_sweep_full", "mad_sweep_full.tsv") if a.mad_full else ("mad_sweep", "mad_sweep.tsv")
+        INPUTS[f"{o}/mad"] = f"{MAD_ROOT}/{o}/{sub}/{tsv}"
+        INPUTS[f"{o}/mad_auc"] = f"{MAD_ROOT}/{o}/{sub}/mad_auc.tsv"
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -67,7 +75,7 @@ AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mea
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
 # Layout in mm from the top: (top, bottom) of each row
-ROWS = [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
+ROWS = [(43, 105), (129, 169)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 FH = ROWS[-1][1] + 48
 fig = plt.figure(figsize=(fs.FULL_W, FH * fs.MM))
 W, H = fig.get_size_inches()
@@ -92,6 +100,8 @@ for o in ORGS:
     for m in METHODS:
         r = D[o]["roc"][D[o]["roc"].method == m]
         if a.mad:  # curves end at the last scored threshold below 1 (at 1 every cell is unknown, the point (1, 1))
+            if a.mad_full:  # full curve: the last step, to (1, 1), included
+                ax.plot(r.frac_labeled_unknown, r.frac_unlabeled_unknown, color=COL[m], lw=1.6, ls=LS[o])
             r = r[r.cutoff < 1]
         ax.plot(r.frac_labeled_unknown, r.frac_unlabeled_unknown, color=COL[m], lw=1.6, ls=LS[o])
         t = r[np.isclose(r.cutoff, 0.5)].iloc[0]
@@ -129,6 +139,7 @@ MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "combined": "Combined
 if a.mad:
     axD = fig.add_subplot(gA[0, 1])
     mad_ends = []
+    MAD_K = {}  # median (FPR, TPR) of the combined curve at k = 1 to 5 (with --mad_full), printed below
     for o in ORGS:
         t = R(f"{o}/mad")
         t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4")]
@@ -136,6 +147,11 @@ if a.mad:
             sw = t[(t.metric == mt) & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
             med = sw.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index()
             axD.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL[mt], lw=1.6, ls=LS[o])
+            if a.mad_full and mt == "combined":  # ticks at k = 1 to 5 along the combined curve
+                kk = med.loc[[1.0, 2.0, 3.0, 4.0, 5.0]]
+                axD.scatter(kk.fpr_labeled_flagged, kk.tpr_unlabeled_flagged, marker="o", s=10, facecolor="white",
+                            edgecolor="black", lw=0.8, zorder=4)
+                MAD_K[o] = kk
             dft = t[(t.metric == mt) & (t.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
         cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
@@ -144,8 +160,20 @@ if a.mad:
         pa = R(f"{o}/mad_auc").query("in_fig_s4 and study != 'pooled_fig_s4' and metric == 'combined'").auc_unlabeled_higher.mean()
         mad_ends.append((cm.tpr_unlabeled_flagged, cm.fpr_labeled_flagged, f"{ABBR[o]} {pa:.2f}", MCOL["combined"]))
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
-    auc_labels(axD, mad_ends)
-    axD.text(0.98, 0.04, "mean AUC\nover studies", fontsize=fs.TXT, ha="right", va="bottom")
+    if not a.mad_full:
+        auc_labels(axD, mad_ends)
+        axD.text(0.98, 0.04, "mean AUC\nover studies", fontsize=fs.TXT, ha="right", va="bottom")
+    else:  # the k = 1 point sits mid-curve on the full curve: AUCs go in the empty lower right instead
+        axD.text(0.98, 0.04, "Combined,\nmean AUC\n" + "\n".join(e[2] for e in mad_ends), fontsize=fs.TXT,
+                 ha="right", va="bottom", linespacing=1.15)
+    if a.mad_full:
+        for o, kk in MAD_K.items():
+            print(o, "combined curve, median over studies at k:", kk.round(4).to_dict("index"))
+        # label k on the mouse curve (solid) where the ticks are apart; k = 3 to 5 crowd the origin
+        kk = MAD_K["mus_musculus"]
+        for k_ in (1.0, 2.0):
+            axD.annotate(f"k={k_:.0f}", (kk.loc[k_].fpr_labeled_flagged, kk.loc[k_].tpr_unlabeled_flagged), xytext=(4, -9),
+                         textcoords="offset points", fontsize=fs.TXT, ha="left", va="top")
     axD.set(xlim=(0, 1), ylim=(0, 1), xticks=[0, 0.5, 1], yticks=[0, 0.5, 1])
     axD.set_xlabel("Labeled cells\nflagged by QC"); axD.set_ylabel("Unlabeled cells\nflagged by QC")
     letter(axD, L["mad"], axD.get_position().x0 * W / fs.MM - 22)
@@ -216,6 +244,7 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label=f"Optimal threshold across studies:\nmedian (dot), min to max (bar) ({L['f1']})"),
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
+      *([Line2D([], [], marker="o", ls="", markerfacecolor="white", markeredgecolor="black", ms=4, label=f"nmads k = 1 to 5, combined ({L.get('mad')})")] if a.mad_full else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")

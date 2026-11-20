@@ -17,6 +17,13 @@ labeled cells called unknown). AUC = P(score of an unlabeled cell > score of a l
 Writes to results/<organism>/mad_sweep/: mad_sweep.tsv (per study and pooled, per metric and setting), mad_auc.tsv (per study
 and pooled), mad_sweep_summary.tsv (median over the Figure S4 studies: TPR and FPR at defaults, TPR at FPR 0.27 interpolated
 along each study's curve, AUC) and manifest.json.
+With --full_roc the curve covers every threshold, not only nmads 1 to 5. Outputs go to results/<organism>/mad_sweep_full/
+instead (results/<organism>/mad_sweep/ is left alone): cell_distances.tsv.gz (per cell: study, sample_id, cell_id, unlabeled,
+d_umi, d_genes, d_mito, d_combined, pipeline_mask), mad_sweep_full.tsv (as mad_sweep.tsv on a dense k grid: -inf, so every
+cell is flagged and the curve reaches (1, 1); a step-0.05 grid from below the smallest finite distance to 10 (mito distances
+are negative below the median); 100 log-spaced k from 10 to past the largest finite distance; +inf, so no cell is flagged
+and the curve reaches (0, 0); plus the "default" rows), mad_auc.tsv (rank AUC, the same statistic as in mad_sweep/, and
+auc_trapezoid, the area under each study's dense curve as a check), mad_sweep_summary.tsv and manifest.json.
 """
 import argparse, glob, os, subprocess, json, hashlib, datetime
 from studies import add_organism_args, resolve
@@ -32,12 +39,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 ap = argparse.ArgumentParser()
-ap.add_argument("--outdir", help="default: results/<organism>/mad_sweep")
+ap.add_argument("--outdir", help="default: results/<organism>/mad_sweep (mad_sweep_full with --full_roc)")
+ap.add_argument("--full_roc", action="store_true", help="dense k grid over the full distance range, per-cell distances saved")
 ap.add_argument("--qc-counts", help="QC_COUNTS flags (default: results/<organism>/qc_counts)")
 add_organism_args(ap)
 args = ap.parse_args()
 G, STUDIES = resolve(args)
-OUT = args.outdir or f"{ROOT}/results/{args.organism}/mad_sweep"
+OUT = args.outdir or f"{ROOT}/results/{args.organism}/mad_sweep" + ("_full" if args.full_roc else "")
 QCC = os.path.realpath(args.qc_counts or f"{ROOT}/results/{args.organism}/qc_counts")
 os.makedirs(OUT, exist_ok=True)
 
@@ -106,6 +114,15 @@ for s in STUDIES:
 c = pd.concat(cells, ignore_index=True)
 manifest["pipeline_mask_unmatched_cells"] = int(c["pipeline_mask"].isna().sum())
 c["pipeline_mask"] = c["pipeline_mask"].fillna(False).astype(bool)
+if args.full_roc:
+    D_COLS = [f"d_{m}" for m in METRICS]
+    fin = c[D_COLS].to_numpy(); fin = fin[np.isfinite(fin)]
+    lo, hi = np.floor(fin.min() * 20) / 20 - 0.05, fin.max()
+    NMADS = [-np.inf] + list(np.round(np.arange(lo, 10, 0.05), 2)) + list(np.geomspace(10, max(hi * 1.01, 11), 100)) + [np.inf]
+    manifest["nmads"] = f"full grid, {len(NMADS)} values: -inf, {lo:.2f} to 10 step 0.05, 100 log-spaced 10 to {max(hi * 1.01, 11):.1f}, +inf"
+    manifest["largest_finite_distance"], manifest["smallest_finite_distance"] = float(hi), float(fin.min())
+    manifest["infinite_distance_cells"] = {m: int(np.isinf(c[m]).sum()) for m in D_COLS}
+    c.to_csv(f"{OUT}/cell_distances.tsv.gz", sep="\t", index=False, float_format="%.6g")
 
 
 def flags(t, metric, k):
@@ -125,18 +142,26 @@ for s, t in groups:
         if t.empty:  # no protein-coding chrM genes in this study
             continue
         u = t.unlabeled.values
+        d = t[f"d_{metric}"].values
+        du, dl = np.sort(d[u]), np.sort(d[~u])  # share of cells with distance > k, by binary search (same as d > k)
         for k in NMADS + ["default"]:
-            m = flags(t, metric, k).values
+            if k == "default":
+                m = flags(t, metric, k).values; tp, fp = m[u].mean(), m[~u].mean()
+            else:
+                tp = 1 - np.searchsorted(du, k, side="right") / len(du); fp = 1 - np.searchsorted(dl, k, side="right") / len(dl)
             rows.append({"study": s, "metric": metric, "nmads": k, "n_labeled": int((~u).sum()), "n_unlabeled": int(u.sum()),
-                         "tpr_unlabeled_flagged": m[u].mean(), "fpr_labeled_flagged": m[~u].mean()})
-        aucs.append({"study": s, "metric": metric, "auc_unlabeled_higher": auc(t[f"d_{metric}"].values, u)})
+                         "tpr_unlabeled_flagged": tp, "fpr_labeled_flagged": fp})
+        aucs.append({"study": s, "metric": metric, "auc_unlabeled_higher": auc(d, u)})
+        if args.full_roc:  # area under the dense curve; matches the rank AUC when the grid separates the distinct distances
+            r_ = pd.DataFrame(rows[-len(NMADS) - 1:-1])
+            aucs[-1]["auc_trapezoid"] = getattr(np, "trapezoid", getattr(np, "trapz", None))(r_.tpr_unlabeled_flagged.values[::-1], r_.fpr_labeled_flagged.values[::-1])
     t = t_all; u = t.unlabeled.values
     m = t.pipeline_mask.values
     rows.append({"study": s, "metric": "pipeline_mask", "nmads": "default", "n_labeled": int((~u).sum()),
                  "n_unlabeled": int(u.sum()), "tpr_unlabeled_flagged": m[u].mean(), "fpr_labeled_flagged": m[~u].mean()})
 df = pd.DataFrame(rows); df.insert(0, "organism", args.organism)
 df["in_fig_s4"] = ~df.study.isin(FIG_S4_EXCLUDE)
-df.to_csv(f"{OUT}/mad_sweep.tsv", sep="\t", index=False)
+df.to_csv(f"{OUT}/mad_sweep{'_full' if args.full_roc else ''}.tsv", sep="\t", index=False)
 A = pd.DataFrame(aucs); A.insert(0, "organism", args.organism); A["in_fig_s4"] = ~A.study.isin(FIG_S4_EXCLUDE)
 A.to_csv(f"{OUT}/mad_auc.tsv", sep="\t", index=False)
 
