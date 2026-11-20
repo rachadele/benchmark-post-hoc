@@ -1,0 +1,10 @@
+{
+ "ncbi_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+ "ncbi_last_modified": "Fri, 20 Nov 2026 08:24:57 GMT",
+ "ncbi_sha256": "a9cc1741c737f39b384a8165124671f7fad7e15767a3f63f034919f6c54f5d4b",
+ "downloaded": "2026-11-20T15:34:37",
+ "counts": {
+  "ribo": 86,
+  "hb": 10
+ }
+}
