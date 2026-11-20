@@ -1,0 +1,46 @@
+reference	subclass	n_cells	marker	frac_gt0
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	CCN2	0.0120
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	SEMA3E	0.1760
+SEA-AD DLPFC (Census, ref_500)	L2/3-6 IT	500	NXPH4	0.0040
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	CCN2	0.0200
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	SEMA3E	0.4820
+SEA-AD DLPFC (Census, ref_500)	L5 ET	500	NXPH4	0.0040
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	CCN2	0.0120
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	SEMA3E	0.9560
+SEA-AD DLPFC (Census, ref_500)	L5/6 NP	500	NXPH4	0.0120
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	CCN2	0.0880
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	SEMA3E	0.9980
+SEA-AD DLPFC (Census, ref_500)	L6 CT	500	NXPH4	0.0060
+SEA-AD DLPFC (Census, ref_500)	L6b	500	CCN2	0.6920
+SEA-AD DLPFC (Census, ref_500)	L6b	500	SEMA3E	0.8540
+SEA-AD DLPFC (Census, ref_500)	L6b	500	NXPH4	0.3660
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	CCN2	0.0080
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	SEMA3E	0.1520
+SEA-AD MTG (Census, ref_500)	L2/3-6 IT	500	NXPH4	0.0000
+SEA-AD MTG (Census, ref_500)	L5 ET	500	CCN2	0.0280
+SEA-AD MTG (Census, ref_500)	L5 ET	500	SEMA3E	0.1460
+SEA-AD MTG (Census, ref_500)	L5 ET	500	NXPH4	0.0160
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	CCN2	0.0060
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	SEMA3E	0.9880
+SEA-AD MTG (Census, ref_500)	L5/6 NP	500	NXPH4	0.0000
+SEA-AD MTG (Census, ref_500)	L6 CT	500	CCN2	0.1380
+SEA-AD MTG (Census, ref_500)	L6 CT	500	SEMA3E	0.9960
+SEA-AD MTG (Census, ref_500)	L6 CT	500	NXPH4	0.0220
+SEA-AD MTG (Census, ref_500)	L6b	500	CCN2	0.6820
+SEA-AD MTG (Census, ref_500)	L6b	500	SEMA3E	0.9440
+SEA-AD MTG (Census, ref_500)	L6b	500	NXPH4	0.4000
+whole cortex (Census, ref_500)	L2/3-6 IT	500	CCN2	0.0140
+whole cortex (Census, ref_500)	L2/3-6 IT	500	SEMA3E	0.1460
+whole cortex (Census, ref_500)	L2/3-6 IT	500	NXPH4	0.0000
+whole cortex (Census, ref_500)	L5 ET	500	CCN2	0.0160
+whole cortex (Census, ref_500)	L5 ET	500	SEMA3E	0.2880
+whole cortex (Census, ref_500)	L5 ET	500	NXPH4	0.0060
+whole cortex (Census, ref_500)	L5/6 NP	500	CCN2	0.0100
+whole cortex (Census, ref_500)	L5/6 NP	500	SEMA3E	0.9680
+whole cortex (Census, ref_500)	L5/6 NP	500	NXPH4	0.0060
+whole cortex (Census, ref_500)	L6 CT	500	CCN2	0.2140
+whole cortex (Census, ref_500)	L6 CT	500	SEMA3E	0.9960
+whole cortex (Census, ref_500)	L6 CT	500	NXPH4	0.0420
+whole cortex (Census, ref_500)	L6b	500	CCN2	0.7320
+whole cortex (Census, ref_500)	L6b	500	SEMA3E	0.8900
+whole cortex (Census, ref_500)	L6b	500	NXPH4	0.4060

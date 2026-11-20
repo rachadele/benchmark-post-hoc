@@ -1,0 +1,34 @@
+{
+ "created": "2026-11-19T22:14:14+00:00",
+ "data_version": "CELLxGENE Census 2024-07-01 (ref_500); Gemma h5ads all_homo_sapiens_samples",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse144136_labels/markers_reference.tsv": "3db7cd055747a3e7aaab3960f83ace74dd62f1c82385c793dedb18068ad8f874",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse144136_labels/markers_gse144136_mean_over_samples.tsv": "2487912435592ec32a4420e6ef4d92c40e8feaecd1082ba9fc40b9c142465d78",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE174332/markers_mean_over_samples.tsv": "8117b1f3a3b20238d3d67f3647d7330043b9af3231b6f2da34ec54eda2673c89",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/relabel_marker_check/GSE180928.1/markers_mean_over_samples.tsv": "4284ec2dd36d23d4e1ecf3ba5bb0a3457ca74cfa6a6b06d78a167f4d6e244209",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE144136_relabel.tsv": "a6cc7be3883963c08cc53c988a6dbb299e8dce9728d4c31dd9398419f03b6c93",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE174332_relabel.tsv": "715ee71b3a5f331673d1fd195e853a053875a53292847fb0a053dc4f9aec1089",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE180928.1_relabel.tsv": "4e5f112dcfc336f6794e3943d2b70446c6176d95a952ea73f506cc179a6f8782",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mmus_developmental/GSE152715.2_relabel.tsv": "c17e96c9aee586dd4e992d8c6d21632b57a706cb926f20de2a6887f294fc5845",
+  "/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/ref_500/refs/scvi_integrated/Whole_Taxonomy_-_DLPFC:_Seattle_Alzheimer_s_Disease_Atlas_SEA-AD.h5ad": "ca87e72dcd9d1e55d7f24c49393d14a0e91169715fd44656912a6fe177473c79",
+  "/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/ref_500/refs/scvi_integrated/Whole_Taxonomy_-_MTG:_Seattle_Alzheimer_s_Disease_Atlas_SEA-AD.h5ad": "1233998e6287695ba4b293e1e3d7774da9fb4076173e8c8e5504f6b17b056121",
+  "/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/ref_500/refs/scvi_integrated/whole_cortex.h5ad": "467215e709f100e0bb302d8cac2e6c670c5338b2736539b36b2fb067e073be47",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343061_H5493Cin.h5ad": "1112ecd501052d51514a57b972b40c953a334c5dd6178fdc613cba55557128fd",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343062_C5382Cin.h5ad": "58280ffccbd3544773e20d92b29b2f2b85785298513371662a30c48f0e963b0e",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343063_H4161Cin.h5ad": "aec3fdb4bb2d1a3c8139696a538e4a0de7eed9fad7472649bfc198659f404397",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343064_C5596Cin.h5ad": "e0bb822d1b25e6bcbd15a24be1b803b969ba15e8e3758ddd9fce5d5100a87351",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343065_H5109Cin.h5ad": "31f747fe606332e0d2224f3a7fa1dccc734836816751dd6e799e247d072bcc99",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343066_C5404Cin.h5ad": "be7f9e9fcb8f860ba3a46480dcfdacf2368b48f13f209096776a5f3822648515",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343067_H5608Cin.h5ad": "4a7a4c09e76f8e4712b41d5158fe751b8668f15ba8d6b87b57d8ef10270d4513",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343068_C5227Cin.h5ad": "4ba933e1747806f803a15d5cbe7714356d9a64e332e4381fac37d182bf951db7",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343069_H5263Cin.h5ad": "a24aa766a2f0d1f67b43a9c9f530dd240f6fd654dff528c616816e51a4d6b690",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343070_H5286Cin.h5ad": "13f8be1c88e9a00783dd0f9dd4e15e703690336af231813aae2c25bfdb9e6e3b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343071_C5700Cin.h5ad": "63e11fbb44cc35805f3b6ad03b81b45d4ec0c2efd854a8e287b01233a395da9b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1/GSE180928.1_1343072_H5575Cin.h5ad": "57ad7cec223dbe8f82f24100a0d86fae1b268367fb08cacb8eb7067a32a8c0b9"
+ },
+ "outputs": {
+  "mapping_draft.tsv": "e938b35fd815e238373830a9f2a28d3dba86a3a12a66c001234c045eececb774",
+  "markers_reference_extra.tsv": "3695125b68f33f822727356530a3ddec29d8a5093689b5884790e78becbae2f6",
+  "markers_GSE180928.1_extra_mean_over_samples.tsv": "57d5714fb82903efaecb02a0976a4b640ed5db5c15bf43cbbdb133c6547c997a"
+ }
+}
