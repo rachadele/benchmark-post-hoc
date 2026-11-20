@@ -1,0 +1,44 @@
+{
+ "timestamp": "2026-11-20T12:56:21",
+ "git_commit": "095c53325c86014300b83ae091e51d2a790bd4cd",
+ "script_sha256": "cb4e3bbf85e2785ecda70e61113f4d086d0ca58dcac946820d83ee17ff37ea27",
+ "ks": [
+  2.0,
+  5.0
+ ],
+ "min_cells": 50,
+ "data_version": {
+  "homo_sapiens": "23ecb431859b9eb3a3e6ce91d1e4bbf98b3c0bfcca3d17a483065ca8fcdd98eb",
+  "mus_musculus": "ddc682ea9c0e1988956781742f9708e9d47c560649d9bd20e4e4a1f2648460e7"
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep_full/cell_distances.tsv.gz": "1e10b044ac4b47322163cf2ae34d367832c1dd313d0e07f1fa4bf5853b3924e0",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_human.tsv": "dfb07b6acdfdc7129a8ca438af835aaaf0f29e423fd4617b04cd0cf5f9b322bf",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/cell_type_assignments/GSE157827.celltypes.tsv": "635eddaa398f6a10f2aa7c9d67aa00a3b3017a38bb8f87e1bf50522d0801b843",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE157827_relabel.tsv": "a192124fbb0834e9cc9ef5426f6c0d7cb06c7f60dc49daad1cc90bdfebb27340",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/cell_type_assignments/GSE211870.celltypes.tsv": "da0d37f34265026a87a972b342a37af2b3b9b86afc27778b239b39c0b22fc42a",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE211870_relabel.tsv": "82e7784f9698c9496cbb4ad167f42c7f2ff4b7cd8e89cc1cccded67515a1f048",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/cell_type_assignments/GSE237718.celltypes.tsv": "242d7e8421840eb50a51d7fb8fafc550f8728b603629644c608d338764ac12b6",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE237718_relabel.tsv": "53b69853689345f4e6fd35756c5ba22655c5d416b2ad920cb4d4b358d1e89bea",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep_full/cell_distances.tsv.gz": "a7f6b0931dfeb34d6213362372393c843aa7ec8c4bbda45dd1955a1c55566a30",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE124952.celltypes.tsv": "5485523c8a5dc2fb56795dea0d62beb318bd32683acfe04ca691a3b8d130cbc4",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE124952_relabel.tsv": "1af91f96705ce4a937da22406c1dce03fc806bf5b246baf1ef19de655d31ab8f",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE181021.2.celltypes.tsv": "42255dfb0188406047733ab60acefcc80069ba8217f5ff33d34b4c771cb9018b",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE181021.2_relabel.tsv": "748dcb4175271cc797edadf2b43cc2f617784d867a7955aff33f4e66331013ff",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE185454.celltypes.tsv": "7ebf7e0a86d2a0427bb65fcb48aa45f2dc94518b4bff27d57cf1fb19e536f919",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE185454_relabel.tsv": "a12b347038f0980ca8689b3ee56062d3155551f311e49698c7c0b9747318c10e",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "5d4319755da6d52053cdf1acf69f9b7dae2471bc0d81601adb2af56a1b4952d2",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE199460.2_relabel.tsv": "9052b6475e50966d5261f84c7f5dc0156f0db98d2ada20ed6c7202d85e580d4f",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE214244.1.celltypes.tsv": "631eebe75b97e6f13b2ab4a3f92a8a3649ac6472cbff26cdaa039dd54746caf7",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE214244.1_relabel.tsv": "67f99878c04c23d4d5312efc4684492f3318a9ebdd9fdc4ea41b7571df5832bf",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE247339.1.celltypes.tsv": "3e48d7d86cdb6e322075da06c5387e3328003f471b7ae58d14a5c3cf897ac4f2",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE247339.1_relabel.tsv": "866642866501e80faaf9ff270f93a6f747d95b31030553993ae6886da659c4a3",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE247339.2.celltypes.tsv": "5abc7da5a3482c013541e4177e1db6f97a3041cf839d3a4acb6eeb4132be00c9",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_mus_musculus/GSE247339.2_relabel.tsv": "866642866501e80faaf9ff270f93a6f747d95b31030553993ae6886da659c4a3"
+ },
+ "outputs": {
+  "mad_celltype_loss_per_study.tsv": "8d27078c18325261d590ed78c344acdc570458b89dd415a43c27e2494da9e391",
+  "mad_celltype_loss_summary.tsv": "6472fb899d4cbc1fc5a925490add0d8b3c7910450e4ad1ca6cb1fb19d1936fd9"
+ }
+}
