@@ -1,0 +1,22 @@
+{
+ "timestamp": "2026-11-20T11:08:35",
+ "git_commit": "18c3609936e852c3a33deca5f52e073e978e5f39",
+ "script_sha256": "f856c0530e97fad90a3cf5309fe2912445ff72a0e6f4daa4e0940f2fea5ebe68",
+ "data_version": {
+  "mad_sweep_full_manifest": {
+   "homo_sapiens": "23ecb431859b9eb3a3e6ce91d1e4bbf98b3c0bfcca3d17a483065ca8fcdd98eb",
+   "mus_musculus": "ddc682ea9c0e1988956781742f9708e9d47c560649d9bd20e4e4a1f2648460e7"
+  }
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/optimal_threshold.tsv": "b43a5c7e5b3bc5a994fa9dc1f78f9efc679953e2682abe4b17dc5b52ebc01220",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep_full/mad_sweep_full.tsv": "23c3668cefb80acfd12b662fd98d335f98825da5e91c6eab683123671923c83e",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep_full/cell_distances.tsv.gz": "1e10b044ac4b47322163cf2ae34d367832c1dd313d0e07f1fa4bf5853b3924e0",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep_full/mad_sweep_full.tsv": "4dd174d30b86e8f0e3541a1d5d20b8cb26bec6160e97b59008f09636f3210ff4",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/mad_sweep_full/cell_distances.tsv.gz": "a7f6b0931dfeb34d6213362372393c843aa7ec8c4bbda45dd1955a1c55566a30"
+ },
+ "outputs": {
+  "mad_optimal_k_per_study.tsv": "b1a4555bbc266ba7cc123935eaf90af54db2b64ee0014beeab698e81a064be55",
+  "optimal_threshold_summary.tsv": "210390bb29bd017f1963d605634fb035db68fa612f92c3fb4f2409ffd34e8264"
+ }
+}
