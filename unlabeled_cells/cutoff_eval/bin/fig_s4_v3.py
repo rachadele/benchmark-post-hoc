@@ -194,7 +194,7 @@ ax.set(xlim=(0, 1), ylim=(0.1, 1), xticks=[0, 0.5, 1], yticks=[0.2, 0.6, 1])
 ax.set_xlabel("Threshold"); ax.set_ylabel("Labeled-cell\nmacro F1")
 if not a.mad:
     ax.text(1.04, 1.04, "AUC", fontsize=fs.TXT, ha="left", va="bottom", transform=ax.transAxes)
-letter(ax, L["f1"], ax.get_position().x0 * W / fs.MM - 26)
+letter(ax, L["f1"], ax.get_position().x0 * W / fs.MM - (20 if a.mad else 26))  # clear of the neighbouring panel's corner
 
 GRP = {"labeled": ("#FFFFFF", "Labeled"), "author_unlabeled": ("#999999", "Unlabeled")}
 
@@ -230,7 +230,7 @@ for k, (col, lab, logy) in enumerate((("total_counts", "UMI per cell", True), ("
     if k == 0:
         letter(ax, L["qc"])
 
-h = [Line2D([], [], color=COL[m], lw=2, label=NAME[m]) for m in METHODS]
+h = [Patch(facecolor=COL[m], edgecolor="none", label=NAME[m]) for m in METHODS]  # colour patches; line style is species only
 h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo_sapiens" else "o", ms=5, label=ORGS[o]) for o in ORGS]
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
@@ -241,7 +241,7 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
 if a.mad:  # QC metrics of D join the classifier legend
-    h = h[:3] + [Line2D([], [], color=MCOL[mt], lw=2, label=f"{MNAME[mt]} ({L['mad']})") for mt in MCOL] + h[3:]
+    h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=f"{MNAME[mt]} ({L['mad']})") for mt in MCOL] + h[3:]
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
 fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25)
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,

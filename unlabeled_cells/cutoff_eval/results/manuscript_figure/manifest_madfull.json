@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-11-20T11:41:05",
- "git_commit": "ac664b60f34b2350b477689992f344e05f942df0",
+ "timestamp": "2026-11-20T12:06:02",
+ "git_commit": "247626a83da47c0b87794c5e93fcd22b3f40afa9",
  "script_uncommitted_changes": true,
  "inputs": {
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/roc.tsv": "91b26285291564cdc9a995f44df255e286a74f64e9c22bde334006464042e5e1",
@@ -21,7 +21,7 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
  },
  "output": "results/manuscript_figure/drafts/figS4_madfull.png",
- "output_sha256": "35dd63d7f9ccd79f7e44ae7ebf7fec2b4ab83c968bfdc5c5eb36209dd8ebe7f6",
+ "output_sha256": "36fc5d4ce58e69ae84482dddc9e3973b1115c7c4a1c3548b51c5e96925de3075",
  "layout_qa": {
   "n_text": 84,
   "width_mm": 183.0,
