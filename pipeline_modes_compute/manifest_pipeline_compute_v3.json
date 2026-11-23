@@ -1,0 +1,73 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/fig_compute_v3.py",
+ "git_commit_at_run": "7ca877fdc4b8bf9ffad4982a5a44776562f3a751",
+ "data_version": "sc-annotation-pipeline v2.2.0 frozen worktree (465552e for the first 36 ref_100 runs, d985985 for the rest; see pipeline_commit column); census 2024-07-01, subsample_ref 50/100/500, cutoff 0, seed 42",
+ "upstream_summary_run_at": "2026-10-29T20:50:48.772424+00:00",
+ "fits": "OLS of log10(metric) on log10(input cells) over all runs of each classifier x mode (21 runs: 7 studies x 3 reference sizes); identical to the fit on per-study geometric means",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/compute_summary.tsv": {
+   "sha256": "87aa5f02333bf042d2031584c8249211f30828ebe74e3ca04157f20f704b9215",
+   "mtime": "2026-10-29T13:52:00.234236-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/compute_by_stage.tsv": {
+   "sha256": "891b1f7d3436f905ad7b634c13642ec9c57d6eefb66729683e94871647f7934b",
+   "mtime": "2026-10-29T13:52:00.243237-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/manifest_compute.json": {
+   "sha256": "4e9fdb5fc535bc4d967dd3ae8885cb8fd5974b8e390044d0e2ae2006b666ebd0",
+   "mtime": "2026-10-29T13:52:14.344127-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": {
+   "sha256": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+   "mtime": "2026-11-06T13:23:49.800361-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": {
+   "sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+   "mtime": "2026-10-29T12:19:17.529655-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/fig_compute_v3.py": {
+   "sha256": "3d01f72014f672e79370b8857d81e8ea6ada4812de013ae1b2972253c58ddd3b",
+   "mtime": "2026-11-23T16:05:43.679877-07:00"
+  }
+ },
+ "trace_files_checked": 147,
+ "trace_files_changed_since_summary": [],
+ "n_runs_plotted": 126,
+ "runs_with_cached_tasks": [
+  {
+   "study": "GSE214244.1",
+   "classifier": "rf",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 4
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "knn",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 4
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "seurat",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 7
+  }
+ ],
+ "runs_with_cached_tasks_note": "cached tasks are excluded upstream, so these runs report only the tasks that reran (QC); their CPU and wall time are understated and they have no values for the query, reference or classification steps in panel D. Kept, as in v1 and v2.",
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v3.png": "ce6a125ee55587978f5b8916d091bc1b8f45b6f917b0fb80647c16e87e73cf82",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v3_fits.tsv": "e277ee0c0b2ec01f38e5d8f577270fb42f0351d7cf4b4a1d070151c9feb4cbd4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v3_claims.tsv": "c325f58ed4acf224bc02714f12a63c913ba5c3fe131b1e93e4b3bf1055fd311b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v3_stage_memory.tsv": "c316704a02487f9c4ec4a3d757cbb9db42fe401fa4540a77188f1739787863df",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v3_layout_qa.json": "dbd06fa22a18ccb6ee8a2240709f5e0682a798f6d5e6dfd625ae5260b92ffc59"
+ },
+ "figure_mm": [
+  176.0,
+  225.0
+ ],
+ "dpi": 600,
+ "run_at": "2026-11-23T16:05:47-07:00"
+}

@@ -1,0 +1,17 @@
+claim	mode	value	detail
+median_peak_rss_gb	study	15.5	63 runs
+max_peak_rss_gb	study	66.7	PTSDBrainomics rf ref_500 PROCESS_QC (198572 cells)
+median_wall_h	study	0.4165	63 runs
+runs_whose_peak_task_is_PROCESS_QC	study	47	of 63 runs
+median_peak_rss_gb_qc_report	study	15.5	max 66.7; 63 runs
+median_peak_rss_gb_query	study	4.4	max 21.3; 60 runs
+median_peak_rss_gb_reference	study	6.8	max 26; 60 runs
+median_peak_rss_gb_classification	study	1	max 31.3; 60 runs
+median_peak_rss_gb	sample	7.2	63 runs
+max_peak_rss_gb	sample	26	GSE211870 seurat ref_500 REF_PROCESS_SEURAT (11640 cells)
+median_wall_h	sample	0.2248	63 runs
+runs_whose_peak_task_is_PROCESS_QC	sample	16	of 63 runs
+median_peak_rss_gb_qc_report	sample	3.8	max 11.6; 63 runs
+median_peak_rss_gb_query	sample	1.8	max 3.6; 63 runs
+median_peak_rss_gb_reference	sample	6.8	max 26; 63 runs
+median_peak_rss_gb_classification	sample	0.7167	max 6.6; 63 runs
