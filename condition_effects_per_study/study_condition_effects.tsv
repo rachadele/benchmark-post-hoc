@@ -1,0 +1,18 @@
+organism	study	group	n_control	n_group	mean_f1_control	mean_f1_group	diff_control_minus_group	median_f1_control	median_f1_group	W	p	status	control_definition	pending_rescore	p_adj
+human	CMC	Schizophrenia	53	47	0.91258	0.86243	0.050153	0.91237	0.84999	883	0.012385	tested	disease in ['control']	False	0.11146
+human	GSE144136	Major Depressive Disorder (MDD)	17	17	0.62228	0.59954	0.022738	0.59916	0.60546	129	0.6054	tested	disease in ['control']	True	0.92045
+human	GSE157827	Alzheimer disease	9	12	0.85363	0.87385	-0.020217	0.88647	0.91884	64	0.49959	tested	disease in ['control']	False	0.92045
+human	GSE174332	FTLD	17	26	0.80776	0.79959	0.0081695	0.80876	0.80039	203.5	0.67281	tested	disease in ['control']	True	0.92045
+human	GSE174332	ALS	17	23	0.80776	0.81044	-0.0026827	0.80876	0.80861	197.5	0.96726	tested	disease in ['control']	True	0.96726
+human	GSE237718	AD	27	29	0.98805	0.99036	-0.0023163	1	1	424	0.53394	tested	disease in ['control']	False	0.92045
+human	Ling-2024	Affected	97	94	0.88607	0.88994	-0.0038675	0.88718	0.89242	4688.5	0.73556	tested	disease in ['control']	False	0.92045
+human	Mathys-2023	yes	189	238	0.94286	0.9446	-0.0017409	0.95909	0.96843	23644	0.36083	tested	disease in ['control']	False	0.92045
+mouse	GSE124952	cocaine	6	6	0.89541	0.90327	-0.0078635	0.90477	0.93504	20	0.81818	tested	treatment in ['saline']	False	0.92045
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	2	2	0.7511	0.86554	-0.11444	0.7511	0.86554			effect size only	treatment in ['none']	False	
+mouse	GSE185454	HDACi - CFC	2	2	0.78872	0.70452	0.0842	0.78872	0.70452			effect size only	treatment in ['Veh - CFC']	False	
+mouse	GSE199460.2	EAE	3	2	0.99832	1	-0.001675	1	1			effect size only	sample_name in ['CTL']	False	
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	2	1	0.81219	0.82712	-0.01493	0.81219	0.82712			effect size only	genotype in ['wild type genotype']	False	
+mouse	GSE247339.1	TBI	1	10	0.81495	0.72415	0.090805	0.81495	0.74296			descriptive (single control)	treatment in ['sham']	False	
+mouse	GSE247339.1	T4	1	8	0.81495	0.67517	0.13978	0.81495	0.66048			descriptive (single control)	treatment in ['sham']	False	
+mouse	GSE247339.2	TBI	1	9	0.80043	0.75022	0.050208	0.80043	0.75247			descriptive (single control)	treatment in ['sham']	False	
+mouse	GSE247339.2	T4	1	8	0.80043	0.73704	0.063389	0.80043	0.72526			descriptive (single control)	treatment in ['sham']	False	

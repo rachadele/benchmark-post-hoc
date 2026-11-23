@@ -1,0 +1,109 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/condition_effects.py",
+ "git_commit": "6fde70ce057dc74c59019537a7a86123ee1669ba",
+ "data_version": "census 2024-07-01",
+ "run_at": "2026-11-23T13:30:51-07:00",
+ "config": {
+  "method": "scvi_rf",
+  "reference": "whole cortex",
+  "subsample_ref": 500,
+  "cutoff": 0.0,
+  "key": "subclass"
+ },
+ "condition_rules": {
+  "human_default": {
+   "field": "disease",
+   "control": [
+    "control"
+   ],
+   "drop": {}
+  },
+  "GSE124952": {
+   "field": "treatment",
+   "control": [
+    "saline"
+   ],
+   "drop": {
+    "none": "untreated 3-week-old mice; compared groups 8-10 weeks"
+   }
+  },
+  "GSE181021.2": {
+   "field": "treatment",
+   "control": [
+    "none"
+   ],
+   "drop": {}
+  },
+  "GSE185454": {
+   "field": "treatment",
+   "control": [
+    "Veh - CFC"
+   ],
+   "drop": {}
+  },
+  "GSE199460.2": {
+   "field": "sample_name",
+   "control": [
+    "CTL"
+   ],
+   "drop": {}
+  },
+  "GSE214244.1": {
+   "field": "genotype",
+   "control": [
+    "wild type genotype"
+   ],
+   "drop": {}
+  },
+  "GSE247339.1": {
+   "field": "treatment",
+   "control": [
+    "sham"
+   ],
+   "drop": {}
+  },
+  "GSE247339.2": {
+   "field": "treatment",
+   "control": [
+    "sham"
+   ],
+   "drop": {}
+  }
+ },
+ "min_samples_per_group_test": 3,
+ "min_samples_per_group_celltype": 3,
+ "bh_families": [
+  "study-level",
+  "study x cell type"
+ ],
+ "pending_rescore": [
+  "GSE144136",
+  "GSE174332",
+  "GSE180928.1"
+ ],
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "d5064453b25a18d1cfa2b9442d848989996b14eabfbe3f044b1d9a2d5d1d997a",
+   "mtime": "2026-11-06T18:00:14.654966"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "be99e576e530aadfc088c1447801843cd8aa01fdf4523df8e02d66f8b17d40b0",
+   "mtime": "2026-11-06T18:00:17.060118"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "665cf6b176678613924b5135deb0453944c6ad99f8310abe7d53563f2fa15634",
+   "mtime": "2026-11-05T15:14:58.179427"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "0524407e13c223108baf096db3f5ab143cdcce467b93947a1a250f7e5cbf9a34",
+   "mtime": "2026-11-05T15:14:58.376440"
+  }
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/study_condition_effects.tsv": "d051f91b3e3396a8a483d1d65846c980c678bc6fd894c4aa130d4f07c8dc3e33",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/celltype_condition_effects.tsv": "bad964578441ecf003e94498d76eb946382d6de02d6feb203ec95a29990514a4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/sample_f1.tsv": "f86c88211c4fdea489d8cbda0c4f30fbc57a95cc48b4b1d4479df6c7b642fa87",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/excluded.tsv": "f225ccd405c923e077b24c6ab4aa0e48662466ce92f4ce5be0b2c58e1f110675",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/condition_rules.tsv": "7e6fc6fe96678844cf7490039436245c9013afabdd0cf3a7aa5581450d143382"
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/fig_condition_effects.py",
+ "git_commit": "6fde70ce057dc74c59019537a7a86123ee1669ba",
+ "data_version": "census 2024-07-01",
+ "run_at": "2026-11-23T13:30:56-07:00",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/sample_f1.tsv": "f86c88211c4fdea489d8cbda0c4f30fbc57a95cc48b4b1d4479df6c7b642fa87",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/study_condition_effects.tsv": "d051f91b3e3396a8a483d1d65846c980c678bc6fd894c4aa130d4f07c8dc3e33",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/celltype_condition_effects.tsv": "bad964578441ecf003e94498d76eb946382d6de02d6feb203ec95a29990514a4",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_human.tsv": "dfb07b6acdfdc7129a8ca438af835aaaf0f29e423fd4617b04cd0cf5f9b322bf",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/condition_effects.png": "f10d848f3b68ad53d6209b9ad35d9bc518fb83ec1707f87c3c5c8deb3d389e0b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/caption_numbers.json": "848b33a0b23a0c6c44dfcfc77a8f6dd5174ac4448f925351ad31e22f2ffd27fb"
+ },
+ "layout_qa": {
+  "n_text": 129,
+  "width_mm": 183.0,
+  "height_mm": 365.0,
+  "failures": []
+ }
+}

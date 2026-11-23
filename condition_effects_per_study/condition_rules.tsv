@@ -1,0 +1,17 @@
+organism	study	field	control_value	group_values	n_per_group	dropped
+human	CMC	disease	control	Schizophrenia	control: 53; Schizophrenia: 47	
+human	GSE144136	disease	control	Major Depressive Disorder (MDD)	control: 17; Major Depressive Disorder (MDD): 17	
+human	GSE157827	disease	control	Alzheimer disease	Alzheimer disease: 12; control: 9	
+human	GSE174332	disease	control	FTLD; ALS	FTLD: 26; ALS: 23; control: 17	
+human	GSE180928.1	disease	control		control: 12	
+human	GSE211870	disease	control		control: 4	
+human	GSE237718	disease	control	AD	AD: 29; control: 27	
+human	Ling-2024	disease	control	Affected	control: 97; Affected: 94	
+human	Mathys-2023	disease	control	yes	yes: 238; control: 189	
+mouse	GSE124952	treatment	saline	cocaine	cocaine: 6; control: 6	none
+mouse	GSE181021.2	treatment	none	Setd1a CRISPR-Cas9	control: 2; Setd1a CRISPR-Cas9: 2	
+mouse	GSE185454	treatment	Veh - CFC	HDACi - CFC	HDACi - CFC: 2; control: 2	
+mouse	GSE199460.2	sample_name	CTL	EAE	control: 3; EAE: 2	
+mouse	GSE214244.1	genotype	wild type genotype	AppNL-G-F/NL-G-F	control: 2; AppNL-G-F/NL-G-F: 1	
+mouse	GSE247339.1	treatment	sham	TBI; T4	TBI: 10; T4: 8; control: 1	
+mouse	GSE247339.2	treatment	sham	TBI; T4	TBI: 9; T4: 8; control: 1	
