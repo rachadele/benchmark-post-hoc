@@ -1,0 +1,76 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/fig_compute_v4.py",
+ "git_commit_at_run": "c27649f26e08b8b00b4dfb56e3e638a5c99ff3bf",
+ "data_version": "sc-annotation-pipeline v2.2.0 frozen worktree (465552e for the first 36 ref_100 runs, d985985 for the rest; see pipeline_commit column); census 2024-07-01, subsample_ref 50/100/500, cutoff 0, seed 42",
+ "upstream_summary_run_at": "2026-10-29T20:50:48.772424+00:00",
+ "fits": "OLS of log10(metric) on log10(input cells) over all runs of each classifier x mode (7 studies x 3 reference sizes = 21 runs; 20 for whole study after the exclusion); n_runs per fit in the fits TSV",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/compute_summary.tsv": {
+   "sha256": "87aa5f02333bf042d2031584c8249211f30828ebe74e3ca04157f20f704b9215",
+   "mtime": "2026-10-29T13:52:00.234236-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/compute_by_stage.tsv": {
+   "sha256": "891b1f7d3436f905ad7b634c13642ec9c57d6eefb66729683e94871647f7934b",
+   "mtime": "2026-10-29T13:52:00.243237-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/manifest_compute.json": {
+   "sha256": "4e9fdb5fc535bc4d967dd3ae8885cb8fd5974b8e390044d0e2ae2006b666ebd0",
+   "mtime": "2026-10-29T13:52:14.344127-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": {
+   "sha256": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+   "mtime": "2026-11-06T13:23:49.800361-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": {
+   "sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+   "mtime": "2026-10-29T12:19:17.529655-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/fig_compute_v4.py": {
+   "sha256": "09abd357f7b0757fc7198959a75e1b2061479e7ddf87a65aefa45a3249fdf4ed",
+   "mtime": "2026-11-23T16:13:57.357106-07:00"
+  }
+ },
+ "trace_files_checked": 147,
+ "trace_files_changed_since_summary": [],
+ "n_runs_plotted": 123,
+ "excluded_runs": [
+  {
+   "study": "GSE214244.1",
+   "classifier": "rf",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 4,
+   "n_tasks": 2
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "knn",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 4,
+   "n_tasks": 2
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "seurat",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 7,
+   "n_tasks": 2
+  }
+ ],
+ "excluded_runs_reason": "run reused cached tasks (n_cached > 0); only the tasks that reran are in the trace, so CPU, wall time and step memory are incomplete. Dropped from every panel and fit (Methods: cached tasks excluded). v1 to v3 kept them.",
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v4.png": "58a771709f27dec7edddf1a3f52d34cfed22235bb9f1ecb9c7632ca06909e5fb",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v4_fits.tsv": "9e487746b3ce06029f349913e2ecb563a7c2fa5779868a520ae078a8ee3a96f4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v4_claims.tsv": "0f30f17bba75d10f1b9b8b8c9231a19fd060c5d034ac1e13aceb79b8b46df774",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v4_stage_memory.tsv": "a7a80dbe18110e5b60e1ce3efdec270c50ffd93be3988cf631d180796dab1538",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/pipeline_compute_v4_layout_qa.json": "dbd06fa22a18ccb6ee8a2240709f5e0682a798f6d5e6dfd625ae5260b92ffc59"
+ },
+ "figure_mm": [
+  176.0,
+  225.0
+ ],
+ "dpi": 600,
+ "run_at": "2026-11-23T16:14:01-07:00"
+}

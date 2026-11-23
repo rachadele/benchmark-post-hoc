@@ -1,0 +1,9 @@
+stage	mode	n_runs	median	q1	q3	min	max
+qc_report	study	60	15.5	10.9	19.1	4	66.7
+qc_report	sample	63	3.8	3.2	9.7	2.3	11.6
+query	study	60	4.4	2.9	6	1.5	21.3
+query	sample	63	1.8	1.5	2.8	1.1	3.6
+reference	study	60	6.8	6.7	7.8	6.3	26
+reference	sample	63	6.8	6.7	7.6	6.2	26
+classification	study	60	1	0.9265	7.325	0.5213	31.3
+classification	sample	63	0.7167	0.6617	2	0.5472	6.6
