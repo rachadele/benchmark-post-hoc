@@ -1,0 +1,25 @@
+subsample_ref	subclass	source	n_cells	share_of_label
+50	Oligodendrocyte	Yao 10x	12	0.24
+50	Oligodendrocyte	Yao SMART	0	0.0
+50	Oligodendrocyte	MOp	38	0.76
+50	Oligodendrocyte	other	0	0.0
+50	OPC	Yao 10x	0	0.0
+50	OPC	Yao SMART	0	0.0
+50	OPC	MOp	50	1.0
+50	OPC	other	0	0.0
+100	Oligodendrocyte	Yao 10x	23	0.23
+100	Oligodendrocyte	Yao SMART	1	0.01
+100	Oligodendrocyte	MOp	76	0.76
+100	Oligodendrocyte	other	0	0.0
+100	OPC	Yao 10x	0	0.0
+100	OPC	Yao SMART	0	0.0
+100	OPC	MOp	100	1.0
+100	OPC	other	0	0.0
+500	Oligodendrocyte	Yao 10x	152	0.304
+500	Oligodendrocyte	Yao SMART	6	0.012
+500	Oligodendrocyte	MOp	342	0.684
+500	Oligodendrocyte	other	0	0.0
+500	OPC	Yao 10x	0	0.0
+500	OPC	Yao SMART	0	0.0
+500	OPC	MOp	500	1.0
+500	OPC	other	0	0.0

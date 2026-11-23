@@ -1,0 +1,4 @@
+subsample_ref	n_oligo	n_oligo_yao	n_oligo_yao_opc_like	share_yao_oligo_opc_like	share_all_oligo_opc_like	n_opc	opc_sources	n_yao_cells_any_label_in_opc_like_clusters
+50	50	12	7	0.5833	0.14	50	MOp	7
+100	100	24	11	0.4583	0.11	100	MOp	11
+500	500	158	59	0.3734	0.118	500	MOp	59

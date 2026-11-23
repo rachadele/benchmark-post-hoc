@@ -1,0 +1,5 @@
+config	reference	p_OPC_mean	p_Oligodendrocyte_mean	p_Neural_progenitor_mean	p_other_mean	p_OPC_min	p_Oligodendrocyte_min	p_Neural_progenitor_min	p_other_min	p_OPC_max	p_Oligodendrocyte_max	p_Neural_progenitor_max	p_other_max	n_studies	n_samples	deployed
+scvi_rf, ref 500	Aggregated	0.5311	0.1959	0.1096	0.1634	0.3328	0.0	0.0	0.0	1.0	0.3402	0.2852	0.3333	6	57	True
+scvi_rf, ref 500	Motor Cortex Atlas	0.6072	0.0577	0.2101	0.125	0.3754	0.0	0.0	0.0	1.0	0.2225	0.3538	0.3333	6	57	False
+scvi_rf, ref 500	Yao 2021 10x	0.0	0.8122	0.0	0.1878	0.0	0.6667	0.0	0.0	0.0	1.0	0.0	0.3333	6	57	False
+scvi_rf, ref 500	Yao 2021 SMART-Seq v4	0.0	0.7381	0.0	0.2619	0.0	0.6241	0.0	0.0	0.0	1.0	0.0	0.3759	6	57	False

@@ -1,0 +1,17 @@
+reference	method	p_OPC_mean	p_Oligodendrocyte_mean	p_Neural_progenitor_mean	p_other_mean	p_OPC_min	p_Oligodendrocyte_min	p_Neural_progenitor_min	p_other_min	p_OPC_max	p_Oligodendrocyte_max	p_Neural_progenitor_max	p_other_max	n_studies	n_samples
+Aggregated	scvi_knn	0.7759	0.0717	0.0402	0.1122	0.5556	0.0	0.0	0.0	1.0	0.1983	0.0739	0.3333	6	57
+Aggregated	scvi_rf	0.4806	0.1862	0.1966	0.1366	0.229	0.0	0.0	0.0	1.0	0.3705	0.4195	0.3333	6	57
+Aggregated	seurat	0.8711	0.061	0.0024	0.0655	0.6642	0.0	0.0	0.0	1.0	0.1957	0.0118	0.2803	6	57
+Motor Cortex Atlas	scvi_knn	0.8084	0.059	0.0388	0.0939	0.6667	0.0	0.0	0.0	1.0	0.2143	0.0784	0.3333	6	57
+Motor Cortex Atlas	scvi_rf	0.6021	0.0436	0.2105	0.1438	0.3264	0.0	0.0	0.0	1.0	0.1651	0.3836	0.3333	6	57
+Motor Cortex Atlas	seurat	0.7685	0.0311	0.0179	0.1825	0.4769	0.0	0.0	0.0	1.0	0.1069	0.0572	0.5231	6	57
+Yao 2021 10x	scvi_knn	0.0	0.7899	0.0	0.2101	0.0	0.6667	0.0	0.0	0.0	1.0	0.0	0.3333	6	57
+Yao 2021 10x	scvi_rf	0.0	0.8106	0.0	0.1894	0.0	0.6667	0.0	0.0	0.0	1.0	0.0	0.3333	6	57
+Yao 2021 10x	seurat	0.0	0.8823	0.0	0.1177	0.0	0.7153	0.0	0.0	0.0	1.0	0.0	0.2847	6	57
+Yao 2021 SMART-Seq v4	scvi_knn	0.0	0.8224	0.0	0.1776	0.0	0.6667	0.0	0.0	0.0	1.0	0.0	0.3333	6	57
+Yao 2021 SMART-Seq v4	scvi_rf	0.0	0.7676	0.0	0.2324	0.0	0.6224	0.0	0.05	0.0	0.95	0.0	0.3776	6	57
+Yao 2021 SMART-Seq v4	seurat	0.0	0.7918	0.0	0.2082	0.0	0.3679	0.0	0.0	0.0	1.0	0.0	0.6321	6	57
+Aggregated	all_classifiers	0.7092	0.1063	0.0797	0.1048	0.5393	0.0	0.0	0.0	1.0	0.2548	0.157	0.2222	6	57
+Motor Cortex Atlas	all_classifiers	0.7263	0.0446	0.0891	0.14	0.5235	0.0	0.0	0.0	1.0	0.1621	0.1707	0.2808	6	57
+Yao 2021 10x	all_classifiers	0.0	0.8276	0.0	0.1724	0.0	0.7037	0.0	0.0	0.0	1.0	0.0	0.2963	6	57
+Yao 2021 SMART-Seq v4	all_classifiers	0.0	0.7939	0.0	0.2061	0.0	0.583	0.0	0.0167	0.0	0.9833	0.0	0.417	6	57

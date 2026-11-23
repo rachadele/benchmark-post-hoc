@@ -1,0 +1,16 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_destinations_by_reference/opc_destinations_by_reference.py",
+ "script_sha256": "644e5651786ab6f1b59a9f76fd5eb90e3af12ab9e18283ced68a85574eabcd8b",
+ "git_commit": "6fde70ce057dc74c59019537a7a86123ee1669ba",
+ "data_version": "census 2024-07-01; subclass, cutoff 0; predictions annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs",
+ "timestamp": "2026-11-23T12:54:16-07:00",
+ "inputs_sha256": {
+  "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs (2448 cutoff_0 predictions.0.0.tsv.gz files, all four references; sha256 of their sha256s)": "8364aa84fcc8144210feac651b0933a0d3145250da1b4a710cc654a17d79bf5c"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_destinations_by_reference/per_sample.tsv.gz": "606cb7c0f5f869146b7e57b91b9302fafea9176a9fced09692fa38d57ca45ca0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_destinations_by_reference/by_reference_classifier.tsv": "047d8a3126b978d0d865d36b73e0dd682b17d60ca268e6a470c4a145cb92081c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_destinations_by_reference/by_reference_study.tsv": "7ae05aee78ab8613e968abd68ce0ef744e57228aade17a9ac8ce586dc50638b7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/opc_destinations_by_reference/deployed.tsv": "a2e4a1e9b5ec60723a44380eb6f42b497aeac042dfed2c8b962832c014a1ea71"
+ }
+}
