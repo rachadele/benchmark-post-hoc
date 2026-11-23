@@ -1,0 +1,5 @@
+organism	scheme	overall_top_config	overall_top_f1	overall_runner_up_config	overall_runner_up_f1	overall_top_gap	n_studies_won_by_overall_top	n_studies_tied_top_incl_overall_top	n_study_pairs	spearman_mean	spearman_min	spearman_max	shared_configs_min	shared_configs_max
+homo_sapiens	baseline	scvi_rf|WT-DSADAS|0	0.855757	scvi_knn|WT-MSADAS|0	0.855616	0.000141458	5	0	36	0.574909	0.147393	0.864639	33	33
+homo_sapiens	penalized	scvi_rf|WT-DSADAS|0	0.847938	scvi_knn|WT-MSADAS|0	0.847906	3.13803e-05	2	0	36	0.490312	-0.0307487	0.882687	33	33
+mus_musculus	baseline	seurat|SRFACHR1|0	0.932531	scvi_rf|SRFACHR1|0	0.892071	0.0404594	5	1	21	0.545453	0.237762	0.979021	12	12
+mus_musculus	penalized	seurat|WC|0	0.879952	scvi_knn|WC|0	0.821086	0.0588661	5	1	21	0.470619	-0.048951	0.972028	12	12

@@ -1,0 +1,79 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/fig_bootstrap_best_reference.py",
+ "script_sha256": "8c1085fe546a411608015b2764af69912483454753911f857d23220f35be907e",
+ "command": "fig_bootstrap_best_reference.py",
+ "timestamp": "2026-11-23T15:38:28-07:00",
+ "data_version": {
+  "panel_C": "census 2024-07-01; subclass, 500 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only (pre-relabel), mouse mus_musculus_split_taxonomy",
+  "panels_A_B": "census 2024-07-01; subclass, 500 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy"
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/classifier_best_reference.tsv": {
+   "sha256": "b6499e2ba9d0a92991b4ae874f2000f15b5abe0835243745169fc05e783e7acd",
+   "ingested": "2026-11-23T15:31:14-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/manifest.json": {
+   "sha256": "aebb5e66e88c3f413df5c6d499be57792c0de90658a8c50f37f973d0b1285df8",
+   "ingested": "2026-11-23T15:31:15-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py": {
+   "sha256": "5c4faf0f8020c9fa8428e17287c52a3b2e62138c145ee02485e5a14c34f3bc6d",
+   "ingested": "2026-11-19T11:06:10-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": {
+   "sha256": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+   "ingested": "2026-11-06T13:23:49-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": {
+   "sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+   "ingested": "2026-10-29T12:19:17-07:00"
+  }
+ },
+ "panels_A_B_producer_manifest": {
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py",
+  "script_sha256": "5c4faf0f8020c9fa8428e17287c52a3b2e62138c145ee02485e5a14c34f3bc6d",
+  "command": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py --ref_size 500 --out_dir /scratch/tmpwc0amzc2 --png /scratch/tmpwc0amzc2/s5_ab.png",
+  "timestamp": "2026-11-23T15:38:24-07:00",
+  "data_version": "census 2024-07-01; subclass, 500 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy",
+  "inputs_sha256": {
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ranking.tsv": "b3d047f85ee38b0193f68625aeb3d3e6029333476ed5df91a5f09fa3b7a5a4d9",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/ranking.tsv": "7cb20e2045e7a8830c40a0d4edb23d1dfe4edd26deb56248c624fba5732f83b3",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/ref500/destinations.tsv": "cf52f21d34461380fa749a2585e6e24a82adc58abbd5e41c6e34f46190d7d8f0",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
+  },
+  "inputs_ingested": {
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ranking.tsv": "2026-11-23T13:43:17-07:00",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/ranking.tsv": "2026-10-29T10:43:11-07:00",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/ref500/destinations.tsv": "2026-11-19T10:54:28-07:00",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "2026-11-06T13:23:49-07:00",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "2026-10-29T12:19:17-07:00"
+  },
+  "output": "/scratch/tmpwc0amzc2/s5_ab.png",
+  "output_sha256": "662218143556f1347f30c65af88985ac876ab31773713a19bdcf5e253de58673",
+  "layout_qa": {
+   "n_text": 65,
+   "width_mm": 183.0,
+   "height_mm": 140.0,
+   "failures": []
+  }
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/bootstrap_best_reference.png": "572b02ce7a4124d944fcba5979df2078e1579bb9f5f9728bc29e421360446022",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/reference_coverage_missing_types_with_bootstrap.png": "63606796e68497494172c60b393818c830f1310601eb4ca19e069f54b0afba81"
+ },
+ "layout_qa": {
+  "standalone": {
+   "n_text": 51,
+   "width_mm": 183.0,
+   "height_mm": 106.7,
+   "failures": []
+  },
+  "combined_panel_C": {
+   "n_text": 52,
+   "width_mm": 183.0,
+   "height_mm": 246.7,
+   "failures": []
+  }
+ }
+}

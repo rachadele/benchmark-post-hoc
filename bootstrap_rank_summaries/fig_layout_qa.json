@@ -1,0 +1,14 @@
+{
+  "standalone": {
+    "n_text": 51,
+    "width_mm": 183.0,
+    "height_mm": 106.7,
+    "failures": []
+  },
+  "combined_panel_C": {
+    "n_text": 52,
+    "width_mm": 183.0,
+    "height_mm": 246.7,
+    "failures": []
+  }
+}
