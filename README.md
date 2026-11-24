@@ -14,3 +14,7 @@ Each folder holds one analysis of the annotation benchmark results, with its scr
 ## Shared figure style and palette
 
 `figstyle.py` holds the manuscript figure style. `manuscript_palette.tsv` (level, label, hex) is the one colour palette for every sc-manuscript figure; Python producers read it through `figstyle.PALETTE` or `figstyle.color()`, R producers with `read.delim(path, comment.char = "")`. We checked it with `palette_cvd_check.py` (colorspacious, /usr/bin/python3): the minimum pairwise CAM02-UCS delta-E within any figure's colour set under simulated deuteranopia, protanopia and tritanopia was 9.8 (`palette_cvd_check.json`).
+
+## Software environment
+
+Create the conda envs with `conda env create -f envs/scanpyenv.yml` and `conda env create -f envs/r4.3.yml`; `envs/r-packages.tsv` lists every R package version in r4.3, including those installed outside conda.
