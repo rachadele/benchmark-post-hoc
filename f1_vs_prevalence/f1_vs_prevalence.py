@@ -46,7 +46,7 @@ def sha(p):
 
 
 def label_results(org):
-    run = {"homo_sapiens": f"{ESN}/homo_sapiens_three_classifier_cmc_only", "mus_musculus": f"{ESN}/mus_musculus_split_taxonomy"}[org]
+    run = {"homo_sapiens": f"{ESN}/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20", "mus_musculus": f"{ESN}/mus_musculus_split_taxonomy"}[org]
     p = f"{run}/{LR.format('')}"
     if os.path.exists(p):
         return p, "current"

@@ -1,104 +1,108 @@
 organism	variant	label	coarse	f1	n_studies	n_samples	median_share	mean_share_all	total_query_cells	ref_pool_cells	n_refs
-homo_sapiens	all	Astrocyte	False	0.94322	9	878	0.073717	0.090367	8179	114992	10
-homo_sapiens	all	Chandelier	False	0.95709	3	252	0.010101	0.0037835	343	21536	9
-homo_sapiens	all	Endothelial	False	0.64072	7	343	0.010101	0.0073997	668	9814	10
-homo_sapiens	all	GABAergic	True	0.88731	8	571	0.040404	0.034053	3039	648703	10
-homo_sapiens	all	Glutamatergic	True	0.84737	5	427	0.04	0.061056	5534	1288144	10
-homo_sapiens	all	Immune	True	0.50291	1	17	0.02	0.00040698	37	1779	1
-homo_sapiens	all	L2/3-6 IT	False	0.8633	6	822	0.37	0.32756	29596	1144720	10
-homo_sapiens	all	L5 ET	False	0.45431	6	189	0.02	0.0085287	742	10170	10
-homo_sapiens	all	L5/6 NP	False	0.63932	5	435	0.010101	0.008842	792	36587	10
-homo_sapiens	all	L6 CT	False	0.65308	4	450	0.016098	0.0091918	833	59192	10
-homo_sapiens	all	L6b	False	0.81688	4	475	0.02	0.010609	963	37475	10
-homo_sapiens	all	LAMP5	False	0.87559	3	642	0.03	0.022171	2011	101520	10
-homo_sapiens	all	Microglia	False	0.87827	9	767	0.030303	0.034374	3114	54547	10
-homo_sapiens	all	OPC	False	0.88152	8	824	0.04	0.041691	3781	52413	10
-homo_sapiens	all	Oligodendrocyte	False	0.92028	9	898	0.21	0.25046	22701	220792	10
-homo_sapiens	all	PAX6	False	0.85111	2	136	0.010101	0.0017793	161	13220	9
-homo_sapiens	all	PVALB	False	0.74003	6	740	0.030612	0.03191	2886	165832	10
-homo_sapiens	all	Pericyte	False	0.74882	2	109	0.01	0.0015847	144	4062	2
-homo_sapiens	all	SMC	False	0.56481	2	39	0.01	0.00046209	42	2106	1
-homo_sapiens	all	SNCG	False	0.71488	2	203	0.02	0.0044725	406	35649	9
-homo_sapiens	all	SST	False	0.86061	6	644	0.020202	0.020989	1895	153223	10
-homo_sapiens	all	T Cell	False	0.82901	2	55	0.01	0.00069277	63	885	1
-homo_sapiens	all	VIP	False	0.88592	5	696	0.03	0.028306	2552	157723	10
-homo_sapiens	all	VLMC	False	0.69397	1	25	0.010309	0.00049069	44	5168	10
-homo_sapiens	all	Vascular	True	0.63041	4	122	0.01	0.0019642	175	21389	10
-homo_sapiens	scvi_knn	Astrocyte	False	0.93618	9	878	0.073717	0.090367	8179	114992	10
-homo_sapiens	scvi_knn	Chandelier	False	0.96562	3	252	0.010101	0.0037835	343	21536	9
-homo_sapiens	scvi_knn	Endothelial	False	0.60967	7	343	0.010101	0.0073997	668	9814	10
-homo_sapiens	scvi_knn	GABAergic	True	0.86289	8	571	0.040404	0.034053	3039	648703	10
-homo_sapiens	scvi_knn	Glutamatergic	True	0.82336	5	427	0.04	0.061056	5534	1288144	10
+homo_sapiens	all	Astrocyte	False	0.9435	9	878	0.073717	0.090367	8179	114992	10
+homo_sapiens	all	Chandelier	False	0.95692	3	252	0.010101	0.0037835	343	21536	9
+homo_sapiens	all	Endothelial	False	0.63974	7	343	0.010101	0.0073997	668	9814	10
+homo_sapiens	all	GABAergic	True	0.88469	8	571	0.040404	0.034053	3039	648703	10
+homo_sapiens	all	Glutamatergic	True	0.86533	7	522	0.040404	0.070604	6363	1288144	10
+homo_sapiens	all	Immune	True	0.50571	1	17	0.02	0.00040698	37	1779	1
+homo_sapiens	all	L2/3-6 IT	False	0.92048	6	822	0.37	0.32798	29628	1144720	10
+homo_sapiens	all	L5 ET	False	0.85146	4	103	0.01	0.0013096	119	10170	10
+homo_sapiens	all	L5/6 NP	False	0.95676	3	353	0.010101	0.0058441	530	36587	10
+homo_sapiens	all	L6 CT	False	0.85929	3	435	0.02	0.0088771	806	59192	10
+homo_sapiens	all	L6b	False	0.69591	5	479	0.02	0.010705	971	37475	10
+homo_sapiens	all	LAMP5	False	0.87574	3	642	0.03	0.022171	2011	101520	10
+homo_sapiens	all	Microglia	False	0.87744	9	767	0.030303	0.034374	3114	54547	10
+homo_sapiens	all	OPC	False	0.89247	8	842	0.04	0.042736	3868	52413	10
+homo_sapiens	all	Oligodendrocyte	False	0.93437	9	898	0.21	0.24942	22614	220792	10
+homo_sapiens	all	PAX6	False	0.85114	2	136	0.010101	0.0017793	161	13220	9
+homo_sapiens	all	PVALB	False	0.74252	6	740	0.030612	0.03191	2886	165832	10
+homo_sapiens	all	Pericyte	False	0.7678	2	109	0.01	0.0015847	144	4062	2
+homo_sapiens	all	SMC	False	0.59568	2	39	0.01	0.00046209	42	2106	1
+homo_sapiens	all	SNCG	False	0.71511	2	203	0.02	0.0044725	406	35649	9
+homo_sapiens	all	SST	False	0.86265	6	644	0.020202	0.020989	1895	153223	10
+homo_sapiens	all	T Cell	False	0.82958	2	55	0.01	0.00069277	63	885	1
+homo_sapiens	all	VIP	False	0.88685	5	696	0.03	0.028306	2552	157723	10
+homo_sapiens	all	VLMC	False	0.69496	1	25	0.010309	0.00049069	44	5168	10
+homo_sapiens	all	Vascular	True	0.62956	4	122	0.01	0.0019642	175	21389	10
+homo_sapiens	all	deep layer non-IT	True	0.87556	1	30	0.01	0.00047223	43	143424	10
+homo_sapiens	scvi_knn	Astrocyte	False	0.93729	9	878	0.073717	0.090367	8179	114992	10
+homo_sapiens	scvi_knn	Chandelier	False	0.96589	3	252	0.010101	0.0037835	343	21536	9
+homo_sapiens	scvi_knn	Endothelial	False	0.61144	7	343	0.010101	0.0073997	668	9814	10
+homo_sapiens	scvi_knn	GABAergic	True	0.85856	8	571	0.040404	0.034053	3039	648703	10
+homo_sapiens	scvi_knn	Glutamatergic	True	0.84215	7	522	0.040404	0.070604	6363	1288144	10
 homo_sapiens	scvi_knn	Immune	True	0.5608	1	17	0.02	0.00040698	37	1779	1
-homo_sapiens	scvi_knn	L2/3-6 IT	False	0.80514	6	822	0.37	0.32756	29596	1144720	10
-homo_sapiens	scvi_knn	L5 ET	False	0.45685	6	189	0.02	0.0085287	742	10170	10
-homo_sapiens	scvi_knn	L5/6 NP	False	0.65319	5	435	0.010101	0.008842	792	36587	10
-homo_sapiens	scvi_knn	L6 CT	False	0.6731	4	450	0.016098	0.0091918	833	59192	10
-homo_sapiens	scvi_knn	L6b	False	0.79389	4	475	0.02	0.010609	963	37475	10
+homo_sapiens	scvi_knn	L2/3-6 IT	False	0.84789	6	822	0.37	0.32798	29628	1144720	10
+homo_sapiens	scvi_knn	L5 ET	False	0.85522	4	103	0.01	0.0013096	119	10170	10
+homo_sapiens	scvi_knn	L5/6 NP	False	0.9755	3	353	0.010101	0.0058441	530	36587	10
+homo_sapiens	scvi_knn	L6 CT	False	0.87424	3	435	0.02	0.0088771	806	59192	10
+homo_sapiens	scvi_knn	L6b	False	0.70222	5	479	0.02	0.010705	971	37475	10
 homo_sapiens	scvi_knn	LAMP5	False	0.86666	3	642	0.03	0.022171	2011	101520	10
-homo_sapiens	scvi_knn	Microglia	False	0.88419	9	767	0.030303	0.034374	3114	54547	10
-homo_sapiens	scvi_knn	OPC	False	0.87925	8	824	0.04	0.041691	3781	52413	10
-homo_sapiens	scvi_knn	Oligodendrocyte	False	0.89343	9	898	0.21	0.25046	22701	220792	10
+homo_sapiens	scvi_knn	Microglia	False	0.88452	9	767	0.030303	0.034374	3114	54547	10
+homo_sapiens	scvi_knn	OPC	False	0.90019	8	842	0.04	0.042736	3868	52413	10
+homo_sapiens	scvi_knn	Oligodendrocyte	False	0.90375	9	898	0.21	0.24942	22614	220792	10
 homo_sapiens	scvi_knn	PAX6	False	0.86524	2	136	0.010101	0.0017793	161	13220	9
-homo_sapiens	scvi_knn	PVALB	False	0.73978	6	740	0.030612	0.03191	2886	165832	10
+homo_sapiens	scvi_knn	PVALB	False	0.74357	6	740	0.030612	0.03191	2886	165832	10
 homo_sapiens	scvi_knn	Pericyte	False	0.81554	2	109	0.01	0.0015847	144	4062	2
 homo_sapiens	scvi_knn	SMC	False	0.52546	2	39	0.01	0.00046209	42	2106	1
 homo_sapiens	scvi_knn	SNCG	False	0.733	2	203	0.02	0.0044725	406	35649	9
-homo_sapiens	scvi_knn	SST	False	0.8686	6	644	0.020202	0.020989	1895	153223	10
+homo_sapiens	scvi_knn	SST	False	0.87203	6	644	0.020202	0.020989	1895	153223	10
 homo_sapiens	scvi_knn	T Cell	False	0.94694	2	55	0.01	0.00069277	63	885	1
-homo_sapiens	scvi_knn	VIP	False	0.88289	5	696	0.03	0.028306	2552	157723	10
+homo_sapiens	scvi_knn	VIP	False	0.88463	5	696	0.03	0.028306	2552	157723	10
 homo_sapiens	scvi_knn	VLMC	False	0.64338	1	25	0.010309	0.00049069	44	5168	10
 homo_sapiens	scvi_knn	Vascular	True	0.57259	4	122	0.01	0.0019642	175	21389	10
-homo_sapiens	scvi_rf	Astrocyte	False	0.94042	9	878	0.073717	0.090367	8179	114992	10
+homo_sapiens	scvi_knn	deep layer non-IT	True	0.7312	1	30	0.01	0.00047223	43	143424	10
+homo_sapiens	scvi_rf	Astrocyte	False	0.9407	9	878	0.073717	0.090367	8179	114992	10
 homo_sapiens	scvi_rf	Chandelier	False	0.96763	3	252	0.010101	0.0037835	343	21536	9
-homo_sapiens	scvi_rf	Endothelial	False	0.67928	7	343	0.010101	0.0073997	668	9814	10
-homo_sapiens	scvi_rf	GABAergic	True	0.89558	8	571	0.040404	0.034053	3039	648703	10
-homo_sapiens	scvi_rf	Glutamatergic	True	0.87912	5	427	0.04	0.061056	5534	1288144	10
+homo_sapiens	scvi_rf	Endothelial	False	0.67967	7	343	0.010101	0.0073997	668	9814	10
+homo_sapiens	scvi_rf	GABAergic	True	0.8945	8	571	0.040404	0.034053	3039	648703	10
+homo_sapiens	scvi_rf	Glutamatergic	True	0.89147	7	522	0.040404	0.070604	6363	1288144	10
 homo_sapiens	scvi_rf	Immune	True	0.55544	1	17	0.02	0.00040698	37	1779	1
-homo_sapiens	scvi_rf	L2/3-6 IT	False	0.90147	6	822	0.37	0.32756	29596	1144720	10
-homo_sapiens	scvi_rf	L5 ET	False	0.42922	6	189	0.02	0.0085287	742	10170	10
-homo_sapiens	scvi_rf	L5/6 NP	False	0.64257	5	435	0.010101	0.008842	792	36587	10
-homo_sapiens	scvi_rf	L6 CT	False	0.63308	4	450	0.016098	0.0091918	833	59192	10
-homo_sapiens	scvi_rf	L6b	False	0.81601	4	475	0.02	0.010609	963	37475	10
+homo_sapiens	scvi_rf	L2/3-6 IT	False	0.97689	6	822	0.37	0.32798	29628	1144720	10
+homo_sapiens	scvi_rf	L5 ET	False	0.84954	4	103	0.01	0.0013096	119	10170	10
+homo_sapiens	scvi_rf	L5/6 NP	False	0.95898	3	353	0.010101	0.0058441	530	36587	10
+homo_sapiens	scvi_rf	L6 CT	False	0.84295	3	435	0.02	0.0088771	806	59192	10
+homo_sapiens	scvi_rf	L6b	False	0.6724	5	479	0.02	0.010705	971	37475	10
 homo_sapiens	scvi_rf	LAMP5	False	0.88744	3	642	0.03	0.022171	2011	101520	10
-homo_sapiens	scvi_rf	Microglia	False	0.8824	9	767	0.030303	0.034374	3114	54547	10
-homo_sapiens	scvi_rf	OPC	False	0.88974	8	824	0.04	0.041691	3781	52413	10
-homo_sapiens	scvi_rf	Oligodendrocyte	False	0.9318	9	898	0.21	0.25046	22701	220792	10
+homo_sapiens	scvi_rf	Microglia	False	0.88347	9	767	0.030303	0.034374	3114	54547	10
+homo_sapiens	scvi_rf	OPC	False	0.88822	8	842	0.04	0.042736	3868	52413	10
+homo_sapiens	scvi_rf	Oligodendrocyte	False	0.94656	9	898	0.21	0.24942	22614	220792	10
 homo_sapiens	scvi_rf	PAX6	False	0.8429	2	136	0.010101	0.0017793	161	13220	9
-homo_sapiens	scvi_rf	PVALB	False	0.70661	6	740	0.030612	0.03191	2886	165832	10
+homo_sapiens	scvi_rf	PVALB	False	0.70696	6	740	0.030612	0.03191	2886	165832	10
 homo_sapiens	scvi_rf	Pericyte	False	0.7555	2	109	0.01	0.0015847	144	4062	2
 homo_sapiens	scvi_rf	SMC	False	0.63812	2	39	0.01	0.00046209	42	2106	1
 homo_sapiens	scvi_rf	SNCG	False	0.72834	2	203	0.02	0.0044725	406	35649	9
-homo_sapiens	scvi_rf	SST	False	0.85686	6	644	0.020202	0.020989	1895	153223	10
+homo_sapiens	scvi_rf	SST	False	0.85923	6	644	0.020202	0.020989	1895	153223	10
 homo_sapiens	scvi_rf	T Cell	False	0.95034	2	55	0.01	0.00069277	63	885	1
-homo_sapiens	scvi_rf	VIP	False	0.91152	5	696	0.03	0.028306	2552	157723	10
+homo_sapiens	scvi_rf	VIP	False	0.91206	5	696	0.03	0.028306	2552	157723	10
 homo_sapiens	scvi_rf	VLMC	False	0.66498	1	25	0.010309	0.00049069	44	5168	10
 homo_sapiens	scvi_rf	Vascular	True	0.64353	4	122	0.01	0.0019642	175	21389	10
-homo_sapiens	seurat	Astrocyte	False	0.95306	9	878	0.073717	0.090367	8179	114992	10
-homo_sapiens	seurat	Chandelier	False	0.93803	3	252	0.010101	0.0037835	343	21536	9
-homo_sapiens	seurat	Endothelial	False	0.63322	7	343	0.010101	0.0073997	668	9814	10
-homo_sapiens	seurat	GABAergic	True	0.90348	8	571	0.040404	0.034053	3039	648703	10
-homo_sapiens	seurat	Glutamatergic	True	0.83963	5	427	0.04	0.061056	5534	1288144	10
-homo_sapiens	seurat	Immune	True	0.39248	1	17	0.02	0.00040698	37	1779	1
-homo_sapiens	seurat	L2/3-6 IT	False	0.8833	6	822	0.37	0.32756	29596	1144720	10
-homo_sapiens	seurat	L5 ET	False	0.47687	6	189	0.02	0.0085287	742	10170	10
-homo_sapiens	seurat	L5/6 NP	False	0.62218	5	435	0.010101	0.008842	792	36587	10
-homo_sapiens	seurat	L6 CT	False	0.65306	4	450	0.016098	0.0091918	833	59192	10
-homo_sapiens	seurat	L6b	False	0.84073	4	475	0.02	0.010609	963	37475	10
-homo_sapiens	seurat	LAMP5	False	0.87266	3	642	0.03	0.022171	2011	101520	10
-homo_sapiens	seurat	Microglia	False	0.86822	9	767	0.030303	0.034374	3114	54547	10
-homo_sapiens	seurat	OPC	False	0.87557	8	824	0.04	0.041691	3781	52413	10
-homo_sapiens	seurat	Oligodendrocyte	False	0.9356	9	898	0.21	0.25046	22701	220792	10
-homo_sapiens	seurat	PAX6	False	0.84519	2	136	0.010101	0.0017793	161	13220	9
-homo_sapiens	seurat	PVALB	False	0.77369	6	740	0.030612	0.03191	2886	165832	10
-homo_sapiens	seurat	Pericyte	False	0.67542	2	109	0.01	0.0015847	144	4062	2
-homo_sapiens	seurat	SMC	False	0.53086	2	39	0.01	0.00046209	42	2106	1
-homo_sapiens	seurat	SNCG	False	0.68331	2	203	0.02	0.0044725	406	35649	9
-homo_sapiens	seurat	SST	False	0.85637	6	644	0.020202	0.020989	1895	153223	10
-homo_sapiens	seurat	T Cell	False	0.58975	2	55	0.01	0.00069277	63	885	1
-homo_sapiens	seurat	VIP	False	0.86335	5	696	0.03	0.028306	2552	157723	10
-homo_sapiens	seurat	VLMC	False	0.77356	1	25	0.010309	0.00049069	44	5168	10
-homo_sapiens	seurat	Vascular	True	0.67512	4	122	0.01	0.0019642	175	21389	10
+homo_sapiens	scvi_rf	deep layer non-IT	True	0.97481	1	30	0.01	0.00047223	43	143424	10
+homo_sapiens	seurat	Astrocyte	False	0.9525	9	878	0.073717	0.090367	8179	114992	10
+homo_sapiens	seurat	Chandelier	False	0.93725	3	252	0.010101	0.0037835	343	21536	9
+homo_sapiens	seurat	Endothelial	False	0.62812	7	343	0.010101	0.0073997	668	9814	10
+homo_sapiens	seurat	GABAergic	True	0.90102	8	571	0.040404	0.034053	3039	648703	10
+homo_sapiens	seurat	Glutamatergic	True	0.86236	7	522	0.040404	0.070604	6363	1288144	10
+homo_sapiens	seurat	Immune	True	0.40088	1	17	0.02	0.00040698	37	1779	1
+homo_sapiens	seurat	L2/3-6 IT	False	0.93665	6	822	0.37	0.32798	29628	1144720	10
+homo_sapiens	seurat	L5 ET	False	0.8496	4	103	0.01	0.0013096	119	10170	10
+homo_sapiens	seurat	L5/6 NP	False	0.93579	3	353	0.010101	0.0058441	530	36587	10
+homo_sapiens	seurat	L6 CT	False	0.86067	3	435	0.02	0.0088771	806	59192	10
+homo_sapiens	seurat	L6b	False	0.71312	5	479	0.02	0.010705	971	37475	10
+homo_sapiens	seurat	LAMP5	False	0.8731	3	642	0.03	0.022171	2011	101520	10
+homo_sapiens	seurat	Microglia	False	0.86433	9	767	0.030303	0.034374	3114	54547	10
+homo_sapiens	seurat	OPC	False	0.88899	8	842	0.04	0.042736	3868	52413	10
+homo_sapiens	seurat	Oligodendrocyte	False	0.95281	9	898	0.21	0.24942	22614	220792	10
+homo_sapiens	seurat	PAX6	False	0.84529	2	136	0.010101	0.0017793	161	13220	9
+homo_sapiens	seurat	PVALB	False	0.77703	6	740	0.030612	0.03191	2886	165832	10
+homo_sapiens	seurat	Pericyte	False	0.73234	2	109	0.01	0.0015847	144	4062	2
+homo_sapiens	seurat	SMC	False	0.62346	2	39	0.01	0.00046209	42	2106	1
+homo_sapiens	seurat	SNCG	False	0.68399	2	203	0.02	0.0044725	406	35649	9
+homo_sapiens	seurat	SST	False	0.8567	6	644	0.020202	0.020989	1895	153223	10
+homo_sapiens	seurat	T Cell	False	0.59145	2	55	0.01	0.00069277	63	885	1
+homo_sapiens	seurat	VIP	False	0.86385	5	696	0.03	0.028306	2552	157723	10
+homo_sapiens	seurat	VLMC	False	0.77652	1	25	0.010309	0.00049069	44	5168	10
+homo_sapiens	seurat	Vascular	True	0.67256	4	122	0.01	0.0019642	175	21389	10
+homo_sapiens	seurat	deep layer non-IT	True	0.92067	1	30	0.01	0.00047223	43	143424	10
 mus_musculus	all	Astrocyte	False	0.91615	6	61	0.11177	0.094042	589	23767	3
 mus_musculus	all	CA1-ProS	False	0.71117	1	4	0.19697	0.011551	78	17601	2
 mus_musculus	all	CA3	False	0.72923	1	4	0.11616	0.0068212	46	1997	2

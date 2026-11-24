@@ -21,7 +21,7 @@ import pyarrow.compute as pc
 import pyarrow.csv as pcsv
 
 ESN = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf"
-RUNS = {"Human": f"{ESN}/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false",
+RUNS = {"Human": f"{ESN}/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false",
         "Mouse": f"{ESN}/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false"}
 COLS = ["query", "study", "reference", "label", "f1_score", "support", "key", "cutoff",
         "method", "subsample_ref"]

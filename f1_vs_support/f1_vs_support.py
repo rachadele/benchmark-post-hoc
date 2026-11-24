@@ -15,7 +15,7 @@ from scipy.stats import spearmanr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ESN = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01"
-RUNS = {"homo_sapiens": f"{ESN}/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz",
+RUNS = {"homo_sapiens": f"{ESN}/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz",
         "mus_musculus": f"{ESN}/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz"}
 COLS = ["query", "study", "reference", "label", "f1_score", "support", "ref_support", "key", "cutoff", "method", "subsample_ref"]
 

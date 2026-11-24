@@ -36,8 +36,8 @@ def orgs(ref="100"):
     sub = "" if str(ref) == "100" else f"ref{ref}"
     return {
         "homo_sapiens": dict(
-            summary=SUMMARY / "homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false",
-            pred=RES / f"knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_{ref}/cutoff_0",
+            summary=SUMMARY / "homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false",
+            pred=RES / f"relabel-author-markers-2026-11-20/merged_input/100/dataset_id/SCT/gap_false/ref_{ref}/cutoff_0",
             assign=RC / sub / "absent_type_assignments.tsv", contam=RC / sub / "contamination_by_predicted_label.tsv"),
         "mus_musculus": dict(
             summary=SUMMARY / "mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false",
@@ -51,8 +51,8 @@ ORGS = orgs()
 
 
 def data_version(ref="100"):
-    return (f"census 2024-07-01; ref_{ref}, cutoff 0, subclass; human homo_sapiens_three_classifier_cmc_only "
-            "(predictions knn-and-ma-et-al); mouse mus_musculus_split_taxonomy (predictions "
+    return (f"census 2024-07-01; ref_{ref}, cutoff 0, subclass; human homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20 "
+            "(predictions relabel-author-markers-2026-11-20/merged_input); mouse mus_musculus_split_taxonomy (predictions "
             "annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs)")
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
 # display names as in Figure S5 (reference_coverage.py)

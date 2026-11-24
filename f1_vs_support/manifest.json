@@ -1,12 +1,12 @@
 {
  "script": "f1_vs_support/f1_vs_support.py",
- "git_commit": "6fbef072203d",
+ "git_commit": "eff342438337",
  "data_version": "census 2024-07-01",
- "run_at": "2026-11-05T15:46:54-07:00",
+ "run_at": "2026-11-24T12:24:16-07:00",
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
-   "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
-   "mtime": "2026-10-26T16:49:50.572498"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "4fc0e021d1770bff50126f919b8c60505a52e4d3476af9ed0ebc2a22b55b80bf",
+   "mtime": "2026-11-23T22:26:23.828996"
   },
   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
    "sha256": "0524407e13c223108baf096db3f5ab143cdcce467b93947a1a250f7e5cbf9a34",
@@ -14,7 +14,7 @@
   }
  },
  "outputs": {
-  "f1_vs_support_spearman.tsv": "f540355f086ebfceae2f4b05b0e14b27692edab0ad53897857c8fa35cb2c7ed5",
-  "f1_vs_support_points.tsv.gz": "57a395de9f4da7d4e088bf682db05b6ea0b876e51a6b820571d13e53fe84bba2"
+  "f1_vs_support_spearman.tsv": "50512de4252163477288ad0488d003a71536482c6c54dc73d74a8cf52024fdd7",
+  "f1_vs_support_points.tsv.gz": "737607c13a681c8236cc8eed743efc1aac434cdaecdf50c593c4fc7790b098a3"
  }
 }

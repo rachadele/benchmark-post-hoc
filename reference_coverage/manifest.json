@@ -1,10 +1,10 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/reference_coverage.py",
- "script_sha256": "054b2694e7ddfb5bab5e3bfc4f17f537bf2090a6c72e50f0b5520089287f2c41",
+ "script_sha256": "1f973d2eeab85314a036d20e44415df9e02e42ef2269fdd1e9d75c92ac77ee29",
  "ranker": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/bin/plot_config_ranking.py",
  "ranker_sha256": "c3c4a7d78030336d794762bad1ac980a038b53cf0fdea6247f868c245fa049c4",
  "command": "reference_coverage.py",
- "timestamp": "2026-10-27T16:31:35-07:00",
+ "timestamp": "2026-11-24T12:27:38-07:00",
  "data_version": "census 2024-07-01; homo_sapiens_three_classifier_cmc_only and mus_musculus_census_map_fixes; subsample_query 100; cutoff 0",
  "inputs": {
   "/space/grp/rschwartz/rschwartz/annotation-benchmark/data/refs_scvi/homo_sapiens/2024-07-01/brain/dataset_id/sub_100/refs/Dissection_Angular_gyrus_AnG.ref_counts.tsv": {
@@ -127,17 +127,17 @@
    "sha256": "3102210dceaaa8e2f73e10bb5052eae682c52cef45e507fd559c67c1dc27485c",
    "mtime": "2026-09-24T16:57:55"
   },
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
-   "sha256": "212c121feec42d330f226e890a9cac36c50cdc726f4867dd8aac9c39c7dcc88c",
-   "mtime": "2026-10-26T16:49:50"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "39985418ef62a45bb75f2df5989ee79463189838ca1699dfac0ddacb3102365f",
+   "mtime": "2026-11-23T22:26:23"
   },
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
-   "sha256": "70413646c989513d3e80803bb272c6116e9a73edf183f99571654116c1eb49b4",
-   "mtime": "2026-10-09T16:05:52"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "6ede57c37ebdf321e7cb1a6ccf0bbd95895a0f7d345325c919878d8395e3f62e",
+   "mtime": "2026-11-23T20:12:47"
   },
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
-   "sha256": "8d5a036c531320ba713d86bd1440f839df59ae5057bbd7ffe38e522ad48b3ea4",
-   "mtime": "2026-10-09T15:10:04"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "6ac99ae251bc9ad5f5c48da1c9ec453f59cd0654537eb319a014db61ebc336ed",
+   "mtime": "2026-11-23T21:50:42"
   },
   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
    "sha256": "8571eb13886b00cfb483aac45bd131b0907cbeb17dbe85b4945ef0b0eddb73a6",
@@ -151,42 +151,5 @@
    "sha256": "a2d8b5116d4aeb8c8830fc3b5ee6b8f6986b472642dbb5e817806f3b916f4259",
    "mtime": "2026-10-14T09:50:26"
   }
- },
- "absent_type_assignments": {
-  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/absent_type_assignments.py",
-  "script_sha256": "a13051937489a8472e993c4c6e9626ee968282264156e0796c66e981d2742b69",
-  "command": "absent_type_assignments.py",
-  "timestamp": "2026-10-27T16:46:52-07:00",
-  "data_version": "census 2024-07-01; per-cell predictions ref_100 cutoff_0 from knn-and-ma-et-al (human) and census-map-fixes (mouse); final studies of the evaluation_summary runs",
-  "inputs": {
-   "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes/2024-07-01/mus_musculus/100/dataset_id/SCT/gap_false/ref_100/cutoff_0 (585 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
-    "sha256": "e9450a88d2e743e261492edcd05e473a7184195374d4e83028dbb04d925dad73"
-   },
-   "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_100/cutoff_0 (27330 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
-    "sha256": "5c94a8f136cf81f12a83086bfc6af28c47936c5db14d04d8b111938241dc9f7a"
-   },
-   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
-    "sha256": "212c121feec42d330f226e890a9cac36c50cdc726f4867dd8aac9c39c7dcc88c"
-   },
-   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
-    "sha256": "70413646c989513d3e80803bb272c6116e9a73edf183f99571654116c1eb49b4"
-   },
-   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
-    "sha256": "8571eb13886b00cfb483aac45bd131b0907cbeb17dbe85b4945ef0b0eddb73a6"
-   },
-   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": {
-    "sha256": "a330e7910af686889320dae02e23d5225a8251ada724c73a1412d2887d26a08b"
-   }
-  }
- },
- "outputs_sha256": {
-  "fig_reference_coverage.png": "01b762deb3efb6aae2e507d06a03c70429196105bcc944c41c3cd5907e0a5eaf"
- },
- "figure_restyle": [
-  {
-   "time": "2026-10-28T15:07:48",
-   "file": "fig_reference_coverage.png",
-   "note": "Figure redrawn with 'reference_coverage.py --plot_only' from ranking.tsv (unchanged) for sc-manuscript Figure S2: 183 mm, figstyle.py, Figure 2 reference names, rank labels dropped; ranking code unchanged; new script sha256 6443a4fd84564974e87ccbb789e7fcd4f6a9a3044be9c389aadf2f029bdc602d; layout QA fig_reference_coverage_layout_qa.json"
-  }
- ]
+ }
 }

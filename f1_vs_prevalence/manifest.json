@@ -1,13 +1,13 @@
 {
  "script": "f1_vs_prevalence/f1_vs_prevalence.py",
- "script_sha256": "c6c951bb9f5ee81345108ec7b2b770922620c7b52dc160cffe1cef39ff7e549d",
+ "script_sha256": "a7644d65382739d06ad363100fc7d513a9d4e5f9b3d4836c3f210b1be35fabad",
  "data_version": "census 2024-07-01",
  "mouse_label_results": "current",
- "run_at": "2026-11-05T15:48:43-07:00",
+ "run_at": "2026-11-24T12:25:53-07:00",
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
-   "sha256": "426676d7ecc13f747734875010b89e4ac25ae87e424005c17f612115c08facf0",
-   "mtime": "2026-10-26T16:49:50.572498"
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "4fc0e021d1770bff50126f919b8c60505a52e4d3476af9ed0ebc2a22b55b80bf",
+   "mtime": "2026-11-23T22:26:23.828996"
   },
   "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map/census_terms_homo_sapiens_2024-07-01.tsv": {
    "sha256": "e8aae1c747d4aef60bd9a638ae04c7218e224bfea34fa7fe0f21d0d699b00d5d"
@@ -33,8 +33,8 @@
   }
  },
  "outputs": {
-  "celltype_f1_predictors.tsv": "0b4226666dd0c1e373b920e5c420c92b53190726ac4e39fc8800b943b0a0a8c6",
-  "spearman.tsv": "b1e4a015751f7e58e2f22f0de3e49fa80ae9de7f470cc516cf7336b99ac01095",
-  "fig_f1_vs_prevalence.png": "ee623340acf4f524a528cbf3571f8824d23b3c4a47025d7bb7a94143feabbecf"
+  "celltype_f1_predictors.tsv": "0bf4009f543bb390750a62422ca7528927eef4fd46e3f7456d7ea13033c0558a",
+  "spearman.tsv": "a32ebd19da37c8d1c97fe252723ee98e6e9c0388c570e61f22c50243b91cde70",
+  "fig_f1_vs_prevalence.png": "41bb4e4bc8c1d3307aa155d4b62601005f8f105e9e44f998053061ca4396f6e5"
  }
 }

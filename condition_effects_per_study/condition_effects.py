@@ -18,7 +18,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ES = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01"
 SUB = "100/dataset_id/SCT/gap_false/aggregated_results/files"
 ORGS = {
-    "human": dict(dir=f"{ES}/homo_sapiens_three_classifier_cmc_only/{SUB}"),
+    "human": dict(dir=f"{ES}/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/{SUB}"),
     "mouse": dict(dir=f"{ES}/mus_musculus_split_taxonomy/{SUB}"),
 }
 CFG = dict(method="scvi_rf", reference="whole cortex", subsample_ref=500, cutoff=0.0, key="subclass")

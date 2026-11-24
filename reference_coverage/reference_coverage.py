@@ -29,7 +29,7 @@ import pandas as pd
 ROOT = Path("/space/grp/rschwartz/rschwartz")
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
 ORGS = {
-    "homo_sapiens": SUMMARY / "homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false",
+    "homo_sapiens": SUMMARY / "homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false",
     "mus_musculus": SUMMARY / "mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false",
 }
 REFS = str(ROOT) + "/annotation-benchmark/data/refs_scvi/{org}/2024-07-01/brain/dataset_id/sub_{sub}/refs"

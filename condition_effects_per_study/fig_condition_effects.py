@@ -165,7 +165,7 @@ def heat(org, ax, sax, title):
 
 
 # B and C side by side; sizes in mm, one row per cell type, one column per contrast
-ROW, COL, TOP = 4.4, 4.8, 160
+ROW, COL, TOP = 4.2, 4.8, 160  # 4.2 (was 4.4) so the extra human row (deep layer non-IT) fits the 365 mm page
 W = lambda mm: mm / (fs.FULL_W / fs.MM)
 nB = (lb[lb.organism == "human"].contrast.nunique(), lb[lb.organism == "human"].label.nunique())
 nC = (lb[lb.organism == "mouse"].contrast.nunique(), lb[lb.organism == "mouse"].label.nunique())

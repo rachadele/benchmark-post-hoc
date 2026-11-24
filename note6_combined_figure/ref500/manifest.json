@@ -1,0 +1,29 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py",
+ "script_sha256": "5c4faf0f8020c9fa8428e17287c52a3b2e62138c145ee02485e5a14c34f3bc6d",
+ "command": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/fig_note6_combined.py --ref_size 500 --out_dir /space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/ref500",
+ "timestamp": "2026-11-24T12:29:52-07:00",
+ "data_version": "census 2024-07-01; subclass, 500 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ranking.tsv": "2b58003cea47a73047ab8e1fd5a0cf5cf5011aa03b81a61aa65d6d6514f5ca36",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/ranking.tsv": "7cb20e2045e7a8830c40a0d4edb23d1dfe4edd26deb56248c624fba5732f83b3",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/ref500/destinations.tsv": "cf52f21d34461380fa749a2585e6e24a82adc58abbd5e41c6e34f46190d7d8f0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
+ },
+ "inputs_ingested": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ranking.tsv": "2026-11-24T12:27:37-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/ranking.tsv": "2026-10-29T10:43:11-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/ref500/destinations.tsv": "2026-11-24T12:28:22-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "2026-11-06T13:23:49-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "2026-10-29T12:19:17-07:00"
+ },
+ "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/note6_combined_figure/ref500/fig_note6_combined.png",
+ "output_sha256": "8d5429ec9345648d8d422f38786dd791609edae1fe8887fdce6b881807a53b24",
+ "layout_qa": {
+  "n_text": 65,
+  "width_mm": 183.0,
+  "height_mm": 140.0,
+  "failures": []
+ }
+}

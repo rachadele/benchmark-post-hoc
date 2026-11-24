@@ -26,8 +26,9 @@ import pandas as pd
 import pyarrow.csv as pcsv
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = ("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/combined_orgs/split_taxonomy/"
-       "unknown_fraction/unknown_fraction_counts.tsv.gz")
+# evaluation_summary.nf's list with the three relabelled human studies swapped to the relabel rescore
+# files (build_unknown_list.py; was combined_orgs/split_taxonomy/unknown_fraction/unknown_fraction_counts.tsv.gz)
+SRC = os.path.join(HERE, "unknown_fraction_counts_relabel.tsv.gz")
 BENCH = [0.0, 0.05, 0.1, 0.15, 0.2, 0.25, 0.5, 0.75]
 
 
