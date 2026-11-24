@@ -11,3 +11,7 @@ We characterized the cells that authors left unannotated in the benchmark studie
 ## Known issue
 
 Percent mitochondrial counts in `qc_mask_overlap` used gene symbols starting with "MT"; Gemma names mitochondrial genes without that prefix, so those values count nuclear MT* genes (see `/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mito_gene_naming/`). `cutoff_eval/bin/qc_distribution.py` selects them by gene ID.
+
+## Software environment
+
+Create the conda env with `conda env create -f envs/scanpyenv.yml`.
