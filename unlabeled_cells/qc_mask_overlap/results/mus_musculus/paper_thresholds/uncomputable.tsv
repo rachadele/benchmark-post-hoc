@@ -1,0 +1,5 @@
+study	metric	page	quote	computable	note
+GSE124952	doublet	15	After clustering and manual assessment of double droplets a total of 24,822 cells were retained	no: authors' doublet calls are not in Gemma; pipeline Scrublet (qc_counts predicted_doublet) reported instead where available	manual, after clustering
+GSE185454	doublet	11	DoubletFinder (89) was used to ﬁnd and remove doublets	no: authors' doublet calls are not in Gemma; pipeline Scrublet (qc_counts predicted_doublet) reported instead where available	DoubletFinder; no numeric threshold stated
+GSE214244.1	other	20	Clusters of droplets with very low counts and numbers of features as well as a relatively high percentage of mitochondrial RNA, representing low-quality cells and/or ambient RNA, were removed.	no: cluster-level removal	
+GSE214244.1	doublet	20	DoubletFinder v2.0.3 [105] was used to label droplets that may contain multiplets	no: authors' doublet calls are not in Gemma; pipeline Scrublet (qc_counts predicted_doublet) reported instead where available	DoubletFinder v2.0.3
