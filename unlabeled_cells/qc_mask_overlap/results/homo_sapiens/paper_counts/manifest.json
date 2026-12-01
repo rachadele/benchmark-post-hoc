@@ -1,7 +1,7 @@
 {
- "timestamp": "2026-12-01T12:41:18",
+ "timestamp": "2026-12-01T12:57:58",
  "script": "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/bin/compare_paper_counts_hs.py",
- "git_commit": "9deec5e8ebe7a1f9d011b5a5659caf9d8dba1fbc",
+ "git_commit": "89c4c8618e98e46fb6b8c114f80576495c10c1f1",
  "script_uncommitted_changes": false,
  "data_version": "all_homo_sapiens_samples",
  "label_coverage_timestamp": "2026-11-03T12:28:56",
