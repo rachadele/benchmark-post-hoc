@@ -60,6 +60,8 @@ g.to_csv(f"{OUT}/split_group_counts.tsv", sep="\t", index=False)
 git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True).stdout.strip()
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "inputs": inputs,
            "data_version": os.path.basename(G), "git_commit": git("rev-parse", "HEAD"),
-           "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__)))},
+           "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__))),
+           "ingest_timestamps": {k: datetime.datetime.fromtimestamp(os.path.getmtime(k)).isoformat(timespec="seconds") for k in inputs},
+           "outputs": {f"{OUT}/{f}": sha(f"{OUT}/{f}") for f in ("split_sample_composition.tsv", "split_group_counts.tsv")}},
           open(f"{OUT}/split_manifest.json", "w"), indent=1)
 print(g.to_string(index=False))

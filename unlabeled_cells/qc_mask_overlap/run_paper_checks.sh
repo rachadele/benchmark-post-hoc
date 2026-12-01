@@ -3,8 +3,8 @@
 # (get_gemma_data.nf outdirs in bin/studies.py) and the local Zotero PDFs.
 # Python env: scanpyenv, exported in ../envs/scanpyenv.yml (conda env export --no-builds).
 # The curation scripts need only the standard library and pdftotext (poppler 24.04, r4.3 env).
-# Mouse paper counts (split_composition.py, compare_paper_counts.py) also run inside main.nf; set
-# SKIP_MOUSE_COUNTS=1 to leave results/mus_musculus/paper_counts/ untouched.
+# Mouse paper counts (split_composition.py, compare_paper_counts.py) also run inside main.nf. Their paper numbers are
+# assets/paper_reported_counts.tsv (hand-curated 2026-09-30); curate_paper_counts_mm.py checks each against its PDF quote.
 # Usage (from anywhere): bash run_paper_checks.sh   (takes about 20 min; run it in tmux)
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -13,14 +13,13 @@ export PATH=/home/rschwartz/anaconda3/envs/r4.3/bin:$PATH  # pdftotext
 
 # 1. paper numbers from the PDFs (exit 1 if any quote is not found on its page)
 python3 -I bin/curate_paper_counts_hs.py assets/paper_reported_counts_hs.tsv
+python3 -I bin/curate_paper_counts_mm.py assets/paper_reported_counts_mm_quotes.tsv
 python3 -I bin/curate_paper_thresholds.py assets/paper_qc_thresholds.tsv
 
 # 2. paper counts vs disk
 $PY bin/compare_paper_counts_hs.py
-if [ "${SKIP_MOUSE_COUNTS:-0}" != 1 ]; then
-  $PY bin/split_composition.py
-  $PY bin/compare_paper_counts.py
-fi
+$PY bin/split_composition.py
+$PY bin/compare_paper_counts.py
 
 # 3. gene floor (human) and every paper threshold (both species)
 $PY bin/paper_gene_floor_hs.py

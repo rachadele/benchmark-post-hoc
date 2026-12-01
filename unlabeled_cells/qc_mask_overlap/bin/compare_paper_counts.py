@@ -47,8 +47,13 @@ m["labeled_over_paper"] = m["disk_labeled"] / m["paper_final_cells"]
 m.to_csv(f"{OUT}/paper_vs_disk.tsv", sep="\t", index=False)
 
 git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True).stdout.strip()
+up = json.load(open(os.path.join(os.path.dirname(DISK), "manifest.json")))  # qc_labeled_vs_unlabeled manifest
+mt = lambda p: datetime.datetime.fromtimestamp(os.path.getmtime(p)).isoformat(timespec="seconds")
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"),
            "inputs": {PAPER: sha(PAPER), DISK: sha(DISK), SPLIT: sha(SPLIT)}, "git_commit": git("rev-parse", "HEAD"),
-           "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__)))},
+           "script_uncommitted_changes": bool(git("status", "--porcelain", "--", os.path.abspath(__file__))),
+           "data_version": up.get("data_version", "study_names_mouse.txt_author_true_process_samples_true"),
+           "ingest_timestamps": {DISK: mt(DISK), SPLIT: mt(SPLIT), "qc_labeled_vs_unlabeled_run": up.get("timestamp")},
+           "outputs": {f"{OUT}/paper_vs_disk.tsv": sha(f"{OUT}/paper_vs_disk.tsv")}},
           open(f"{OUT}/manifest.json", "w"), indent=1)
 print(m.drop(columns=["paper_scope"]).to_string(index=False))
