@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-02T13:06:08",
- "git_commit": "ed4011f129c459bfe15882cbd76250e0ddf61621",
+ "timestamp": "2026-12-02T13:18:09",
+ "git_commit": "75e3d544152b50c76c5821f0d22725f4ae668910",
  "data_version": {
   "confidence_qc (E)": {
    "homo_sapiens": {
@@ -21,7 +21,7 @@
   "confidence_qc_manifest_timestamp": "2026-12-02T12:03:34",
   "other panels": "cutoff_eval and qc_mask_overlap results listed in inputs (sha256)"
  },
- "script_uncommitted_changes": false,
+ "script_uncommitted_changes": true,
  "inputs": {
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/roc.tsv": "91b26285291564cdc9a995f44df255e286a74f64e9c22bde334006464042e5e1",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/auc.tsv": "89c44a093c0e363b4f4b9b40fbdb86724e25215c37cc7e60a325f2fd2f5e94b3",
@@ -40,11 +40,12 @@
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/rho_by_study.tsv": "4dad684b40befffb8f5b7ce13a7a162e4eac6327560f10cc3b70c431fcfae715",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/rho_by_study.tsv": "c2614cfe684fa1f2158b9831020442c957b92fe50311cf94b768e9b702a79481",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/manifest.json": "2065b4b45b25ce58e446373427d0f559b33a27d13c0dd49fd189673ac0937bdc",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/rho_significance.tsv": "5bdb75e85d7bee07dd5e8470e011abac3718990e5be70d2615a209da4548a634",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
  },
- "output": "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/unlabeled_cutoff_v4.png",
- "output_sha256": "2c383b1569bf8fd94d9b375964d5dbadab137636ed282f2ee43688901872f88f",
+ "output": "results/manuscript_figure/unlabeled_cutoff_v4.png",
+ "output_sha256": "6c06b5149db4d8da8b8464921f559ae888072d37dcd98ad8b96834f6c85f4606",
  "layout_qa": {
   "n_text": 99,
   "width_mm": 183.0,

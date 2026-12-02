@@ -8,7 +8,10 @@ Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, u
 the largest of the three), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
-boxes per classifier and cell set over studies (no per-study dots or lines).
+boxes per classifier and cell set over studies (no per-study dots or lines). Asterisks beyond each box's whisker end, on the
+side away from zero, give the BH-adjusted p (column p_bh_samples) of the two-sided Wilcoxon signed-rank test of the
+per-sample rho against 0, from ../confidence_qc/results/rho_significance.tsv (confidence_qc/bin/rho_significance.py):
+* < 0.05, ** < 0.01, *** < 0.001.
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -75,6 +78,7 @@ CQ_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results"
 for o in ORGS:
     INPUTS[f"{o}/rho"] = f"{CQ_ROOT}/{o}/confidence_qc/rho_by_study.tsv"
 INPUTS["cq_manifest"] = f"{CQ_ROOT}/manifest.json"
+INPUTS["rho_sig"] = f"{CQ_ROOT}/rho_significance.tsv"  # E marks (confidence_qc/bin/rho_significance.py)
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -256,6 +260,9 @@ RHO = RHO[(RHO.scope == "all") & RHO.variant.isin(VAR) & RHO.metric.isin(EMET)]
 for o in ORGS:  # same studies as the other panels
     assert set(RHO[RHO.organism == o].study) == set(D[o]["qc"].study), o
 CQ_DV = json.load(open(INPUTS["cq_manifest"]))["data_version"]
+SIG = R("rho_sig").set_index(["organism", "method", "variant", "metric"]).p_bh_samples
+stars = lambda p: "***" if p < 0.001 else "**" if p < 0.01 else "*" if p < 0.05 else ""
+NSTAR = {}
 gE = fig.add_gridspec(2, 4, left=0.13, right=0.99, top=1 - E_ROWS[0][0] / FH, bottom=1 - E_ROWS[1][1] / FH, wspace=0.12, hspace=5 / 25)
 axE = None
 for i, o in enumerate(ORGS):
@@ -272,6 +279,15 @@ for i, o in enumerate(ORGS):
                 b.set_facecolor(COL[m] if v == "labeled_unlabeled_run" else "white"); b.set_edgecolor(COL[m] if v != "labeled_unlabeled_run" else "black")
                 if v == "with_unlabeled":
                     b.set_hatch("////")
+            for x, v, (wlo, whi), med in zip(xs, VAR, zip(bp["whiskers"][::2], bp["whiskers"][1::2]), bp["medians"]):
+                s_ = stars(SIG.get((o, m, v, mt), np.nan))
+                NSTAR[s_] = NSTAR.get(s_, 0) + 1
+                if not s_: continue
+                neg = med.get_ydata()[0] < 0  # mark on the side away from zero
+                y = min(wlo.get_ydata().min(), whi.get_ydata().min()) - 0.07 if neg else max(wlo.get_ydata().max(), whi.get_ydata().max()) + 0.07
+                # star markers (not text) so three fit within one box spacing
+                ax.scatter(x + 0.2 * (np.arange(len(s_)) - (len(s_) - 1) / 2), np.full(len(s_), y), marker=(6, 2, 0), s=8,
+                           color="black", lw=0.8, zorder=5, clip_on=False)
         ax.set_xticks([]); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
         ax.set_ylim(-0.75, 0.75); ax.set_yticks([-0.5, 0, 0.5])
         if i == 0:
@@ -324,3 +340,4 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "inputs": {p: sha(p) for p in INPUTS.values()}, "output": a.png, "output_sha256": sha(a.png), "layout_qa": qa},
           open(f"{a.outdir}/manifest_{a.tag}.json", "w"), indent=1)
 print(json.dumps(qa))
+print("E marks:", {k or 'none': n for k, n in NSTAR.items()})
