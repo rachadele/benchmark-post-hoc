@@ -33,12 +33,14 @@ import pandas as pd
 import statsmodels.formula.api as smf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REA = f"{WORKSPACE}/psychENCODE-reanalysis/results_v2.1.2_limma"
+# PSY_R / PSY_META / PSY_NULL_OUT override the v2.1.2 defaults (ten-cohort v2.2.0 run, 2026-12)
+REA = os.environ.get("PSY_R", f"{WORKSPACE}/psychENCODE-reanalysis/results_v2.1.2_limma")
+OUTD = os.environ.get("PSY_NULL_OUT", HERE)
 COUNTS = {s: f"{REA}/pseudobulks/{d}/ct_pseudobulks/cell_counts.tsv"
           for s, d in [("author", "author"), ("subclass", "pavlab_subclass"), ("class", "pavlab_class")]}
 TABLE = f"{REA}/de_agreement_vs_annotation/celltype_f1_cells.tsv"
-META = f"{WORKSPACE}/psychENCODE-reanalysis/gemma/metadata"
-PAIRS = f"{HERE}/pairs.tsv"
+META = os.environ.get("PSY_META", f"{WORKSPACE}/psychENCODE-reanalysis/gemma/metadata")
+PAIRS = f"{OUTD}/pairs.tsv"
 SCHEME = {"author": "author", "subclass": "pipeline_subclass", "class": "pipeline_class"}
 
 
@@ -108,18 +110,18 @@ def main():
                 rows.append({**base, "model": "adjusted_mean", "group": grp, "formula": f, "estimate": est,
                              "ci_low": est - 1.959964 * se, "ci_high": est + 1.959964 * se, "se": se})
     out = pd.DataFrame(rows)
-    out.to_csv(f"{HERE}/matched_effect_adjusted.tsv", sep="\t", index=False, float_format="%.6g")
+    out.to_csv(f"{OUTD}/matched_effect_adjusted.tsv", sep="\t", index=False, float_format="%.6g")
     print(out[["test", "arm", "model", "group", "estimate", "ci_low", "ci_high", "p", "n_pairs"]].round(4).to_string(index=False))
 
-    man = json.load(open(f"{HERE}/manifest.json"))
+    man = json.load(open(f"{OUTD}/manifest.json"))
     ins = [PAIRS, TABLE, *COUNTS.values()]
     man["matched_effect_adjusted"] = {
         "script": "de_permutation_null/matched_effect_adjusted.py", "script_sha256": sha(os.path.abspath(__file__)),
         "run_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
         "inputs": {p: {"sha256": sha(p), "mtime": datetime.datetime.fromtimestamp(os.path.getmtime(p)).isoformat()}
                    for p in ins},
-        "outputs": {"matched_effect_adjusted.tsv": sha(f"{HERE}/matched_effect_adjusted.tsv")}}
-    json.dump(man, open(f"{HERE}/manifest.json", "w"), indent=1)
+        "outputs": {"matched_effect_adjusted.tsv": sha(f"{OUTD}/matched_effect_adjusted.tsv")}}
+    json.dump(man, open(f"{OUTD}/manifest.json", "w"), indent=1)
 
 
 if __name__ == "__main__":

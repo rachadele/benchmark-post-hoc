@@ -28,7 +28,11 @@ from scipy.stats import rankdata
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = WORKSPACE
 REA = f"{ROOT}/psychENCODE-reanalysis"
-R = f"{REA}/results_v2.1.2_limma"
+# PSY_R / PSY_PADE / PSY_PIPE_TAG / PSY_NULL_OUT override the v2.1.2 defaults (ten-cohort v2.2.0 run, 2026-12)
+R = os.environ.get("PSY_R", f"{REA}/results_v2.1.2_limma")
+PADE = os.environ.get("PSY_PADE", f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma")
+TAG = os.environ.get("PSY_PIPE_TAG", "v2.1.2")
+OUTD = os.environ.get("PSY_NULL_OUT", HERE)
 DEGS = f"{REA}/source_data/DEGs"
 SEED, N_PERM_CT, N_PERM_GENE, MIN_GENES = 42, 10000, 1000, 10
 
@@ -38,9 +42,9 @@ LABEL_CONTRASTS = ["Age_death", "Biological_Sex_male_vs_female", "Disorder_ASD_v
                    "Disorder_Bipolar.Disorder_vs_Control", "Disorder_MDD_vs_Control", "Disorder_PTSD_vs_Control",
                    "Disorder_Schizophrenia_vs_Control", "Disorder_Williams.Syndrome_vs_Control"]
 CHECK = {  # (test, arm) -> source table, column, used to assert the reproduced matched rho
-    ("published", "author_labels"): f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_author_labels/de_comparison_summary.tsv",
-    ("published", "pipeline_subclass"): f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_subclass/de_comparison_summary.tsv",
-    ("published", "pipeline_class"): f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_class/de_comparison_summary.tsv",
+    ("published", "author_labels"): f"{PADE}/limma_voom_author_labels/de_comparison_summary.tsv",
+    ("published", "pipeline_subclass"): f"{PADE}/limma_voom_pipeline_{TAG}_subclass/de_comparison_summary.tsv",
+    ("published", "pipeline_class"): f"{PADE}/limma_voom_pipeline_{TAG}_class/de_comparison_summary.tsv",
     ("labels", "subclass"): f"{R}/comparison/subclass/average_corr/combined/combined_filtered_corr.tsv",
 }
 INPUTS = set()
@@ -78,8 +82,8 @@ def pearson(x, y):
 def published_tables(arm):
     """{contrast: ({pub_ct: wald Series}, {target_path: wald Series}, {pub_ct: target_path})}."""
     our_dir = {"author_labels": f"{R}/author_submitted_true/subclass/limma_voom/gemma",
-               "pipeline_subclass": f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_subclass/our_results_linked",
-               "pipeline_class": f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_class/our_results_linked"}[arm]
+               "pipeline_subclass": f"{PADE}/limma_voom_pipeline_{TAG}_subclass/our_results_linked",
+               "pipeline_class": f"{PADE}/limma_voom_pipeline_{TAG}_class/our_results_linked"}[arm]
     idx = {norm_ct(d): d for d in os.listdir(our_dir) if os.path.isdir(os.path.join(our_dir, d))}
     out = {}
     for pc, oc in PUB_CONTRASTS.items():
@@ -218,20 +222,21 @@ def main():
     check("labels", "subclass", p)
     all_pairs.append(p); all_summ += s; all_nulls.append(n)
 
-    pd.concat(all_pairs).to_csv(f"{HERE}/pairs.tsv", sep="\t", index=False, float_format="%.6g")
-    pd.DataFrame(all_summ).to_csv(f"{HERE}/null_summary.tsv", sep="\t", index=False, float_format="%.6g")
-    pd.concat(all_nulls).to_csv(f"{HERE}/null_means.tsv.gz", sep="\t", index=False, float_format="%.6g")
+    os.makedirs(OUTD, exist_ok=True)
+    pd.concat(all_pairs).to_csv(f"{OUTD}/pairs.tsv", sep="\t", index=False, float_format="%.6g")
+    pd.DataFrame(all_summ).to_csv(f"{OUTD}/null_summary.tsv", sep="\t", index=False, float_format="%.6g")
+    pd.concat(all_nulls).to_csv(f"{OUTD}/null_means.tsv.gz", sep="\t", index=False, float_format="%.6g")
     outs = ["pairs.tsv", "null_summary.tsv", "null_means.tsv.gz"]
     json.dump({"script": "de_permutation_null/de_permutation_null.py", "script_sha256": sha(os.path.abspath(__file__)),
-               "data_version": "psychENCODE-reanalysis results_v2.1.2_limma (v2.1.2 CTAs and author labels, QC-masked "
-                               "pseudobulks, limma-voom); Emani et al. 2024 published DEGs",
+               "data_version": os.environ.get("PSY_DATA_VERSION", "psychENCODE-reanalysis results_v2.1.2_limma (v2.1.2 CTAs and author labels, QC-masked "
+                               "pseudobulks, limma-voom); Emani et al. 2024 published DEGs"),
                "reanalysis_manifest_sha256": sha(f"{R}/manifest/manifest.json"),
                "seed": SEED, "n_perm_celltype": N_PERM_CT, "n_perm_gene": N_PERM_GENE, "min_genes": MIN_GENES,
                "started_at": started, "finished_at": datetime.datetime.now().astimezone().isoformat(timespec="seconds"),
                "inputs": {p: {"sha256": sha(p), "mtime": datetime.datetime.fromtimestamp(os.path.getmtime(p)).isoformat()}
                           for p in sorted(INPUTS)},
-               "outputs": {o: sha(f"{HERE}/{o}") for o in outs}},
-              open(f"{HERE}/manifest.json", "w"), indent=1)
+               "outputs": {o: sha(f"{OUTD}/{o}") for o in outs}},
+              open(f"{OUTD}/manifest.json", "w"), indent=1)
 
 
 if __name__ == "__main__":
