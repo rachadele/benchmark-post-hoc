@@ -1,0 +1,43 @@
+organism	method	variant	study	n_samples	n_samples_used	median_conf_masked	median_conf_pass	auc_masked_lower	mean_median_conf_masked	mean_median_conf_pass	mean_auc_masked_lower
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE124952	15	0						
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE181021.2	4	1	0.5126	1	0.9221	0.5126	1	0.9221
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE185454	4	0						
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE199460.2	5	0						
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE214244.1	3	0						
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE247339.1	19	1	1	1	0.3901	1	1	0.3901
+mus_musculus	scvi_knn	labeled_unlabeled_run	GSE247339.2	18	0						
+mus_musculus	scvi_knn	with_unlabeled	GSE124952	15	6	0.6626	0.7848	0.5843	0.6516	0.7873	0.5892
+mus_musculus	scvi_knn	with_unlabeled	GSE181021.2	4	4	0.5529	0.9346	0.8431	0.5437	0.9331	0.8053
+mus_musculus	scvi_knn	with_unlabeled	GSE185454	4	1	0.9426	1	0.5593	0.9426	1	0.5593
+mus_musculus	scvi_knn	with_unlabeled	GSE199460.2	5	1	1	1	0.6311	1	1	0.6311
+mus_musculus	scvi_knn	with_unlabeled	GSE214244.1	3	0						
+mus_musculus	scvi_knn	with_unlabeled	GSE247339.1	19	3	1	0.6011	0.244	0.8886	0.6013	0.3083
+mus_musculus	scvi_knn	with_unlabeled	GSE247339.2	18	0						
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE124952	15	0						
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE181021.2	4	1	0.44	0.55	0.6653	0.44	0.55	0.6653
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE185454	4	0						
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE199460.2	5	0						
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE214244.1	3	0						
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE247339.1	19	1	0.6	0.37	0.2715	0.6	0.37	0.2715
+mus_musculus	scvi_rf	labeled_unlabeled_run	GSE247339.2	18	0						
+mus_musculus	scvi_rf	with_unlabeled	GSE124952	15	6	0.1875	0.49	0.8612	0.1967	0.4775	0.8891
+mus_musculus	scvi_rf	with_unlabeled	GSE181021.2	4	4	0.2675	0.4875	0.809	0.27	0.4875	0.767
+mus_musculus	scvi_rf	with_unlabeled	GSE185454	4	1	0.58	0.67	0.6872	0.58	0.67	0.6872
+mus_musculus	scvi_rf	with_unlabeled	GSE199460.2	5	1	0.875	1	0.7495	0.875	1	0.7495
+mus_musculus	scvi_rf	with_unlabeled	GSE214244.1	3	0						
+mus_musculus	scvi_rf	with_unlabeled	GSE247339.1	19	3	0.51	0.32	0.2302	0.4583	0.315	0.3308
+mus_musculus	scvi_rf	with_unlabeled	GSE247339.2	18	0						
+mus_musculus	seurat	labeled_unlabeled_run	GSE124952	15	0						
+mus_musculus	seurat	labeled_unlabeled_run	GSE181021.2	4	1	1	1	0.3789	1	1	0.3789
+mus_musculus	seurat	labeled_unlabeled_run	GSE185454	4	0						
+mus_musculus	seurat	labeled_unlabeled_run	GSE199460.2	5	0						
+mus_musculus	seurat	labeled_unlabeled_run	GSE214244.1	3	0						
+mus_musculus	seurat	labeled_unlabeled_run	GSE247339.1	19	1	1	1	0.4897	1	1	0.4897
+mus_musculus	seurat	labeled_unlabeled_run	GSE247339.2	18	0						
+mus_musculus	seurat	with_unlabeled	GSE124952	15	6	0.4726	1	0.8505	0.4662	1	0.8224
+mus_musculus	seurat	with_unlabeled	GSE181021.2	4	4	0.5974	1	0.7427	0.6828	1	0.7198
+mus_musculus	seurat	with_unlabeled	GSE185454	4	1	0.7553	1	0.6657	0.7553	1	0.6657
+mus_musculus	seurat	with_unlabeled	GSE199460.2	5	1	1	1	0.5774	1	1	0.5774
+mus_musculus	seurat	with_unlabeled	GSE214244.1	3	0						
+mus_musculus	seurat	with_unlabeled	GSE247339.1	19	3	1	0.4394	0.1012	0.9208	0.4571	0.1582
+mus_musculus	seurat	with_unlabeled	GSE247339.2	18	0						

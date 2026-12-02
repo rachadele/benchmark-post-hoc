@@ -1,0 +1,19 @@
+organism	method	variant	study	n_samples	n_samples_used	median_conf_masked	median_conf_pass	auc_masked_lower	mean_median_conf_masked	mean_median_conf_pass	mean_auc_masked_lower
+homo_sapiens	scvi_knn	labeled_unlabeled_run	GSE157827	21	0						
+homo_sapiens	scvi_knn	labeled_unlabeled_run	GSE211870	4	0						
+homo_sapiens	scvi_knn	labeled_unlabeled_run	GSE237718	56	1	0.555	1	0.8652	0.555	1	0.8652
+homo_sapiens	scvi_knn	with_unlabeled	GSE157827	21	1	0.3408	0.6189	0.8401	0.3408	0.6189	0.8401
+homo_sapiens	scvi_knn	with_unlabeled	GSE211870	4	0						
+homo_sapiens	scvi_knn	with_unlabeled	GSE237718	56	10	0.4884	1	0.9335	0.4978	1	0.901
+homo_sapiens	scvi_rf	labeled_unlabeled_run	GSE157827	21	0						
+homo_sapiens	scvi_rf	labeled_unlabeled_run	GSE211870	4	0						
+homo_sapiens	scvi_rf	labeled_unlabeled_run	GSE237718	56	1	0.565	0.99	0.9504	0.565	0.99	0.9504
+homo_sapiens	scvi_rf	with_unlabeled	GSE157827	21	1	0.36	0.61	0.7998	0.36	0.61	0.7998
+homo_sapiens	scvi_rf	with_unlabeled	GSE211870	4	0						
+homo_sapiens	scvi_rf	with_unlabeled	GSE237718	56	10	0.44	0.91	0.8715	0.4365	0.9105	0.8747
+homo_sapiens	seurat	labeled_unlabeled_run	GSE157827	21	0						
+homo_sapiens	seurat	labeled_unlabeled_run	GSE211870	4	0						
+homo_sapiens	seurat	labeled_unlabeled_run	GSE237718	56	1	0.4145	1	0.9663	0.4145	1	0.9663
+homo_sapiens	seurat	with_unlabeled	GSE157827	21	1	0.522	0.5393	0.5052	0.522	0.5393	0.5052
+homo_sapiens	seurat	with_unlabeled	GSE211870	4	0						
+homo_sapiens	seurat	with_unlabeled	GSE237718	56	10	0.5003	1	0.9272	0.5171	0.9964	0.9086

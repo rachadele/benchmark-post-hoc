@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-02T14:09:53",
- "git_commit": "f036ab5f328d3a74843f417e9fabdb2ef7c03b23",
+ "timestamp": "2026-12-02T14:27:04",
+ "git_commit": "5e46503fdaf785c3e46228d135efe2aad8ba1b81",
  "script": "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/bin/lowconf_mad_overlap.py",
  "script_uncommitted_changes": true,
  "data_version": {
@@ -31,6 +31,7 @@
  },
  "settings": {
   "min_cells": 20,
+  "min_masked_threshold_free": 5,
   "thresholds": [
    0.5,
    0.75
@@ -118,7 +119,13 @@
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/lowconf_mad_overlap_summary.tsv": "b3e463f01221fe931e28dcd86508c9c000ff1bebf1fdb1716bbd76a881fa40f2",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_by_sample.tsv": "815a62cc0bf700bd8bf5a99a52f5df0c959ad14f1faacd3b2c5668defad00e0e",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_by_study.tsv": "251293ff5f7b8221540f02db79bfed2826b84f3a02edbd7add5d8792d69ade13",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_summary.tsv": "aa85c3280b40692b990139b9b8681a6711ea1374218080ff2becd633bfd081e7"
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_summary.tsv": "aa85c3280b40692b990139b9b8681a6711ea1374218080ff2becd633bfd081e7",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/lowconf_mad_overlap_threshold_free_by_sample.tsv": "40b879ab212f7c71c908c2ef0b13286e37bf492bf17891f096eee2766bc99ca9",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/lowconf_mad_overlap_threshold_free_by_study.tsv": "6426051fe6cc948e4fbf87961e9135ba2df0345cd602c2d63438b2508daa325e",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/lowconf_mad_overlap_threshold_free_summary.tsv": "04c914075ba865e8e17922bd1136c0898395cf38607a990163ea7138683e889d",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_threshold_free_by_sample.tsv": "dacbb9033f331ecdedf7ad780920b1aafb63e4301a4e771a3659731e2660da74",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_threshold_free_by_study.tsv": "e7fd751bbf6681a479bc2d71bce5d3c5fd1632e978fb9f5b0c2708f43fbe39f0",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/mus_musculus/confidence_qc/lowconf_mad_overlap_threshold_free_summary.tsv": "21c313927a8cbfc55b6830f80785ba942c60855fdcd25e83514753d264d922e3"
  },
  "inputs": {
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE157827_cell_flags.tsv.gz": "7b8db85649d61ebc8d719336abbf9322473bd1cfd4b592267569ffe5a1ddcec2",

@@ -18,11 +18,16 @@ cells not flagged. Per study: median over samples; per organism: median over stu
 defaults, so most per-sample shares are 0 and the medians with them; the study tables also give the mean over samples
 (mean_*, then median over studies) and the number of samples with any flagged cell. The ratio is defined only in samples
 where some other cell is flagged.
+Threshold-free (mad3 only), per sample with at least MIN_MASKED masked cells: median top probability of masked and of passing
+cells, and the AUC of top probability separating them (Mann-Whitney U / (n_pass * n_masked), ties counted half, oriented so
+AUC > 0.5 means masked cells have lower confidence); per study median and mean over the remaining samples, then median over
+studies; written to lowconf_mad_overlap_threshold_free_{by_sample,by_study,summary}.tsv.
 Writes results/<organism>/confidence_qc/lowconf_mad_overlap_by_sample.tsv, _by_study.tsv, _summary.tsv and
 results/lowconf_mad_overlap_manifest.json (sha256, data_version, timestamp, git commit).
 """
 import datetime, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
+from scipy.stats import mannwhitneyu
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sources import ORG, METHODS, pred_files  # noqa: E402
@@ -31,6 +36,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = f"{ROOT}/results"
 QCC = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/{org}/qc_counts/{study}_cell_flags.tsv.gz"
 MIN_CELLS = 20  # as confidence_qc.py
+MIN_MASKED = 5  # threshold-free metrics need at least this many masked cells per sample
 THRESH = [0.5, 0.75]
 VARIANTS = ["labeled_unlabeled_run", "with_unlabeled"]
 NMADS = {"mito": 20, "umi": 5, "genes": 5, "counts": 5}
@@ -48,7 +54,7 @@ def frac(num, den):
     return float(num.sum() / den.sum()) if den.sum() else np.nan
 
 
-rows, unmatched, qc_nmads = [], {}, {}
+rows, tf_rows, unmatched, qc_nmads = [], [], {}, {}
 for org, o in ORG.items():
     for st in o["unlabeled_studies"]:
         qf = QCC.format(org=org, study=st); INPUTS[qf] = sha(qf)
@@ -76,6 +82,15 @@ for org, o in ORG.items():
                 d = d0[~d0.author_unlabeled] if v == "labeled_unlabeled_run" else d0
                 for sid, s in d.groupby("sample_id"):
                     if len(s) < MIN_CELLS: continue
+                    msk = s.mad3.values; c = s.confidence.values
+                    base = {"organism": org, "method": m, "variant": v, "study": st, "sample_id": sid, "n_cells": len(s),
+                            "n_masked": int(msk.sum())}
+                    if msk.sum() >= MIN_MASKED and (~msk).sum() > 0:
+                        u = mannwhitneyu(c[~msk], c[msk], alternative="two-sided").statistic  # pass > masked
+                        tf_rows.append({**base, "median_conf_masked": float(np.median(c[msk])), "median_conf_pass": float(np.median(c[~msk])),
+                                        "auc_masked_lower": float(u / (msk.sum() * (~msk).sum()))})
+                    else:
+                        tf_rows.append({**base, "median_conf_masked": np.nan, "median_conf_pass": np.nan, "auc_masked_lower": np.nan})
                     for T in THRESH:
                         low = s.confidence.values < T
                         for fs_ in ("mad3", "mad_all"):
@@ -103,7 +118,21 @@ for org in ORG:
     for name, df in (("by_sample", S), ("by_study", B), ("summary", T)):
         p = f"{od}/lowconf_mad_overlap_{name}.tsv"
         df[df.organism == org].to_csv(p, sep="\t", index=False, float_format="%.4g"); outs[p] = sha(p)
+TF = pd.DataFrame(tf_rows)
+TV = ["median_conf_masked", "median_conf_pass", "auc_masked_lower"]
+K2 = ["organism", "method", "variant"]
+TB = TF.groupby(K2 + ["study"]).agg(n_samples=("sample_id", "size"), n_samples_used=("auc_masked_lower", lambda x: int(x.notna().sum())),
+                                    **{c: (c, "median") for c in TV}, **{f"mean_{c}": (c, "mean") for c in TV}).reset_index()
+TT = TB.dropna(subset=["auc_masked_lower"]).groupby(K2).agg(
+    n_studies_used=("study", "size"), n_samples_used=("n_samples_used", "sum"),
+    **{c: (c, "median") for c in TV}, **{f"mean_{c}": (f"mean_{c}", "median") for c in TV}).reset_index()
+for org in ORG:
+    od = f"{RES}/{org}/confidence_qc"
+    for name, df in (("by_sample", TF), ("by_study", TB), ("summary", TT)):
+        p = f"{od}/lowconf_mad_overlap_threshold_free_{name}.tsv"
+        df[df.organism == org].to_csv(p, sep="\t", index=False, float_format="%.4g"); outs[p] = sha(p)
 print(T.round(3).to_string())
+print(TT.round(3).to_string())
 
 git = lambda *a: subprocess.run(["git", "-C", ROOT, *a], capture_output=True, text=True).stdout.strip()
 json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "git_commit": git("rev-parse", "HEAD"),
@@ -112,7 +141,7 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "data_version": {**{org: {"unlabeled_run": o["unlabeled"], "studies": o["unlabeled_studies"]} for org, o in ORG.items()},
                             "reference": "whole_cortex", "ref_cells_per_type": 500, "cutoff": 0,
                             "qc_flags": "qc_mask_overlap qc_counts (sc-annotation-pipeline qc_utils.get_qc_metrics)"},
-           "settings": {"min_cells": MIN_CELLS, "thresholds": THRESH, "variants": VARIANTS, "nmads": NMADS,
+           "settings": {"min_cells": MIN_CELLS, "min_masked_threshold_free": MIN_MASKED, "thresholds": THRESH, "variants": VARIANTS, "nmads": NMADS,
                         "flag_sets": {"mad3": "umi | genes | mito", "mad_all": "umi | genes | mito | counts (genes-vs-counts band)"},
                         "qc_counts_nmads_by_study": qc_nmads},
            "outputs": outs, "inputs": INPUTS}, open(f"{RES}/lowconf_mad_overlap_manifest.json", "w"), indent=1)

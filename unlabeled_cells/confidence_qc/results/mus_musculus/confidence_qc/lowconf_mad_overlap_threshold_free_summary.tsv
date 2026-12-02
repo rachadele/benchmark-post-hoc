@@ -1,0 +1,7 @@
+organism	method	variant	n_studies_used	n_samples_used	median_conf_masked	median_conf_pass	auc_masked_lower	mean_median_conf_masked	mean_median_conf_pass	mean_auc_masked_lower
+mus_musculus	scvi_knn	labeled_unlabeled_run	2	2	0.7563	1	0.6561	0.7563	1	0.6561
+mus_musculus	scvi_knn	with_unlabeled	5	15	0.9426	0.9346	0.5843	0.8886	0.9331	0.5892
+mus_musculus	scvi_rf	labeled_unlabeled_run	2	2	0.52	0.46	0.4684	0.52	0.46	0.4684
+mus_musculus	scvi_rf	with_unlabeled	5	15	0.51	0.49	0.7495	0.4583	0.4875	0.7495
+mus_musculus	seurat	labeled_unlabeled_run	2	2	1	1	0.4343	1	1	0.4343
+mus_musculus	seurat	with_unlabeled	5	15	0.7553	1	0.6657	0.7553	1	0.6657
