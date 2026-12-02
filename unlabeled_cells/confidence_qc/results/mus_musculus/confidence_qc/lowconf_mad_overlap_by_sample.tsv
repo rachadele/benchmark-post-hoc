@@ -1,0 +1,1633 @@
+organism	method	variant	threshold	flags	study	sample_id	n_cells	n_low	n_flagged	frac_flagged	frac_low_flagged	frac_other_flagged	ratio_low_vs_other	frac_flagged_low	frac_low_not_flagged
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483956	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483956	100	56	1	0.01	0.01786	0		1	0.9821
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483956	100	89	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483956	100	89	1	0.01	0.01124	0		1	0.9888
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483957	100	53	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483957	100	53	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483957	100	82	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483957	100	82	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483958	100	39	4	0.04	0.07692	0.01639	4.692	0.75	0.9231
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483958	100	39	4	0.04	0.07692	0.01639	4.692	0.75	0.9231
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483958	100	76	4	0.04	0.05263	0		1	0.9474
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483958	100	76	4	0.04	0.05263	0		1	0.9474
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483959	100	45	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483959	100	45	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483959	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483959	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483960	100	58	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483960	100	58	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483960	100	85	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483960	100	85	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483961	100	53	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483961	100	53	2	0.02	0.03774	0		1	0.9623
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483961	100	87	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483961	100	87	2	0.02	0.02299	0		1	0.977
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483962	100	57	1	0.01	0.01754	0		1	0.9825
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483962	100	57	1	0.01	0.01754	0		1	0.9825
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483962	100	89	1	0.01	0.01124	0		1	0.9888
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483962	100	89	1	0.01	0.01124	0		1	0.9888
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483963	100	45	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483963	100	45	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483963	100	83	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483963	100	83	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483964	100	57	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483964	100	57	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483964	100	86	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483964	100	86	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483965	100	59	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483965	100	59	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483965	100	83	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483965	100	83	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483966	100	54	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483966	100	54	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483966	100	90	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483966	100	90	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483967	100	51	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483967	100	51	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483967	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483967	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483968	100	59	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483968	100	59	1	0.01	0.01695	0		1	0.9831
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483968	100	93	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483968	100	93	1	0.01	0.01075	0		1	0.9892
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483969	100	64	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483969	100	64	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483969	100	94	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483969	100	94	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE124952	483970	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE124952	483970	100	62	1	0.01	0.01613	0		1	0.9839
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE124952	483970	100	88	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE124952	483970	100	88	1	0.01	0.01136	0		1	0.9886
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483956	134	86	3	0.02239	0.03488	0		1	0.9651
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483956	134	86	4	0.02985	0.04651	0		1	0.9535
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483956	134	122	3	0.02239	0.02459	0		1	0.9754
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483956	134	122	4	0.02985	0.03279	0		1	0.9672
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483957	113	61	8	0.0708	0.1148	0.01923	5.967	0.875	0.8852
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483957	113	61	8	0.0708	0.1148	0.01923	5.967	0.875	0.8852
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483957	113	92	8	0.0708	0.07609	0.04762	1.598	0.875	0.9239
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483957	113	92	8	0.0708	0.07609	0.04762	1.598	0.875	0.9239
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483958	128	66	10	0.07812	0.1364	0.01613	8.455	0.9	0.8636
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483958	128	66	10	0.07812	0.1364	0.01613	8.455	0.9	0.8636
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483958	128	104	10	0.07812	0.09615	0		1	0.9038
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483958	128	104	10	0.07812	0.09615	0		1	0.9038
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483959	122	64	10	0.08197	0.1562	0		1	0.8438
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483959	122	64	10	0.08197	0.1562	0		1	0.8438
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483959	122	102	10	0.08197	0.09804	0		1	0.902
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483959	122	102	10	0.08197	0.09804	0		1	0.902
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483960	114	69	3	0.02632	0.04348	0		1	0.9565
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483960	114	69	3	0.02632	0.04348	0		1	0.9565
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483960	114	98	3	0.02632	0.03061	0		1	0.9694
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483960	114	98	3	0.02632	0.03061	0		1	0.9694
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483961	159	105	4	0.02516	0.0381	0		1	0.9619
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483961	159	105	6	0.03774	0.05714	0		1	0.9429
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483961	159	144	4	0.02516	0.02778	0		1	0.9722
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483961	159	144	6	0.03774	0.04167	0		1	0.9583
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483962	126	81	2	0.01587	0.01235	0.02222	0.5556	0.5	0.9877
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483962	126	81	2	0.01587	0.01235	0.02222	0.5556	0.5	0.9877
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483962	126	115	2	0.01587	0.01739	0		1	0.9826
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483962	126	115	2	0.01587	0.01739	0		1	0.9826
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483963	123	65	5	0.04065	0.07692	0		1	0.9231
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483963	123	65	6	0.04878	0.09231	0		1	0.9077
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483963	123	104	5	0.04065	0.04808	0		1	0.9519
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483963	123	104	6	0.04878	0.05769	0		1	0.9423
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483964	114	69	2	0.01754	0.02899	0		1	0.971
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483964	114	69	2	0.01754	0.02899	0		1	0.971
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483964	114	100	2	0.01754	0.02	0		1	0.98
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483964	114	100	2	0.01754	0.02	0		1	0.98
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483965	113	70	4	0.0354	0.04286	0.02326	1.843	0.75	0.9571
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483965	113	70	4	0.0354	0.04286	0.02326	1.843	0.75	0.9571
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483965	113	96	4	0.0354	0.04167	0		1	0.9583
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483965	113	96	4	0.0354	0.04167	0		1	0.9583
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483966	113	66	4	0.0354	0.06061	0		1	0.9394
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483966	113	66	4	0.0354	0.06061	0		1	0.9394
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483966	113	103	4	0.0354	0.03883	0		1	0.9612
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483966	113	103	4	0.0354	0.03883	0		1	0.9612
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483967	116	63	5	0.0431	0.06349	0.01887	3.365	0.8	0.9365
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483967	116	63	6	0.05172	0.07937	0.01887	4.206	0.8333	0.9206
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483967	116	95	5	0.0431	0.05263	0		1	0.9474
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483967	116	95	6	0.05172	0.06316	0		1	0.9368
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483968	127	82	4	0.0315	0.04878	0		1	0.9512
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483968	127	82	5	0.03937	0.06098	0		1	0.939
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483968	127	118	4	0.0315	0.0339	0		1	0.9661
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483968	127	118	5	0.03937	0.04237	0		1	0.9576
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483969	127	87	5	0.03937	0.04598	0.025	1.839	0.8	0.954
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483969	127	87	6	0.04724	0.05747	0.025	2.299	0.8333	0.9425
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483969	127	121	5	0.03937	0.04132	0		1	0.9587
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483969	127	121	6	0.04724	0.04959	0		1	0.9504
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE124952	483970	115	73	3	0.02609	0.0411	0		1	0.9589
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE124952	483970	115	73	5	0.04348	0.06849	0		1	0.9315
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE124952	483970	115	101	3	0.02609	0.0297	0		1	0.9703
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE124952	483970	115	101	5	0.04348	0.0495	0		1	0.9505
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483956	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483956	100	30	1	0.01	0	0.01429	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483956	100	58	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483956	100	58	1	0.01	0.01724	0		1	0.9828
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483957	100	40	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483957	100	40	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483957	100	61	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483957	100	61	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483958	100	22	4	0.04	0.09091	0.02564	3.545	0.5	0.9091
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483958	100	22	4	0.04	0.09091	0.02564	3.545	0.5	0.9091
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483958	100	33	4	0.04	0.1212	0		1	0.8788
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483958	100	33	4	0.04	0.1212	0		1	0.8788
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483959	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483959	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483959	100	47	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483959	100	47	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483960	100	27	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483960	100	27	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483960	100	52	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483960	100	52	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483961	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483961	100	25	2	0.02	0.04	0.01333	3	0.5	0.96
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483961	100	57	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483961	100	57	2	0.02	0.03509	0		1	0.9649
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483962	100	35	1	0.01	0.02857	0		1	0.9714
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483962	100	35	1	0.01	0.02857	0		1	0.9714
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483962	100	69	1	0.01	0.01449	0		1	0.9855
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483962	100	69	1	0.01	0.01449	0		1	0.9855
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483963	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483963	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483963	100	46	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483963	100	46	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483964	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483964	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483964	100	58	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483964	100	58	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483965	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483965	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483965	100	49	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483965	100	49	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483966	100	32	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483966	100	32	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483966	100	66	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483966	100	66	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483967	100	35	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483967	100	35	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483967	100	50	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483967	100	50	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483968	100	40	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483968	100	40	1	0.01	0.025	0		1	0.975
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483968	100	75	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483968	100	75	1	0.01	0.01333	0		1	0.9867
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483969	100	32	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483969	100	32	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483969	100	51	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483969	100	51	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE124952	483970	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE124952	483970	100	25	1	0.01	0.04	0		1	0.96
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE124952	483970	100	65	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE124952	483970	100	65	1	0.01	0.01538	0		1	0.9846
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483956	134	38	3	0.02239	0	0.03125	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483956	134	38	4	0.02985	0	0.04167	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483956	134	74	3	0.02239	0.01351	0.03333	0.4054	0.3333	0.9865
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483956	134	74	4	0.02985	0.02703	0.03333	0.8108	0.5	0.973
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483957	113	42	8	0.0708	0.02381	0.09859	0.2415	0.125	0.9762
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483957	113	42	8	0.0708	0.02381	0.09859	0.2415	0.125	0.9762
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483957	113	68	8	0.0708	0.08824	0.04444	1.985	0.75	0.9118
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483957	113	68	8	0.0708	0.08824	0.04444	1.985	0.75	0.9118
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483958	128	25	10	0.07812	0.08	0.07767	1.03	0.2	0.92
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483958	128	25	10	0.07812	0.08	0.07767	1.03	0.2	0.92
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483958	128	50	10	0.07812	0.18	0.01282	14.04	0.9	0.82
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483958	128	50	10	0.07812	0.18	0.01282	14.04	0.9	0.82
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483959	122	33	10	0.08197	0	0.1124	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483959	122	33	10	0.08197	0	0.1124	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483959	122	61	10	0.08197	0.1475	0.01639	9	0.9	0.8525
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483959	122	61	10	0.08197	0.1475	0.01639	9	0.9	0.8525
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483960	114	32	3	0.02632	0.0625	0.0122	5.125	0.6667	0.9375
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483960	114	32	3	0.02632	0.0625	0.0122	5.125	0.6667	0.9375
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483960	114	62	3	0.02632	0.04839	0		1	0.9516
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483960	114	62	3	0.02632	0.04839	0		1	0.9516
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483961	159	37	4	0.02516	0.02703	0.02459	1.099	0.25	0.973
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483961	159	37	6	0.03774	0.05405	0.03279	1.649	0.3333	0.9459
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483961	159	95	4	0.02516	0.04211	0		1	0.9579
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483961	159	95	6	0.03774	0.06316	0		1	0.9368
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483962	126	35	2	0.01587	0.02857	0.01099	2.6	0.5	0.9714
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483962	126	35	2	0.01587	0.02857	0.01099	2.6	0.5	0.9714
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483962	126	82	2	0.01587	0.0122	0.02273	0.5366	0.5	0.9878
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483962	126	82	2	0.01587	0.0122	0.02273	0.5366	0.5	0.9878
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483963	123	25	5	0.04065	0	0.05102	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483963	123	25	6	0.04878	0	0.06122	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483963	123	54	5	0.04065	0.09259	0		1	0.9074
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483963	123	54	6	0.04878	0.1111	0		1	0.8889
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483964	114	32	2	0.01754	0	0.02439	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483964	114	32	2	0.01754	0	0.02439	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483964	114	66	2	0.01754	0.0303	0		1	0.9697
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483964	114	66	2	0.01754	0.0303	0		1	0.9697
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483965	113	28	4	0.0354	0	0.04706	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483965	113	28	4	0.0354	0	0.04706	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483965	113	58	4	0.0354	0.05172	0.01818	2.845	0.75	0.9483
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483965	113	58	4	0.0354	0.05172	0.01818	2.845	0.75	0.9483
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483966	113	36	4	0.0354	0	0.05195	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483966	113	36	4	0.0354	0	0.05195	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483966	113	74	4	0.0354	0.04054	0.02564	1.581	0.75	0.9595
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483966	113	74	4	0.0354	0.04054	0.02564	1.581	0.75	0.9595
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483967	116	36	5	0.0431	0	0.0625	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483967	116	36	6	0.05172	0.02778	0.0625	0.4444	0.1667	0.9722
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483967	116	61	5	0.0431	0.08197	0		1	0.918
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483967	116	61	6	0.05172	0.09836	0		1	0.9016
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483968	127	44	4	0.0315	0	0.04819	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483968	127	44	5	0.03937	0.02273	0.04819	0.4716	0.2	0.9773
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483968	127	88	4	0.0315	0.04545	0		1	0.9545
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483968	127	88	5	0.03937	0.05682	0		1	0.9432
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483969	127	36	5	0.03937	0	0.05495	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483969	127	36	6	0.04724	0	0.06593	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483969	127	65	5	0.03937	0.06154	0.01613	3.815	0.8	0.9385
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483969	127	65	6	0.04724	0.06154	0.03226	1.908	0.6667	0.9385
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE124952	483970	115	29	3	0.02609	0.03448	0.02326	1.483	0.3333	0.9655
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE124952	483970	115	29	5	0.04348	0.1034	0.02326	4.448	0.6	0.8966
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE124952	483970	115	74	3	0.02609	0.04054	0		1	0.9595
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE124952	483970	115	74	5	0.04348	0.06757	0		1	0.9324
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483956	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483956	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483956	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483956	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483957	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483957	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483957	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483957	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483958	100	1	4	0.04	0	0.0404	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483958	100	1	4	0.04	0	0.0404	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483958	100	7	4	0.04	0	0.04301	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483958	100	7	4	0.04	0	0.04301	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483959	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483959	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483959	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483959	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483960	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483960	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483960	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483960	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483961	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483961	100	2	2	0.02	0.5	0.0102	49	0.5	0.5
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483961	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483961	100	4	2	0.02	0.25	0.01042	24	0.5	0.75
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483962	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483962	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483962	100	5	1	0.01	0	0.01053	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483962	100	5	1	0.01	0	0.01053	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483963	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483963	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483963	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483963	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483964	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483964	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483964	100	16	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483964	100	16	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483965	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483965	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483965	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483965	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483966	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483966	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483966	100	10	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483966	100	10	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483967	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483967	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483967	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483967	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483968	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483968	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483968	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483968	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483969	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483969	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483969	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483969	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE124952	483970	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE124952	483970	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE124952	483970	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE124952	483970	100	7	1	0.01	0	0.01075	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483956	134	2	3	0.02239	0	0.02273	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483956	134	2	4	0.02985	0	0.0303	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483956	134	4	3	0.02239	0	0.02308	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483956	134	4	4	0.02985	0	0.03077	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483957	113	6	8	0.0708	1	0.01869	53.5	0.75	0
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483957	113	6	8	0.0708	1	0.01869	53.5	0.75	0
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483957	113	8	8	0.0708	0.75	0.01905	39.38	0.75	0.25
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483957	113	8	8	0.0708	0.75	0.01905	39.38	0.75	0.25
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483958	128	6	10	0.07812	0.8333	0.04098	20.33	0.5	0.1667
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483958	128	6	10	0.07812	0.8333	0.04098	20.33	0.5	0.1667
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483958	128	16	10	0.07812	0.3125	0.04464	7	0.5	0.6875
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483958	128	16	10	0.07812	0.3125	0.04464	7	0.5	0.6875
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483959	122	7	10	0.08197	1	0.02609	38.33	0.7	0
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483959	122	7	10	0.08197	1	0.02609	38.33	0.7	0
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483959	122	15	10	0.08197	0.6	0.009346	64.2	0.9	0.4
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483959	122	15	10	0.08197	0.6	0.009346	64.2	0.9	0.4
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483960	114	3	3	0.02632	0.3333	0.01802	18.5	0.3333	0.6667
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483960	114	3	3	0.02632	0.3333	0.01802	18.5	0.3333	0.6667
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483960	114	9	3	0.02632	0.1111	0.01905	5.833	0.3333	0.8889
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483960	114	9	3	0.02632	0.1111	0.01905	5.833	0.3333	0.8889
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483961	159	8	4	0.02516	0.375	0.006623	56.62	0.75	0.625
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483961	159	8	6	0.03774	0.5	0.01325	37.75	0.6667	0.5
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483961	159	24	4	0.02516	0.1667	0		1	0.8333
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483961	159	24	6	0.03774	0.2083	0.007407	28.12	0.8333	0.7917
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483962	126	3	2	0.01587	0	0.01626	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483962	126	3	2	0.01587	0	0.01626	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483962	126	12	2	0.01587	0	0.01754	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483962	126	12	2	0.01587	0	0.01754	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483963	123	8	5	0.04065	0.5	0.008696	57.5	0.8	0.5
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483963	123	8	6	0.04878	0.5	0.01739	28.75	0.6667	0.5
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483963	123	13	5	0.04065	0.3077	0.009091	33.85	0.8	0.6923
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483963	123	13	6	0.04878	0.3077	0.01818	16.92	0.6667	0.6923
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483964	114	3	2	0.01754	0	0.01802	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483964	114	3	2	0.01754	0	0.01802	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483964	114	19	2	0.01754	0.1053	0		1	0.8947
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483964	114	19	2	0.01754	0.1053	0		1	0.8947
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483965	113	3	4	0.0354	0.6667	0.01818	36.67	0.5	0.3333
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483965	113	3	4	0.0354	0.6667	0.01818	36.67	0.5	0.3333
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483965	113	13	4	0.0354	0.1538	0.02	7.692	0.5	0.8462
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483965	113	13	4	0.0354	0.1538	0.02	7.692	0.5	0.8462
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483966	113	4	4	0.0354	0.75	0.009174	81.75	0.75	0.25
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483966	113	4	4	0.0354	0.75	0.009174	81.75	0.75	0.25
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483966	113	14	4	0.0354	0.2143	0.0101	21.21	0.75	0.7857
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483966	113	14	4	0.0354	0.2143	0.0101	21.21	0.75	0.7857
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483967	116	3	5	0.0431	1	0.0177	56.5	0.6	0
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483967	116	3	6	0.05172	1	0.02655	37.67	0.5	0
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483967	116	8	5	0.0431	0.375	0.01852	20.25	0.6	0.625
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483967	116	8	6	0.05172	0.375	0.02778	13.5	0.5	0.625
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483968	127	2	4	0.0315	0	0.032	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483968	127	2	5	0.03937	0	0.04	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483968	127	11	4	0.0315	0.3636	0		1	0.6364
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483968	127	11	5	0.03937	0.3636	0.008621	42.18	0.8	0.6364
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483969	127	4	5	0.03937	0.75	0.01626	46.12	0.6	0.25
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483969	127	4	6	0.04724	0.75	0.02439	30.75	0.5	0.25
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483969	127	15	5	0.03937	0.2	0.01786	11.2	0.6	0.8
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483969	127	15	6	0.04724	0.2	0.02679	7.467	0.5	0.8
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE124952	483970	115	2	3	0.02609	0	0.02655	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE124952	483970	115	2	5	0.04348	0	0.04425	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE124952	483970	115	14	3	0.02609	0.1429	0.009901	14.43	0.6667	0.8571
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE124952	483970	115	14	5	0.04348	0.1429	0.0297	4.81	0.4	0.8571
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051985	100	56	1	0.01	0	0.02273	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051985	100	56	1	0.01	0	0.02273	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051985	100	82	1	0.01	0.0122	0		1	0.9878
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051985	100	82	1	0.01	0.0122	0		1	0.9878
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051986	100	49	4	0.04	0.06122	0.01961	3.122	0.75	0.9388
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051986	100	49	4	0.04	0.06122	0.01961	3.122	0.75	0.9388
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051986	100	79	4	0.04	0.05063	0		1	0.9494
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051986	100	79	4	0.04	0.05063	0		1	0.9494
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051987	100	39	1	0.01	0	0.01639	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051987	100	39	1	0.01	0	0.01639	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051987	100	68	1	0.01	0	0.03125	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051987	100	68	1	0.01	0	0.03125	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051988	100	43	5	0.05	0.09302	0.01754	5.302	0.8	0.907
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051988	100	43	5	0.05	0.09302	0.01754	5.302	0.8	0.907
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051988	100	74	5	0.05	0.06757	0		1	0.9324
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051988	100	74	5	0.05	0.06757	0		1	0.9324
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE181021.2	1051985	282	180	12	0.04255	0.05556	0.01961	2.833	0.8333	0.9444
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE181021.2	1051985	282	180	12	0.04255	0.05556	0.01961	2.833	0.8333	0.9444
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE181021.2	1051985	282	243	12	0.04255	0.04938	0		1	0.9506
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE181021.2	1051985	282	243	12	0.04255	0.04938	0		1	0.9506
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE181021.2	1051986	258	145	22	0.08527	0.1448	0.00885	16.37	0.9545	0.8552
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE181021.2	1051986	258	145	22	0.08527	0.1448	0.00885	16.37	0.9545	0.8552
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE181021.2	1051986	258	214	22	0.08527	0.1028	0		1	0.8972
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE181021.2	1051986	258	214	22	0.08527	0.1028	0		1	0.8972
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE181021.2	1051987	249	127	7	0.02811	0.04724	0.008197	5.764	0.8571	0.9528
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE181021.2	1051987	249	127	7	0.02811	0.04724	0.008197	5.764	0.8571	0.9528
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE181021.2	1051987	249	198	7	0.02811	0.0303	0.01961	1.545	0.8571	0.9697
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE181021.2	1051987	249	198	7	0.02811	0.0303	0.01961	1.545	0.8571	0.9697
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE181021.2	1051988	185	83	13	0.07027	0.1446	0.009804	14.75	0.9231	0.8554
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE181021.2	1051988	185	83	13	0.07027	0.1446	0.009804	14.75	0.9231	0.8554
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE181021.2	1051988	185	138	13	0.07027	0.0942	0		1	0.9058
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE181021.2	1051988	185	138	13	0.07027	0.0942	0		1	0.9058
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051985	100	19	1	0.01	0	0.01235	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051985	100	19	1	0.01	0	0.01235	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051985	100	38	1	0.01	0.02632	0		1	0.9737
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051985	100	38	1	0.01	0.02632	0		1	0.9737
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051986	100	15	4	0.04	0.1333	0.02353	5.667	0.5	0.8667
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051986	100	15	4	0.04	0.1333	0.02353	5.667	0.5	0.8667
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051986	100	34	4	0.04	0.08824	0.01515	5.824	0.75	0.9118
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051986	100	34	4	0.04	0.08824	0.01515	5.824	0.75	0.9118
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051987	100	5	1	0.01	0	0.01053	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051987	100	5	1	0.01	0	0.01053	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051987	100	18	1	0.01	0	0.0122	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051987	100	18	1	0.01	0	0.0122	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051988	100	6	5	0.05	0.3333	0.03191	10.44	0.4	0.6667
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051988	100	6	5	0.05	0.3333	0.03191	10.44	0.4	0.6667
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051988	100	21	5	0.05	0.1905	0.01266	15.05	0.8	0.8095
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051988	100	21	5	0.05	0.1905	0.01266	15.05	0.8	0.8095
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE181021.2	1051985	282	37	12	0.04255	0.1081	0.03265	3.311	0.3333	0.8919
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE181021.2	1051985	282	37	12	0.04255	0.1081	0.03265	3.311	0.3333	0.8919
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE181021.2	1051985	282	113	12	0.04255	0.06195	0.02959	2.094	0.5833	0.9381
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE181021.2	1051985	282	113	12	0.04255	0.06195	0.02959	2.094	0.5833	0.9381
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE181021.2	1051986	258	32	22	0.08527	0.4062	0.03982	10.2	0.5909	0.5938
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE181021.2	1051986	258	32	22	0.08527	0.4062	0.03982	10.2	0.5909	0.5938
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE181021.2	1051986	258	93	22	0.08527	0.2258	0.006061	37.26	0.9545	0.7742
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE181021.2	1051986	258	93	22	0.08527	0.2258	0.006061	37.26	0.9545	0.7742
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE181021.2	1051987	249	18	7	0.02811	0.1667	0.01732	9.625	0.4286	0.8333
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE181021.2	1051987	249	18	7	0.02811	0.1667	0.01732	9.625	0.4286	0.8333
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE181021.2	1051987	249	61	7	0.02811	0.08197	0.01064	7.705	0.7143	0.918
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE181021.2	1051987	249	61	7	0.02811	0.08197	0.01064	7.705	0.7143	0.918
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE181021.2	1051988	185	11	13	0.07027	0.5455	0.04023	13.56	0.4615	0.4545
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE181021.2	1051988	185	11	13	0.07027	0.5455	0.04023	13.56	0.4615	0.4545
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE181021.2	1051988	185	52	13	0.07027	0.2115	0.01504	14.07	0.8462	0.7885
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE181021.2	1051988	185	52	13	0.07027	0.2115	0.01504	14.07	0.8462	0.7885
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051985	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051985	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051985	100	20	1	0.01	0	0.0125	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051985	100	20	1	0.01	0	0.0125	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051986	100	2	4	0.04	0	0.04082	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051986	100	2	4	0.04	0	0.04082	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051986	100	15	4	0.04	0	0.04706	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051986	100	15	4	0.04	0	0.04706	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051987	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051987	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051987	100	25	1	0.01	0	0.01333	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051987	100	25	1	0.01	0	0.01333	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE181021.2	1051988	100	2	5	0.05	0	0.05102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE181021.2	1051988	100	2	5	0.05	0	0.05102	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE181021.2	1051988	100	13	5	0.05	0	0.05747	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE181021.2	1051988	100	13	5	0.05	0	0.05747	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE181021.2	1051985	282	26	12	0.04255	0.1154	0.03516	3.282	0.25	0.8846
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE181021.2	1051985	282	26	12	0.04255	0.1154	0.03516	3.282	0.25	0.8846
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE181021.2	1051985	282	90	12	0.04255	0.07778	0.02604	2.987	0.5833	0.9222
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE181021.2	1051985	282	90	12	0.04255	0.07778	0.02604	2.987	0.5833	0.9222
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE181021.2	1051986	258	15	22	0.08527	0.4	0.06584	6.075	0.2727	0.6
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE181021.2	1051986	258	15	22	0.08527	0.4	0.06584	6.075	0.2727	0.6
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE181021.2	1051986	258	50	22	0.08527	0.24	0.04808	4.992	0.5455	0.76
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE181021.2	1051986	258	50	22	0.08527	0.24	0.04808	4.992	0.5455	0.76
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE181021.2	1051987	249	7	7	0.02811	0.1429	0.02479	5.762	0.1429	0.8571
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE181021.2	1051987	249	7	7	0.02811	0.1429	0.02479	5.762	0.1429	0.8571
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE181021.2	1051987	249	59	7	0.02811	0.08475	0.01053	8.051	0.7143	0.9153
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE181021.2	1051987	249	59	7	0.02811	0.08475	0.01053	8.051	0.7143	0.9153
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE181021.2	1051988	185	6	13	0.07027	0.1667	0.06704	2.486	0.07692	0.8333
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE181021.2	1051988	185	6	13	0.07027	0.1667	0.06704	2.486	0.07692	0.8333
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE181021.2	1051988	185	34	13	0.07027	0.1176	0.0596	1.974	0.3077	0.8824
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE181021.2	1051988	185	34	13	0.07027	0.1176	0.0596	1.974	0.3077	0.8824
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE185454	1010393	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010393	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE185454	1010393	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010393	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE185454	1010394	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010394	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE185454	1010394	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010394	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE185454	1010395	100	31	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010395	100	31	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE185454	1010395	100	75	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010395	100	75	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE185454	1010397	100	34	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010397	100	34	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE185454	1010397	100	74	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010397	100	74	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE185454	1010393	128	37	9	0.07031	0.1081	0.05495	1.968	0.4444	0.8919
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE185454	1010393	128	37	9	0.07031	0.1081	0.05495	1.968	0.4444	0.8919
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE185454	1010393	128	75	9	0.07031	0.09333	0.03774	2.473	0.7778	0.9067
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE185454	1010393	128	75	9	0.07031	0.09333	0.03774	2.473	0.7778	0.9067
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE185454	1010394	129	38	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE185454	1010394	129	38	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE185454	1010394	129	76	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE185454	1010394	129	76	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE185454	1010395	127	42	2	0.01575	0.04762	0		1	0.9524
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE185454	1010395	127	42	2	0.01575	0.04762	0		1	0.9524
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE185454	1010395	127	94	2	0.01575	0.02128	0		1	0.9787
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE185454	1010395	127	94	2	0.01575	0.02128	0		1	0.9787
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE185454	1010397	126	44	4	0.03175	0.04545	0.02439	1.864	0.5	0.9545
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE185454	1010397	126	44	4	0.03175	0.04545	0.02439	1.864	0.5	0.9545
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE185454	1010397	126	92	4	0.03175	0.04348	0		1	0.9565
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE185454	1010397	126	92	4	0.03175	0.04348	0		1	0.9565
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE185454	1010393	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010393	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE185454	1010393	100	24	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010393	100	24	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE185454	1010394	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010394	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE185454	1010394	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010394	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE185454	1010395	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010395	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE185454	1010395	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010395	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE185454	1010397	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010397	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE185454	1010397	100	28	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010397	100	28	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE185454	1010393	128	8	9	0.07031	0.25	0.05833	4.286	0.2222	0.75
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE185454	1010393	128	8	9	0.07031	0.25	0.05833	4.286	0.2222	0.75
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE185454	1010393	128	31	9	0.07031	0.06452	0.07216	0.894	0.2222	0.9355
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE185454	1010393	128	31	9	0.07031	0.06452	0.07216	0.894	0.2222	0.9355
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE185454	1010394	129	8	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE185454	1010394	129	8	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE185454	1010394	129	38	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE185454	1010394	129	38	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE185454	1010395	127	2	2	0.01575	0	0.016	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE185454	1010395	127	2	2	0.01575	0	0.016	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE185454	1010395	127	33	2	0.01575	0.06061	0		1	0.9394
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE185454	1010395	127	33	2	0.01575	0.06061	0		1	0.9394
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE185454	1010397	126	7	4	0.03175	0	0.03361	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE185454	1010397	126	7	4	0.03175	0	0.03361	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE185454	1010397	126	33	4	0.03175	0	0.04301	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE185454	1010397	126	33	4	0.03175	0	0.04301	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE185454	1010393	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010393	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE185454	1010393	100	11	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010393	100	11	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE185454	1010394	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010394	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE185454	1010394	100	17	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010394	100	17	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE185454	1010395	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010395	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE185454	1010395	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010395	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE185454	1010397	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE185454	1010397	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE185454	1010397	100	9	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE185454	1010397	100	9	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE185454	1010393	128	5	9	0.07031	0.4	0.05691	7.029	0.2222	0.6
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE185454	1010393	128	5	9	0.07031	0.4	0.05691	7.029	0.2222	0.6
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE185454	1010393	128	21	9	0.07031	0.1905	0.04673	4.076	0.4444	0.8095
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE185454	1010393	128	21	9	0.07031	0.1905	0.04673	4.076	0.4444	0.8095
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE185454	1010394	129	7	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE185454	1010394	129	7	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE185454	1010394	129	25	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE185454	1010394	129	25	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE185454	1010395	127	2	2	0.01575	0	0.016	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE185454	1010395	127	2	2	0.01575	0	0.016	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE185454	1010395	127	15	2	0.01575	0.06667	0.008929	7.467	0.5	0.9333
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE185454	1010395	127	15	2	0.01575	0.06667	0.008929	7.467	0.5	0.9333
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE185454	1010397	126	1	4	0.03175	0	0.032	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE185454	1010397	126	1	4	0.03175	0	0.032	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE185454	1010397	126	11	4	0.03175	0	0.03478	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE185454	1010397	126	11	4	0.03175	0	0.03478	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161378	100	1	4	0.04	0	0.0404	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161378	100	1	4	0.04	0	0.0404	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161378	100	2	4	0.04	0	0.04082	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161378	100	2	4	0.04	0	0.04082	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161379	100	1	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161379	100	1	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161379	100	3	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161379	100	3	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161380	100	9	1	0.01	0	0.01099	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161380	100	9	1	0.01	0	0.01099	0	0	1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161380	100	34	1	0.01	0.02941	0		1	0.9706
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161380	100	34	1	0.01	0.02941	0		1	0.9706
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161381	100	2	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161381	100	2	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161382	100	2	1	0.01	0.5	0		1	0.5
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161382	100	2	1	0.01	0.5	0		1	0.5
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161382	100	9	1	0.01	0.1111	0		1	0.8889
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161382	100	9	1	0.01	0.1111	0		1	0.8889
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE199460.2	1161378	116	2	10	0.08621	0.5	0.07895	6.333	0.1	0.5
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE199460.2	1161378	116	2	11	0.09483	0.5	0.08772	5.7	0.09091	0.5
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE199460.2	1161378	116	11	10	0.08621	0.3636	0.05714	6.364	0.4	0.6364
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE199460.2	1161378	116	11	11	0.09483	0.4545	0.05714	7.955	0.4545	0.5455
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE199460.2	1161379	136	22	1	0.007353	0.04545	0		1	0.9545
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE199460.2	1161379	136	22	3	0.02206	0.1364	0		1	0.8636
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE199460.2	1161379	136	30	1	0.007353	0.03333	0		1	0.9667
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE199460.2	1161379	136	30	3	0.02206	0.1	0		1	0.9
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE199460.2	1161380	300	157	4	0.01333	0.01911	0.006993	2.732	0.75	0.9809
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE199460.2	1161380	300	157	4	0.01333	0.01911	0.006993	2.732	0.75	0.9809
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE199460.2	1161380	300	225	4	0.01333	0.01778	0		1	0.9822
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE199460.2	1161380	300	225	4	0.01333	0.01778	0		1	0.9822
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE199460.2	1161381	111	5	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE199460.2	1161381	111	5	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE199460.2	1161381	111	10	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE199460.2	1161381	111	10	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE199460.2	1161382	152	26	4	0.02632	0.1154	0.007937	14.54	0.75	0.8846
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE199460.2	1161382	152	26	4	0.02632	0.1154	0.007937	14.54	0.75	0.8846
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE199460.2	1161382	152	58	4	0.02632	0.06897	0		1	0.931
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE199460.2	1161382	152	58	4	0.02632	0.06897	0		1	0.931
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161380	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161380	100	2	1	0.01	0	0.0102	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161380	100	3	1	0.01	0	0.01031	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161380	100	3	1	0.01	0	0.01031	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161382	100	1	1	0.01	1	0		1	0
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161382	100	1	1	0.01	1	0		1	0
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161382	100	1	1	0.01	1	0		1	0
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161382	100	1	1	0.01	1	0		1	0
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE199460.2	1161378	116	0	10	0.08621		0.08621		0	
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE199460.2	1161378	116	0	11	0.09483		0.09483		0	
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE199460.2	1161378	116	2	10	0.08621	0	0.08772	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE199460.2	1161378	116	2	11	0.09483	0	0.09649	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE199460.2	1161379	136	1	1	0.007353	0	0.007407	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE199460.2	1161379	136	1	3	0.02206	0	0.02222	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE199460.2	1161379	136	13	1	0.007353	0	0.00813	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE199460.2	1161379	136	13	3	0.02206	0	0.02439	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE199460.2	1161380	300	32	4	0.01333	0	0.01493	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE199460.2	1161380	300	32	4	0.01333	0	0.01493	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE199460.2	1161380	300	84	4	0.01333	0.02381	0.009259	2.571	0.5	0.9762
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE199460.2	1161380	300	84	4	0.01333	0.02381	0.009259	2.571	0.5	0.9762
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE199460.2	1161381	111	1	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE199460.2	1161381	111	1	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE199460.2	1161381	111	5	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE199460.2	1161381	111	5	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE199460.2	1161382	152	4	4	0.02632	0.5	0.01351	37	0.5	0.5
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE199460.2	1161382	152	4	4	0.02632	0.5	0.01351	37	0.5	0.5
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE199460.2	1161382	152	14	4	0.02632	0.2143	0.007246	29.57	0.75	0.7857
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE199460.2	1161382	152	14	4	0.02632	0.2143	0.007246	29.57	0.75	0.7857
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161378	100	0	4	0.04		0.04		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161379	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161380	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161380	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161380	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161380	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161381	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE199460.2	1161382	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE199460.2	1161382	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE199460.2	1161382	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE199460.2	1161382	100	0	1	0.01		0.01		0	
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE199460.2	1161378	116	1	10	0.08621	1	0.07826	12.78	0.1	0
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE199460.2	1161378	116	1	11	0.09483	1	0.08696	11.5	0.09091	0
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE199460.2	1161378	116	4	10	0.08621	0.25	0.08036	3.111	0.1	0.75
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE199460.2	1161378	116	4	11	0.09483	0.25	0.08929	2.8	0.09091	0.75
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE199460.2	1161379	136	0	1	0.007353		0.007353		0	
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE199460.2	1161379	136	0	3	0.02206		0.02206		0	
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE199460.2	1161379	136	7	1	0.007353	0	0.007752	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE199460.2	1161379	136	7	3	0.02206	0.1429	0.0155	9.214	0.3333	0.8571
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE199460.2	1161380	300	0	4	0.01333		0.01333		0	
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE199460.2	1161380	300	0	4	0.01333		0.01333		0	
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE199460.2	1161380	300	4	4	0.01333	0	0.01351	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE199460.2	1161380	300	4	4	0.01333	0	0.01351	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE199460.2	1161381	111	0	0	0		0			
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE199460.2	1161381	111	0	0	0		0			
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE199460.2	1161381	111	3	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE199460.2	1161381	111	3	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE199460.2	1161382	152	0	4	0.02632		0.02632		0	
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE199460.2	1161382	152	0	4	0.02632		0.02632		0	
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE199460.2	1161382	152	4	4	0.02632	0.25	0.02027	12.33	0.25	0.75
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE199460.2	1161382	152	4	4	0.02632	0.25	0.02027	12.33	0.25	0.75
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161364	100	32	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161364	100	32	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161364	100	70	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161364	100	70	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161365	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161365	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161365	100	63	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161365	100	63	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161366	100	24	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161366	100	24	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161366	100	58	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161366	100	58	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE214244.1	1161364	151	81	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE214244.1	1161364	151	81	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE214244.1	1161364	151	120	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE214244.1	1161364	151	120	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE214244.1	1161365	143	63	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE214244.1	1161365	143	63	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE214244.1	1161365	143	105	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE214244.1	1161365	143	105	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE214244.1	1161366	167	82	1	0.005988	0	0.01176	0	0	1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE214244.1	1161366	167	82	1	0.005988	0	0.01176	0	0	1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE214244.1	1161366	167	120	1	0.005988	0	0.02128	0	0	1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE214244.1	1161366	167	120	1	0.005988	0	0.02128	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161364	100	11	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161364	100	11	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161364	100	29	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161364	100	29	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161365	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161365	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161365	100	23	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161365	100	23	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161366	100	10	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161366	100	10	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161366	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161366	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE214244.1	1161364	151	22	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE214244.1	1161364	151	22	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE214244.1	1161364	151	56	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE214244.1	1161364	151	56	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE214244.1	1161365	143	13	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE214244.1	1161365	143	13	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE214244.1	1161365	143	45	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE214244.1	1161365	143	45	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE214244.1	1161366	167	24	1	0.005988	0	0.006993	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE214244.1	1161366	167	24	1	0.005988	0	0.006993	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE214244.1	1161366	167	70	1	0.005988	0	0.01031	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE214244.1	1161366	167	70	1	0.005988	0	0.01031	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161364	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161364	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161364	100	12	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161364	100	12	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161365	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161365	100	1	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161365	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161365	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE214244.1	1161366	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE214244.1	1161366	100	0	0	0		0			
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE214244.1	1161366	100	15	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE214244.1	1161366	100	15	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE214244.1	1161364	151	10	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE214244.1	1161364	151	10	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE214244.1	1161364	151	38	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE214244.1	1161364	151	38	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE214244.1	1161365	143	14	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE214244.1	1161365	143	14	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE214244.1	1161365	143	36	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE214244.1	1161365	143	36	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE214244.1	1161366	167	5	1	0.005988	0	0.006173	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE214244.1	1161366	167	5	1	0.005988	0	0.006173	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE214244.1	1161366	167	44	1	0.005988	0.02273	0		1	0.9773
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE214244.1	1161366	167	44	1	0.005988	0.02273	0		1	0.9773
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051941	100	40	4	0.04	0.025	0.05	0.5	0.25	0.975
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051941	100	40	4	0.04	0.025	0.05	0.5	0.25	0.975
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051941	100	64	4	0.04	0.01562	0.08333	0.1875	0.25	0.9844
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051941	100	64	4	0.04	0.01562	0.08333	0.1875	0.25	0.9844
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051942	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051942	100	27	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051942	100	52	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051942	100	52	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051943	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051943	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051943	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051943	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051944	100	54	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051944	100	54	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051944	100	88	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051944	100	88	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051945	100	57	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051945	100	57	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051945	100	89	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051945	100	89	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051946	100	48	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051946	100	48	1	0.01	0.02083	0		1	0.9792
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051946	100	71	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051946	100	71	1	0.01	0.01408	0		1	0.9859
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051948	100	67	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051948	100	67	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051948	100	86	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051948	100	86	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051949	100	49	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051949	100	49	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051949	100	80	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051949	100	80	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051950	100	48	61	0.61	0.4375	0.7692	0.5687	0.3443	0.5625
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051950	100	48	61	0.61	0.4375	0.7692	0.5687	0.3443	0.5625
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051950	100	79	61	0.61	0.5443	0.8571	0.635	0.7049	0.4557
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051950	100	79	61	0.61	0.5443	0.8571	0.635	0.7049	0.4557
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051951	100	70	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051951	100	70	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051951	100	94	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051951	100	94	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051952	100	64	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051952	100	64	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051952	100	85	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051952	100	85	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051953	100	57	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051953	100	57	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051953	100	82	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051953	100	82	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051954	100	45	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051954	100	45	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051954	100	69	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051954	100	69	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051955	100	35	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051955	100	35	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051955	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051955	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051956	100	61	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051956	100	61	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051956	100	87	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051956	100	87	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051957	100	68	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051957	100	68	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051957	100	89	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051957	100	89	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051958	100	38	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051958	100	38	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051958	100	64	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051958	100	64	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051959	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051959	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051959	100	90	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051959	100	90	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051960	100	54	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051960	100	54	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051960	100	87	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051960	100	87	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051941	446	374	26	0.0583	0.03209	0.1944	0.165	0.4615	0.9679
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051941	446	374	34	0.07623	0.05348	0.1944	0.275	0.5882	0.9465
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051941	446	402	26	0.0583	0.03731	0.25	0.1493	0.5769	0.9627
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051941	446	402	34	0.07623	0.05721	0.25	0.2289	0.6765	0.9428
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051942	312	223	1	0.003205	0.004484	0		1	0.9955
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051942	312	223	8	0.02564	0.03587	0		1	0.9641
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051942	312	260	1	0.003205	0.003846	0		1	0.9962
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051942	312	260	8	0.02564	0.03077	0		1	0.9692
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051943	196	149	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051943	196	149	6	0.03061	0.04027	0		1	0.9597
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051943	196	175	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051943	196	175	6	0.03061	0.03429	0		1	0.9657
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051944	218	168	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051944	218	168	6	0.02752	0.03571	0		1	0.9643
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051944	218	205	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051944	218	205	6	0.02752	0.02927	0		1	0.9707
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051945	205	156	1	0.004878	0.00641	0		1	0.9936
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051945	205	156	5	0.02439	0.03205	0		1	0.9679
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051945	205	192	1	0.004878	0.005208	0		1	0.9948
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051945	205	192	5	0.02439	0.02604	0		1	0.974
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051946	313	253	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051946	313	253	2	0.00639	0.007905	0		1	0.9921
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051946	313	281	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051946	313	281	2	0.00639	0.007117	0		1	0.9929
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051948	377	341	2	0.005305	0.005865	0		1	0.9941
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051948	377	341	11	0.02918	0.03226	0		1	0.9677
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051948	377	362	2	0.005305	0.005525	0		1	0.9945
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051948	377	362	11	0.02918	0.03039	0		1	0.9696
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051949	207	141	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051949	207	141	1	0.004831	0.007092	0		1	0.9929
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051949	207	183	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051949	207	183	1	0.004831	0.005464	0		1	0.9945
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051950	545	491	79	0.145	0.07536	0.7778	0.09689	0.4684	0.9246
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051950	545	491	84	0.1541	0.08554	0.7778	0.11	0.5	0.9145
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051950	545	522	79	0.145	0.113	0.8696	0.13	0.7468	0.887
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051950	545	522	84	0.1541	0.1226	0.8696	0.141	0.7619	0.8774
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051951	468	428	2	0.004274	0.004673	0		1	0.9953
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051951	468	428	3	0.00641	0.007009	0		1	0.993
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051951	468	462	2	0.004274	0.004329	0		1	0.9957
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051951	468	462	3	0.00641	0.006494	0		1	0.9935
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051952	280	234	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051952	280	234	7	0.025	0.02991	0		1	0.9701
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051952	280	263	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051952	280	263	7	0.025	0.02662	0		1	0.9734
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051953	364	306	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051953	364	306	14	0.03846	0.04575	0		1	0.9542
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051953	364	342	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051953	364	342	14	0.03846	0.04094	0		1	0.9591
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051954	384	317	8	0.02083	0.02524	0		1	0.9748
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051954	384	317	13	0.03385	0.04101	0		1	0.959
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051954	384	348	8	0.02083	0.02299	0		1	0.977
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051954	384	348	13	0.03385	0.03736	0		1	0.9626
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051955	222	148	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051955	222	148	7	0.03153	0.0473	0		1	0.9527
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051955	222	180	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051955	222	180	7	0.03153	0.03889	0		1	0.9611
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051956	287	238	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051956	287	238	7	0.02439	0.02941	0		1	0.9706
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051956	287	270	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051956	287	270	7	0.02439	0.02593	0		1	0.9741
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051957	438	403	1	0.002283	0.002481	0		1	0.9975
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051957	438	403	11	0.02511	0.0273	0		1	0.9727
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051957	438	427	1	0.002283	0.002342	0		1	0.9977
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051957	438	427	11	0.02511	0.02576	0		1	0.9742
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051958	265	193	1	0.003774	0.005181	0		1	0.9948
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051958	265	193	2	0.007547	0.01036	0		1	0.9896
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051958	265	223	1	0.003774	0.004484	0		1	0.9955
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051958	265	223	2	0.007547	0.008969	0		1	0.991
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051959	346	302	1	0.00289	0.003311	0		1	0.9967
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051959	346	302	3	0.008671	0.009934	0		1	0.9901
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051959	346	334	1	0.00289	0.002994	0		1	0.997
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051959	346	334	3	0.008671	0.008982	0		1	0.991
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.1	1051960	431	379	2	0.00464	0.005277	0		1	0.9947
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.1	1051960	431	379	6	0.01392	0.01583	0		1	0.9842
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.1	1051960	431	418	2	0.00464	0.004785	0		1	0.9952
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.1	1051960	431	418	6	0.01392	0.01435	0		1	0.9856
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051941	100	5	4	0.04	0	0.04211	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051941	100	5	4	0.04	0	0.04211	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051941	100	17	4	0.04	0	0.04819	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051941	100	17	4	0.04	0	0.04819	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051942	100	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051942	100	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051942	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051942	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051943	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051943	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051943	100	16	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051943	100	16	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051944	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051944	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051944	100	17	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051944	100	17	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051945	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051945	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051945	100	24	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051945	100	24	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051946	100	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051946	100	3	1	0.01	0	0.01031	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051946	100	16	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051946	100	16	1	0.01	0.0625	0		1	0.9375
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051948	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051948	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051948	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051948	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051949	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051949	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051949	100	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051949	100	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051950	100	3	61	0.61	0.6667	0.6082	1.096	0.03279	0.3333
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051950	100	3	61	0.61	0.6667	0.6082	1.096	0.03279	0.3333
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051950	100	11	61	0.61	0.3636	0.6404	0.5678	0.06557	0.6364
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051950	100	11	61	0.61	0.3636	0.6404	0.5678	0.06557	0.6364
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051951	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051951	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051951	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051951	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051952	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051952	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051952	100	19	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051952	100	19	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051953	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051953	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051953	100	23	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051953	100	23	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051954	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051954	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051954	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051954	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051955	100	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051955	100	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051955	100	10	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051955	100	10	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051956	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051956	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051956	100	20	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051956	100	20	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051957	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051957	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051957	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051957	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051958	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051958	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051958	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051958	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051959	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051959	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051959	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051959	100	25	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051960	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051960	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051960	100	19	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051960	100	19	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051941	446	147	26	0.0583	0.006803	0.08361	0.08136	0.03846	0.9932
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051941	446	147	34	0.07623	0.01361	0.107	0.1271	0.05882	0.9864
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051941	446	310	26	0.0583	0.02258	0.1397	0.1616	0.2692	0.9774
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051941	446	310	34	0.07623	0.04839	0.1397	0.3463	0.4412	0.9516
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051942	312	46	1	0.003205	0	0.003759	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051942	312	46	8	0.02564	0.02174	0.02632	0.8261	0.125	0.9783
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051942	312	146	1	0.003205	0.006849	0		1	0.9932
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051942	312	146	8	0.02564	0.05479	0		1	0.9452
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051943	196	36	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051943	196	36	6	0.03061	0.02778	0.03125	0.8889	0.1667	0.9722
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051943	196	90	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051943	196	90	6	0.03061	0.06667	0		1	0.9333
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051944	218	39	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051944	218	39	6	0.02752	0	0.03352	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051944	218	95	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051944	218	95	6	0.02752	0.06316	0		1	0.9368
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051945	205	33	1	0.004878	0	0.005814	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051945	205	33	5	0.02439	0.0303	0.02326	1.303	0.2	0.9697
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051945	205	92	1	0.004878	0.01087	0		1	0.9891
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051945	205	92	5	0.02439	0.04348	0.00885	4.913	0.8	0.9565
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051946	313	86	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051946	313	86	2	0.00639	0	0.008811	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051946	313	188	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051946	313	188	2	0.00639	0.005319	0.008	0.6649	0.5	0.9947
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051948	377	120	2	0.005305	0.008333	0.003891	2.142	0.5	0.9917
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051948	377	120	11	0.02918	0.008333	0.03891	0.2142	0.09091	0.9917
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051948	377	255	2	0.005305	0.007843	0		1	0.9922
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051948	377	255	11	0.02918	0.03922	0.008197	4.784	0.9091	0.9608
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051949	207	32	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051949	207	32	1	0.004831	0	0.005714	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051949	207	82	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051949	207	82	1	0.004831	0.0122	0		1	0.9878
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051950	545	213	79	0.145	0.00939	0.2319	0.04049	0.02532	0.9906
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051950	545	213	84	0.1541	0.01408	0.244	0.05773	0.03571	0.9859
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051950	545	394	79	0.145	0.04061	0.4172	0.09733	0.2025	0.9594
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051950	545	394	84	0.1541	0.0533	0.4172	0.1277	0.25	0.9467
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051951	468	171	2	0.004274	0.005848	0.003367	1.737	0.5	0.9942
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051951	468	171	3	0.00641	0.005848	0.006734	0.8684	0.3333	0.9942
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051951	468	316	2	0.004274	0.006329	0		1	0.9937
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051951	468	316	3	0.00641	0.009494	0		1	0.9905
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051952	280	52	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051952	280	52	7	0.025	0.03846	0.02193	1.754	0.2857	0.9615
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051952	280	152	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051952	280	152	7	0.025	0.04605	0		1	0.9539
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051953	364	65	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051953	364	65	14	0.03846	0.01538	0.04348	0.3538	0.07143	0.9846
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051953	364	186	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051953	364	186	14	0.03846	0.07527	0		1	0.9247
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051954	384	107	8	0.02083	0.01869	0.02166	0.8629	0.25	0.9813
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051954	384	107	13	0.03385	0.01869	0.03971	0.4707	0.1538	0.9813
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051954	384	229	8	0.02083	0.0262	0.0129	2.031	0.75	0.9738
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051954	384	229	13	0.03385	0.04803	0.0129	3.723	0.8462	0.952
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051955	222	24	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051955	222	24	7	0.03153	0	0.03535	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051955	222	87	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051955	222	87	7	0.03153	0.08046	0		1	0.9195
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051956	287	39	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051956	287	39	7	0.02439	0.02564	0.02419	1.06	0.1429	0.9744
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051956	287	158	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051956	287	158	7	0.02439	0.0443	0		1	0.9557
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051957	438	115	1	0.002283	0	0.003096	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051957	438	115	11	0.02511	0.02609	0.02477	1.053	0.2727	0.9739
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051957	438	260	1	0.002283	0.003846	0		1	0.9962
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051957	438	260	11	0.02511	0.04231	0		1	0.9577
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051958	265	40	1	0.003774	0	0.004444	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051958	265	40	2	0.007547	0	0.008889	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051958	265	113	1	0.003774	0	0.006579	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051958	265	113	2	0.007547	0.00885	0.006579	1.345	0.5	0.9912
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051959	346	101	1	0.00289	0	0.004082	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051959	346	101	3	0.008671	0	0.01224	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051959	346	209	1	0.00289	0.004785	0		1	0.9952
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051959	346	209	3	0.008671	0.009569	0.007299	1.311	0.6667	0.9904
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.1	1051960	431	154	2	0.00464	0.01299	0		1	0.987
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.1	1051960	431	154	6	0.01392	0.01299	0.01444	0.8994	0.3333	0.987
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.1	1051960	431	288	2	0.00464	0.006944	0		1	0.9931
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.1	1051960	431	288	6	0.01392	0.01736	0.006993	2.483	0.8333	0.9826
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051941	100	5	4	0.04	0	0.04211	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051941	100	5	4	0.04	0	0.04211	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051941	100	19	4	0.04	0	0.04938	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051941	100	19	4	0.04	0	0.04938	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051942	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051942	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051942	100	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051942	100	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051943	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051943	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051943	100	24	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051943	100	24	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051944	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051944	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051944	100	23	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051944	100	23	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051945	100	9	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051945	100	9	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051945	100	38	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051945	100	38	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051946	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051946	100	7	1	0.01	0.1429	0		1	0.8571
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051946	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051946	100	30	1	0.01	0.03333	0		1	0.9667
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051948	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051948	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051948	100	31	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051948	100	31	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051949	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051949	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051949	100	26	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051949	100	26	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051950	100	4	61	0.61	0.25	0.625	0.4	0.01639	0.75
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051950	100	4	61	0.61	0.25	0.625	0.4	0.01639	0.75
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051950	100	31	61	0.61	0.6452	0.5942	1.086	0.3279	0.3548
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051950	100	31	61	0.61	0.6452	0.5942	1.086	0.3279	0.3548
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051951	100	11	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051951	100	11	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051951	100	20	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051951	100	20	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051952	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051952	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051952	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051952	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051953	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051953	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051953	100	29	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051953	100	29	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051954	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051954	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051954	100	17	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051954	100	17	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051955	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051955	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051955	100	28	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051955	100	28	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051956	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051956	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051956	100	25	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051956	100	25	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051957	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051957	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051957	100	28	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051957	100	28	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051958	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051958	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051958	100	18	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051958	100	18	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051959	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051959	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051959	100	24	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051959	100	24	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.1	1051960	100	11	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.1	1051960	100	11	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.1	1051960	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.1	1051960	100	30	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051941	446	254	26	0.0583	0	0.1354	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051941	446	254	34	0.07623	0.02756	0.1406	0.196	0.2059	0.9724
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051941	446	331	26	0.0583	0.009063	0.2	0.04532	0.1154	0.9909
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051941	446	331	34	0.07623	0.03323	0.2	0.1662	0.3235	0.9668
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051942	312	151	1	0.003205	0.006623	0		1	0.9934
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051942	312	151	8	0.02564	0.03974	0.01242	3.199	0.75	0.9603
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051942	312	198	1	0.003205	0.005051	0		1	0.9949
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051942	312	198	8	0.02564	0.0404	0		1	0.9596
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051943	196	63	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051943	196	63	6	0.03061	0.07937	0.007519	10.56	0.8333	0.9206
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051943	196	100	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051943	196	100	6	0.03061	0.06	0		1	0.94
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051944	218	75	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051944	218	75	6	0.02752	0.06667	0.006993	9.533	0.8333	0.9333
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051944	218	108	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051944	218	108	6	0.02752	0.05556	0		1	0.9444
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051945	205	86	1	0.004878	0.01163	0		1	0.9884
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051945	205	86	5	0.02439	0.05814	0		1	0.9419
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051945	205	126	1	0.004878	0.007937	0		1	0.9921
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051945	205	126	5	0.02439	0.03968	0		1	0.9603
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051946	313	161	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051946	313	161	2	0.00639	0.01242	0		1	0.9876
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051946	313	220	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051946	313	220	2	0.00639	0.009091	0		1	0.9909
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051948	377	191	2	0.005305	0.005236	0.005376	0.9738	0.5	0.9948
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051948	377	191	11	0.02918	0.04712	0.01075	4.382	0.8182	0.9529
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051948	377	271	2	0.005305	0.00369	0.009434	0.3911	0.5	0.9963
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051948	377	271	11	0.02918	0.0369	0.009434	3.911	0.9091	0.9631
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051949	207	74	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051949	207	74	1	0.004831	0.01351	0		1	0.9865
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051949	207	108	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051949	207	108	1	0.004831	0.009259	0		1	0.9907
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051950	545	307	79	0.145	0.009772	0.3193	0.0306	0.03797	0.9902
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051950	545	307	84	0.1541	0.01954	0.3277	0.05963	0.07143	0.9805
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051950	545	424	79	0.145	0.05425	0.4628	0.1172	0.2911	0.9458
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051950	545	424	84	0.1541	0.06604	0.4628	0.1427	0.3333	0.934
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051951	468	249	2	0.004274	0	0.009132	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051951	468	249	3	0.00641	0.004016	0.009132	0.4398	0.3333	0.996
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051951	468	313	2	0.004274	0.003195	0.006452	0.4952	0.5	0.9968
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051951	468	313	3	0.00641	0.00639	0.006452	0.9904	0.6667	0.9936
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051952	280	131	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051952	280	131	7	0.025	0.05344	0		1	0.9466
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051952	280	179	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051952	280	179	7	0.025	0.03911	0		1	0.9609
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051953	364	165	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051953	364	165	14	0.03846	0.07273	0.01005	7.236	0.8571	0.9273
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051953	364	237	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051953	364	237	14	0.03846	0.05485	0.007874	6.966	0.9286	0.9451
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051954	384	193	8	0.02083	0	0.04188	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051954	384	193	13	0.03385	0.02591	0.04188	0.6185	0.3846	0.9741
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051954	384	254	8	0.02083	0.01575	0.03077	0.5118	0.5	0.9843
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051954	384	254	13	0.03385	0.03543	0.03077	1.152	0.6923	0.9646
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051955	222	101	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051955	222	101	7	0.03153	0.05941	0.008264	7.188	0.8571	0.9406
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051955	222	134	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051955	222	134	7	0.03153	0.05224	0		1	0.9478
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051956	287	115	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051956	287	115	7	0.02439	0.04348	0.01163	3.739	0.7143	0.9565
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051956	287	162	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051956	287	162	7	0.02439	0.04321	0		1	0.9568
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051957	438	211	1	0.002283	0	0.004405	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051957	438	211	11	0.02511	0.03791	0.01322	2.869	0.7273	0.9621
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051957	438	293	1	0.002283	0	0.006897	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051957	438	293	11	0.02511	0.03413	0.006897	4.949	0.9091	0.9659
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051958	265	135	1	0.003774	0.007407	0		1	0.9926
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051958	265	135	2	0.007547	0.01481	0		1	0.9852
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051958	265	166	1	0.003774	0.006024	0		1	0.994
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051958	265	166	2	0.007547	0.01205	0		1	0.988
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051959	346	147	1	0.00289	0.006803	0		1	0.9932
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051959	346	147	3	0.008671	0.02041	0		1	0.9796
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051959	346	225	1	0.00289	0.004444	0		1	0.9956
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051959	346	225	3	0.008671	0.01333	0		1	0.9867
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.1	1051960	431	166	2	0.00464	0	0.007547	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.1	1051960	431	166	6	0.01392	0.01807	0.01132	1.596	0.5	0.9819
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.1	1051960	431	302	2	0.00464	0.006623	0		1	0.9934
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.1	1051960	431	302	6	0.01392	0.01987	0		1	0.9801
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051961	100	63	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051961	100	63	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051961	100	86	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051961	100	86	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051962	100	52	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051962	100	52	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051962	100	84	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051962	100	84	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051963	100	33	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051963	100	33	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051963	100	66	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051963	100	66	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051964	100	68	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051964	100	68	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051964	100	90	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051964	100	90	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051965	100	25	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051965	100	25	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051965	100	63	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051965	100	63	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051966	89	40	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051966	89	40	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051966	89	71	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051966	89	71	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051967	100	36	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051967	100	36	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051967	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051967	100	62	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051968	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051968	100	56	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051968	100	79	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051968	100	79	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051969	100	50	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051969	100	50	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051969	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051969	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051970	99	38	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051970	99	38	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051970	99	71	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051970	99	71	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051972	93	38	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051972	93	38	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051972	93	75	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051972	93	75	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051973	100	53	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051973	100	53	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051973	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051973	100	81	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051975	100	51	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051975	100	51	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051975	100	73	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051975	100	73	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051976	100	36	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051976	100	36	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051976	100	72	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051976	100	72	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051977	99	55	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051977	99	55	1	0.0101	0.01818	0		1	0.9818
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051977	99	83	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051977	99	83	1	0.0101	0.01205	0		1	0.988
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051978	99	50	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051978	99	50	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051978	99	74	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051978	99	74	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051979	100	36	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051979	100	36	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051979	100	67	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051979	100	67	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051980	100	52	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051980	100	52	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051980	100	82	0	0	0	0			1
+mus_musculus	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051980	100	82	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051961	482	427	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051961	482	427	21	0.04357	0.04918	0		1	0.9508
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051961	482	466	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051961	482	466	21	0.04357	0.04506	0		1	0.9549
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051962	362	304	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051962	362	304	8	0.0221	0.02632	0		1	0.9737
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051962	362	345	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051962	362	345	8	0.0221	0.02319	0		1	0.9768
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051963	311	234	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051963	311	234	7	0.02251	0.02991	0		1	0.9701
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051963	311	273	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051963	311	273	7	0.02251	0.02564	0		1	0.9744
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051964	420	380	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051964	420	380	26	0.0619	0.06842	0		1	0.9316
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051964	420	408	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051964	420	408	26	0.0619	0.06373	0		1	0.9363
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051965	185	97	4	0.02162	0.04124	0		1	0.9588
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051965	185	97	9	0.04865	0.09278	0		1	0.9072
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051965	185	137	4	0.02162	0.0292	0		1	0.9708
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051965	185	137	9	0.04865	0.06569	0		1	0.9343
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051966	290	237	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051966	290	237	8	0.02759	0.03376	0		1	0.9662
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051966	290	270	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051966	290	270	8	0.02759	0.02963	0		1	0.9704
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051967	321	236	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051967	321	236	10	0.03115	0.04237	0		1	0.9576
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051967	321	267	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051967	321	267	10	0.03115	0.03745	0		1	0.9625
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051968	357	296	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051968	357	296	5	0.01401	0.01689	0		1	0.9831
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051968	357	336	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051968	357	336	5	0.01401	0.01488	0		1	0.9851
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051969	214	158	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051969	214	158	4	0.01869	0.02532	0		1	0.9747
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051969	214	192	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051969	214	192	4	0.01869	0.02083	0		1	0.9792
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051970	227	162	2	0.008811	0.006173	0.01538	0.4012	0.5	0.9938
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051970	227	162	6	0.02643	0.03086	0.01538	2.006	0.8333	0.9691
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051970	227	199	2	0.008811	0.01005	0		1	0.9899
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051970	227	199	6	0.02643	0.03015	0		1	0.9698
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051972	229	167	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051972	229	167	8	0.03493	0.0479	0		1	0.9521
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051972	229	210	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051972	229	210	8	0.03493	0.0381	0		1	0.9619
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051973	219	167	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051973	219	167	5	0.02283	0.02994	0		1	0.9701
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051973	219	200	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051973	219	200	5	0.02283	0.025	0		1	0.975
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051975	184	126	1	0.005435	0.007937	0		1	0.9921
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051975	184	126	1	0.005435	0.007937	0		1	0.9921
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051975	184	151	1	0.005435	0.006623	0		1	0.9934
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051975	184	151	1	0.005435	0.006623	0		1	0.9934
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051976	243	176	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051976	243	176	4	0.01646	0.02273	0		1	0.9773
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051976	243	214	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051976	243	214	4	0.01646	0.01869	0		1	0.9813
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051977	306	257	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051977	306	257	8	0.02614	0.03113	0		1	0.9689
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051977	306	290	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051977	306	290	8	0.02614	0.02759	0		1	0.9724
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051978	243	187	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051978	243	187	15	0.06173	0.08021	0		1	0.9198
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051978	243	215	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051978	243	215	15	0.06173	0.06977	0		1	0.9302
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051979	220	148	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051979	220	148	8	0.03636	0.05405	0		1	0.9459
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051979	220	180	0	0	0	0			1
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051979	220	180	8	0.03636	0.04444	0		1	0.9556
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad3	GSE247339.2	1051980	256	203	1	0.003906	0.004926	0		1	0.9951
+mus_musculus	scvi_rf	with_unlabeled	0.5	mad_all	GSE247339.2	1051980	256	203	4	0.01562	0.0197	0		1	0.9803
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad3	GSE247339.2	1051980	256	237	1	0.003906	0.004219	0		1	0.9958
+mus_musculus	scvi_rf	with_unlabeled	0.75	mad_all	GSE247339.2	1051980	256	237	4	0.01562	0.01688	0		1	0.9831
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051961	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051961	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051961	100	14	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051961	100	14	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051962	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051962	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051962	100	19	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051962	100	19	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051963	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051963	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051963	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051963	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051964	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051964	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051964	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051964	100	30	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051965	100	1	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051965	100	1	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051965	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051965	100	6	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051966	89	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051966	89	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051966	89	14	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051966	89	14	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051967	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051967	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051967	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051967	100	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051968	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051968	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051968	100	23	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051968	100	23	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051969	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051969	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051969	100	12	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051969	100	12	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051970	99	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051970	99	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051970	99	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051970	99	9	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051972	93	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051972	93	3	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051972	93	17	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051972	93	17	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051973	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051973	100	5	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051973	100	18	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051973	100	18	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051975	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051975	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051975	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051975	100	8	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051976	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051976	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051976	100	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051976	100	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051977	99	1	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051977	99	1	1	0.0101	0	0.0102	0	0	1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051977	99	11	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051977	99	11	1	0.0101	0.09091	0		1	0.9091
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051978	99	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051978	99	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051978	99	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051978	99	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051979	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051979	100	2	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051979	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051979	100	7	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051980	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051980	100	4	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051980	100	13	0	0	0	0			1
+mus_musculus	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051980	100	13	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051961	482	100	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051961	482	100	21	0.04357	0.03	0.04712	0.6367	0.1429	0.97
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051961	482	259	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051961	482	259	21	0.04357	0.08108	0		1	0.9189
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051962	362	81	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051962	362	81	8	0.0221	0	0.02847	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051962	362	207	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051962	362	207	8	0.0221	0.03865	0		1	0.9614
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051963	311	40	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051963	311	40	7	0.02251	0	0.02583	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051963	311	137	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051963	311	137	7	0.02251	0.05109	0		1	0.9489
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051964	420	101	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051964	420	101	26	0.0619	0.06931	0.05956	1.164	0.2692	0.9307
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051964	420	248	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051964	420	248	26	0.0619	0.09274	0.01744	5.317	0.8846	0.9073
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051965	185	18	4	0.02162	0.1111	0.01198	9.278	0.5	0.8889
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051965	185	18	9	0.04865	0.1111	0.04192	2.651	0.2222	0.8889
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051965	185	53	4	0.02162	0.07547	0		1	0.9245
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051965	185	53	9	0.04865	0.1698	0		1	0.8302
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051966	290	80	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051966	290	80	8	0.02759	0	0.0381	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051966	290	165	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051966	290	165	8	0.02759	0.04848	0		1	0.9515
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051967	321	70	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051967	321	70	10	0.03115	0.02857	0.03187	0.8964	0.2	0.9714
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051967	321	159	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051967	321	159	10	0.03115	0.06289	0		1	0.9371
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051968	357	72	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051968	357	72	5	0.01401	0	0.01754	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051968	357	193	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051968	357	193	5	0.01401	0.02591	0		1	0.9741
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051969	214	33	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051969	214	33	4	0.01869	0.0303	0.01657	1.828	0.25	0.9697
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051969	214	85	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051969	214	85	4	0.01869	0.04706	0		1	0.9529
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051970	227	44	2	0.008811	0	0.01093	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051970	227	44	6	0.02643	0.02273	0.02732	0.8318	0.1667	0.9773
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051970	227	88	2	0.008811	0.02273	0		1	0.9773
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051970	227	88	6	0.02643	0.06818	0		1	0.9318
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051972	229	43	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051972	229	43	8	0.03493	0.02326	0.03763	0.6179	0.125	0.9767
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051972	229	115	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051972	229	115	8	0.03493	0.06957	0		1	0.9304
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051973	219	42	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051973	219	42	5	0.02283	0.02381	0.0226	1.054	0.2	0.9762
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051973	219	101	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051973	219	101	5	0.02283	0.0396	0.008475	4.673	0.8	0.9604
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051975	184	23	1	0.005435	0.04348	0		1	0.9565
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051975	184	23	1	0.005435	0.04348	0		1	0.9565
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051975	184	52	1	0.005435	0.01923	0		1	0.9808
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051975	184	52	1	0.005435	0.01923	0		1	0.9808
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051976	243	51	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051976	243	51	4	0.01646	0	0.02083	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051976	243	113	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051976	243	113	4	0.01646	0.0354	0		1	0.9646
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051977	306	58	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051977	306	58	8	0.02614	0.01724	0.02823	0.6108	0.125	0.9828
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051977	306	150	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051977	306	150	8	0.02614	0.05333	0		1	0.9467
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051978	243	37	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051978	243	37	15	0.06173	0.1622	0.04369	3.712	0.4	0.8378
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051978	243	105	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051978	243	105	15	0.06173	0.1429	0		1	0.8571
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051979	220	32	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051979	220	32	8	0.03636	0.0625	0.03191	1.958	0.25	0.9375
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051979	220	81	0	0	0	0			1
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051979	220	81	8	0.03636	0.09877	0		1	0.9012
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad3	GSE247339.2	1051980	256	47	1	0.003906	0	0.004785	0	0	1
+mus_musculus	scvi_knn	with_unlabeled	0.5	mad_all	GSE247339.2	1051980	256	47	4	0.01562	0.02128	0.01435	1.482	0.25	0.9787
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad3	GSE247339.2	1051980	256	108	1	0.003906	0.009259	0		1	0.9907
+mus_musculus	scvi_knn	with_unlabeled	0.75	mad_all	GSE247339.2	1051980	256	108	4	0.01562	0.03704	0		1	0.963
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051961	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051961	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051961	100	17	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051961	100	17	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051962	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051962	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051962	100	20	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051962	100	20	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051963	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051963	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051963	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051963	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051964	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051964	100	2	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051964	100	23	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051964	100	23	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051965	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051965	100	4	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051965	100	25	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051965	100	25	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051966	89	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051966	89	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051966	89	23	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051966	89	23	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051967	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051967	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051967	100	42	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051967	100	42	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051968	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051968	100	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051968	100	28	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051968	100	28	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051969	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051969	100	3	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051969	100	19	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051969	100	19	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051970	99	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051970	99	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051970	99	27	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051970	99	27	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051972	93	13	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051972	93	13	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051972	93	44	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051972	93	44	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051973	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051973	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051973	100	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051973	100	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051975	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051975	100	5	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051975	100	26	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051975	100	26	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051976	100	12	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051976	100	12	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051976	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051976	100	30	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051977	99	10	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051977	99	10	1	0.0101	0	0.01124	0	0	1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051977	99	19	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051977	99	19	1	0.0101	0.05263	0		1	0.9474
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051978	99	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051978	99	8	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051978	99	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051978	99	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051979	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051979	100	7	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051979	100	29	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051979	100	29	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad3	GSE247339.2	1051980	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.5	mad_all	GSE247339.2	1051980	100	6	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad3	GSE247339.2	1051980	100	21	0	0	0	0			1
+mus_musculus	seurat	labeled_unlabeled_run	0.75	mad_all	GSE247339.2	1051980	100	21	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051961	482	212	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051961	482	212	21	0.04357	0.07547	0.01852	4.075	0.7619	0.9245
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051961	482	304	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051961	482	304	21	0.04357	0.06908	0		1	0.9309
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051962	362	176	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051962	362	176	8	0.0221	0.03977	0.005376	7.398	0.875	0.9602
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051962	362	232	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051962	362	232	8	0.0221	0.03448	0		1	0.9655
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051963	311	169	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051963	311	169	7	0.02251	0.04142	0		1	0.9586
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051963	311	223	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051963	311	223	7	0.02251	0.03139	0		1	0.9686
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051964	420	206	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051964	420	206	26	0.0619	0.1262	0		1	0.8738
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051964	420	273	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051964	420	273	26	0.0619	0.09524	0		1	0.9048
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051965	185	60	4	0.02162	0.06667	0		1	0.9333
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051965	185	60	9	0.04865	0.15	0		1	0.85
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051965	185	89	4	0.02162	0.04494	0		1	0.9551
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051965	185	89	9	0.04865	0.1011	0		1	0.8989
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051966	290	129	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051966	290	129	8	0.02759	0.06202	0		1	0.938
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051966	290	189	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051966	290	189	8	0.02759	0.04233	0		1	0.9577
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051967	321	173	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051967	321	173	10	0.03115	0.05202	0.006757	7.699	0.9	0.948
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051967	321	232	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051967	321	232	10	0.03115	0.03879	0.01124	3.453	0.9	0.9612
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051968	357	194	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051968	357	194	5	0.01401	0.02062	0.006135	3.361	0.8	0.9794
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051968	357	252	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051968	357	252	5	0.01401	0.01984	0		1	0.9802
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051969	214	78	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051969	214	78	4	0.01869	0.05128	0		1	0.9487
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051969	214	107	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051969	214	107	4	0.01869	0.03738	0		1	0.9626
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051970	227	91	2	0.008811	0.02198	0		1	0.978
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051970	227	91	6	0.02643	0.06593	0		1	0.9341
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051970	227	129	2	0.008811	0.0155	0		1	0.9845
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051970	227	129	6	0.02643	0.04651	0		1	0.9535
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051972	229	53	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051972	229	53	8	0.03493	0.01887	0.03977	0.4744	0.125	0.9811
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051972	229	156	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051972	229	156	8	0.03493	0.04487	0.0137	3.276	0.875	0.9551
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051973	219	76	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051973	219	76	5	0.02283	0.06579	0		1	0.9342
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051973	219	105	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051973	219	105	5	0.02283	0.04762	0		1	0.9524
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051975	184	31	1	0.005435	0.03226	0		1	0.9677
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051975	184	31	1	0.005435	0.03226	0		1	0.9677
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051975	184	74	1	0.005435	0.01351	0		1	0.9865
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051975	184	74	1	0.005435	0.01351	0		1	0.9865
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051976	243	110	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051976	243	110	4	0.01646	0.03636	0		1	0.9636
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051976	243	152	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051976	243	152	4	0.01646	0.02632	0		1	0.9737
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051977	306	130	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051977	306	130	8	0.02614	0.05385	0.005682	9.477	0.875	0.9462
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051977	306	184	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051977	306	184	8	0.02614	0.04348	0		1	0.9565
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051978	243	79	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051978	243	79	15	0.06173	0.1646	0.0122	13.49	0.8667	0.8354
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051978	243	126	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051978	243	126	15	0.06173	0.119	0		1	0.881
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051979	220	88	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051979	220	88	8	0.03636	0.06818	0.01515	4.5	0.75	0.9318
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051979	220	127	0	0	0	0			1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051979	220	127	8	0.03636	0.06299	0		1	0.937
+mus_musculus	seurat	with_unlabeled	0.5	mad3	GSE247339.2	1051980	256	102	1	0.003906	0	0.006494	0	0	1
+mus_musculus	seurat	with_unlabeled	0.5	mad_all	GSE247339.2	1051980	256	102	4	0.01562	0.02941	0.006494	4.529	0.75	0.9706
+mus_musculus	seurat	with_unlabeled	0.75	mad3	GSE247339.2	1051980	256	142	1	0.003906	0	0.008772	0	0	1
+mus_musculus	seurat	with_unlabeled	0.75	mad_all	GSE247339.2	1051980	256	142	4	0.01562	0.02113	0.008772	2.408	0.75	0.9789

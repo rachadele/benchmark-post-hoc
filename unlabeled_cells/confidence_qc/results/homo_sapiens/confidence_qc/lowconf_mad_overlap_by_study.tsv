@@ -1,0 +1,73 @@
+organism	method	variant	threshold	flags	study	n_samples	n_cells	n_low	n_flagged	n_samples_any_flag	frac_flagged	frac_low_flagged	frac_other_flagged	ratio_low_vs_other	frac_flagged_low	frac_low_not_flagged	mean_frac_flagged	mean_frac_low_flagged	mean_frac_other_flagged
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE157827	21	2100	125	10	8	0	0	0	0	0	1	0.004762	0.02183	0.004045
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE211870	4	400	1	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.5	mad3	GSE237718	56	5600	188	30	11	0	0	0	3.8	0.25	1	0.005357	0.05018	0.003141
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE157827	21	2100	125	12	9	0	0	0	0	0	1	0.005714	0.02183	0.005017
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE211870	4	400	1	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.5	mad_all	GSE237718	56	5600	188	31	11	0	0	0	3.8	0.25	1	0.005536	0.05018	0.003324
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE157827	21	2100	325	10	8	0	0	0	0	0	1	0.004762	0.007563	0.004497
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE211870	4	400	11	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.75	mad3	GSE237718	56	5600	605	30	11	0	0	0	4	1	1	0.005357	0.0349	0.001152
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE157827	21	2100	325	12	9	0	0	0	0	0	1	0.005714	0.007563	0.005538
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE211870	4	400	11	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0.75	mad_all	GSE237718	56	5600	605	31	11	0	0	0	9.056	1	1	0.005536	0.03689	0.001152
+homo_sapiens	scvi_knn	with_unlabeled	0.5	mad3	GSE157827	21	2672	342	37	10	0	0	0	0	0	1	0.008273	0.02946	0.005395
+homo_sapiens	scvi_knn	with_unlabeled	0.5	mad3	GSE211870	4	484	3	2	2	0.004	0	0.004032	0	0	1	0.004212	0	0.004229
+homo_sapiens	scvi_knn	with_unlabeled	0.5	mad3	GSE237718	56	7826	661	145	42	0.01217	0.1111	0	11.35	0.6905	0.8889	0.01891	0.137	0.008524
+homo_sapiens	scvi_knn	with_unlabeled	0.5	mad_all	GSE157827	21	2672	342	42	11	0.009524	0	0	0	0	1	0.009922	0.03199	0.006796
+homo_sapiens	scvi_knn	with_unlabeled	0.5	mad_all	GSE211870	4	484	3	2	2	0.004	0	0.004032	0	0	1	0.004212	0	0.004229
+homo_sapiens	scvi_knn	with_unlabeled	0.5	mad_all	GSE237718	56	7826	661	161	46	0.01389	0.125	0.007048	11.23	0.6667	0.875	0.02063	0.1474	0.009674
+homo_sapiens	scvi_knn	with_unlabeled	0.75	mad3	GSE157827	21	2672	734	37	10	0	0	0	0	0.1667	1	0.008273	0.01867	0.005023
+homo_sapiens	scvi_knn	with_unlabeled	0.75	mad3	GSE211870	4	484	18	2	2	0.004	0	0	0	0.5	1	0.004212	0.02778	0.002232
+homo_sapiens	scvi_knn	with_unlabeled	0.75	mad3	GSE237718	56	7826	1579	145	42	0.01217	0.05556	0	7.547	1	0.9444	0.01891	0.08934	0.002238
+homo_sapiens	scvi_knn	with_unlabeled	0.75	mad_all	GSE157827	21	2672	734	42	11	0.009524	0	0	1.442	0.3333	1	0.009922	0.02051	0.006015
+homo_sapiens	scvi_knn	with_unlabeled	0.75	mad_all	GSE211870	4	484	18	2	2	0.004	0	0	0	0.5	1	0.004212	0.02778	0.002232
+homo_sapiens	scvi_knn	with_unlabeled	0.75	mad_all	GSE237718	56	7826	1579	161	46	0.01389	0.05719	0	9.909	1	0.9428	0.02063	0.09641	0.002829
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE157827	21	2100	244	10	8	0	0	0	0	0.5	1	0.004762	0.04461	0.002675
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE211870	4	400	8	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.5	mad3	GSE237718	56	5600	284	30	11	0	0	0	8.71	0.75	1	0.005357	0.06121	0.002264
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE157827	21	2100	244	12	9	0	0	0	0	0.3333	1	0.005714	0.04461	0.003657
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE211870	4	400	8	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.5	mad_all	GSE237718	56	5600	284	31	11	0	0	0	13.22	0.75	1	0.005536	0.06441	0.002264
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE157827	21	2100	615	10	8	0	0	0	0	1	1	0.004762	0.01816	0.001473
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE211870	4	400	49	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.75	mad3	GSE237718	56	5600	936	30	11	0	0	0	1.222	1	1	0.005357	0.02511	0.001254
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE157827	21	2100	615	12	9	0	0	0	0	1	1	0.005714	0.02156	0.00204
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE211870	4	400	49	0	0	0	0	0			1	0	0	0
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0.75	mad_all	GSE237718	56	5600	936	31	11	0	0	0	2.806	1	1	0.005536	0.02585	0.001254
+homo_sapiens	scvi_rf	with_unlabeled	0.5	mad3	GSE157827	21	2672	452	37	10	0	0	0	3.179	0.5	1	0.008273	0.05469	0.003682
+homo_sapiens	scvi_rf	with_unlabeled	0.5	mad3	GSE211870	4	484	14	2	2	0.004	0	0		0.5	1	0.004212	0.06667	0.002212
+homo_sapiens	scvi_rf	with_unlabeled	0.5	mad3	GSE237718	56	7826	1090	145	42	0.01217	0.06066	0	5.5	0.7321	0.9393	0.01891	0.08413	0.008584
+homo_sapiens	scvi_rf	with_unlabeled	0.5	mad_all	GSE157827	21	2672	452	42	11	0.009524	0	0	3.885	0.5	1	0.009922	0.05677	0.004941
+homo_sapiens	scvi_rf	with_unlabeled	0.5	mad_all	GSE211870	4	484	14	2	2	0.004	0	0		0.5	1	0.004212	0.06667	0.002212
+homo_sapiens	scvi_rf	with_unlabeled	0.5	mad_all	GSE237718	56	7826	1090	161	46	0.01389	0.06458	0	4.919	0.6905	0.9354	0.02063	0.09534	0.009218
+homo_sapiens	scvi_rf	with_unlabeled	0.75	mad3	GSE157827	21	2672	1084	37	10	0	0	0	0	1	1	0.008273	0.02538	0.001416
+homo_sapiens	scvi_rf	with_unlabeled	0.75	mad3	GSE211870	4	484	74	2	2	0.004	0	0	0	0.5	1	0.004212	0.009259	0.002336
+homo_sapiens	scvi_rf	with_unlabeled	0.75	mad3	GSE237718	56	7826	2472	145	42	0.01217	0.03519	0	5.405	1	0.9648	0.01891	0.05732	0.002265
+homo_sapiens	scvi_rf	with_unlabeled	0.75	mad_all	GSE157827	21	2672	1084	42	11	0.009524	0	0	0	1	1	0.009922	0.02954	0.001969
+homo_sapiens	scvi_rf	with_unlabeled	0.75	mad_all	GSE211870	4	484	74	2	2	0.004	0	0	0	0.5	1	0.004212	0.009259	0.002336
+homo_sapiens	scvi_rf	with_unlabeled	0.75	mad_all	GSE237718	56	7826	2472	161	46	0.01389	0.04273	0	6.274	1	0.9573	0.02063	0.06245	0.002478
+homo_sapiens	seurat	labeled_unlabeled_run	0.5	mad3	GSE157827	21	2100	111	10	8	0	0	0	0	0.25	1	0.004762	0.05	0.003158
+homo_sapiens	seurat	labeled_unlabeled_run	0.5	mad3	GSE211870	4	400	0	0	0	0		0				0		0
+homo_sapiens	seurat	labeled_unlabeled_run	0.5	mad3	GSE237718	56	5600	215	30	11	0	0	0	47	0.75	1	0.005357	0.06765	0.002213
+homo_sapiens	seurat	labeled_unlabeled_run	0.5	mad_all	GSE157827	21	2100	111	12	9	0	0	0	0	0.5	1	0.005714	0.08289	0.003158
+homo_sapiens	seurat	labeled_unlabeled_run	0.5	mad_all	GSE211870	4	400	0	0	0	0		0				0		0
+homo_sapiens	seurat	labeled_unlabeled_run	0.5	mad_all	GSE237718	56	5600	215	31	11	0	0	0	47	0.75	1	0.005536	0.06765	0.002392
+homo_sapiens	seurat	labeled_unlabeled_run	0.75	mad3	GSE157827	21	2100	294	10	8	0	0	0	0	1	1	0.004762	0.03546	0.0007326
+homo_sapiens	seurat	labeled_unlabeled_run	0.75	mad3	GSE211870	4	400	5	0	0	0	0	0			1	0	0	0
+homo_sapiens	seurat	labeled_unlabeled_run	0.75	mad3	GSE237718	56	5600	481	30	11	0	0	0	5.222	1	1	0.005357	0.04531	0.0009487
+homo_sapiens	seurat	labeled_unlabeled_run	0.75	mad_all	GSE157827	21	2100	294	12	9	0	0	0	0	1	1	0.005714	0.04864	0.0007326
+homo_sapiens	seurat	labeled_unlabeled_run	0.75	mad_all	GSE211870	4	400	5	0	0	0	0	0			1	0	0	0
+homo_sapiens	seurat	labeled_unlabeled_run	0.75	mad_all	GSE237718	56	5600	481	31	11	0	0	0	5.222	1	1	0.005536	0.04531	0.001129
+homo_sapiens	seurat	with_unlabeled	0.5	mad3	GSE157827	21	2672	367	37	10	0	0	0	0	0.2319	1	0.008273	0.09406	0.007365
+homo_sapiens	seurat	with_unlabeled	0.5	mad3	GSE211870	4	484	0	2	2	0.004		0.004		0		0.004212		0.004212
+homo_sapiens	seurat	with_unlabeled	0.5	mad3	GSE237718	56	7826	548	145	42	0.01217	0.1325	0	8.914	0.9375	0.8675	0.01891	0.1887	0.007794
+homo_sapiens	seurat	with_unlabeled	0.5	mad_all	GSE157827	21	2672	367	42	11	0.009524	0.007246	0	3.605	0.5	0.9928	0.009922	0.1278	0.007524
+homo_sapiens	seurat	with_unlabeled	0.5	mad_all	GSE211870	4	484	0	2	2	0.004		0.004		0		0.004212		0.004212
+homo_sapiens	seurat	with_unlabeled	0.5	mad_all	GSE237718	56	7826	548	161	46	0.01389	0.1538	0.003311	9.782	0.6667	0.8462	0.02063	0.1949	0.009225
+homo_sapiens	seurat	with_unlabeled	0.75	mad3	GSE157827	21	2672	737	37	10	0	0	0	1.896	1	1	0.008273	0.04737	0.001737
+homo_sapiens	seurat	with_unlabeled	0.75	mad3	GSE211870	4	484	10	2	2	0.004	0	0.004065	0	0	1	0.004212	0	0.004245
+homo_sapiens	seurat	with_unlabeled	0.75	mad3	GSE237718	56	7826	1118	145	42	0.01217	0.08893	0	13.1	1	0.9111	0.01891	0.1159	0.002771
+homo_sapiens	seurat	with_unlabeled	0.75	mad_all	GSE157827	21	2672	737	42	11	0.009524	0.01724	0	2.491	1	0.9828	0.009922	0.06187	0.001737
+homo_sapiens	seurat	with_unlabeled	0.75	mad_all	GSE211870	4	484	10	2	2	0.004	0	0.004065	0	0	1	0.004212	0	0.004245
+homo_sapiens	seurat	with_unlabeled	0.75	mad_all	GSE237718	56	7826	1118	161	46	0.01389	0.09091	0	12.45	1	0.9091	0.02063	0.1214	0.003855
