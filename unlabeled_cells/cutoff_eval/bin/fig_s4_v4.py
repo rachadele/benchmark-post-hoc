@@ -8,10 +8,8 @@ Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, u
 the largest of the three), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
-boxes per classifier and cell set over studies (no per-study dots or lines). Asterisks in a row near the top of each axis, above each
-box (stacked vertically), give the BH-adjusted p (column p_bh_samples) of the two-sided Wilcoxon signed-rank test of the
-per-sample rho against 0, from ../confidence_qc/results/rho_significance.tsv (confidence_qc/bin/rho_significance.py):
-* < 0.05, ** < 0.01, *** < 0.001.
+one point per study (median rho over its samples), filled for labeled cells only and open for with-unlabeled, in the
+classifier colour, jittered slightly by study; a short black tick marks the median over studies. No joining lines.
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -78,7 +76,6 @@ CQ_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results"
 for o in ORGS:
     INPUTS[f"{o}/rho"] = f"{CQ_ROOT}/{o}/confidence_qc/rho_by_study.tsv"
 INPUTS["cq_manifest"] = f"{CQ_ROOT}/manifest.json"
-INPUTS["rho_sig"] = f"{CQ_ROOT}/rho_significance.tsv"  # E marks (confidence_qc/bin/rho_significance.py)
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -92,8 +89,8 @@ AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mea
 # panel letters in reading order: with --mad the MAD sweep sits next to the threshold curves as B
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
-# Layout in mm from the top: (top, bottom) of each row (mad_full rows 9 mm lower to fit the E significance key in the legend)
-ROWS = [(52, 114), (138, 178)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
+# Layout in mm from the top: (top, bottom) of each row (mad_full: 4 mm lower than v3 for the third E legend entry)
+ROWS = [(47, 109), (133, 173)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 E_TOP = ROWS[-1][1] + 19  # panel E: two rows (human, mouse) of 4 metric axes below D
 E_ROWS = [(E_TOP, E_TOP + 25), (E_TOP + 30, E_TOP + 55)]
 FH = E_ROWS[-1][1] + 38
@@ -260,10 +257,6 @@ RHO = RHO[(RHO.scope == "all") & RHO.variant.isin(VAR) & RHO.metric.isin(EMET)]
 for o in ORGS:  # same studies as the other panels
     assert set(RHO[RHO.organism == o].study) == set(D[o]["qc"].study), o
 CQ_DV = json.load(open(INPUTS["cq_manifest"]))["data_version"]
-SIG = R("rho_sig").set_index(["organism", "method", "variant", "metric"]).p_bh_samples
-stars = lambda p: "***" if p < 0.001 else "**" if p < 0.01 else "*" if p < 0.05 else ""
-NSTAR = {}
-E_YTOP, E_MARK_Y = 1.02, 1.0  # headroom above the data (max |rho| < 0.75) for the marks
 gE = fig.add_gridspec(2, 4, left=0.13, right=0.99, top=1 - E_ROWS[0][0] / FH, bottom=1 - E_ROWS[1][1] / FH, wspace=0.12, hspace=5 / 25)
 axE = None
 for i, o in enumerate(ORGS):
@@ -273,22 +266,14 @@ for i, o in enumerate(ORGS):
         for j, m in enumerate(METHODS):
             t = RHO[(RHO.organism == o) & (RHO.method == m) & (RHO.metric == mt)].pivot(index="study", columns="variant", values="median_rho")
             xs = [j * 2.6 + v for v in (0, 1)]
-            bp = ax.boxplot([t[v].dropna().values for v in VAR], positions=xs, widths=0.8, whis=(0, 100), showfliers=False,
-                            patch_artist=True, medianprops={"color": "black", "lw": 1.4}, boxprops={"lw": 0.8},
-                            whiskerprops={"lw": 0.8}, capprops={"lw": 0.8})
-            for b, v in zip(bp["boxes"], VAR):
-                b.set_facecolor(COL[m] if v == "labeled_unlabeled_run" else "white"); b.set_edgecolor(COL[m] if v != "labeled_unlabeled_run" else "black")
-                if v == "with_unlabeled":
-                    b.set_hatch("////")
+            jit = np.linspace(-0.18, 0.18, len(t)) if len(t) > 1 else np.zeros(1)  # same offset per study in both cell sets
             for x, v in zip(xs, VAR):
-                s_ = stars(SIG.get((o, m, v, mt), np.nan))
-                NSTAR[s_] = NSTAR.get(s_, 0) + 1
-                if not s_: continue
-                # real asterisks stacked vertically (three side by side overlap the neighbouring box's marks at 10 pt),
-                # top-aligned at a fixed height above the data
-                ax.text(x, E_MARK_Y, "\n".join(s_), ha="center", va="top", fontsize=fs.TXT, color="black", linespacing=0.42, zorder=5)
+                filled = v == "labeled_unlabeled_run"
+                ax.scatter(x + jit, t[v].values, s=22, marker="o", facecolor=COL[m] if filled else "white", edgecolor=COL[m],
+                           lw=1.1, zorder=3)
+                ax.plot([x - 0.32, x + 0.32], [t[v].median()] * 2, color="black", lw=1.6, solid_capstyle="butt", zorder=4)
         ax.set_xticks([]); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
-        ax.set_ylim(-0.75, E_YTOP); ax.set_yticks([-0.5, 0, 0.5])
+        ax.set_ylim(-0.75, 0.75); ax.set_yticks([-0.5, 0, 0.5])
         if i == 0:
             ax.set_title(mlab, fontsize=fs.TXT)
         if k == 0:
@@ -306,10 +291,10 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})"),
-      Patch(facecolor="#555555", edgecolor="black", lw=0.8, label=f"Labeled only ({L['rho']})"),
-      Patch(facecolor="white", edgecolor="#555555", hatch="////", lw=0.8, label=f"With unlabeled ({L['rho']})"),
-      Line2D([], [], ls="", marker="$*$", color="black", ms=8,
-             label=f"* p < 0.05, ** p < 0.01, *** p < 0.001\n(Wilcoxon over samples, BH; {L['rho']})")]
+      Line2D([], [], ls="", marker="o", markerfacecolor="#555555", markeredgecolor="#555555", ms=6, label=f"Study, labeled only ({L['rho']})"),
+      Line2D([], [], ls="", marker="o", markerfacecolor="white", markeredgecolor="#555555", markeredgewidth=1.1, ms=6,
+             label=f"Study, with unlabeled ({L['rho']})"),
+      Line2D([], [], color="black", lw=1.6, label=f"Median over studies ({L['rho']})")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
 if a.mad:  # QC metrics of D join the classifier legend
@@ -341,4 +326,4 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "inputs": {p: sha(p) for p in INPUTS.values()}, "output": a.png, "output_sha256": sha(a.png), "layout_qa": qa},
           open(f"{a.outdir}/manifest_{a.tag}.json", "w"), indent=1)
 print(json.dumps(qa))
-print("E marks:", {k or 'none': n for k, n in NSTAR.items()})
+
