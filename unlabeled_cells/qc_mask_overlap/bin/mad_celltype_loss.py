@@ -3,7 +3,8 @@
 
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/mad_celltype_loss.py   (from qc_mask_overlap/; saved outputs only)
 Per-cell MAD distances: results/<organism>/mad_sweep_full/cell_distances.tsv.gz (bin/mad_sweep.py --full_roc; per sample,
-log1p UMI and log1p genes two-sided, % mito upper side; d_combined = largest available distance). A cell is flagged at k
+log1p UMI and log1p genes two-sided, % mito upper side, d_resid the pipeline's genes-vs-counts residual; d_combined =
+largest available of the four). A cell is flagged at k
 when its distance > k. Labeled cells only (unlabeled = False), Figure S4 studies only (as mad_optimal_k.py).
 Author cell type: <gemma_dir>/cell_type_assignments/<study>.celltypes.tsv (bin/studies.py), mapped to the benchmark
 subclass with annotation-benchmark/meta/relabel_{homo_sapiens,mus_musculus}/<study>_relabel.tsv, then to the census-map
@@ -25,7 +26,7 @@ from studies import ORGANISMS  # noqa: E402
 META = Path("/space/grp/rschwartz/rschwartz/annotation-benchmark/meta")
 CMAP = {"homo_sapiens": META / "census_map_human.tsv", "mus_musculus": META / "census_map_mouse_author.tsv"}
 KS = (2.0, 5.0)
-METRICS = ["combined", "umi", "genes", "mito"]
+METRICS = ["combined", "umi", "genes", "mito", "resid"]
 MIN_CELLS = 50
 OUT = ROOT / "results/mad_celltype_loss"
 
@@ -97,5 +98,5 @@ pd.set_option("display.width", 250)
 print("unjoined labeled cells per study:", ps.groupby(["organism", "study"]).n_unjoined.first().to_dict())
 cols = ["organism", "family", "n_studies", "median_frac_combined_k2", "min_frac_combined_k2", "max_frac_combined_k2",
         "median_ratio_combined_k2", "median_frac_combined_k5", "median_ratio_combined_k5",
-        "median_frac_umi_k2", "median_frac_genes_k2", "median_frac_mito_k2"]
+        "median_frac_umi_k2", "median_frac_genes_k2", "median_frac_mito_k2", "median_frac_resid_k2"]
 print(summ[cols].round(3).to_string())
