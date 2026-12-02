@@ -1,11 +1,12 @@
 {
- "timestamp": "2026-11-20T11:01:42",
+ "timestamp": "2026-12-02T14:39:17",
  "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
  "nmads": "full grid, 384 values: -inf, -4.10 to 10 step 0.05, 100 log-spaced 10 to 283.2, +inf",
  "defaults": {
   "umi": 5,
   "genes": 5,
-  "mito": 20
+  "mito": 20,
+  "resid": 5
  },
  "fpr_ref": 0.27,
  "skipped_samples": [
@@ -326,15 +327,23 @@
  },
  "samples_without_mito_genes": [],
  "pipeline_mask_unmatched_cells": 0,
+ "resid_validation": {
+  "cells_compared": 444921,
+  "agree": 444904,
+  "disagree": 17,
+  "flagged_recomputed": 8129,
+  "flagged_saved": 8128
+ },
  "largest_finite_distance": 280.399054259461,
  "smallest_finite_distance": -4.016663900072849,
  "infinite_distance_cells": {
   "d_umi": 0,
   "d_genes": 0,
   "d_mito": 0,
+  "d_resid": 0,
   "d_combined": 0
  },
- "git_commit": "594cb3d62570ed53bc980fbe9c2e3de6108e1326",
+ "git_commit": "e6d5e3dfaaf68041875f952c5dbcb6faa417381d",
  "script_uncommitted_changes": true,
  "data_version": "study_names_mouse.txt_author_true_process_samples_true"
 }

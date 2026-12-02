@@ -8,9 +8,14 @@ distance per metric: |x - median| / MAD for log1p UMIs and log1p detected genes 
 mitochondrial counts (upper side only; every chrM gene of the pipeline's assets/mito_genes_{hs,mm}.tsv present in the sample, by Ensembl
 ID: the 13 protein-coding genes in most studies, only mt-Rnr1/2 in GSE247339.1/.2, recorded per study in the manifest).
 Distances are per sample and the TPR/FPR comparison is within study, so the differing gene sets do not mix; a sample with no
-listed chrM gene would get NA % mito and drop out of the mito metric. A cell is flagged at nmads k when
-its distance exceeds k; "combined" flags a cell when any available metric exceeds k, and its score is the largest distance. Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5, genes 5,
-mito 20; combined = any of these). "pipeline_mask" is the full pipeline mask at defaults from QC_COUNTS
+listed chrM gene would get NA % mito and drop out of the mito metric. The genes-vs-counts residual ("resid", the pipeline's counts_outlier band; qc_utils.get_lm and
+get_qc_metrics): per sample, y = log1p(genes) fit on x = log1p(UMIs) with np.polyfit(x, y, 1), res = y - fit,
+M = median_abs_deviation(res, scale="normal") (scaled MAD, as the pipeline), d_resid = (|res| - median(res)) / M, so
+d_resid > k is exactly the pipeline rule |res| > median(res) + k * M (as bin/residual_filter.py); at k = 5 it is checked
+against the saved counts_outlier flags (manifest resid_validation). A cell is flagged at nmads k when
+its distance exceeds k; "combined" flags a cell when any available metric (UMI, genes, mito, resid) exceeds k, and its
+score is the largest of the four distances. Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5,
+genes 5, mito 20, resid 5; combined = any of these, the pipeline's MAD mask). "pipeline_mask" is the full pipeline mask at defaults from QC_COUNTS
 (results/<organism>/qc_counts/<study>_cell_flags.tsv.gz: also the genes-vs-counts band and scrublet).
 TPR = unlabeled cells flagged / unlabeled cells; FPR = labeled cells flagged / labeled cells (as Figure S4A: unlabeled vs
 labeled cells called unknown). AUC = P(score of an unlabeled cell > score of a labeled cell), ties count half.
@@ -19,7 +24,7 @@ and pooled), mad_sweep_summary.tsv (median over the Figure S4 studies: TPR and F
 along each study's curve, AUC) and manifest.json.
 With --full_roc the curve covers every threshold, not only nmads 1 to 5. Outputs go to results/<organism>/mad_sweep_full/
 instead (results/<organism>/mad_sweep/ is left alone): cell_distances.tsv.gz (per cell: study, sample_id, cell_id, unlabeled,
-d_umi, d_genes, d_mito, d_combined, pipeline_mask), mad_sweep_full.tsv (as mad_sweep.tsv on a dense k grid: -inf, so every
+d_umi, d_genes, d_mito, d_resid, d_combined, pipeline_mask), mad_sweep_full.tsv (as mad_sweep.tsv on a dense k grid: -inf, so every
 cell is flagged and the curve reaches (1, 1); a step-0.05 grid from below the smallest finite distance to 10 (mito distances
 are negative below the median); 100 log-spaced k from 10 to past the largest finite distance; +inf, so no cell is flagged
 and the curve reaches (0, 0); plus the "default" rows), mad_auc.tsv (rank AUC, the same statistic as in mad_sweep/, and
@@ -31,8 +36,8 @@ import scipy.io, pandas as pd, numpy as np
 from scipy.stats import median_abs_deviation, rankdata
 
 NMADS = list(np.arange(1, 5.01, 0.5))
-DEFAULTS = {"umi": 5, "genes": 5, "mito": 20}
-METRICS = ["umi", "genes", "mito", "combined"]
+DEFAULTS = {"umi": 5, "genes": 5, "mito": 20, "resid": 5}  # nextflow.config nmads (resid = "counts")
+METRICS = ["umi", "genes", "mito", "resid", "combined"]
 FPR_REF = 0.27  # median labeled-cell FPR at each study's Youden-optimal confidence threshold (Supplementary Note 5)
 FIG_S4_EXCLUDE = {"GSE180670"}  # human study with unlabeled cells that Figure S4 does not use (not in the eval-pipeline run)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -65,6 +70,15 @@ def mad_dist(v, upper_only=False):
     return dev / mad
 
 
+def resid_dist(x, y):  # pipeline genes-vs-counts band as a distance (qc_utils.get_lm, scale="normal")
+    slope, intercept = np.polyfit(x, y, 1)
+    res = y - (intercept + slope * x)
+    med, M = np.median(res), median_abs_deviation(res, scale="normal")
+    if M == 0:
+        return np.where(np.abs(res) > med, np.inf, 0.0)
+    return (np.abs(res) - med) / M
+
+
 def auc(score, unl):
     r = rankdata(score)  # average ranks: ties count half
     n1, n0 = unl.sum(), (~unl).sum()
@@ -84,8 +98,9 @@ for s in STUDIES:
     ap_ = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap_] = sha(ap_)
     a = pd.read_csv(ap_, sep="\t", dtype=str)
     qf = f"{QCC}/{s}_cell_flags.tsv.gz"; manifest["inputs"][qf] = sha(qf)
-    mask = pd.read_csv(qf, sep="\t", dtype={"sample_id": str, "cell_id": str}, usecols=["sample_id", "cell_id", "masked"])
-    mask = mask.drop_duplicates(["sample_id", "cell_id"]).set_index(["sample_id", "cell_id"])["masked"]
+    mask = pd.read_csv(qf, sep="\t", dtype={"sample_id": str, "cell_id": str}, usecols=["sample_id", "cell_id", "masked", "counts_outlier"])
+    mask = mask.drop_duplicates(["sample_id", "cell_id"]).set_index(["sample_id", "cell_id"])
+    cflag = mask["counts_outlier"].astype(str) == "True"; mask = mask["masked"]
     for d in sorted(glob.glob(f"{G}/mex/{s}/*/")):
         sid = os.path.basename(d.rstrip("/")).split("_")[0]
         X = scipy.io.mmread(f"{d}matrix.mtx.gz").tocsc()
@@ -106,13 +121,23 @@ for s in STUDIES:
             manifest["samples_without_mito_genes"].append(f"{s}/{sid}")
         c = pd.DataFrame({"study": s, "sample_id": sid, "cell_id": bc[keep].values, "unlabeled": ~lab[keep],
                           "d_umi": mad_dist(np.log1p(umi[keep])), "d_genes": mad_dist(np.log1p(genes[keep])),
-                          "d_mito": mad_dist(pm, upper_only=True) if mito.any() else np.nan})
-        c["d_combined"] = c[["d_umi", "d_genes", "d_mito"]].max(axis=1)
-        c["pipeline_mask"] = mask.reindex(pd.MultiIndex.from_arrays([c.sample_id, c.cell_id])).values
+                          "d_mito": mad_dist(pm, upper_only=True) if mito.any() else np.nan,
+                          "d_resid": resid_dist(np.log1p(umi[keep]), np.log1p(genes[keep]))})
+        c["d_combined"] = c[["d_umi", "d_genes", "d_mito", "d_resid"]].max(axis=1)
+        idx = pd.MultiIndex.from_arrays([c.sample_id, c.cell_id])
+        c["pipeline_mask"] = mask.reindex(idx).values
+        c["counts_outlier_saved"] = cflag.reindex(idx).values
         cells.append(c)
         print(s, sid, f"{keep.sum()} cells", flush=True)
 c = pd.concat(cells, ignore_index=True)
 manifest["pipeline_mask_unmatched_cells"] = int(c["pipeline_mask"].isna().sum())
+_v = c.dropna(subset=["counts_outlier_saved"])
+_agree = (_v.d_resid > DEFAULTS["resid"]).values == _v.counts_outlier_saved.astype(bool).values
+manifest["resid_validation"] = {"cells_compared": int(len(_v)), "agree": int(_agree.sum()), "disagree": int((~_agree).sum()),
+                                "flagged_recomputed": int((_v.d_resid > DEFAULTS["resid"]).sum()),
+                                "flagged_saved": int(_v.counts_outlier_saved.astype(bool).sum())}
+print("resid validation:", manifest["resid_validation"], flush=True)
+c = c.drop(columns="counts_outlier_saved")
 c["pipeline_mask"] = c["pipeline_mask"].fillna(False).astype(bool)
 if args.full_roc:
     D_COLS = [f"d_{m}" for m in METRICS]
@@ -128,7 +153,8 @@ if args.full_roc:
 def flags(t, metric, k):
     if k == "default":
         if metric == "combined":
-            return (t.d_umi > DEFAULTS["umi"]) | (t.d_genes > DEFAULTS["genes"]) | (t.d_mito > DEFAULTS["mito"])
+            return ((t.d_umi > DEFAULTS["umi"]) | (t.d_genes > DEFAULTS["genes"]) | (t.d_mito > DEFAULTS["mito"])
+                    | (t.d_resid > DEFAULTS["resid"]))
         return t[f"d_{metric}"] > DEFAULTS[metric]
     return t[f"d_{metric}"] > k
 
