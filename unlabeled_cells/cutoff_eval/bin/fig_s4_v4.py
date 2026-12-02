@@ -4,8 +4,8 @@
 Run (manuscript figure): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/fig_s4_v4.py --mad_full
 Panel E reads ../confidence_qc/results/<organism>/confidence_qc/rho_by_study.tsv (confidence_qc/bin/confidence_qc.py):
 per-study median over samples of the Spearman rho between top-class probability and the per-sample MAD distances of
-Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, upper side only) and combined (d_combined,
-the largest of the three), scope "all", for the labeled cells of
+Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, upper side only), the pipeline's
+genes-vs-counts residual (d_resid) and combined (d_combined, the largest of the four), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
 drawn as D: per classifier (x groups, labelled under the bottom row), a white box for labeled cells only and a grey box
@@ -26,7 +26,8 @@ qc_mask_overlap/results/<organism>/mad_sweep/mad_sweep.tsv (bin/mad_sweep.py the
 genes, % mito (chrM genes by Ensembl ID) and their combination, nmads 1 to 5 in steps of 0.5; median over the Figure S4
 studies of the fraction of unlabeled and of labeled cells flagged, on panel A's axes; circles at the pipeline defaults.
 With --mad_full (implies --mad), B draws the full empirical curve instead: qc_mask_overlap/results/<organism>/mad_sweep_full/
-mad_sweep_full.tsv and mad_auc.tsv (bin/mad_sweep.py --full_roc), median over studies at each k of a dense grid from
+mad_sweep_full.tsv and mad_auc.tsv (bin/mad_sweep.py --full_roc; adds the pipeline's genes-vs-counts residual, and
+combined is the largest of the four distances, the pipeline's MAD mask at defaults), median over studies at each k of a dense grid from
 -inf (every cell flagged, (1, 1)) to +inf (none flagged, (0, 0)); the combined mean-over-studies AUC sits in the lower
 right (k values are not marked; their median points are printed to stdout). Panel A then also draws each curve's last step, from the last
 threshold below 1 to cutoff 1 (every cell unknown, the point (1, 1)).
@@ -91,10 +92,10 @@ AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mea
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
 # Layout in mm from the top: (top, bottom) of each row
-ROWS = [(43, 105), (129, 169)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
+ROWS = [(36, 98), (122, 162)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 E_TOP = ROWS[-1][1] + 19  # panel E: two rows (human, mouse) of 4 metric axes below D
 E_ROWS = [(E_TOP, E_TOP + 25), (E_TOP + 30, E_TOP + 55)]
-FH = E_ROWS[-1][1] + 48  # room for E's classifier labels
+FH = E_ROWS[-1][1] + 54  # room for E's vertical classifier labels
 fig = plt.figure(figsize=(fs.FULL_W, FH * fs.MM))
 W, H = fig.get_size_inches()
 
@@ -152,8 +153,8 @@ ax.set_xlabel("Labeled cells\ncalled unknown"); ax.set_ylabel("Unlabeled cells\n
 
 # MAD QC sweep (panel B with --mad) on A's axes. Median over studies (Figure S4 set) at each nmads; circle at the pipeline defaults.
 # Metric colours: Okabe-Ito colours that manuscript_palette.tsv does not assign to classifiers (no QC-metric level there yet)
-MCOL = {"umi": "#56B4E9", "genes": "#CC79A7", "mito": "#D55E00", "combined": "#000000"}
-MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "combined": "Combined"}
+MCOL = {"umi": "#56B4E9", "genes": "#CC79A7", "mito": "#D55E00", "resid": "#8C564B", "combined": "#000000"}
+MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "resid": "Residual", "combined": "Combined"}
 if a.mad:
     axD = fig.add_subplot(gA[0, 1])
     mad_ends = []
@@ -163,6 +164,8 @@ if a.mad:
         t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4")]
         for mt in MCOL:
             sw = t[(t.metric == mt) & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
+            if sw.empty:  # residual only in mad_sweep_full
+                continue
             med = sw.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index()
             axD.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL[mt], lw=1.6, ls=LS[o])
             if a.mad_full and mt == "combined":  # median points at k = 1 to 5, printed only (not drawn)
@@ -252,13 +255,13 @@ for k, (col, lab, logy) in enumerate((("total_counts", "UMI per cell", True), ("
 # Per classifier, two boxes over studies: labeled cells only (classifier colour) and with author-unlabeled cells (hatched).
 L["rho"] = "E"
 VAR = {"labeled_unlabeled_run": "Labeled only", "with_unlabeled": "With unlabeled"}
-EMET = {"d_umi": "Counts distance", "d_genes": "Genes distance", "d_mito": "Mito distance", "d_combined": "Combined distance"}
+EMET = {"d_umi": "Counts", "d_genes": "Genes", "d_mito": "% mito", "d_resid": "Residual", "d_combined": "Combined"}  # MAD distances (caption)
 RHO = pd.concat(R(f"{o}/rho") for o in ORGS)
 RHO = RHO[(RHO.scope == "all") & RHO.variant.isin(VAR) & RHO.metric.isin(EMET)]
 for o in ORGS:  # same studies as the other panels
     assert set(RHO[RHO.organism == o].study) == set(D[o]["qc"].study), o
 CQ_DV = json.load(open(INPUTS["cq_manifest"]))["data_version"]
-gE = fig.add_gridspec(2, 4, left=0.13, right=0.99, top=1 - E_ROWS[0][0] / FH, bottom=1 - E_ROWS[1][1] / FH, wspace=0.12, hspace=5 / 25)
+gE = fig.add_gridspec(2, len(EMET), left=0.115, right=0.975, top=1 - E_ROWS[0][0] / FH, bottom=1 - E_ROWS[1][1] / FH, wspace=0.10, hspace=5 / 25)
 axE = None
 for i, o in enumerate(ORGS):
     for k, (mt, mlab) in enumerate(EMET.items()):
@@ -268,7 +271,7 @@ for i, o in enumerate(ORGS):
             r_ = RHO[(RHO.organism == o) & (RHO.method == m) & (RHO.metric == mt)]
             t = r_.pivot(index="study", columns="variant", values="median_rho").sort_index()
             n = r_.pivot(index="study", columns="variant", values="n_cells").sort_index()
-            xs = [j * 2.6 + jj for jj in (0, 1)]
+            xs = [j * 3.0 + jj for jj in (0, 1)]
             bp = ax.boxplot([t[v].dropna().values for v in VAR], positions=xs, widths=0.75, whis=(10, 90), showfliers=False, patch_artist=True,
                             medianprops={"color": "black", "lw": 1.4}, boxprops={"lw": 0.8}, whiskerprops={"lw": 0.8}, capprops={"lw": 0.8})
             for b, c in zip(bp["boxes"], (GRP["labeled"][0], GRP["author_unlabeled"][0])):  # D's white / grey
@@ -276,8 +279,8 @@ for i, o in enumerate(ORGS):
             for x, v in zip(xs, VAR):
                 ax.scatter(x + np.linspace(-0.18, 0.18, len(t)), t[v].values, s=dot_size(n[v].values), c=[SCOL[o][st] for st in t.index],
                            edgecolor="black", lw=0.5, zorder=4)
-        ax.set_xticks([j * 2.6 + 0.5 for j in range(len(METHODS))], [NAME[m].replace(" ", "\n") for m in METHODS] if i == len(ORGS) - 1 else [])
-        ax.tick_params(axis="x", length=0); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
+        ax.set_xticks([j * 3.0 + 0.5 for j in range(len(METHODS))], [NAME[m] for m in METHODS] if i == len(ORGS) - 1 else [], rotation=90)  # vertical: horizontal labels collide at 5 columns
+        ax.tick_params(axis="x", length=0); ax.set_xlim(-0.8, 7.8); ax.spines["bottom"].set_visible(False)
         ax.set_ylim(-0.75, 0.75); ax.set_yticks([-0.5, 0, 0.5])
         if i == 0:
             ax.set_title(mlab, fontsize=fs.TXT)
@@ -292,16 +295,14 @@ h = [Patch(facecolor=COL[m], edgecolor="none", label=NAME[m]) for m in METHODS] 
 h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo_sapiens" else "o", ms=5, label=ORGS[o]) for o in ORGS]
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
-             label=f"Optimal threshold across studies:\nmedian (dot), min to max (bar) ({L['f1']})"),
+             label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
-      Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
-      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})"),
-      Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled only ({L['rho']})"),
-      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"With unlabeled ({L['rho']})")]
+      Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
+      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
 if a.mad:  # QC metrics of D join the classifier legend
-    h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=f"{MNAME[mt]} ({L['mad']})") for mt in MCOL] + h[3:]
+    h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=MNAME[mt]) for mt in MCOL] + h[3:]  # QC colours appear only in B
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
 fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25)
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
