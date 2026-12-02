@@ -1,0 +1,7 @@
+organism	method	variant	frac_tied	share_d_umi	share_d_genes	share_d_mito	rho_d_umi	rho_d_genes	rho_d_mito	rho_d_combined	rho_d_no_mito	n_studies
+homo_sapiens	scvi_knn	labeled_unlabeled_run	0	0.38	0.37	0.25	-0.1327	-0.1314	-0.3312	-0.2453	-0.1278	3
+homo_sapiens	scvi_knn	with_unlabeled	0	0.3721	0.333	0.3	-0.1529	-0.141	-0.3467	-0.3286	-0.1457	3
+homo_sapiens	scvi_rf	labeled_unlabeled_run	0	0.38	0.37	0.25	-0.2416	-0.2539	-0.4672	-0.4095	-0.2427	3
+homo_sapiens	scvi_rf	with_unlabeled	0	0.3721	0.333	0.3	-0.2528	-0.254	-0.4741	-0.4066	-0.2452	3
+homo_sapiens	seurat	labeled_unlabeled_run	0	0.38	0.37	0.25	-0.2407	-0.2232	-0.3458	-0.3624	-0.2301	3
+homo_sapiens	seurat	with_unlabeled	0	0.3721	0.333	0.3	-0.2671	-0.2493	-0.354	-0.3795	-0.2604	3
