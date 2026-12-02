@@ -92,8 +92,8 @@ AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mea
 # panel letters in reading order: with --mad the MAD sweep sits next to the threshold curves as B
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
-# Layout in mm from the top: (top, bottom) of each row
-ROWS = [(43, 105), (129, 169)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
+# Layout in mm from the top: (top, bottom) of each row (mad_full rows 9 mm lower to fit the E significance key in the legend)
+ROWS = [(52, 114), (138, 178)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 E_TOP = ROWS[-1][1] + 19  # panel E: two rows (human, mouse) of 4 metric axes below D
 E_ROWS = [(E_TOP, E_TOP + 25), (E_TOP + 30, E_TOP + 55)]
 FH = E_ROWS[-1][1] + 38
@@ -307,7 +307,9 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})"),
       Patch(facecolor="#555555", edgecolor="black", lw=0.8, label=f"Labeled only ({L['rho']})"),
-      Patch(facecolor="white", edgecolor="#555555", hatch="////", lw=0.8, label=f"With unlabeled ({L['rho']})")]
+      Patch(facecolor="white", edgecolor="#555555", hatch="////", lw=0.8, label=f"With unlabeled ({L['rho']})"),
+      Line2D([], [], ls="", marker="$*$", color="black", ms=8,
+             label=f"* p < 0.05, ** p < 0.01, *** p < 0.001\n(Wilcoxon over samples, BH; {L['rho']})")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
 if a.mad:  # QC metrics of D join the classifier legend
