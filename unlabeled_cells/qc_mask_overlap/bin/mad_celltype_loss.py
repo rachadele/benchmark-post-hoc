@@ -18,6 +18,10 @@ Per-sample version (no pooling of cells across samples): per sample and family w
 fraction flagged (each metric, k = 2 and 5); median over the qualifying samples in each study (n_samples recorded; a study
 with no qualifying sample is left out for that family); then median, min and max over studies. Writes
 mad_celltype_loss_per_sample.tsv, mad_celltype_loss_per_sample_by_study.tsv, mad_celltype_loss_per_sample_summary.tsv.
+Per-sample at each study's own cutoff: as the per-sample version, combined filter only, flagged when d_combined > k_opt,
+k_opt = the study's Youden-optimal combined cutoff (results/mad_optimal_k/mad_optimal_k_per_study.tsv, filter mad_combined,
+rule exact, as stored there: 5 significant digits). Writes mad_celltype_loss_per_sample_optimal_k.tsv,
+mad_celltype_loss_per_sample_optimal_k_by_study.tsv, mad_celltype_loss_per_sample_optimal_k_summary.tsv.
 """
 import datetime, hashlib, json, subprocess, sys
 from pathlib import Path
@@ -53,7 +57,11 @@ def family_lookup(f):
     return look
 
 
-rows, srows, inputs = [], [], {}
+rows, srows, orows, inputs = [], [], [], {}
+OPT_F = ROOT / "results/mad_optimal_k/mad_optimal_k_per_study.tsv"
+_opt = pd.read_csv(OPT_F, sep="\t").query("filter == 'mad_combined' and rule == 'exact'")
+KOPT = {(r.organism, r.study): float(r.threshold) for r in _opt.itertuples()}
+inputs[str(OPT_F)] = sha(OPT_F)
 for o in ("homo_sapiens", "mus_musculus"):
     cd_f, sw_f = ROOT / f"results/{o}/mad_sweep_full/cell_distances.tsv.gz", ROOT / f"results/{o}/mad_sweep_full/mad_sweep_full.tsv"
     inputs[str(cd_f)], inputs[str(CMAP[o])] = sha(cd_f), sha(CMAP[o])
@@ -80,6 +88,9 @@ for o in ("homo_sapiens", "mus_musculus"):
                 for k in KS:
                     r[f"frac_{m}_k{k:g}"] = (d > k).mean() if len(d) else np.nan
             srows.append(r)
+            ko = KOPT[(o, s)]
+            orows.append({"organism": o, "study": s, "sample_id": sid, "family": f_, "n_labeled": len(t), "k_opt": ko,
+                          "frac_combined_kopt": (t.d_combined.dropna() > ko).mean()})
         for f_, t in c.groupby("family"):
             if len(t) < MIN_CELLS or pd.isna(f_):
                 continue
@@ -111,14 +122,23 @@ ST = gs[sval].median().add_prefix("median_")
 ST.insert(0, "n_studies", gs.size()); ST.insert(1, "n_samples", gs.n_samples.sum())
 ST.insert(2, "min_frac_combined_k2", gs.frac_combined_k2.min()); ST.insert(3, "max_frac_combined_k2", gs.frac_combined_k2.max())
 ST = ST.reset_index()
-for n_, df in (("per_sample", SS), ("per_sample_by_study", SB), ("per_sample_summary", ST)):
+OS = pd.DataFrame(orows)
+OB = OS.groupby(["organism", "family", "study"]).agg(k_opt=("k_opt", "first"), n_samples=("sample_id", "size"),
+                                                    n_labeled=("n_labeled", "sum"), frac_combined_kopt=("frac_combined_kopt", "median")).reset_index()
+go = OB.groupby(["organism", "family"])
+OT = go.agg(n_studies=("study", "size"), n_samples=("n_samples", "sum"), median_frac_combined_kopt=("frac_combined_kopt", "median"),
+            min_frac_combined_kopt=("frac_combined_kopt", "min"), max_frac_combined_kopt=("frac_combined_kopt", "max")).reset_index()
+for n_, df in (("per_sample", SS), ("per_sample_by_study", SB), ("per_sample_summary", ST), ("per_sample_optimal_k", OS),
+               ("per_sample_optimal_k_by_study", OB), ("per_sample_optimal_k_summary", OT)):
     df.to_csv(OUT / f"mad_celltype_loss_{n_}.tsv", sep="\t", index=False, float_format="%.5g")
 git = lambda *x: subprocess.run(["git", "-C", str(REPO), *x], capture_output=True, text=True).stdout.strip()
 man = {"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "git_commit": git("rev-parse", "HEAD"),
        "script_sha256": sha(__file__), "ks": KS, "min_cells": MIN_CELLS, "min_sample_cells": MIN_SAMPLE_CELLS,
        "data_version": {o: sha(ROOT / f"results/{o}/mad_sweep_full/manifest.json") for o in ("homo_sapiens", "mus_musculus")},
        "inputs": inputs, "outputs": {n: sha(OUT / n) for n in ("mad_celltype_loss_per_study.tsv", "mad_celltype_loss_summary.tsv", "mad_celltype_loss_per_sample.tsv",
-                                                      "mad_celltype_loss_per_sample_by_study.tsv", "mad_celltype_loss_per_sample_summary.tsv")}}
+                                                      "mad_celltype_loss_per_sample_by_study.tsv", "mad_celltype_loss_per_sample_summary.tsv",
+                                                      "mad_celltype_loss_per_sample_optimal_k.tsv", "mad_celltype_loss_per_sample_optimal_k_by_study.tsv",
+                                                      "mad_celltype_loss_per_sample_optimal_k_summary.tsv")}}
 (OUT / "manifest.json").write_text(json.dumps(man, indent=1))
 pd.set_option("display.width", 250)
 print("unjoined labeled cells per study:", ps.groupby(["organism", "study"]).n_unjoined.first().to_dict())
