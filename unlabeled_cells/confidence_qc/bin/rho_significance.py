@@ -4,14 +4,14 @@
 Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/rho_significance.py
 Cells and samples as in Figure S4E (bin/confidence_qc.py, scope "all"): the Note 5 runs (sources.ORG "unlabeled"), the
 studies with author-unlabeled cells (3 human, 7 mouse), variants labeled_unlabeled_run and with_unlabeled, samples with at
-least MIN_CELLS cells; distances d_umi, d_genes (two-sided), d_mito (upper side only), d_combined (largest) from
+least MIN_CELLS cells; distances d_umi, d_genes (two-sided), d_mito (upper side only), d_resid (genes-vs-counts residual), d_combined (largest of the four) from
 results/<organism>/cell_qc/cell_qc.tsv.gz. rho_by_sample.tsv has no per-sample p, so rho and its Spearman p are recomputed
 per sample (rho is checked against rho_by_sample.tsv).
 Per organism x classifier x variant x distance: n samples, n with rho < 0, median per-sample rho; two-sided Wilcoxon
 signed-rank test of per-sample rho against 0 (exact when scipy chooses it); the same over one median per study (n = 3
 human, 7 mouse; with n = 3 the smallest two-sided exact p is 0.25, with n = 7 it is 0.016); the share of samples with
 Spearman p < 0.05 and rho < 0. BH adjustment within each family = organism x variant x test level (sample or study),
-across the 3 classifiers x 4 distances (12 tests).
+across the 3 classifiers x 5 distances (15 tests).
 Writes results/rho_significance.tsv and results/rho_significance_manifest.json (sha256, data_version, timestamp, git commit).
 """
 import datetime, hashlib, json, os, subprocess, sys
@@ -24,7 +24,7 @@ from sources import ORG, METHODS, pred_files  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = f"{ROOT}/results"
 MIN_CELLS = 20  # as confidence_qc.py
-DIST = ["d_umi", "d_genes", "d_mito", "d_combined"]
+DIST = ["d_umi", "d_genes", "d_mito", "d_resid", "d_combined"]
 VARIANTS = ["labeled_unlabeled_run", "with_unlabeled"]
 INPUTS = {}
 
@@ -108,6 +108,6 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
                             "reference": "whole_cortex", "ref_cells_per_type": 500, "cutoff": 0,
                             "confidence_qc_manifest_timestamp": cq["timestamp"], "confidence_qc_git_commit": cq["git_commit"]},
            "settings": {"min_cells": MIN_CELLS, "variants": VARIANTS, "metrics": DIST, "test": "scipy wilcoxon two-sided vs 0",
-                        "bh_family": "organism x variant x level (samples or studies), 12 tests each",
+                        "bh_family": "organism x variant x level (samples or studies), 15 tests each",
                         "min_exact_two_sided_p": {"n=3": 0.25, "n=7": 0.015625}},
            "outputs": {p_out: sha(p_out)}, "inputs": INPUTS}, open(f"{RES}/rho_significance_manifest.json", "w"), indent=1)

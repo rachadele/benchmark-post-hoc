@@ -1,7 +1,7 @@
 {
- "timestamp": "2026-12-02T12:00:21",
- "git_commit": "fe13e66ea09b40b0567e795b9b9e40ac3725435b",
- "script_uncommitted_changes": false,
+ "timestamp": "2026-12-02T14:37:11",
+ "git_commit": "e6d5e3dfaaf68041875f952c5dbcb6faa417381d",
+ "script_uncommitted_changes": true,
  "data_version": {
   "organism": "mus_musculus",
   "deployed": "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_500/cutoff_0",
@@ -101,7 +101,7 @@
  "scored_cells": 15977,
  "scored_cells_without_qc": 0,
  "output_sha256": {
-  "cell_qc.tsv.gz": "df9a4934e56c45379a7977912de5fc7c9e30225f09e1e561ab22cbe9f7fb670d"
+  "cell_qc.tsv.gz": "de933e8a934b20d9b9a79ae02e23454aaa055a718ec1e36de3db18ffb9abad20"
  },
  "inputs": {
   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",

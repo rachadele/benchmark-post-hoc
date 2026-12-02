@@ -5,11 +5,12 @@ Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/
 Cells as in Figure S4E (bin/confidence_qc.py, scope "all"): the human Note 5 run (sources.ORG unlabeled), its three studies
 with author-unlabeled cells, variants labeled_unlabeled_run (labeled cells only) and with_unlabeled (plus the sample's
 author-unlabeled cells); samples with at least MIN_CELLS cells. Distances from results/homo_sapiens/cell_qc/cell_qc.tsv.gz
-(bin/cell_qc.py): d_umi and d_genes two-sided, d_mito upper side only, d_combined = max of the three.
+(bin/cell_qc.py): d_umi and d_genes two-sided, d_mito upper side only, d_resid (genes-vs-counts residual),
+d_combined = max of the four.
 Per sample: the share of cells whose d_combined is set by each distance (ties split equally among the tied distances),
-Spearman rho of confidence with d_umi, d_genes, d_mito, d_combined and with d_no_mito = max(d_umi, d_genes).
+Spearman rho of confidence with d_umi, d_genes, d_mito, d_resid, d_combined and with d_no_mito = max(d_umi, d_genes, d_resid).
 Per study: median over samples. Per classifier and variant: median over studies (no pooling of cells).
-rho for d_umi, d_genes, d_mito and d_combined is checked against results/homo_sapiens/confidence_qc/rho_by_study.tsv.
+rho for d_umi, d_genes, d_mito, d_resid and d_combined is checked against results/homo_sapiens/confidence_qc/rho_by_study.tsv.
 Writes, in results/homo_sapiens/confidence_qc/: mad_decomposition_by_sample.tsv, mad_decomposition_by_study.tsv,
 mad_decomposition_summary.tsv and mad_decomposition_manifest.json (sha256, data_version, timestamp, git commit).
 """
@@ -23,7 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ORGN = "homo_sapiens"
 OD = f"{ROOT}/results/{ORGN}/confidence_qc"
 MIN_CELLS = 20  # as confidence_qc.py
-DIST = ["d_umi", "d_genes", "d_mito"]
+DIST = ["d_umi", "d_genes", "d_mito", "d_resid"]
 VARIANTS = ["labeled_unlabeled_run", "with_unlabeled"]
 INPUTS = {}
 
@@ -46,7 +47,7 @@ qcf = f"{ROOT}/results/{ORGN}/cell_qc/cell_qc.tsv.gz"; INPUTS[qcf] = sha(qcf)
 qc = pd.read_csv(qcf, sep="\t", dtype={"sample_id": str, "cell_id": str})[["sample_id", "cell_id"] + DIST + ["d_combined"]]
 # verify the combined rule against the stored column
 assert np.allclose(qc[DIST].max(axis=1), qc.d_combined, equal_nan=True)
-qc["d_no_mito"] = qc[["d_umi", "d_genes"]].max(axis=1)
+qc["d_no_mito"] = qc[["d_umi", "d_genes", "d_resid"]].max(axis=1)
 
 rows = []
 for m in METHODS:
@@ -107,5 +108,5 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
                             "ref_cells_per_type": 500, "cutoff": 0, "confidence_qc_manifest_timestamp": cq["timestamp"],
                             "confidence_qc_git_commit": cq["git_commit"]},
            "settings": {"min_cells": MIN_CELLS, "variants": VARIANTS, "studies": ORG[ORGN]["unlabeled_studies"],
-                        "combined_rule": "max(d_umi two-sided, d_genes two-sided, d_mito upper only); ties split equally"},
+                        "combined_rule": "max(d_umi two-sided, d_genes two-sided, d_mito upper only, d_resid); ties split equally"},
            "outputs": outs, "inputs": INPUTS}, open(f"{OD}/mad_decomposition_manifest.json", "w"), indent=1)

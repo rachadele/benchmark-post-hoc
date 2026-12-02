@@ -7,11 +7,14 @@ each query sample's h5ad instead of the mex matrices: cells with zero counts are
 genes and percent mitochondrial counts, with mitochondrial genes the chrM genes of the sc-annotation pipeline's
 assets/mito_genes_{hs,mm}.tsv matched by Ensembl ID (var_names, version suffix removed; NaN when a sample has none). MAD
 distances are computed over every cell of the sample (unscaled SciPy median_abs_deviation): |x - median| / MAD for the
-log counts and log genes, (x - median) / MAD for percent mito (upper side only), combined = the largest of the three.
+log counts and log genes, (x - median) / MAD for percent mito (upper side only), and the pipeline's genes-vs-counts residual
+(qc_utils.get_lm: log1p genes fit on log1p counts with np.polyfit, M = scaled MAD of the residuals, d_resid =
+(|res| - median(res)) / M, so d_resid > 5 is the pipeline's counts_outlier band; as qc_mask_overlap/bin/mad_sweep.py);
+combined = the largest of the four.
 For studies with author-unlabeled cells the h5ad holds every cell of the sample (native-ratio queries), so the distances
 match Note 5; for the others every cell has an author label. Only cells present in a prediction table are written.
 Writes results/<organism>/cell_qc/cell_qc.tsv.gz (study, sample_id, cell_id, author_unlabeled, total_counts, n_genes,
-log1p_total_counts, log1p_n_genes, pct_mito, d_umi, d_genes, d_mito, d_combined) and manifest.json.
+log1p_total_counts, log1p_n_genes, pct_mito, d_umi, d_genes, d_mito, d_resid, d_combined) and manifest.json.
 """
 import argparse, datetime, hashlib, json, os, subprocess, sys
 from concurrent.futures import ProcessPoolExecutor
@@ -48,6 +51,15 @@ def mad_dist(v, upper_only=False):  # as qc_mask_overlap/bin/mad_sweep.py
     return dev / mad
 
 
+def resid_dist(x, y):  # as qc_mask_overlap/bin/mad_sweep.py resid_dist (pipeline get_lm, scale="normal")
+    slope, intercept = np.polyfit(x, y, 1)
+    res = y - (intercept + slope * x)
+    med, M = np.median(res), median_abs_deviation(res, scale="normal")
+    if M == 0:
+        return np.where(np.abs(res) > med, np.inf, 0.0)
+    return (np.abs(res) - med) / M
+
+
 def one(job):
     study, p = job
     import anndata as ad
@@ -64,7 +76,8 @@ def one(job):
                       "log1p_total_counts": np.log1p(umi[keep]), "log1p_n_genes": np.log1p(genes[keep]), "pct_mito": pm})
     d["d_umi"], d["d_genes"] = mad_dist(d.log1p_total_counts.values), mad_dist(d.log1p_n_genes.values)
     d["d_mito"] = mad_dist(pm, upper_only=True) if mt.any() else np.nan
-    d["d_combined"] = d[["d_umi", "d_genes", "d_mito"]].max(axis=1)
+    d["d_resid"] = resid_dist(d.log1p_total_counts.values, d.log1p_n_genes.values)
+    d["d_combined"] = d[["d_umi", "d_genes", "d_mito", "d_resid"]].max(axis=1)
     return d, sha(p), sorted(x.var.loc[mt, "feature_name"].astype(str)), int((~keep).sum())
 
 

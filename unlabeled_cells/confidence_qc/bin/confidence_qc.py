@@ -7,7 +7,7 @@ For each classifier (scVI RF, scVI kNN, Seurat; whole_cortex reference, 500 cell
 sample, Spearman rho between each cell's confidence and each QC metric of results/<organism>/cell_qc/cell_qc.tsv.gz:
 log1p total counts, log1p detected genes and percent mitochondrial counts (Note 5 metrics; rho is the same for the
 counts and for their logs), and the per-sample MAD distances of Note 5 (d_umi, d_genes two-sided, d_mito upper side,
-d_combined the largest). Cell sets ("variant"):
+d_resid the pipeline's genes-vs-counts residual (bin/cell_qc.py), d_combined the largest of the four). Cell sets ("variant"):
   labeled               deployed benchmark run, author-labeled cells (9 human, 7 mouse studies)
   labeled_unlabeled_run the Note 5 run, its labeled cells only (3 human, 7 mouse studies)
   with_unlabeled        the Note 5 run, labeled cells plus the sample's author-unlabeled cells at their native ratio
@@ -35,7 +35,7 @@ from matplotlib.lines import Line2D  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = f"{ROOT}/results"
 MIN_CELLS, MIN_TYPE = 20, 50
-METRICS = ["log1p_total_counts", "log1p_n_genes", "pct_mito", "d_umi", "d_genes", "d_mito", "d_combined"]
+METRICS = ["log1p_total_counts", "log1p_n_genes", "pct_mito", "d_umi", "d_genes", "d_mito", "d_resid", "d_combined"]
 MNAME = {"log1p_total_counts": "UMI counts", "log1p_n_genes": "Detected genes", "pct_mito": "% mitochondrial counts"}
 VARIANTS = ["labeled", "labeled_unlabeled_run", "with_unlabeled"]
 INPUTS = {}

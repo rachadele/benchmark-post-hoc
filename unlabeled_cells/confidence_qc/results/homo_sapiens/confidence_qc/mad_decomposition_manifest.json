@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-02T13:01:25",
- "git_commit": "865a9a809a19732eea5e91d3cfea46fbee26c062",
+ "timestamp": "2026-12-02T14:43:47",
+ "git_commit": "e6d5e3dfaaf68041875f952c5dbcb6faa417381d",
  "script": "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/bin/mad_decomposition.py",
  "script_uncommitted_changes": true,
  "data_version": {
@@ -9,8 +9,8 @@
   "reference": "whole_cortex",
   "ref_cells_per_type": 500,
   "cutoff": 0,
-  "confidence_qc_manifest_timestamp": "2026-12-02T12:03:34",
-  "confidence_qc_git_commit": "fe13e66ea09b40b0567e795b9b9e40ac3725435b"
+  "confidence_qc_manifest_timestamp": "2026-12-02T14:43:36",
+  "confidence_qc_git_commit": "e6d5e3dfaaf68041875f952c5dbcb6faa417381d"
  },
  "settings": {
   "min_cells": 20,
@@ -23,15 +23,15 @@
    "GSE211870",
    "GSE237718"
   ],
-  "combined_rule": "max(d_umi two-sided, d_genes two-sided, d_mito upper only); ties split equally"
+  "combined_rule": "max(d_umi two-sided, d_genes two-sided, d_mito upper only, d_resid); ties split equally"
  },
  "outputs": {
-  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/mad_decomposition_by_sample.tsv": "3b172cffa4004bf7a5f0e47065c7614127e3900c0f902e5d4d97add07bab40e1",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/mad_decomposition_by_study.tsv": "55f4f56644db6297616d461c5dba8e65fdcff87fdaa67d623104879c11bb7150",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/mad_decomposition_summary.tsv": "b85740f8ea97a89f07bc9bd3842cea641d37a0ad99d6d32cb7a537033921b365"
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/mad_decomposition_by_sample.tsv": "4a7486155d3bbb4f0cee0a700e86510fb6c1c559ddf51a25e7da0435deaa050a",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/mad_decomposition_by_study.tsv": "2d5d0e3cd1a5e216ac868371fbdcbd5afdccb7eaa19c6aafc9c125586e0978be",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/mad_decomposition_summary.tsv": "26b65bfd4d4b97c883579917645851daca38f477f15b1879b172088cf023fb62"
  },
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/cell_qc/cell_qc.tsv.gz": "b38c2cb215ef7567c68eb0c84d3fcc67cd2a96476d932d5a46bb2453eeee178f",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/cell_qc/cell_qc.tsv.gz": "3c50f32d225e9f14f1dc0598def9e5e67fffa4a55d68e933a64e01f27a4e77fe",
   "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/scvi_rf/GSE157827/whole_cortex/GSE157827_527207_GSM4775572/unlabeled_qc/GSE157827_527207_GSM4775572_whole_cortex.unlabeled_cells.0.0.tsv.gz": "4d82d016e7ee9f70ccf40c2ecc0ec759cb749ce0b6ea5b6041c5ed29f059ba59",
   "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/scvi_rf/GSE157827/whole_cortex/GSE157827_527208_GSM4775571/unlabeled_qc/GSE157827_527208_GSM4775571_whole_cortex.unlabeled_cells.0.0.tsv.gz": "ca8813620e9667ecaee25bf7632b1cdb5ce89c78793c5e3ebd14cc9385a77fe5",
   "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/scvi_rf/GSE157827/whole_cortex/GSE157827_527209_GSM4775578/unlabeled_qc/GSE157827_527209_GSM4775578_whole_cortex.unlabeled_cells.0.0.tsv.gz": "f2d1e7700a5fc0a98662f5607277b036ff1cef12c260a51c916f248ccc173cfd",
@@ -275,6 +275,6 @@
   "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/seurat/GSE237718/whole_cortex/GSE237718_1180359_GSM7646164/unlabeled_qc/GSE237718_1180359_GSM7646164_whole_cortex.unlabeled_cells.0.0.tsv.gz": "3830e4406a745632899eb4872f92564437a883ba07d8414e76d89d3ef52fea24",
   "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/seurat/GSE237718/whole_cortex/GSE237718_1180360_GSM7646138/unlabeled_qc/GSE237718_1180360_GSM7646138_whole_cortex.unlabeled_cells.0.0.tsv.gz": "54d0cfc9bf77858a23b5194360557ceb8522b2322cdd9985a2669097cd3ca075",
   "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/seurat/GSE237718/whole_cortex/GSE237718_1180361_GSM7646116/unlabeled_qc/GSE237718_1180361_GSM7646116_whole_cortex.unlabeled_cells.0.0.tsv.gz": "542d2cd942176a27025493d21c7a81f4911346fc18825cb44e0d1526b65c2567",
-  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/rho_by_study.tsv": "4dad684b40befffb8f5b7ce13a7a162e4eac6327560f10cc3b70c431fcfae715"
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/homo_sapiens/confidence_qc/rho_by_study.tsv": "22826bf94c5b2d1dd660fd015079dcd5d15adbfb2acb7ec74d4f3d762e9c7133"
  }
 }
