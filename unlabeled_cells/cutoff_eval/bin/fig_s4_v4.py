@@ -8,8 +8,8 @@ Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, u
 the largest of the three), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
-boxes per classifier and cell set over studies (no per-study dots or lines). Asterisks beyond each box's whisker end, on the
-side away from zero, give the BH-adjusted p (column p_bh_samples) of the two-sided Wilcoxon signed-rank test of the
+boxes per classifier and cell set over studies (no per-study dots or lines). Asterisks in a row near the top of each axis, above each
+box (stacked vertically), give the BH-adjusted p (column p_bh_samples) of the two-sided Wilcoxon signed-rank test of the
 per-sample rho against 0, from ../confidence_qc/results/rho_significance.tsv (confidence_qc/bin/rho_significance.py):
 * < 0.05, ** < 0.01, *** < 0.001.
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
@@ -263,6 +263,7 @@ CQ_DV = json.load(open(INPUTS["cq_manifest"]))["data_version"]
 SIG = R("rho_sig").set_index(["organism", "method", "variant", "metric"]).p_bh_samples
 stars = lambda p: "***" if p < 0.001 else "**" if p < 0.01 else "*" if p < 0.05 else ""
 NSTAR = {}
+E_YTOP, E_MARK_Y = 1.02, 1.0  # headroom above the data (max |rho| < 0.75) for the marks
 gE = fig.add_gridspec(2, 4, left=0.13, right=0.99, top=1 - E_ROWS[0][0] / FH, bottom=1 - E_ROWS[1][1] / FH, wspace=0.12, hspace=5 / 25)
 axE = None
 for i, o in enumerate(ORGS):
@@ -279,17 +280,15 @@ for i, o in enumerate(ORGS):
                 b.set_facecolor(COL[m] if v == "labeled_unlabeled_run" else "white"); b.set_edgecolor(COL[m] if v != "labeled_unlabeled_run" else "black")
                 if v == "with_unlabeled":
                     b.set_hatch("////")
-            for x, v, (wlo, whi), med in zip(xs, VAR, zip(bp["whiskers"][::2], bp["whiskers"][1::2]), bp["medians"]):
+            for x, v in zip(xs, VAR):
                 s_ = stars(SIG.get((o, m, v, mt), np.nan))
                 NSTAR[s_] = NSTAR.get(s_, 0) + 1
                 if not s_: continue
-                neg = med.get_ydata()[0] < 0  # mark on the side away from zero
-                y = min(wlo.get_ydata().min(), whi.get_ydata().min()) - 0.07 if neg else max(wlo.get_ydata().max(), whi.get_ydata().max()) + 0.07
-                # star markers (not text) so three fit within one box spacing
-                ax.scatter(x + 0.2 * (np.arange(len(s_)) - (len(s_) - 1) / 2), np.full(len(s_), y), marker=(6, 2, 0), s=8,
-                           color="black", lw=0.8, zorder=5, clip_on=False)
+                # real asterisks stacked vertically (three side by side overlap the neighbouring box's marks at 10 pt),
+                # top-aligned at a fixed height above the data
+                ax.text(x, E_MARK_Y, "\n".join(s_), ha="center", va="top", fontsize=fs.TXT, color="black", linespacing=0.42, zorder=5)
         ax.set_xticks([]); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
-        ax.set_ylim(-0.75, 0.75); ax.set_yticks([-0.5, 0, 0.5])
+        ax.set_ylim(-0.75, E_YTOP); ax.set_yticks([-0.5, 0, 0.5])
         if i == 0:
             ax.set_title(mlab, fontsize=fs.TXT)
         if k == 0:

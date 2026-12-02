@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-02T13:18:09",
- "git_commit": "75e3d544152b50c76c5821f0d22725f4ae668910",
+ "timestamp": "2026-12-02T13:23:45",
+ "git_commit": "7c0556f32b2ef7c512df546102aa9f89276888f8",
  "data_version": {
   "confidence_qc (E)": {
    "homo_sapiens": {
@@ -45,9 +45,9 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
  },
  "output": "results/manuscript_figure/unlabeled_cutoff_v4.png",
- "output_sha256": "6c06b5149db4d8da8b8464921f559ae888072d37dcd98ad8b96834f6c85f4606",
+ "output_sha256": "4ea9e54f9de2f790645198a9f738deac4bf5a74a1c7efbca1db2fb9ec1381169",
  "layout_qa": {
-  "n_text": 99,
+  "n_text": 136,
   "width_mm": 183.0,
   "height_mm": 281.0,
   "failures": []
