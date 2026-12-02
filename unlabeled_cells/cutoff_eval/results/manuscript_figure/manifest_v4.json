@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-02T12:07:52",
- "git_commit": "33aeaa758de44237aac19d9a640bb180d3c5190e",
+ "timestamp": "2026-12-02T12:59:44",
+ "git_commit": "1a2028f27aa4502d602a32dd35d0a86593f26708",
  "data_version": {
   "confidence_qc (E)": {
    "homo_sapiens": {
@@ -43,8 +43,8 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
  },
- "output": "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/unlabeled_cutoff_v4.png",
- "output_sha256": "5f3251c3d1139b3141b760becfe871cfdf9ec4415d8e3feda38fc731589e804c",
+ "output": "results/manuscript_figure/unlabeled_cutoff_v4.png",
+ "output_sha256": "187bc17b349889f26f13233f20e305117c2e1cac8903e610a51d904f087f20bf",
  "layout_qa": {
   "n_text": 99,
   "width_mm": 183.0,

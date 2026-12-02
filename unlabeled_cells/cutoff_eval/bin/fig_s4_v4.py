@@ -7,7 +7,7 @@ per-study median over samples of the Spearman rho between top-class probability 
 genes, percent mitochondrial counts and the combined MAD distance (d_combined), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
-boxes per classifier and cell set over studies, a dot per study, thin grey lines joining a study's two cell sets.
+boxes per classifier and cell set over studies (no per-study dots or lines).
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -246,8 +246,7 @@ for k, (col, lab, logy) in enumerate((("total_counts", "UMI per cell", True), ("
         letter(ax, L["qc"])
 
 # E: per-study Spearman rho of top-class probability with each QC metric; one row per species, one column per metric.
-# Per classifier, two boxes: labeled cells only (classifier colour) and with author-unlabeled cells (hatched); a dot per
-# study (species marker as in C), thin grey lines join each study's two cell sets.
+# Per classifier, two boxes over studies: labeled cells only (classifier colour) and with author-unlabeled cells (hatched).
 L["rho"] = "E"
 VAR = {"labeled_unlabeled_run": "Labeled only", "with_unlabeled": "With unlabeled"}
 EMET = {"log1p_total_counts": "UMI", "log1p_n_genes": "Genes", "pct_mito": "% mito", "d_combined": "MAD distance"}
@@ -272,12 +271,6 @@ for i, o in enumerate(ORGS):
                 b.set_facecolor(COL[m] if v == "labeled_unlabeled_run" else "white"); b.set_edgecolor(COL[m] if v != "labeled_unlabeled_run" else "black")
                 if v == "with_unlabeled":
                     b.set_hatch("////")
-            jit = np.linspace(-0.2, 0.2, len(t)) if len(t) > 1 else np.zeros(1)
-            for jj, (st, r) in enumerate(t.iterrows()):
-                ax.plot([xs[0] + jit[jj], xs[1] + jit[jj]], r[list(VAR)].values, color="#888888", lw=0.5, zorder=3)
-            for v, x in zip(VAR, xs):
-                ax.scatter(x + jit, t[v].values, s=12, marker="D" if o == "homo_sapiens" else "o", color="#BBBBBB",
-                           edgecolor="black", lw=0.5, zorder=4)
         ax.set_xticks([]); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
         ax.set_ylim(-0.75, 0.75); ax.set_yticks([-0.5, 0, 0.5])
         if i == 0:
