@@ -1,6 +1,6 @@
 {
- "timestamp": "2026-12-02T14:46:10",
- "git_commit": "e6d5e3dfaaf68041875f952c5dbcb6faa417381d",
+ "timestamp": "2026-12-02T14:46:50",
+ "git_commit": "fa70c1b2318827b8859c9166e10e39e0808cabaf",
  "data_version": {
   "confidence_qc (E)": {
    "homo_sapiens": {
@@ -21,7 +21,7 @@
   "confidence_qc_manifest_timestamp": "2026-12-02T14:43:36",
   "other panels": "cutoff_eval and qc_mask_overlap results listed in inputs (sha256)"
  },
- "script_uncommitted_changes": true,
+ "script_uncommitted_changes": false,
  "inputs": {
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/roc.tsv": "91b26285291564cdc9a995f44df255e286a74f64e9c22bde334006464042e5e1",
   "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/s4_restricted/auc.tsv": "89c44a093c0e363b4f4b9b40fbdb86724e25215c37cc7e60a325f2fd2f5e94b3",
@@ -43,7 +43,7 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
  },
- "output": "results/manuscript_figure/unlabeled_cutoff_v4.png",
+ "output": "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/unlabeled_cutoff_v4.png",
  "output_sha256": "4d0507816296c3b772a22d3ad7a7ab0cd10a84bcc1e6c133dcaf196d3de68761",
  "layout_qa": {
   "n_text": 114,
