@@ -8,8 +8,9 @@ Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, u
 the largest of the three), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
-one point per study (median rho over its samples), filled for labeled cells only and open for with-unlabeled, in the
-classifier colour, jittered slightly by study; a short black tick marks the median over studies. No joining lines.
+drawn as D: per classifier (x groups, labelled under the bottom row), a white box for labeled cells only and a grey box
+for with-unlabeled, each over the studies' median rho (same box style as D), with one dot per study in D's study colour
+(dot area from the study's cells in that set, D's scale). No joining lines.
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -89,11 +90,11 @@ AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mea
 # panel letters in reading order: with --mad the MAD sweep sits next to the threshold curves as B
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
-# Layout in mm from the top: (top, bottom) of each row (mad_full: 4 mm lower than v3 for the third E legend entry)
-ROWS = [(47, 109), (133, 173)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
+# Layout in mm from the top: (top, bottom) of each row
+ROWS = [(43, 105), (129, 169)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 E_TOP = ROWS[-1][1] + 19  # panel E: two rows (human, mouse) of 4 metric axes below D
 E_ROWS = [(E_TOP, E_TOP + 25), (E_TOP + 30, E_TOP + 55)]
-FH = E_ROWS[-1][1] + 38
+FH = E_ROWS[-1][1] + 48  # room for E's classifier labels
 fig = plt.figure(figsize=(fs.FULL_W, FH * fs.MM))
 W, H = fig.get_size_inches()
 
@@ -264,15 +265,19 @@ for i, o in enumerate(ORGS):
         ax = fig.add_subplot(gE[i, k], sharey=axE); axE = axE or ax
         ax.axhline(0, color="#888888", lw=0.8, ls=":", zorder=0)
         for j, m in enumerate(METHODS):
-            t = RHO[(RHO.organism == o) & (RHO.method == m) & (RHO.metric == mt)].pivot(index="study", columns="variant", values="median_rho")
-            xs = [j * 2.6 + v for v in (0, 1)]
-            jit = np.linspace(-0.18, 0.18, len(t)) if len(t) > 1 else np.zeros(1)  # same offset per study in both cell sets
+            r_ = RHO[(RHO.organism == o) & (RHO.method == m) & (RHO.metric == mt)]
+            t = r_.pivot(index="study", columns="variant", values="median_rho").sort_index()
+            n = r_.pivot(index="study", columns="variant", values="n_cells").sort_index()
+            xs = [j * 2.6 + jj for jj in (0, 1)]
+            bp = ax.boxplot([t[v].dropna().values for v in VAR], positions=xs, widths=0.75, whis=(10, 90), showfliers=False, patch_artist=True,
+                            medianprops={"color": "black", "lw": 1.4}, boxprops={"lw": 0.8}, whiskerprops={"lw": 0.8}, capprops={"lw": 0.8})
+            for b, c in zip(bp["boxes"], (GRP["labeled"][0], GRP["author_unlabeled"][0])):  # D's white / grey
+                b.set_facecolor(c); b.set_alpha(0.9)
             for x, v in zip(xs, VAR):
-                filled = v == "labeled_unlabeled_run"
-                ax.scatter(x + jit, t[v].values, s=22, marker="o", facecolor=COL[m] if filled else "white", edgecolor=COL[m],
-                           lw=1.1, zorder=3)
-                ax.plot([x - 0.32, x + 0.32], [t[v].median()] * 2, color="black", lw=1.6, solid_capstyle="butt", zorder=4)
-        ax.set_xticks([]); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
+                ax.scatter(x + np.linspace(-0.18, 0.18, len(t)), t[v].values, s=dot_size(n[v].values), c=[SCOL[o][st] for st in t.index],
+                           edgecolor="black", lw=0.5, zorder=4)
+        ax.set_xticks([j * 2.6 + 0.5 for j in range(len(METHODS))], [NAME[m].replace(" ", "\n") for m in METHODS] if i == len(ORGS) - 1 else [])
+        ax.tick_params(axis="x", length=0); ax.set_xlim(-0.8, 6.8); ax.spines["bottom"].set_visible(False)
         ax.set_ylim(-0.75, 0.75); ax.set_yticks([-0.5, 0, 0.5])
         if i == 0:
             ax.set_title(mlab, fontsize=fs.TXT)
@@ -291,10 +296,8 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled ({L['qc']})"),
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"Unlabeled ({L['qc']})"),
-      Line2D([], [], ls="", marker="o", markerfacecolor="#555555", markeredgecolor="#555555", ms=6, label=f"Study, labeled only ({L['rho']})"),
-      Line2D([], [], ls="", marker="o", markerfacecolor="white", markeredgecolor="#555555", markeredgewidth=1.1, ms=6,
-             label=f"Study, with unlabeled ({L['rho']})"),
-      Line2D([], [], color="black", lw=1.6, label=f"Median over studies ({L['rho']})")]
+      Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label=f"Labeled only ({L['rho']})"),
+      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label=f"With unlabeled ({L['rho']})")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
 if a.mad:  # QC metrics of D join the classifier legend
@@ -302,11 +305,11 @@ if a.mad:  # QC metrics of D join the classifier legend
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
 fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25)
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
-           title=f"Dot area: nuclei in the group ({L['qc']})", frameon=False)
+           title=f"Dot area: nuclei in the group ({L['qc']}, {L['rho']})", frameon=False)
 hs = [Line2D([], [], marker="o", ls="", markerfacecolor=c, markeredgecolor="black", markeredgewidth=0.5, ms=7, label=f"{ABBR[o]} {st}")
       for o in ORGS for st, c in SCOL[o].items()]
 fig.legend(handles=hs, loc="lower center", ncol=4, bbox_to_anchor=(0.5, 13 / FH), handletextpad=0.2, columnspacing=0.8, labelspacing=0.3,
-           title=f"Study median ({L['qc']})", frameon=False)
+           title=f"Study median ({L['qc']}, {L['rho']})", frameon=False)
 
 qa = fs.save(fig, a.png, qa_json=f"{a.outdir}/layout_qa_{a.tag}.json")
 
