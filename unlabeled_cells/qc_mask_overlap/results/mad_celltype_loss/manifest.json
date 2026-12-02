@@ -1,12 +1,13 @@
 {
- "timestamp": "2026-12-02T14:49:00",
- "git_commit": "805047a9ed1d123210c7240ad7eba3dece085b80",
- "script_sha256": "6b011d211210efd7bbbfced34ade8d656d2b286d0191a517d6832faf24eb3b72",
+ "timestamp": "2026-12-02T14:52:17",
+ "git_commit": "0bd084c54feab389a38b8e419a78b71214f98e47",
+ "script_sha256": "34826179a6359c1815fc4dfaabd37b809622db8986efd555c38c834f6bab0861",
  "ks": [
   2.0,
   5.0
  ],
  "min_cells": 50,
+ "min_sample_cells": 10,
  "data_version": {
   "homo_sapiens": "02fdf4d3b8278a11f335425b1a205a01e18fc363971382eae959f95a1100e723",
   "mus_musculus": "63e75fbf5a6668aa5c3a3521ca38db4a44b5f254326f42b26d1fbdd178e571da"
@@ -39,6 +40,9 @@
  },
  "outputs": {
   "mad_celltype_loss_per_study.tsv": "b1841c1d464f6cb96192b31e7bd218e8167f0e7efb1fc6d6a1f6e59fb14a726a",
-  "mad_celltype_loss_summary.tsv": "1f34b95f18850322a6ac7f154b4d71802b706176702094411b004488cfc7a8f9"
+  "mad_celltype_loss_summary.tsv": "1f34b95f18850322a6ac7f154b4d71802b706176702094411b004488cfc7a8f9",
+  "mad_celltype_loss_per_sample.tsv": "5053094efcb9b4c081ada1b709a6b76708dfc2e3abfe4198ac9d7185d0e19110",
+  "mad_celltype_loss_per_sample_by_study.tsv": "3f670e369772a41e4674969bde8db439f0e8aa731aed3227e7f56dc45c669327",
+  "mad_celltype_loss_per_sample_summary.tsv": "17b2fdd5d1e6f90b23a3c0a466842b94d93ef4bff328c65652ede4c1dc057c64"
  }
 }
