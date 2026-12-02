@@ -3,8 +3,9 @@
 
 Run (manuscript figure): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/fig_s4_v4.py --mad_full
 Panel E reads ../confidence_qc/results/<organism>/confidence_qc/rho_by_study.tsv (confidence_qc/bin/confidence_qc.py):
-per-study median over samples of the Spearman rho between top-class probability and log1p UMI counts, log1p detected
-genes, percent mitochondrial counts and the combined MAD distance (d_combined), scope "all", for the labeled cells of
+per-study median over samples of the Spearman rho between top-class probability and the per-sample MAD distances of
+Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, upper side only) and combined (d_combined,
+the largest of the three), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
 boxes per classifier and cell set over studies (no per-study dots or lines).
@@ -245,11 +246,11 @@ for k, (col, lab, logy) in enumerate((("total_counts", "UMI per cell", True), ("
     if k == 0:
         letter(ax, L["qc"])
 
-# E: per-study Spearman rho of top-class probability with each QC metric; one row per species, one column per metric.
+# E: per-study Spearman rho of top-class probability with each MAD distance; one row per species, one column per distance.
 # Per classifier, two boxes over studies: labeled cells only (classifier colour) and with author-unlabeled cells (hatched).
 L["rho"] = "E"
 VAR = {"labeled_unlabeled_run": "Labeled only", "with_unlabeled": "With unlabeled"}
-EMET = {"log1p_total_counts": "UMI", "log1p_n_genes": "Genes", "pct_mito": "% mito", "d_combined": "MAD distance"}
+EMET = {"d_umi": "Counts distance", "d_genes": "Genes distance", "d_mito": "Mito distance", "d_combined": "Combined distance"}
 RHO = pd.concat(R(f"{o}/rho") for o in ORGS)
 RHO = RHO[(RHO.scope == "all") & RHO.variant.isin(VAR) & RHO.metric.isin(EMET)]
 for o in ORGS:  # same studies as the other panels
