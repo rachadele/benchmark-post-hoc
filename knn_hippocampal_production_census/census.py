@@ -9,14 +9,16 @@ neurons (family glutamatergic neuron) and the fraction of those whose class is
 "hippocampal neuron". Writes per_dataset.tsv, per_sample.tsv, manifest.json.
 Usage: census.py [--out DIR RUN_DIR...] (defaults: this folder, the batch-advance runs).
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import BATCH_ADVANCE  # noqa: E402  (config/paths.env)
 import csv, hashlib, json, os, re, sys
 from collections import defaultdict
 from datetime import datetime, timezone
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 RUNS = [
-    "/home/amaximo/batch_advance/sc_pipeline_canary/run_mm_20261019T212718Z",
-    "/home/amaximo/batch_advance/sc_pipeline/run_mm_20261020T175829Z",
+    f"{BATCH_ADVANCE}/sc_pipeline_canary/run_mm_20261019T212718Z",
+    f"{BATCH_ADVANCE}/sc_pipeline/run_mm_20261020T175829Z",
 ]
 HIPPO_CLASS = "hippocampal neuron"
 EXC_FAMILY = "glutamatergic neuron"

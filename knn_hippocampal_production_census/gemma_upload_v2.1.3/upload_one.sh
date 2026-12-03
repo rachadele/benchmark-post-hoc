@@ -1,9 +1,10 @@
 #!/bin/bash
 # Usage: upload_one.sh <GSE>. Mirrors LOAD_CTA of sc-annotation-pipeline v2.1.3 against production gemma-cli.
+source "$(dirname "${BASH_SOURCE[0]}")/../../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
 GSE=$1
-D=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_production_census/gemma_upload_v2.1.3
-R=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_production_census/rerun_v2.1.3/results/$GSE/predicted_celltypes
+D=${REPO_ROOT}/knn_hippocampal_production_census/gemma_upload_v2.1.3
+R=${REPO_ROOT}/knn_hippocampal_production_census/rerun_v2.1.3/results/$GSE/predicted_celltypes
 PROTOCOL="sc-pipeline-2.1.3-rf-census20240701-ref1710b1-n500-cutoff0"
 read -r -d '' DESC <<'X' || true
 Cell type annotations from sc-annotation-pipeline version 2.1.3; classifier: rf on scVI embeddings (reference and query normalized and embedded with scVI); CELLxGENE Census version: 2024-07-01; reference collections: A taxonomy of transcriptomic cell types across the isocortex and hippocampal formation | An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types; reference tag: 1710b1; subsample_ref: 500; cutoff: 0; repository: https://github.com/PavlidisLab/sc-annotation-pipeline

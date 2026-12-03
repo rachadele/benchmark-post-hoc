@@ -6,6 +6,8 @@ label for leaked cells, by study. QC metrics come from the scVI prediction files
 
 Usage: leakage_qc_figure.py [--plot_only] [results_dir] [out_dir]
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import json
@@ -28,7 +30,7 @@ LEAK, OTHER = "#E69F00", "#8C8C8C"
 STUDY_COLS = ["#0072B2", "#56B4E9", "#009E73", "#CC79A7", "#000000", "#D55E00"]
 
 RES = sys.argv[1] if len(sys.argv) > 1 else (
-    "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes/2024-07-01/mus_musculus/"
+    f"{NF_RESULTS}/census-map-fixes/2024-07-01/mus_musculus/"
     "100/dataset_id/SCT/gap_false/ref_100/cutoff_0")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.abspath(__file__))
 

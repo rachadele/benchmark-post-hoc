@@ -20,6 +20,8 @@ barcode); samples = number of MEX sample dirs in the input study path.
 
 Rerun: python compute_summary.py   (scanpyenv or any env with pandas)
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import glob, hashlib, json, os, re, datetime
 import pandas as pd
 
@@ -83,7 +85,7 @@ def pct(s):
 
 def input_dir(study):
     org = STUDIES[study]
-    base = ("/space/grp/rschwartz/rschwartz/get_gemma_data.nf/"
+    base = (f"{WORKSPACE}/get_gemma_data.nf/"
             + ("study_names_mouse.txt_author_true_process_samples_true" if org == "mouse"
                else "all_homo_sapiens_samples"))
     return os.path.join(base, "mex", study)

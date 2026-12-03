@@ -12,19 +12,21 @@ Cell totals are over all genes in each file.
 (b) GSE144136 Ex_* author clusters in the Gemma h5ads: per sample (cluster-sample pairs with >= 3 cells),
     then the mean over samples.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import SEAAD_H5AD, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob, os, json, hashlib, datetime
 import numpy as np, pandas as pd, h5py, anndata as ad, scipy.sparse as sp
 
 OUT = os.path.dirname(os.path.abspath(__file__))
-REFDIR = ("/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/"
+REFDIR = (f"{WORKSPACE}/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/"
           "ref_500/refs/scvi_integrated")
 CENSUS_REFS = {
     "SEA-AD DLPFC (Census, ref_500)": "Whole_Taxonomy_-_DLPFC:_Seattle_Alzheimer_s_Disease_Atlas_SEA-AD.h5ad",
     "SEA-AD MTG (Census, ref_500)": "Whole_Taxonomy_-_MTG:_Seattle_Alzheimer_s_Disease_Atlas_SEA-AD.h5ad",
     "whole cortex (Census, ref_500)": "whole_cortex.h5ad",
 }
-SEAAD = "/home/paul/nserc_pilots_2026-10-14/seaad_sst_loss_check/data/SEAAD_MTG_RNAseq_final-nuclei.2026-06-22.h5ad"
-Q_DIR = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE144136"
+SEAAD = SEAAD_H5AD
+Q_DIR = f"{WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE144136"
 
 MARKERS = ["TLE4", "TOX", "PCP4", "HTR2C", "RORB", "CUX2", "RASGRF2",  # Nagy layer markers
            "FEZF2", "POU3F1", "LRATD2", "SYT6", "FOXP2",  # non-IT

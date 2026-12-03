@@ -7,6 +7,8 @@ long table survey_long.tsv, draws fig_qc_annotation_survey.png and writes manife
 Cell values: "yes", "no", "not reported"; any other free text is mapped to "yes" (it states a
 method was used) and kept verbatim in the original_text column.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import MANUSCRIPT_DIR  # noqa: E402  (config/paths.env)
 import datetime
 import hashlib
 import json
@@ -24,7 +26,7 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.colors import ListedColormap  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
-MS = "/space/grp/rschwartz/rschwartz/sc-manuscript"
+MS = MANUSCRIPT_DIR
 SUPP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "survey_tables_source.md")  # tables as of sc-manuscript 0ccaa5a
 PROVENANCE = [f"{MS}/documents/survey_table_verification.tsv"]
 TABLES = {"S1": ("Human", "QC"), "S2": ("Mouse", "QC"),

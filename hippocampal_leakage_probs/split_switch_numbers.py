@@ -23,6 +23,8 @@ Numbers and recipes (each row names its source file relative to the run's gap_fa
 Also: top classifier per level and its margin (abstract: 'kNN performed best in mouse (0.88)').
 A third column set (matched) drops the three extra GSE199460.2 samples. Writes split_switch_numbers.tsv and manifest_split_switch_numbers.json next to this script.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import json
@@ -31,7 +33,7 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-ES = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf"
+ES = f"{WORKSPACE}/evaluation_summary.nf"
 RUNS = {"old": f"{ES}/2024-07-01/mus_musculus_census_map_fixes_treatment_fix/100/dataset_id/SCT/gap_false",
         "new": f"{ES}/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false",
         # sensitivity: new minus the three GSE199460.2 samples the old run lacked (make_matched_score_dir.py)

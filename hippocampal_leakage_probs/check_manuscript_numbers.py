@@ -4,16 +4,18 @@ at the printed precision, from the source files of evaluation_summary.nf 2024-07
 run, not _matched), the Figure 3 Spearman table and the reference_coverage rerun (reference_coverage/mouse_split_taxonomy),
 and that each printed string is present in manuscript.md or supplement.md. Prints one line per number; exits 1 on a miss.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import MANUSCRIPT_DIR, REPO_ROOT, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import sys
 
 import pandas as pd
 
-ES = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf"
+ES = f"{WORKSPACE}/evaluation_summary.nf"
 RUN = f"{ES}/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false"
 MOD = glob.glob(f"{RUN}/aggregated_models/*/files")[0]
-COV = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy"
-MS = "/space/grp/rschwartz/rschwartz/sc-manuscript"
+COV = f"{REPO_ROOT}/reference_coverage/mouse_split_taxonomy"
+MS = MANUSCRIPT_DIR
 TEXT = open(f"{MS}/manuscript.md").read() + open(f"{MS}/supplement.md").read()
 rd = lambda p: pd.read_csv(p, sep="\t")
 f3 = lambda x: f"{x:.3f}"

@@ -17,6 +17,8 @@ share of each author subclass's cells sent to each raw label; then mean over sam
 
 Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python it5n_all_types.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / "lib"))
+from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)
 import hashlib
 import json
 import sys
@@ -27,7 +29,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-PILOT = Path("/cosmos/data/nextflow-eval-pipeline/results/fine_type_pilot_2026-11-09")
+PILOT = Path(f"{NF_RESULTS}/fine_type_pilot_2026-11-09")
 sys.path.insert(0, str(PILOT / "scripts"))
 from analyze import METHODS, PAPER, REFS, root  # noqa: E402
 

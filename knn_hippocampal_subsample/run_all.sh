@@ -1,9 +1,10 @@
 #!/usr/bin/env bash
 # Four released-v2.1.2 runs (knn/rf x subsample_ref 100/500) plus a knn n=100 run with pre-2211947 per-census-cell_type subsampling.
 # Local mex input (no Gemma), use_gemma/upload_gemma false, fresh launch/work/outdir per run. Run in tmux session knn_hippo_quick.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -uo pipefail
-O=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_subsample
-W=/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-v212
+O=${REPO_ROOT}/knn_hippocampal_subsample
+W=${WORKSPACE}/sc-annotation-pipeline-v212
 run() { # name pipeline_dir classifier n
   local name=$1 P=$2 clf=$3 n=$4 D=$O/runs/$1
   mkdir -p $D && cd $D

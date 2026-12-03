@@ -5,15 +5,16 @@
 # Steps: move the stale .rds aside (sha256 kept), predict Seurat x whole_cortex only (annotation-benchmark worktree
 # seurat-only-rerun: --skip_scvi --only_refs whole_cortex; references from the knn-and-ma-et-al cache), then score at
 # the eight paper cutoffs with the census map the human summary used. Splicing into the old results tree is a separate step.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
-CODE=/space/grp/rschwartz/rschwartz/annotation-benchmark-seurat-only
-O=/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-hs-seurat-ref500-2026-11-06
-W=/cosmos/data/nextflow-eval-pipeline-work/annotation-benchmark-hs-seurat-ref500-2026-11-06
-C=/cosmos/data/nextflow-eval-pipeline/results/cache/refs_seurat/knn-and-ma-et-al/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/SCT/dims_50/feat_2000/batch_true
-REFS=/cosmos/data/nextflow-eval-pipeline/results/cache/refs/knn-and-ma-et-al/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs
-MAP=/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/census_map_human.HEAD_852f62e5.tsv
-META=/space/grp/rschwartz/rschwartz/annotation-benchmark/meta
-L=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/logs
+CODE=${WORKSPACE}/annotation-benchmark-seurat-only
+O=${NF_RESULTS}/annotation-benchmark-hs-seurat-ref500-2026-11-06
+W=${NF_WORK}/annotation-benchmark-hs-seurat-ref500-2026-11-06
+C=${NF_RESULTS}/cache/refs_seurat/knn-and-ma-et-al/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/SCT/dims_50/feat_2000/batch_true
+REFS=${NF_RESULTS}/cache/refs/knn-and-ma-et-al/homo_sapiens/2024-07-01/brain/dataset_id/sub_500/refs
+MAP=${WORKSPACE}/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/census_map_human.HEAD_852f62e5.tsv
+META=${WORKSPACE}/annotation-benchmark/meta
+L=${REPO_ROOT}/hippocampal_leakage_probs/logs
 B=$O/stale_backup
 mkdir -p $W/predict $W/score $B
 if [ -e "$C/whole_cortex.rds" ] && [ ! -e "$B/.rds_moved" ]; then

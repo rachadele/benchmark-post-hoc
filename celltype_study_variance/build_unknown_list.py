@@ -5,12 +5,14 @@ Rows of the three relabelled human studies point at the relabel rescore predicti
 (same sample x reference x size x classifier, cutoff 0); every other row is unchanged.
 sha256 is recomputed for swapped rows. Also lists relabel files with no row in the old list.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import concurrent.futures as cf, glob, hashlib, os, sys
 import pandas as pd
-OLD_SRC = ("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/combined_orgs/split_taxonomy/"
+OLD_SRC = (f"{WORKSPACE}/evaluation_summary.nf/combined_orgs/split_taxonomy/"
            "unknown_fraction/unknown_fraction_counts.tsv.gz")
-OLD = "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/"
-NEW = "/cosmos/data/nextflow-eval-pipeline/results/relabel-author-markers-2026-11-20/gap_false/"
+OLD = f"{NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/"
+NEW = f"{NF_RESULTS}/relabel-author-markers-2026-11-20/gap_false/"
 AFF = {"GSE144136", "GSE174332", "GSE180928.1"}
 HERE = os.path.dirname(os.path.abspath(__file__))
 def sha(p):

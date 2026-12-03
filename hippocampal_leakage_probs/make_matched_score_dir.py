@@ -7,10 +7,12 @@ have. They raise the mouse study random-effect SD from 0.556 to 1.28, which woul
 This builds score_split_allcutoffs_matched/: real directories down to each query's label_transfer_metrics/ (ADD_PARAMS
 walks with os.walk, which does not follow directory links), symlinked files, params.yaml copied. Nothing is rescored.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)
 import os
 import shutil
 
-R = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
+R = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
 SRC, DST = f"{R}/score_split_allcutoffs", f"{R}/score_split_allcutoffs_matched"
 DROP = {"GSE199460.2_1161378_EAE1_CD31", "GSE199460.2_1161380_EAE2_CD31", "GSE199460.2_1161382_CTL1_CD31"}
 assert not os.path.exists(DST), f"{DST} exists; not overwriting"

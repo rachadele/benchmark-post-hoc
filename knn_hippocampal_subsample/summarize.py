@@ -2,12 +2,14 @@
 """Summarize the knn/rf x subsample_ref runs on GSE124952.
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python summarize.py
 Writes summary.tsv (overall), per_sample.tsv, ref_counts.tsv, manifest.json in this folder."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import glob, os, json, hashlib, datetime
 import pandas as pd, anndata as ad
 from sklearn.metrics import f1_score
 
 O = os.path.dirname(os.path.abspath(__file__))
-B = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
+B = f"{WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 AUTHOR = f"{B}/cell_type_assignments/GSE124952.celltypes.tsv"
 # author label -> pipeline family vocabulary (relabel table annotation-benchmark/meta/relabel_mus_musculus/GSE124952_relabel.tsv,
 # then the family column of assets/rename_cells_mus_musculus.tsv)

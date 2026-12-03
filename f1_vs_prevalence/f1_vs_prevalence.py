@@ -15,6 +15,8 @@ Predictors per type:
 Variants: all (pooled classifiers), each classifier, and for mouse no_seurat50 (Seurat at 50 reference cells dropped).
 Outputs: celltype_f1_predictors.tsv, spearman.tsv, fig_f1_vs_prevalence.png, fig_layout_qa.json, manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import datetime, glob, hashlib, json, os, sys
 import numpy as np
 import pandas as pd
@@ -22,7 +24,7 @@ from scipy.stats import spearmanr
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BPH = os.path.dirname(HERE)
-ROOT = "/space/grp/rschwartz/rschwartz"
+ROOT = WORKSPACE
 ESN = f"{ROOT}/evaluation_summary.nf/2024-07-01"
 AB = f"{ROOT}/annotation-benchmark"
 LR = "100/dataset_id/SCT/gap_false{}/aggregated_results/files/label_results.tsv.gz"

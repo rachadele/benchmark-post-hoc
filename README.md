@@ -18,3 +18,7 @@ Each folder holds one analysis of the annotation benchmark results, with its scr
 ## Software environment
 
 Create the R env with `CONDA_CHANNEL_PRIORITY=strict conda env create -f envs/r-manuscript.yml` (conda-forge and bioconda only, R 4.3.3) or rebuild it exactly with `conda create -n r-manuscript --file envs/r-manuscript.lock.txt`; create the Python env with `conda env create -f envs/scanpyenv.yml`.
+
+## Paths
+
+We moved every absolute path out of the scripts into `config/paths.env` (WORKSPACE, MANUSCRIPT_DIR, NF_RESULTS, NF_WORK, CONDA_ENVS, and two inputs held outside the workspace). An environment variable with the same name overrides the file. Python scripts read it through `lib/bph_paths.py`, shell scripts through `config/load_paths.sh`, and the Nextflow configs read WORKSPACE from the environment. Paths inside this repository resolve from the repository root. The defaults point to the lab server locations as of December 2026. To run elsewhere, export the keys, for example `WORKSPACE=/data/repos MANUSCRIPT_DIR=/tmp/ms python plot_figures.py fig3`.

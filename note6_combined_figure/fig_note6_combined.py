@@ -14,6 +14,8 @@ Writes the PNG given by --png (default at ref 100: sc-manuscript/assets/images/d
 <out_dir>/fig_note6_combined.png) and manifest.json in --out_dir (default here). --ref_size N reads ranking rows with
 subsample_ref N and absent_type_destinations/ref<N>/destinations.tsv.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import MANUSCRIPT_DIR  # noqa: E402  (config/paths.env)
 import argparse, hashlib, json, sys
 from datetime import datetime
 from pathlib import Path
@@ -33,7 +35,7 @@ from matplotlib.patches import Patch  # noqa: E402
 RANK_HS = BPH / "reference_coverage/ranking.tsv"
 RANK_MM = BPH / "reference_coverage/mouse_split_taxonomy/ranking.tsv"
 DEST = BPH / "absent_type_destinations/destinations.tsv"
-DEFAULT_PNG = Path("/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS5_combined.png")
+DEFAULT_PNG = Path(f"{MANUSCRIPT_DIR}/assets/images/drafts/figS5_combined.png")
 DATA_VERSION = ("census 2024-07-01; subclass, 100 reference cells per type, threshold 0; human "
                 "homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy")
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]

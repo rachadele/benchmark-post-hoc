@@ -28,6 +28,8 @@ Text >= 10 pt, axis titles >= 12 pt, panel letters 14 pt; check_layout() checks 
 blocks export on failure. Writes fig_s5_leakage.png, fig_s5_values.tsv (every number the text quotes),
 fig_s5_layout_qa.json and manifest_fig_s5.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import MANUSCRIPT_DIR  # noqa: E402  (config/paths.env)
 import hashlib
 import json
 import os
@@ -46,7 +48,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.dirname(HERE))
 with mpl.rc_context():  # colours only; this script keeps its own rcParams
     from figstyle import PALETTE, PALETTE_TSV
-OUT_MS = "/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/three_classifier/mouse_hippocampal_leakage.png"
+OUT_MS = f"{MANUSCRIPT_DIR}/assets/images/three_classifier/mouse_hippocampal_leakage.png"
 EXCLUDE = {"GSE185454", "GSE247339.1", "GSE214244.1"}
 SCOPE = "Note 7 as computed (no GSE214244.1)"
 WC = "whole_cortex"

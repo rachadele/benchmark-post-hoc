@@ -15,6 +15,8 @@ plot     Draws fig_absent_type_destinations.png from destinations.tsv and the co
 Human: homo_sapiens_three_classifier_cmc_only, predictions of knn-and-ma-et-al. Mouse: mus_musculus_split_taxonomy,
 predictions of annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs. Writes manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, REPO_ROOT, WORKSPACE  # noqa: E402  (config/paths.env)
 import argparse, hashlib, json, sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -24,10 +26,10 @@ import numpy as np
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path("/space/grp/rschwartz/rschwartz")
+ROOT = Path(WORKSPACE)
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
-RC = ROOT / "benchmark-post-hoc/reference_coverage"
-RES = Path("/cosmos/data/nextflow-eval-pipeline/results")
+RC = Path(REPO_ROOT) / "reference_coverage"
+RES = Path(NF_RESULTS)
 
 
 def orgs(ref="100"):

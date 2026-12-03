@@ -6,6 +6,8 @@ B (human), C (mouse): per-cell-type difference in mean per-sample F1 (control mi
    tested study x group x cell type; colour strips give each cell type's palette colour (its own, else
    its class's, else its family's, from the census maps), columns ordered by family then class.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json, os, sys, subprocess, datetime
 import numpy as np, pandas as pd
 
@@ -94,7 +96,7 @@ fig.text(0.96, MMH(352), "not tested: < 3 samples per group\nns: BH-adjusted p â
          fontsize=fs.TXT)
 
 # panels B (human) and C (mouse): mean F1 difference per study x group x cell type
-META = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta"
+META = f"{WORKSPACE}/annotation-benchmark/meta"
 MAPS = {"human": f"{META}/census_map_human.tsv", "mouse": f"{META}/census_map_mouse_author.tsv"}
 NOT_TESTED = "#BFBFBF"
 GLOBAL_ONLY = "#404040"  # strip colour for labels with no subclass/class/family (e.g. "Neuron")

@@ -13,6 +13,8 @@ Writes to this script's folder:
   compare_f1_summary.tsv     mean macro F1 and mean differences by key x method x reference size x cutoff
   manifest_compare_f1.json
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import json
@@ -21,8 +23,8 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-OLD = "/space/grp/rschwartz/rschwartz/evaluation_summary_results_keep/mouse_census_map_fixes/label_results.tsv.gz"
-NEW = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
+OLD = f"{WORKSPACE}/evaluation_summary_results_keep/mouse_census_map_fixes/label_results.tsv.gz"
+NEW = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
 SIZES, CUTOFFS = (50, 100, 500), (0, 0.5)
 K = ["query", "reference", "method", "subsample_ref", "cutoff", "key"]

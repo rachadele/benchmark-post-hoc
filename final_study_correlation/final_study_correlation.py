@@ -8,6 +8,8 @@ Same two measures as ../psychencode_cohort_correlation:
 
 Usage: final_study_correlation.py [results_dir] [out_dir]
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import itertools
@@ -26,7 +28,7 @@ from scipy.stats import spearmanr
 plt.rcParams.update({"font.size": 16, "axes.titlesize": 18, "xtick.labelsize": 13, "ytick.labelsize": 13})
 
 RES = sys.argv[1] if len(sys.argv) > 1 else (
-    "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/"
+    f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/"
     "homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.abspath(__file__))
 

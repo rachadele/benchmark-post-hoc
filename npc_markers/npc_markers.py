@@ -9,6 +9,8 @@ calls for author Neural stem cell (= NPC) at threshold 0, all classifiers, refer
 Also precision and recall of Neural stem cell per configuration (precision_recall.tsv) and author labels of false positives
 (false_positives.tsv). Writes markers.tsv, predictions.tsv, precision_recall.tsv, false_positives.tsv, manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob, hashlib, json
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -16,10 +18,10 @@ from pathlib import Path
 import anndata as ad, numpy as np, pandas as pd
 
 HERE = Path(__file__).resolve().parent
-Q = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad"
-REF = ("/cosmos/data/nextflow-eval-pipeline/results/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/"
+Q = f"{WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad"
+REF = (f"{NF_RESULTS}/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/"
        "sub_500/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.h5ad")
-PRED = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs"
+PRED = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs"
 GENES = ["Dcx", "Sox11", "Dlx2", "Mki67", "Top2a", "Ascl1", "Egfr", "Sox2", "Nes", "Hopx", "Eomes", "Prox1", "Neurod1",
          "Aqp4", "Gfap", "Aldh1l1"]
 

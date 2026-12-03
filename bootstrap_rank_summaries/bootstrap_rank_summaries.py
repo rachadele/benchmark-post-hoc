@@ -29,6 +29,8 @@ configuration, gap, rank of the species' overall top configuration), per_species
 pairwise Spearman correlation of per-study configuration rankings), missing_type_coverage.tsv (proportion of query cells in
 author types each reference lacks), manifest.json
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import REPO_ROOT, WORKSPACE  # noqa: E402  (config/paths.env)
 import argparse, hashlib, json, sys
 from datetime import datetime
 from pathlib import Path
@@ -37,9 +39,9 @@ import numpy as np
 import pandas as pd
 from scipy.stats import rankdata, spearmanr
 
-ROOT = Path("/space/grp/rschwartz/rschwartz")
+ROOT = Path(WORKSPACE)
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
-BPH = ROOT / "benchmark-post-hoc"
+BPH = Path(REPO_ROOT)
 # pre-relabel results used by the manuscript (not homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20)
 ORGS = {
     "homo_sapiens": (SUMMARY / "homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false",

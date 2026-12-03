@@ -1,7 +1,8 @@
 #!/bin/bash
 # Downloads WHB ABC atlas metadata (no expression matrices). Sizes/md5 from manifest 20241115.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 B=https://allen-brain-cell-atlas.s3.us-west-2.amazonaws.com
-D=/space/grp/rschwartz/rschwartz/unfiltered-nuclei-celltype-loss/data/taxonomy/whb_abc
+D=${WORKSPACE}/unfiltered-nuclei-celltype-loss/data/taxonomy/whb_abc
 cd $D
 L="WHB-taxonomy/20240330/cluster.csv:84820:c5648d1c646f64c590ff9c9dac53e17b
 WHB-taxonomy/20240330/cluster_annotation_term.csv:546616:2533ac1498b35a1ce386a3d97137e9c3

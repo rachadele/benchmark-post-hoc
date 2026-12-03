@@ -16,6 +16,8 @@ Writes to this script's folder:
   leakage_vs_f1.tsv/.png     leakage against the true family's F1 (both families), family macro F1 (cortical studies), GSE247339.1 neuron calls
   manifest.json              sha256 of inputs, row counts
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import json
@@ -29,8 +31,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
-SPLIT_MAP = "/space/grp/rschwartz/rschwartz/annotation-benchmark-split/meta/census_map_mouse_author.tsv"
+ROOT = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
+SPLIT_MAP = f"{WORKSPACE}/annotation-benchmark-split/meta/census_map_mouse_author.tsv"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
 SIZES = [50, 100, 500]
 CUTOFFS = [0, 0.5]

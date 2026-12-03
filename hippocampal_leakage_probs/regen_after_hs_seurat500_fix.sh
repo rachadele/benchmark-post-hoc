@@ -3,10 +3,11 @@
 # fix_hs_seurat_ref500.sh, splice_hs_seurat_ref500.sh, evaluation_summary.nf human rerun). Mirrors
 # regen_after_seurat50_fix.sh. Mouse-only producers (opc_precision_recall, microglia_precision_recall) and ref_100-only
 # producers (absent_type_destinations, absent_type_assignments, note6) are unaffected.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
-B=/space/grp/rschwartz/rschwartz/benchmark-post-hoc
-ES=/space/grp/rschwartz/rschwartz/evaluation_summary.nf
-PY="env PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python"
+B=${REPO_ROOT}
+ES=${WORKSPACE}/evaluation_summary.nf
+PY="env PYTHONNOUSERSITE=1 ${CONDA_ENVS}/scanpyenv/bin/python"
 U=$ES/combined_orgs/split_taxonomy/unknown_fraction
 cp -a $U/unknown_fraction_counts.tsv.gz $U/unknown_fraction_counts.stale_hs_seurat_ref500_2026-11-06.tsv.gz
 echo "=== unknown_fraction extract $(date -Is)"; (cd $ES && $PY bin/standalone/plot_unknown_fraction_cutoff.py extract && $PY bin/standalone/plot_unknown_fraction_cutoff.py plot)
@@ -19,5 +20,5 @@ echo "=== deep_nonit_mislabel $(date -Is)"; (cd $B/deep_nonit_mislabel && $PY de
 echo "=== final_study_correlation $(date -Is)"; (cd $B/final_study_correlation && $PY final_study_correlation.py && $PY celltype_by_study.py)
 echo "=== reference_coverage $(date -Is)"; (cd $B/reference_coverage && $PY reference_coverage.py)
 echo "=== study_level_values $(date -Is)"; (cd $B/study_level_audit && $PY study_level_values.py && $PY build_audit.py)
-echo "=== figures $(date -Is)"; bash /space/grp/rschwartz/rschwartz/sc-manuscript/scripts/make_figures.sh fig1 fig2 fig3 figS3 figS5
+echo "=== figures $(date -Is)"; bash ${MANUSCRIPT_DIR}/scripts/make_figures.sh fig1 fig2 fig3 figS3 figS5
 echo "REGEN_DONE $(date -Is)"

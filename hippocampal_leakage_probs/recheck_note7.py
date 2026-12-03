@@ -19,6 +19,8 @@ Writes to --out_dir (default this script's folder; --ref_size sets the reference
                               reference, with denominators (Figure S5A)
   manifest_note7.json
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import json
@@ -28,10 +30,10 @@ from datetime import datetime, timezone
 import numpy as np
 import pandas as pd
 
-NEW = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
-OLD = ("/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes/2024-07-01/mus_musculus/100/dataset_id/SCT/"
+NEW = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
+OLD = (f"{NF_RESULTS}/census-map-fixes/2024-07-01/mus_musculus/100/dataset_id/SCT/"
        "gap_false/ref_{ref}/cutoff_0")
-MAP = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv"
+MAP = f"{WORKSPACE}/annotation-benchmark/meta/census_map_mouse_author.tsv"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
 HIPPO_STUDIES = {"GSE185454", "GSE247339.1"}
 NOTE7_EXTRA = "GSE214244.1"

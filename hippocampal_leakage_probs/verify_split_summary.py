@@ -13,6 +13,8 @@ Writes to this script's folder:
   verify_split_cutoffs.tsv    check 4 table
   manifest_verify_split.json
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib
 import json
 import os
@@ -20,11 +22,11 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-ES = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01"
+ES = f"{WORKSPACE}/evaluation_summary.nf/2024-07-01"
 TAIL = "100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz"
 NEW = f"{ES}/mus_musculus_split_taxonomy/{TAIL}"
 MATCHED = f"{ES}/mus_musculus_split_taxonomy_matched/{TAIL}"
-OLD = "/space/grp/rschwartz/rschwartz/evaluation_summary_results_keep/mouse_census_map_fixes/label_results.tsv.gz"
+OLD = f"{WORKSPACE}/evaluation_summary_results_keep/mouse_census_map_fixes/label_results.tsv.gz"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
 CTX, HIP = "Cortical glutamatergic", "Hippocampal glutamatergic"
 K = ["query", "reference", "method", "subsample_ref", "cutoff", "key"]

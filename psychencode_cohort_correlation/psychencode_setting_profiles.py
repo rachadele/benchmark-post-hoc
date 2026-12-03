@@ -8,6 +8,8 @@ are then correlated between studies. Writes stats and one figure.
 
 Usage: psychencode_setting_profiles.py [results_dir] [out_dir]
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import itertools
@@ -24,7 +26,7 @@ import pandas as pd
 from scipy.stats import spearmanr
 
 RES = sys.argv[1] if len(sys.argv) > 1 else (
-    "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/"
+    f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/"
     "homo_sapiens_three_classifier/100/dataset_id/SCT/gap_false/params_added")
 OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.abspath(__file__))
 
