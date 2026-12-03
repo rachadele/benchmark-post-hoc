@@ -33,3 +33,6 @@ knn_hippocampal_subsample/pipeline_celltype_subsample/
 *multiqc*.html
 */gemma_inventory/raw/
 */gemma_check/raw*/
+# rotated logs and editor backups
+*.log.[0-9]*
+*.bak_*
