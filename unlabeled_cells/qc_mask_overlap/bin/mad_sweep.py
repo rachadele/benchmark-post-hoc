@@ -30,6 +30,9 @@ are negative below the median); 100 log-spaced k from 10 to past the largest fin
 and the curve reaches (0, 0); plus the "default" rows), mad_auc.tsv (rank AUC, the same statistic as in mad_sweep/, and
 auc_trapezoid, the area under each study's dense curve as a check), mad_sweep_summary.tsv and manifest.json.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, glob, os, subprocess, json, hashlib, datetime
 from studies import add_organism_args, resolve
 import scipy.io, pandas as pd, numpy as np
@@ -41,7 +44,7 @@ METRICS = ["umi", "genes", "mito", "resid", "combined"]
 FPR_REF = 0.27  # median labeled-cell FPR at each study's Youden-optimal confidence threshold (Supplementary Note 5)
 FIG_S4_EXCLUDE = {"GSE180670"}  # human study with unlabeled cells that Figure S4 does not use (not in the eval-pipeline run)
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
+PIPE = paths.SC_PIPELINE_DIR
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", help="default: results/<organism>/mad_sweep (mad_sweep_full with --full_roc)")

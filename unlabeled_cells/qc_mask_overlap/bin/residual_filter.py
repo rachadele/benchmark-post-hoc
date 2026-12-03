@@ -20,6 +20,9 @@ Writes results/residual_filter/: validation.tsv, auc_per_study.tsv, auc_summary.
 youden_summary.tsv, residual_only_per_study.tsv, residual_only_summary.tsv, celltype_per_study.tsv,
 celltype_summary.tsv, manifest.json.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import ast, datetime, hashlib, json, subprocess
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -49,7 +52,7 @@ MIN_CELLS = ast.literal_eval(_const["MIN_CELLS"])
 NMADS = ast.literal_eval(next(n.value for n in ast.parse((BIN / "qc_counts_local.py").read_text()).body
                               if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "NMADS"))
 K = NMADS["counts"]
-META = Path("/space/grp/rschwartz/rschwartz/annotation-benchmark/meta")
+META = Path(f"{paths.WORKSPACE}/annotation-benchmark/meta")
 CMAP = {"homo_sapiens": META / "census_map_human.tsv", "mus_musculus": META / "census_map_mouse_author.tsv"}
 import sys; sys.path.insert(0, str(BIN))
 from studies import ORGANISMS  # noqa: E402

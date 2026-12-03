@@ -9,10 +9,13 @@ Also adds, for GSE247339, labeled cells per sample in the Gemma CTA saved before
 Writes results/paper_counts/split_sample_composition.tsv (one row per sample),
 split_group_counts.tsv (labeled cells per study x region x time point) and split_manifest.json.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, os, json, hashlib, datetime, subprocess
 import pandas as pd
 
-G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
+G = f"{paths.WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
 STUDIES = ["GSE124952", "GSE181021.2", "GSE185454", "GSE199460.2", "GSE214244.1", "GSE247339.1", "GSE247339.2"]
 KEEP = ["region", "BioSource", "age", "time point", "treatment", "genotype", "disease", "cell type"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -24,7 +27,7 @@ OUT = args.outdir
 os.makedirs(OUT, exist_ok=True)
 QC = args.qc
 # Gemma CTA files saved before the GSE247339 author ground truth replaced them on 2026-09-02
-BACKUP = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments"
+BACKUP = f"{paths.WORKSPACE}/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments"
 
 def sha(p):
     return hashlib.sha256(open(p, "rb").read()).hexdigest()

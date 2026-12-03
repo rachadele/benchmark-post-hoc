@@ -8,9 +8,12 @@ iqr_outlier (outside [Q1 - k IQR, Q3 + k IQR], k = value, per sample); gt_top_pc
 computable: yes if it can be evaluated from Gemma count matrices; otherwise the reason.
 Run: python3 -I bin/curate_paper_thresholds.py assets/paper_qc_thresholds.tsv
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import csv, hashlib, re, subprocess, sys
-Z = "/space/grp/rschwartz/rschwartz/zotero_pdfs"
-PT = "/home/rschwartz/anaconda3/envs/r4.3/bin/pdftotext"
+Z = f"{paths.WORKSPACE}/zotero_pdfs"
+PT = f"{paths.CONDA_ENVS}/r4.3/bin/pdftotext"
 PDF = {
  "lau": "54NU4D6R/Lau et al. - 2020 - Single-nucleus transcriptome analysis reveals dysr.pdf",
  "laro_si": "5I4PC6CM/pnas.2025813118.sapp.pdf",

@@ -12,22 +12,25 @@ thresholds of the rebuilt metrics (mean over queries; rebuilt_dir in results/<or
 at threshold 0 is given for comparison. Writes optimal_threshold.tsv and manifest_optimal_threshold.json to --outdir and the
 figure to --png.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, datetime, glob, hashlib, json, os, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, pandas as pd
 
-BPH = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc"
+BPH = f"{paths.WORKSPACE}/benchmark-post-hoc"
 sys.path.insert(0, BPH)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PER_CELL = {"mus_musculus": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25",
-            "homo_sapiens": "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0"}
+PER_CELL = {"mus_musculus": f"{paths.NF_RESULTS}/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25",
+            "homo_sapiens": f"{paths.NF_RESULTS}/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0"}
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
-ap.add_argument("--png", default="/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/optimal_threshold.png")
+ap.add_argument("--png", default=f"{paths.WORKSPACE}/sc-manuscript/assets/images/drafts/optimal_threshold.png")
 a = ap.parse_args()
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
 ORGS = {"homo_sapiens": "Human", "mus_musculus": "Mouse"}

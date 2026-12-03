@@ -11,14 +11,17 @@ cutoff_tradeoff/manifest.json) it writes f1_by_threshold.tsv (mean subclass macr
 in cutoff_tradeoff.py) and f1_change_vs_all_studies.tsv (difference from cutoff_tradeoff.tsv, which uses every study).
 Outputs and manifest.json go to results/<organism>/s4_restricted/.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, datetime, glob, hashlib, json, os, subprocess
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np, pandas as pd
 from scipy.stats import rankdata
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PER_CELL = {"mus_musculus": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25",
-            "homo_sapiens": "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0"}
+PER_CELL = {"mus_musculus": f"{paths.NF_RESULTS}/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25",
+            "homo_sapiens": f"{paths.NF_RESULTS}/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0"}
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--organism", required=True)

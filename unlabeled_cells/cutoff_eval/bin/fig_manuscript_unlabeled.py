@@ -12,13 +12,16 @@ Mouse: census-map-fixes_with_unlabeled_test runs rescored under the split glutam
 human_unlabeled_ratio_native run restricted to the paper's query studies (human_unlabeled_paper_studies).
 --qc picks the QC comparison: auc (2 x 2 layout, A-D), dots (option 1), bins (option 2), both (option 3); the options put
 A-C in the top row and the QC panels below. Colours from benchmark-post-hoc/manuscript_palette.tsv; style and layout QA
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 from benchmark-post-hoc/figstyle.py. Writes --png, <outdir>/layout_qa<suffix>.json, note_numbers<suffix>.tsv (every number
 the supplementary note quotes) and manifest<suffix>.json, with suffix "" for --qc auc and "_<qc>" otherwise.
 """
 import argparse, datetime, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
 
-BPH = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc"
+BPH = f"{paths.WORKSPACE}/benchmark-post-hoc"
 sys.path.insert(0, BPH)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
@@ -43,7 +46,7 @@ FILES = {"roc": "confidence_distribution/confidence_roc.tsv", "conf": "confidenc
          "bins": "unknown_by_qc_bin/unknown_by_qc_bin.tsv", "bsum": "unknown_by_qc_bin/unknown_by_qc_bin_summary.tsv"}
 INPUTS = {f"{o}/{k}": f"{ROOT}/results/{o}/{v}" for o in ORGS for k, v in FILES.items()}
 for o in ORGS:
-    INPUTS[f"{o}/qcstudy"] = f"/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/{o}/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv"
+    INPUTS[f"{o}/qcstudy"] = f"{paths.REPO_STR}/qc_mask_overlap/results/{o}/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv"
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 D = {o: {k: pd.read_csv(INPUTS[f"{o}/{k}"], sep="\t") for k in list(FILES) + ["qcstudy"]} for o in ORGS}
 if args.qc == "v2":  # per-cell QC of the native-ratio queries (bin/qc_distribution.py)

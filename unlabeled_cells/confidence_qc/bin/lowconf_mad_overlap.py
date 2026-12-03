@@ -25,6 +25,9 @@ studies; written to lowconf_mad_overlap_threshold_free_{by_sample,by_study,summa
 Writes results/<organism>/confidence_qc/lowconf_mad_overlap_by_sample.tsv, _by_study.tsv, _summary.tsv and
 results/lowconf_mad_overlap_manifest.json (sha256, data_version, timestamp, git commit).
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import datetime, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
 from scipy.stats import mannwhitneyu
@@ -34,7 +37,7 @@ from sources import ORG, METHODS, pred_files  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = f"{ROOT}/results"
-QCC = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/{org}/qc_counts/{study}_cell_flags.tsv.gz"
+QCC = paths.REPO_STR + "/qc_mask_overlap/results/{org}/qc_counts/{study}_cell_flags.tsv.gz"
 MIN_CELLS = 20  # as confidence_qc.py
 MIN_MASKED = 5  # threshold-free metrics need at least this many masked cells per sample
 THRESH = [0.5, 0.75]

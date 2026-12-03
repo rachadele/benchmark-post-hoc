@@ -8,6 +8,9 @@ qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_s
 unlabeled:labeled ratios (benchmark samples only) to unlabeled_ratio_by_study.tsv and .png, the figure
 qc_labeled_vs_unlabeled.png (per-cell UMI and gene distributions), and input sha256s, git commit and data version to manifest.json. Tables and manifest go to results/qc_labeled_vs_unlabeled/, figures to <outdir>/figures/.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, glob, os, subprocess, json, hashlib, datetime
 from studies import add_organism_args, resolve
 import scipy.io, pandas as pd, numpy as np
@@ -19,7 +22,7 @@ import matplotlib.pyplot as plt
 # (PR #57 branch mito-gene-list-producer until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir).
 # % mito uses every listed chrM gene present in the sample: the 13 protein-coding genes in most studies, only mt-Rnr1/2 in
 # GSE247339.1/.2. Within-study labeled vs unlabeled comparisons hold; pooling % mito across studies mixes gene sets.
-PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
+PIPE = paths.SC_PIPELINE_DIR
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()

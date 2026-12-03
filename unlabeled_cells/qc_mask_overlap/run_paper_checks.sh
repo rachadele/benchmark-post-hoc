@@ -8,8 +8,9 @@
 # Usage (from anywhere): bash run_paper_checks.sh   (takes about 20 min; run it in tmux)
 set -euo pipefail
 cd "$(dirname "$0")"
-PY=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
-export PATH=/home/rschwartz/anaconda3/envs/r4.3/bin:$PATH  # pdftotext
+. ../config/load_paths.sh   # CONDA_ENVS and other roots (config/paths.env)
+PY=$CONDA_ENVS/scanpyenv/bin/python
+export PATH=$CONDA_ENVS/r4.3/bin:$PATH  # pdftotext
 
 # 1. paper numbers from the PDFs (exit 1 if any quote is not found on its page)
 python3 -I bin/curate_paper_counts_hs.py assets/paper_reported_counts_hs.tsv

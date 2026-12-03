@@ -25,10 +25,13 @@ equally (2,000 cells per study and group), dots at each study's median, dot area
 study's nuclei in that group.
 Writes the PNG, layout_qa_v3.json and manifest_v3.json (input sha256s, git commit) to --outdir.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, datetime, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
 
-BPH = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc"
+BPH = f"{paths.WORKSPACE}/benchmark-post-hoc"
 sys.path.insert(0, BPH)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
@@ -38,7 +41,7 @@ from matplotlib.patches import Patch  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
-ap.add_argument("--png", default="/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/drafts/figS4_v3.png")
+ap.add_argument("--png", default=f"{paths.WORKSPACE}/sc-manuscript/assets/images/drafts/figS4_v3.png")
 ap.add_argument("--mad", action="store_true", help="add panel D (MAD QC sweep) next to A")
 ap.add_argument("--mad_full", action="store_true", help="with --mad: full empirical MAD curves in B (mad_sweep_full)")
 ap.add_argument("--tag", default="v3", help="suffix of layout_qa_<tag>.json and manifest_<tag>.json")
@@ -55,7 +58,7 @@ for o in ORGS:
         INPUTS[f"{o}/{k}"] = f"{ROOT}/results/{o}/{v}"
 INPUTS["opt"] = f"{ROOT}/results/manuscript_figure/optimal_threshold.tsv"
 INPUTS["auc_study"] = f"{ROOT}/results/manuscript_figure/auc_vs_delta_f1.tsv"  # per-study AUC (cutoff 0 rows)
-MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results"
+MAD_ROOT = f"{paths.REPO_STR}/qc_mask_overlap/results"
 if a.mad:
     for o in ORGS:
         sub, tsv = ("mad_sweep_full", "mad_sweep_full.tsv") if a.mad_full else ("mad_sweep", "mad_sweep.tsv")

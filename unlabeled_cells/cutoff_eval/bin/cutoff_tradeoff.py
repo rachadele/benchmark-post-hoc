@@ -8,13 +8,16 @@ real cutoff 0.25 run exactly). Writes cutoff_tradeoff.tsv (per method and cutoff
 --key, pooled unknown fraction of labeled and of author-unlabeled cells), cutoff_tradeoff.png, and manifest.json
 (input sha256s, git commit, data version). Tables and manifest go to results/mus_musculus/cutoff_tradeoff/, the figure to figures/.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, os, json, hashlib, datetime, subprocess
 import pandas as pd
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-REBUILT = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs"
-EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+REBUILT = f"{paths.NF_RESULTS}/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs"
+EVAL_REPO = f"{paths.WORKSPACE}/annotation-benchmark"
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()

@@ -9,6 +9,9 @@ sample_id is the mex folder name up to the first underscore, cell_id is the barc
 Run: part of main.nf (QC_COUNTS, one SLURM job per study in the scanpyenv container, published and cached in results/<organism>/qc_counts/).
 Standalone: singularity exec -B /space,/scratch <scanpyenv img> python bin/qc_counts_local.py STUDY [STUDY ...] [--gemma-dir <dir>] [--outdir <dir>]
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import gzip
 import hashlib
 import json
@@ -25,7 +28,7 @@ import scanpy as sc
 
 # sc-annotation pipeline checkout to import qc_utils from. Default: PR #56 branch (fix/mito-genes-by-ensembl, mito genes
 # by Ensembl ID) until it merges; main.nf sets SC_PIPELINE_DIR from params.pipeline_dir.
-PIPE = Path(os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix"))
+PIPE = Path(paths.SC_PIPELINE_DIR)
 sys.path.insert(0, str(PIPE / "bin"))
 from qc_utils import get_qc_metrics  # noqa: E402
 
@@ -109,7 +112,7 @@ if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("studies", nargs="+")
-    ap.add_argument("--gemma-dir", default="/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true")
+    ap.add_argument("--gemma-dir", default=f"{paths.WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true")
     ap.add_argument("--outdir", default=str(Path(__file__).resolve().parent.parent / "results" / "mus_musculus" / "qc_counts"))
     a_ = ap.parse_args()
     MEX, OUT = Path(a_.gemma_dir) / "mex", Path(a_.outdir)

@@ -4,9 +4,12 @@ the local Zotero PDFs (zotero_pdfs/<key>/), with PDF page (1-based, pdftotext fo
 Each quote is re-checked against pdftotext output of its page; a miss prints NOT FOUND.
 Run: python3 -I bin/curate_paper_counts_hs.py assets/paper_reported_counts_hs.tsv
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import csv, hashlib, re, subprocess, sys
-Z = "/space/grp/rschwartz/rschwartz/zotero_pdfs"
-PT = "/home/rschwartz/anaconda3/envs/r4.3/bin/pdftotext"
+Z = f"{paths.WORKSPACE}/zotero_pdfs"
+PT = f"{paths.CONDA_ENVS}/r4.3/bin/pdftotext"
 NA = "NA"
 rows = [
  # study, paper, pdf, final cells, count page, count quote, scope, comparable, min_genes, floor_op, floor page, floor quote, max_mito, notes
