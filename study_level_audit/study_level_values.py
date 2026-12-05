@@ -11,6 +11,8 @@ Writes study_level_values.tsv and manifest.json next to this script. --ref_size 
 cells per type of the Note 6 shares (F) and the Note 7 overall and per-classifier hippocampal rates (D); for N != 100
 the outputs are study_level_values_ref<N>.tsv and manifest_ref<N>.json. Other blocks do not depend on it.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, REPO_ROOT, WORKSPACE  # noqa: E402  (config/paths.env)
 import argparse
 import glob
 import hashlib
@@ -28,8 +30,8 @@ _ap = argparse.ArgumentParser()
 _ap.add_argument("--ref_size", default="100")
 REF = str(_ap.parse_args().ref_size)
 SFX = "" if REF == "100" else f"_ref{REF}"
-R = Path("/space/grp/rschwartz/rschwartz")
-BPH = R / "benchmark-post-hoc"
+R = Path(WORKSPACE)
+BPH = Path(REPO_ROOT)
 ES = R / "evaluation_summary.nf/2024-07-01"
 RUN = {"human": "homo_sapiens_three_classifier_cmc_only", "mouse": "mus_musculus_split_taxonomy"}
 FILES = "100/dataset_id/SCT/gap_false/aggregated_results/files"
@@ -44,9 +46,9 @@ UC = R / "unlabeled-cells/cutoff_eval/results"
 AUC_STUDY = UC / "manuscript_figure/auc_vs_delta_f1.tsv"
 AUC_POOLED = {o: UC / f"{o}/s4_restricted/auc.tsv" for o in ["homo_sapiens", "mus_musculus"]}
 OPT = UC / "manuscript_figure/optimal_threshold.tsv"
-PROBS = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
+PROBS = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
 MAP_MM = R / "annotation-benchmark/meta/census_map_mouse_author.tsv"
-PRED_HS = Path("/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/"
+PRED_HS = Path(f"{NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/"
                f"gap_false/ref_{REF}/cutoff_0")
 PRED_MM = Path(PROBS + f"/score_split_allcutoffs/ref_{REF}/cutoff_0")
 NONHIPPO = ["GSE124952", "GSE181021.2", "GSE199460.2", "GSE247339.2"]

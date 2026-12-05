@@ -20,6 +20,8 @@ which an author label appears, so author Microglia cells predicted as an Immune-
 author Vascular/Immune cells carry class-level predictions.
 Writes ref_cells.tsv, metrics.tsv, destinations.tsv, purity.tsv, lineage.tsv, summary.tsv, manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -28,13 +30,13 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-LR = Path("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/"
+LR = Path(f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/"
           "dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz")
-MAP = Path("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/"
+MAP = Path(f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/"
            "census_map_human.HEAD_852f62e5.tsv")
-PRED = Path("/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/"
+PRED = Path(f"{NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/"
             "gap_false")
-REFC = Path("/cosmos/data/nextflow-eval-pipeline/results/cache/refs/knn-and-ma-et-al/homo_sapiens/2024-07-01/brain/"
+REFC = Path(f"{NF_RESULTS}/cache/refs/knn-and-ma-et-al/homo_sapiens/2024-07-01/brain/"
             "dataset_id")
 DATA_VERSION = ("census 2024-07-01; subclass, cutoff 0; homo_sapiens_three_classifier_cmc_only label_results; "
                 "predictions knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false ref_{50,100,500}; "

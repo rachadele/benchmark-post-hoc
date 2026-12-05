@@ -1,10 +1,11 @@
 #!/usr/bin/env bash
 # Seurat classifier on GSE124952 and GSE185454 with the corrected mouse reference (seurat-classifier ddc0c4d + cherry-picks 2211947, 942b491, 8120c1a, uncommitted).
 # Mode study: whole study input (process_samples false). Mode sample_h5ad: the 19 benchmark per-sample h5ads, each its own input. No Gemma access.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -uo pipefail
-W=/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-seurat-reffix
-R=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/seurat_persample_vs_study/results
-B=/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex
+W=${WORKSPACE}/sc-annotation-pipeline-seurat-reffix
+R=${REPO_ROOT}/seurat_persample_vs_study/results
+B=${WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex
 cd $R
 COMMON=(-profile singularity --classifier seurat --organism mus_musculus --census_version 2024-07-01 --subsample_ref 100 --cutoff 0 --seed 42 --use_gemma false --upload_gemma false --process_samples false -work-dir $R/work -resume)
 bash $W/scripts/reference_inputs.sh check > $R/reference_inputs_check.txt 2>&1 || { echo "reference input check failed" > $R/all_done; exit 1; }

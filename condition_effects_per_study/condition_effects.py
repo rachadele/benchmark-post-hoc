@@ -9,13 +9,15 @@ follow each study's own perturbation (RULES). Both groups >= 3 samples: Wilcoxon
 otherwise effect size only, or descriptive when there is a single control. Per sample, then mean;
 no pooling of cells, no weighting.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json, os, subprocess, datetime
 import numpy as np, pandas as pd
 from scipy.stats import mannwhitneyu
 from statsmodels.stats.multitest import multipletests
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-ES = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01"
+ES = f"{WORKSPACE}/evaluation_summary.nf/2024-07-01"
 SUB = "100/dataset_id/SCT/gap_false/aggregated_results/files"
 ORGS = {
     "human": dict(dir=f"{ES}/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/{SUB}"),

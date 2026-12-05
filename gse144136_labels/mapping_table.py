@@ -5,17 +5,19 @@ Per-sample share of each predicted subclass within each author cluster, then the
 mean over samples that contain the cluster. Pooled shares are written alongside
 and labelled as pooled. Outputs go next to this script.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob, os, json, hashlib, datetime
 import pandas as pd
 import anndata as ad
 
 OUT = os.path.dirname(os.path.abspath(__file__))
-RELABEL = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE144136_relabel.tsv"
-PRED_DIR = ("/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/"
+RELABEL = f"{WORKSPACE}/annotation-benchmark/meta/relabel_homo_sapiens/GSE144136_relabel.tsv"
+PRED_DIR = (f"{NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/"
             "dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/GSE144136/whole_cortex")
-LABELS = ("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/"
+LABELS = (f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/"
           "100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz")
-H5AD_DIR = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE144136"
+H5AD_DIR = f"{WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE144136"
 
 
 def sha(p):

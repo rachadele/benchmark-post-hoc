@@ -11,6 +11,8 @@ Output: study_config_f1.tsv.gz (one row per cell), prep_manifest.json.
 Run in tmux (reads ~300 MB gzipped TSV):
   /home/rschwartz/anaconda3/envs/scanpyenv/bin/python prep.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import datetime as dt
 import hashlib
 import json
@@ -20,7 +22,7 @@ import pandas as pd
 import pyarrow.compute as pc
 import pyarrow.csv as pcsv
 
-ESN = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf"
+ESN = f"{WORKSPACE}/evaluation_summary.nf"
 RUNS = {"Human": f"{ESN}/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false",
         "Mouse": f"{ESN}/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false"}
 COLS = ["query", "study", "reference", "label", "f1_score", "support", "key", "cutoff",

@@ -7,6 +7,8 @@ and manifest_querycells.json; the 100-cell files are not touched.
 
 Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python it5n_all_types_querycells.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / "lib"))
+from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)
 import json
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
@@ -17,7 +19,7 @@ import pandas as pd
 import it5n_all_types as base
 from it5n_all_types import METHODS, REFS, SCHEMES, STUDIES, sha256
 
-RUN = Path("/cosmos/data/nextflow-eval-pipeline/results/it5n_query_cells_2026-11-10")
+RUN = Path(f"{NF_RESULTS}/it5n_query_cells_2026-11-10")
 HERE = Path(__file__).resolve().parent
 NS = [100, 500]
 SFX = "_querycells"

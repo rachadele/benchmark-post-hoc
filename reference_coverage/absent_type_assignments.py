@@ -16,6 +16,8 @@ A cutoff c turns a call into "unknown" when confidence <= c (annotation-benchmar
 Outputs (--out_dir): absent_type_assignments.tsv, contamination_by_predicted_label.tsv, fig_absent_type_assignments.png,
 fig_absent_type_contamination.png; adds its inputs to manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import argparse, hashlib, json, sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -27,9 +29,9 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path("/space/grp/rschwartz/rschwartz")
+ROOT = Path(WORKSPACE)
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
-PRED = "/cosmos/data/nextflow-eval-pipeline/results/{tree}/2024-07-01/{org}/100/dataset_id/SCT/gap_false/ref_{ref}/cutoff_0"
+PRED = NF_RESULTS + "/{tree}/2024-07-01/{org}/100/dataset_id/SCT/gap_false/ref_{ref}/cutoff_0"
 ORGS = {
     "homo_sapiens": ("homo_sapiens_three_classifier_cmc_only", "knn-and-ma-et-al", ["WT-DSADAS", "HMCAS", "STDFTD"]),
     "mus_musculus": ("mus_musculus_census_map_fixes", "census-map-fixes", ["SRFACHR1", "SRFACHRSV", "AITAEAOMPMCCT"]),

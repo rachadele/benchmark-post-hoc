@@ -16,6 +16,8 @@ a result in every config, paired bootstrap over studies). Pairwise: each referen
 
 Outputs (--out_dir): ranking.tsv, pairwise_vs_whole_cortex.tsv, coverage.tsv, fig_reference_coverage.png, manifest.json
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import argparse, hashlib, json, subprocess, sys, tempfile
 from datetime import datetime
 from pathlib import Path
@@ -26,7 +28,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path("/space/grp/rschwartz/rschwartz")
+ROOT = Path(WORKSPACE)
 SUMMARY = ROOT / "evaluation_summary.nf/2024-07-01"
 ORGS = {
     "homo_sapiens": SUMMARY / "homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false",

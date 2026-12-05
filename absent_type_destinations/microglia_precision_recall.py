@@ -8,6 +8,8 @@ and all (classifiers and reference sizes averaged within each sample first). Pre
 sample has no predictions of the type; precision_skip drops those rows, precision_zero counts them as 0.
 Writes microglia_precision_recall.tsv (per study and overall) and manifest_microglia_pr.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json
 from datetime import datetime
 from pathlib import Path
@@ -15,7 +17,7 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-LR = Path("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/"
+LR = Path(f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/"
           "dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz")
 OUT, MAN = HERE / "microglia_precision_recall.tsv", HERE / "manifest_microglia_pr.json"
 DATA_VERSION = "census 2024-07-01; ref_100, cutoff 0, subclass; mus_musculus_split_taxonomy; reference whole cortex"

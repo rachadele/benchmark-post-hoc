@@ -9,6 +9,8 @@ contain Microglia and Macrophage (ref_support > 0). Writes microglia_by_referenc
 manifest_microglia.json.
 Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python microglia_destinations.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json, sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -17,9 +19,9 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-SUMMARY = Path("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/"
+SUMMARY = Path(f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/"
                "dataset_id/SCT/gap_false")
-PRED = Path("/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/"
+PRED = Path(f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28/"
             "score_split_allcutoffs/ref_100/cutoff_0")
 DATA_VERSION = ("census 2024-07-01; ref_100, cutoff 0, subclass; mus_musculus_split_taxonomy (predictions "
                 "annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs)")

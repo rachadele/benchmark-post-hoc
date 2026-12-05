@@ -5,14 +5,15 @@
 #                  make_split_predict_dir.py first writes predict_split/ref_N (probabilities linked,
 #                  ground truth rewritten) and refs_split/sub_N (ref_counts rewritten).
 # Cutoffs 0 and 0.5. Resumable (-resume; the split dirs are built once). Run inside tmux bench_mm_score.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
-NOSPLIT=/space/grp/rschwartz/rschwartz/annotation-benchmark-nosplit
-SPLIT=/space/grp/rschwartz/rschwartz/annotation-benchmark-split
-OUT=/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28
-CACHE=/cosmos/data/nextflow-eval-pipeline/results/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id
-WORK=/cosmos/data/nextflow-eval-pipeline-work/annotation-benchmark-mm-probs-2026-10-28
-LOGS=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/logs
-PY=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
+NOSPLIT=${WORKSPACE}/annotation-benchmark-nosplit
+SPLIT=${WORKSPACE}/annotation-benchmark-split
+OUT=${NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28
+CACHE=${NF_RESULTS}/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id
+WORK=${NF_WORK}/annotation-benchmark-mm-probs-2026-10-28
+LOGS=${REPO_ROOT}/hippocampal_leakage_probs/logs
+PY=${CONDA_ENVS}/scanpyenv/bin/python
 sizes=${@:-100 50 500}
 mkdir -p "$WORK/launch_score_nosplit" "$WORK/launch_score_split" "$LOGS"
 for N in $sizes; do

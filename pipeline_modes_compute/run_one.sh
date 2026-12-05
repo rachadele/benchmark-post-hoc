@@ -6,12 +6,13 @@
 # d985985 (adds the GET_META output fix) for GSE214244.1 and every run launched by this version of the script,
 # which uses compute_v2.config (pipeline's own queueSize). --process_samples false (whole study) or true (per sample).
 # Same parameters for every classifier; no Gemma access (--use_gemma false --upload_gemma false).
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -uo pipefail
 ORG=$1; ST=$2; CLF=$3; MODE=$4; NREF=$5
-W=/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-v220-frozen
-P=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute
-if [ $ORG = mus_musculus ]; then G=/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true; PF=$W/params.mm.json;
-else G=/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples; PF=$W/params.hs.json; fi
+W=${WORKSPACE}/sc-annotation-pipeline-v220-frozen
+P=${REPO_ROOT}/pipeline_modes_compute
+if [ $ORG = mus_musculus ]; then G=${WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true; PF=$W/params.mm.json;
+else G=${WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples; PF=$W/params.hs.json; fi
 if [ $MODE = study ]; then PS=false; EXTRA=(-c $P/whole_study_memory.config); else PS=true; EXTRA=(); fi
 R=$P/runs/$ST/$CLF/$MODE/ref_$NREF; mkdir -p $R; cd $R
 mkdir $R/.launched 2>/dev/null || { echo "already launched"; exit 0; }

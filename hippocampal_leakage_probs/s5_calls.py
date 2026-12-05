@@ -10,6 +10,8 @@ Writes to --out_dir (default this script's folder; --ref_size sets the reference
                         probability, hippocampal
   manifest_s5_calls.json
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import glob
 import hashlib
 import json
@@ -18,8 +20,8 @@ from datetime import datetime, timezone
 
 import pandas as pd
 
-ROOT = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
-MAP = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv"
+ROOT = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
+MAP = f"{WORKSPACE}/annotation-benchmark/meta/census_map_mouse_author.tsv"
 OUTDIR = os.path.dirname(os.path.abspath(__file__))
 EXCLUDE = {"GSE185454", "GSE247339.1", "GSE214244.1"}
 REF = "whole_cortex"

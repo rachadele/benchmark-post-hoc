@@ -6,14 +6,15 @@
 # Writes a NEW dir score_split_allcutoffs/ref_N (score_split/ is left untouched; cutoffs 0 and 0.5
 # are rescored and diffed against it), then the per-cutoff params.yaml evaluation_summary.nf reads.
 # Usage: run_score_allcutoffs.sh N   (one tmux session per N: bench_mm_score_all_N). Resumable (-resume).
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
 N=$1
-CODE=/space/grp/rschwartz/rschwartz/annotation-benchmark
-OUT=/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28
-WORK=/cosmos/data/nextflow-eval-pipeline-work/annotation-benchmark-mm-probs-2026-10-28/launch_score_split_allcutoffs_$N
-LOGS=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/logs
-PY=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
-D=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs
+CODE=${WORKSPACE}/annotation-benchmark
+OUT=${NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28
+WORK=${NF_WORK}/annotation-benchmark-mm-probs-2026-10-28/launch_score_split_allcutoffs_$N
+LOGS=${REPO_ROOT}/hippocampal_leakage_probs/logs
+PY=${CONDA_ENVS}/scanpyenv/bin/python
+D=${REPO_ROOT}/hippocampal_leakage_probs
 [ -e "$OUT/predict_split/ref_$N/.complete" ] || { echo "predict_split ref_$N missing"; exit 1; }
 mkdir -p "$WORK" "$LOGS"
 echo "=== score_split_allcutoffs ref_$N $(date -Is) code $(git -C $CODE rev-parse HEAD)"

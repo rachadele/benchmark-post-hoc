@@ -1,11 +1,13 @@
 """Read cell type factor, subsets, aggregated QT and per-sub-assay cell counts fresh from production Gemma,
 and compare per (sample, cell type) cell counts against the preferred family CTA and the deleted kNN family CTA.
 Usage: check_state.py <ee_id> <outdir>. Credentials from env GEMMA_USERNAME/GEMMA_PASSWORD (never printed)."""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / "lib"))
+from bph_paths import REPO_ROOT  # noqa: E402  (config/paths.env)
 import json, os, sys, gzip, urllib.request, base64, csv
 from collections import Counter
 eid, out = sys.argv[1], sys.argv[2]
 H = "https://gemma.msl.ubc.ca/rest/v2"
-U = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_production_census/gemma_upload_v2.1.3"
+U = f"{REPO_ROOT}/knn_hippocampal_production_census/gemma_upload_v2.1.3"
 OLD = {"41949": 436550, "41967": 436554}[eid]
 u, p = os.environ.get("GEMMA_USERNAME"), os.environ.get("GEMMA_PASSWORD")
 if not (u and p): sys.exit("GEMMA_USERNAME/GEMMA_PASSWORD not set")

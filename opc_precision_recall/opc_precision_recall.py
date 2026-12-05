@@ -13,6 +13,8 @@ metrics.tsv also gives author OPCs per sample and the share of rows with recall 
 recall_by_reference.tsv and recall_by_size.tsv split recall by study, reference and reference size. Writes those, destinations.tsv, purity.tsv
 and manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -21,9 +23,9 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-LR = Path("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/"
+LR = Path(f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/"
           "dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz")
-PRED = Path("/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs")
+PRED = Path(f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs")
 REFS = {"whole_cortex": "Aggregated",
         "An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types": "Motor Cortex Atlas"}
 DATA_VERSION = ("census 2024-07-01; subclass, cutoff 0; mus_musculus_split_taxonomy label_results; predictions "

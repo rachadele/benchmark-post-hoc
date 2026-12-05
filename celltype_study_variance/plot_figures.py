@@ -35,6 +35,8 @@ Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python plot
 Writes <fig>.png, <fig>_layout_qa.json, manifest_<fig>.json and the tables
 celltype_heatmap.tsv, sd_summary.tsv, unknown_by_celltype.tsv, variance_decomposition.tsv here.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import argparse
 import datetime as dt
 import json
@@ -44,7 +46,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BPH = os.path.dirname(HERE)
-ESN = "/space/grp/rschwartz/rschwartz/evaluation_summary.nf"
+ESN = f"{WORKSPACE}/evaluation_summary.nf"
 sys.path.insert(0, f"{ESN}/bin/standalone")
 from plot_celltype_cutoff_heatmap import family_map, row_order, sha256, SHORT  # noqa: E402
 sys.path.insert(0, BPH)

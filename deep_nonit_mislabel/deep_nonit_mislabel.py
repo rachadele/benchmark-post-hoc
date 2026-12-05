@@ -13,6 +13,8 @@ and how do the classifiers call those cells? Human queries, census 2024-07-01, r
    deep non-IT subclasses and L2/3-6 IT (ref_support > 0). The census subclass "L2/3-6 IT" lumps every IT type,
    so deep IT calls (L5 IT, L6 IT, L6 IT Car3) appear as "L2/3-6 IT".
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib, json, sys
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
@@ -21,12 +23,12 @@ from pathlib import Path
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-ROOT = Path("/space/grp/rschwartz/rschwartz")
+ROOT = Path(WORKSPACE)
 RUN = ROOT / "evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only"
 CENSUS = RUN / "census_map_human.HEAD_852f62e5.tsv"
 F1 = RUN / "100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz"
 RELABEL = ROOT / "annotation-benchmark/meta/relabel_homo_sapiens"
-PRED = Path("/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/"
+PRED = Path(f"{NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/"
             "SCT/gap_false/ref_500/cutoff_0")
 DATA_VERSION = "census 2024-07-01; homo_sapiens_three_classifier_cmc_only; predictions knn-and-ma-et-al ref_500 cutoff_0"
 DEPLOYED = ("scvi_rf", "whole_cortex")

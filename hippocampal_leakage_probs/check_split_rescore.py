@@ -5,12 +5,14 @@ score_split (branch split-glutamatergic-family 2d3ce91) and score_split_allcutof
 score the same predict_split dirs with the same census map (sha256 a40d84a7...). Every summary.scores table at
 cutoffs 0 and 0.5 should match after sorting rows (floats within 1e-9). Writes check_split_rescore.tsv (one row per size x cutoff).
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)
 import glob
 import os
 
 import pandas as pd
 
-R = "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28"
+R = f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28"
 OUT = os.path.dirname(os.path.abspath(__file__))
 rows = []
 for n in (50, 100, 500):

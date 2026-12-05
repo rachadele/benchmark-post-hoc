@@ -8,6 +8,8 @@ then the mean over samples), mean per-sample F1 of the mapped subclass (label_re
 marker the detection fraction (>0 counts) and mean log1p(counts per 1e4), per sample (cluster-sample pairs
 with >= 3 cells) then the mean over samples. Outputs go to <this dir>/<STUDY>/.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 import sys, glob, os, json, hashlib, datetime
 import numpy as np, pandas as pd, anndata as ad, scipy.sparse as sp
 
@@ -15,12 +17,12 @@ STUDY = sys.argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, STUDY)
 os.makedirs(OUT, exist_ok=True)
-RELABEL = f"/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/{STUDY}_relabel.tsv"
-PRED_DIR = ("/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/"
+RELABEL = f"{WORKSPACE}/annotation-benchmark/meta/relabel_homo_sapiens/{STUDY}_relabel.tsv"
+PRED_DIR = (f"{NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/"
             f"dataset_id/SCT/gap_false/ref_500/cutoff_0/scvi_rf/{STUDY}/whole_cortex")
-LABELS = ("/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/"
+LABELS = (f"{WORKSPACE}/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/"
           "100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz")
-H5AD_DIR = f"/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/{STUDY}"
+H5AD_DIR = f"{WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/{STUDY}"
 MARKERS = ["TLE4", "TOX", "PCP4", "HTR2C", "RORB", "CUX2", "RASGRF2", "FEZF2", "POU3F1", "LRATD2", "SYT6",
            "FOXP2", "THEMIS"]
 ALIAS = {"LRATD2": ["FAM84B"]}

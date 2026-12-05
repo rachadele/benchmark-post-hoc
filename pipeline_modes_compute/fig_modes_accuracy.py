@@ -11,6 +11,8 @@ Single panel: per-sample minus whole-study pooled macro F1 per study, by level
 per type; black bar = median over studies.
 Drawn at 7.2 in wide, so font sizes are print sizes.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import REPO_ROOT  # noqa: E402  (config/paths.env)
 import itertools, json, os
 import numpy as np
 import pandas as pd
@@ -20,7 +22,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PAL = pd.read_csv("/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv", sep="\t")
+PAL = pd.read_csv(f"{REPO_ROOT}/manuscript_palette.tsv", sep="\t")
 PAL = PAL[PAL.level == "classifier"].set_index("label").hex.to_dict()
 CLF = ["rf", "knn", "seurat"]
 CLF_LABEL = {"rf": "scVI RF", "knn": "scVI kNN", "seurat": "Seurat"}

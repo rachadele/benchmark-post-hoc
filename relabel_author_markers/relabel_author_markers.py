@@ -12,20 +12,22 @@ Step 3: assemble mapping_draft.tsv from the curated per-cluster entries below (m
 
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python relabel_author_markers.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import glob, os, json, hashlib, datetime
 import numpy as np, pandas as pd, anndata as ad, scipy.sparse as sp
 
 OUT = os.path.dirname(os.path.abspath(__file__))
 BPH = os.path.dirname(OUT)
-META = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta"
-REFDIR = ("/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/"
+META = f"{WORKSPACE}/annotation-benchmark/meta"
+REFDIR = (f"{WORKSPACE}/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/"
           "ref_500/refs/scvi_integrated")
 REFS = {
     "SEA-AD DLPFC (Census, ref_500)": "Whole_Taxonomy_-_DLPFC:_Seattle_Alzheimer_s_Disease_Atlas_SEA-AD.h5ad",
     "SEA-AD MTG (Census, ref_500)": "Whole_Taxonomy_-_MTG:_Seattle_Alzheimer_s_Disease_Atlas_SEA-AD.h5ad",
     "whole cortex (Census, ref_500)": "whole_cortex.h5ad",
 }
-Q_DIR = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1"
+Q_DIR = f"{WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/GSE180928.1"
 GENES = ["CCN2", "SEMA3E", "NXPH4"]
 ALIAS = {"CCN2": ["CTGF"]}
 MIN_CELLS = 3

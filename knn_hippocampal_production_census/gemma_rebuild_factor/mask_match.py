@@ -1,9 +1,11 @@
 """Find which cell-level characteristic (as a mask) makes kNN-family per (sample, cell type) counts equal Gemma's sub-assay numberOfCells.
 Usage: mask_match.py <ee_id> <dir with check_state output>"""
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / "lib"))
+from bph_paths import REPO_ROOT  # noqa: E402  (config/paths.env)
 import json, sys, csv
 from collections import Counter
 eid, d = sys.argv[1], sys.argv[2]
-U = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/knn_hippocampal_production_census/gemma_upload_v2.1.3"
+U = f"{REPO_ROOT}/knn_hippocampal_production_census/gemma_upload_v2.1.3"
 OLD = {"41949": 436550, "41967": 436554}[eid]
 dim = json.load(open(f"{d}/{eid}.singleCellDimension.json"))["data"]
 pre = json.load(open(f"{U}/pre/{eid}.singleCellDimension.json"))["data"]

@@ -7,13 +7,14 @@
 # Steps: back up stale files (nothing deleted), rebuild the four sub_50 Seurat references, rerun predict
 # ref_50 (scVI cached), split, score (all cutoffs), then evaluation_summary.nf mouse split run (-resume).
 # Run inside tmux seurat50_fix. Resumable: each step uses -resume; backups are skipped if present.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
-D=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs
-O=/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28
-C=/cosmos/data/nextflow-eval-pipeline/results/cache/refs_seurat/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/sub_50/SCT/dims_50/feat_2000/batch_true
-ES=/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy
+D=${REPO_ROOT}/hippocampal_leakage_probs
+O=${NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28
+C=${NF_RESULTS}/cache/refs_seurat/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/sub_50/SCT/dims_50/feat_2000/batch_true
+ES=${WORKSPACE}/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy
 B=$O/stale_seurat_ref50_2026-11-05
-source /home/rschwartz/anaconda3/etc/profile.d/conda.sh; conda activate scanpyenv
+source ${CONDA_ENVS}/../etc/profile.d/conda.sh; conda activate scanpyenv
 
 if [ ! -e "$B/.backup_done" ]; then
   echo "=== backup $(date -Is)"

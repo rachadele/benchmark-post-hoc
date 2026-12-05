@@ -4,17 +4,19 @@ with its averaging unit and the study-level value read from study_level_values.t
 Locations are found by searching each quoted phrase in the current files.
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python build_audit.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import MANUSCRIPT_DIR, WORKSPACE  # noqa: E402  (config/paths.env)
 import hashlib
 from pathlib import Path
 
 import pandas as pd
 
 HERE = Path(__file__).resolve().parent
-MS = Path("/space/grp/rschwartz/rschwartz/sc-manuscript")
+MS = Path(MANUSCRIPT_DIR)
 SLV = HERE / "study_level_values.tsv"
 SHA = hashlib.sha256(SLV.read_bytes()).hexdigest()
 V = pd.read_csv(SLV, sep="\t").set_index("id")
-B = "/space/grp/rschwartz/rschwartz"
+B = WORKSPACE
 SR_H = f"{B}/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz"
 SR_M = SR_H.replace("homo_sapiens_three_classifier_cmc_only", "mus_musculus_split_taxonomy")
 LR_M = SR_M.replace("sample_results", "label_results")

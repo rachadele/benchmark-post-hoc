@@ -5,8 +5,9 @@
 # all 7 studies x 3 classifiers x 2 modes. run_one.sh skips any run already launched, so this is rerunnable.
 # Launches are staggered by STAGGER s to spread the CELLxGENE Census downloads.
 # When an old GSE214244.1 run finishes, its files are moved into ref_100 (study) or ref_100_capped (sample).
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -u
-P=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute
+P=${REPO_ROOT}/pipeline_modes_compute
 MAXH=12; STAGGER=60
 declare -A ORG=([GSE124952]=mus_musculus [GSE185454]=mus_musculus [GSE247339.1]=mus_musculus [GSE214244.1]=mus_musculus
                 [GSE211870]=homo_sapiens [GSE144136]=homo_sapiens [PTSDBrainomics]=homo_sapiens)

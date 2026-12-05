@@ -24,6 +24,8 @@ Cell type of each side:
                              compared_to = our author type (author_labels), subclass label or class label.
 Every pair must map; the script fails otherwise. Output: matched_effect_adjusted.tsv; adds its entry to manifest.json.
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import datetime, hashlib, json, os, re
 
 import numpy as np
@@ -31,11 +33,11 @@ import pandas as pd
 import statsmodels.formula.api as smf
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-REA = "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.1.2_limma"
+REA = f"{WORKSPACE}/psychENCODE-reanalysis/results_v2.1.2_limma"
 COUNTS = {s: f"{REA}/pseudobulks/{d}/ct_pseudobulks/cell_counts.tsv"
           for s, d in [("author", "author"), ("subclass", "pavlab_subclass"), ("class", "pavlab_class")]}
 TABLE = f"{REA}/de_agreement_vs_annotation/celltype_f1_cells.tsv"
-META = "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/gemma/metadata"
+META = f"{WORKSPACE}/psychENCODE-reanalysis/gemma/metadata"
 PAIRS = f"{HERE}/pairs.tsv"
 SCHEME = {"author": "author", "subclass": "pipeline_subclass", "class": "pipeline_class"}
 

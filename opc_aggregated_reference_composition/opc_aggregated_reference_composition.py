@@ -6,6 +6,8 @@ Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python opc_aggregated_referenc
 
 Part 1 (composition). Reads the cached Aggregated reference used by annotation-benchmark-mm-probs-2026-10-28
 (git_branch census-map-fixes, census 2024-07-01, split dataset_id, sub_50/100/500) and joins Allen cluster labels
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)
 from the CELLxGENE author obs (observation_joinid, per dataset). OPC-like Yao clusters are 365_Oligo and 366_Oligo:
 Allen cluster medians for the Yao 2021 CTX-HPF 10x taxonomy give them Pdgfra ~11, Cspg4 ~8 and Plp1/Mog/Mobp 0
 (/space/grp/rschwartz/rschwartz/annotation-benchmark/validation/bloom_test/full/allen_yao2021/oligo_cluster_markers.tsv).
@@ -28,10 +30,10 @@ import pandas as pd
 from sklearn.neighbors import KNeighborsClassifier
 
 HERE = Path(__file__).resolve().parent
-RUN = Path("/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28")
-CACHE = Path("/cosmos/data/nextflow-eval-pipeline/results/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id")
-AUTH = Path("/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/author_cell_annotations/2024-07-01")
-MARKERS = Path("/space/grp/rschwartz/rschwartz/annotation-benchmark/validation/bloom_test/full/allen_yao2021/oligo_cluster_markers.tsv")
+RUN = Path(f"{NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28")
+CACHE = Path(f"{NF_RESULTS}/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id")
+AUTH = Path(f"{WORKSPACE}/annotation-benchmark/meta/author_cell_annotations/2024-07-01")
+MARKERS = Path(f"{WORKSPACE}/annotation-benchmark/validation/bloom_test/full/allen_yao2021/oligo_cluster_markers.tsv")
 SIZES = [50, 100, 500]
 K = 15
 OPC_LIKE = {"365_Oligo", "366_Oligo"}

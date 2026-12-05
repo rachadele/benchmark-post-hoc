@@ -27,6 +27,8 @@ QC-masked cells, so neither do we (qc_mask = "all", used in the figure); a poole
 sensitivity check drops cells with mask == true in the pipeline's QC mask (qc_mask = "unmasked").
 Rerun: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python score_modes.py
 """
+import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
+from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)
 import ast, datetime, glob, hashlib, json, os, sys
 from collections import defaultdict
 from types import SimpleNamespace
@@ -39,14 +41,14 @@ from scipy.stats import wilcoxon
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RUNS = os.path.join(HERE, "runs")
-AB = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+AB = f"{WORKSPACE}/annotation-benchmark"
 UTILS = f"{AB}/score/bin/utils.py"
 STUDIES = {"GSE124952": "mus_musculus", "GSE185454": "mus_musculus",
            "GSE214244.1": "mus_musculus", "GSE247339.1": "mus_musculus",
            "GSE211870": "homo_sapiens", "GSE144136": "homo_sapiens",
            "PTSDBrainomics": "homo_sapiens"}
-GEMMA = {"mus_musculus": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true",
-         "homo_sapiens": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples"}
+GEMMA = {"mus_musculus": f"{WORKSPACE}/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true",
+         "homo_sapiens": f"{WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples"}
 MAPFILE = {"mus_musculus": f"{AB}/meta/census_map_mouse_author.tsv",
            "homo_sapiens": f"{AB}/meta/census_map_human.tsv"}
 CLF = ["rf", "knn", "seurat"]

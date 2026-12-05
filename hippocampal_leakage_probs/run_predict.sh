@@ -8,12 +8,13 @@
 # (tracked files unmodified there; author_cell_annotations moved there on 2026-10-26).
 # Same settings as census-map-fixes; --git_branch census-map-fixes reuses the stored refs.
 # Resumable: rerun this script (uses -resume). Run inside tmux bench_mm_predict.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
-CODE=/space/grp/rschwartz/rschwartz/annotation-benchmark-nosplit
-META=/space/grp/rschwartz/rschwartz/annotation-benchmark/meta
-OUT=/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28
-LAUNCH=/cosmos/data/nextflow-eval-pipeline-work/annotation-benchmark-mm-probs-2026-10-28/launch_predict
-LOGS=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/logs
+CODE=${WORKSPACE}/annotation-benchmark-nosplit
+META=${WORKSPACE}/annotation-benchmark/meta
+OUT=${NF_RESULTS}/annotation-benchmark-mm-probs-2026-10-28
+LAUNCH=${NF_WORK}/annotation-benchmark-mm-probs-2026-10-28/launch_predict
+LOGS=${REPO_ROOT}/hippocampal_leakage_probs/logs
 sizes=${@:-100 50 500}
 mkdir -p "$LAUNCH" "$LOGS"
 for N in $sizes; do

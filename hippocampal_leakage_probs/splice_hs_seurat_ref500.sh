@@ -4,11 +4,12 @@
 # tree gap_false.stale_seurat_ref500_2026-11-06 (outside every results glob). New dirs hold only the two files the old
 # ones held per query (predicted_meta/*.predictions.<cutoff>.tsv.gz, label_transfer_metrics/*.summary.scores.tsv.gz);
 # the per-study multiqc report and qc_plots (QC_REPORTING is off in score/) stay in the backup. Writes splice_manifest.tsv.
+source "$(dirname "${BASH_SOURCE[0]}")/../config/load_paths.sh"  # WORKSPACE, NF_RESULTS, ... (config/paths.env)
 set -euo pipefail
-NEW=/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-hs-seurat-ref500-2026-11-06/score/ref_500
-G=/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false
+NEW=${NF_RESULTS}/annotation-benchmark-hs-seurat-ref500-2026-11-06/score/ref_500
+G=${NF_RESULTS}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false
 BK=$G.stale_seurat_ref500_2026-11-06
-OUT=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/splice_manifest.tsv
+OUT=${REPO_ROOT}/hippocampal_leakage_probs/splice_manifest.tsv
 [ -e $BK/.done ] && { echo "already spliced"; exit 0; }
 printf 'path\told_sha256\tnew_sha256\tbackup_path\n' > $OUT
 for c in 0 0.05 0.1 0.15 0.2 0.25 0.5 0.75; do
