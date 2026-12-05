@@ -1,0 +1,3 @@
+organism	scheme	overall_top_config	overall_top_f1	overall_runner_up_config	overall_runner_up_f1	overall_top_gap	n_studies_won_by_overall_top	n_studies_tied_top_incl_overall_top	n_study_pairs	spearman_mean	spearman_min	spearman_max	shared_configs_min	shared_configs_max
+mus_musculus	baseline	seurat|SRFACHR1|0	0.932531	scvi_knn|AWMB1|0	0.895009	0.0375213	5	1	21	0.503249	0.10328	0.971429	15	15
+mus_musculus	penalized	scvi_knn|AWMB1|0	0.895009	scvi_rf|AWMB1|0	0.891248	0.00376171	2	0	21	0.556001	0.00553283	0.975	15	15

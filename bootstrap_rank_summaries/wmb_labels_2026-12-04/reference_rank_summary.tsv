@@ -1,0 +1,11 @@
+organism	scheme	reference	observed_score	observed_rank	score_ci_lo	score_ci_hi	p_rank1	p_rank1_strict	n_resamples_tied_first	median_rank	rank_lo	rank_hi	n_units	n_studies	n_resamples
+mus_musculus	baseline	SRFACHR1	0.905522	1	0.871211	0.945559	0.86	0.86	0	1	1	2	5	7	2000
+mus_musculus	baseline	AWMB1	0.890849	2	0.840334	0.94308	0.14	0.14	0	2	1	2	5	7	2000
+mus_musculus	baseline	WC	0.838286	3	0.779451	0.904726	0	0	0	3	3	4	5	7	2000
+mus_musculus	baseline	SRFACHRSV	0.837552	4	0.761186	0.913435	0	0	0	4	3	4	5	7	2000
+mus_musculus	baseline	AITAEAOMPMCCT	0.790541	5	0.714599	0.873296	0	0	0	5	5	5	5	7	2000
+mus_musculus	penalized	AWMB1	0.890849	1	0.840334	0.94308	1	1	0	1	1	1	5	7	2000
+mus_musculus	penalized	WC	0.838286	2	0.779451	0.904726	0	0	0	2	2	2	5	7	2000
+mus_musculus	penalized	SRFACHR1	0.755521	3	0.668036	0.852036	0	0	0	3	3	4	5	7	2000
+mus_musculus	penalized	AITAEAOMPMCCT	0.741635	4	0.601008	0.866879	0	0	0	4	3	5	5	7	2000
+mus_musculus	penalized	SRFACHRSV	0.704265	5	0.588959	0.82704	0	0	0	5	4	5	5	7	2000

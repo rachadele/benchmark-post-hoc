@@ -187,16 +187,32 @@ def rank_summary(boot, obs, names):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--out_dir", type=Path, default=Path(__file__).resolve().parent)
+    p.add_argument("--human_summary", type=Path, default=None,
+                   help="other human evaluation_summary gap_false dir (e.g. the relabel rescore); no ranking.tsv exists "
+                        "for it, so the reproduction check is skipped")
+    p.add_argument("--mouse_summary", type=Path, default=None,
+                   help="other mouse evaluation_summary gap_false dir (e.g. mus_musculus_wmb_labels); reproduction check skipped")
+    p.add_argument("--organisms", default="homo_sapiens,mus_musculus")
+    p.add_argument("--data_version", default=None, help="replaces the default data_version string in manifest.json")
     a = p.parse_args()
+    global DATA_VERSION
+    orgs = {k: v for k, v in ORGS.items() if k in a.organisms.split(",")}
+    if a.human_summary is not None:
+        orgs["homo_sapiens"] = (a.human_summary, None)
+    if a.mouse_summary is not None:
+        orgs["mus_musculus"] = (a.mouse_summary, None)
+    if a.data_version:
+        DATA_VERSION = a.data_version
     a.out_dir.mkdir(parents=True, exist_ok=True)
     cfg_rows, cls_rows, best_rows, ref_rows, inputs, checks = [], [], [], [], [], {}
     study_rows, summ_rows, cov_rows = [], [], []
-    for org, (base, ranking) in ORGS.items():
+    for org, (base, ranking) in orgs.items():
         per, files, d, rs, acronym = per_sample(base)
         cov_rows += coverage(d, rs, acronym, org)
-        inputs += files + [ranking]
-        old = pd.read_csv(ranking, sep="\t")
-        old = old[(old.organism == org) & (old.subsample_ref == SUB) & (old.key == KEY)]
+        inputs += files + ([ranking] if ranking else [])
+        if ranking:
+            old = pd.read_csv(ranking, sep="\t")
+            old = old[(old.organism == org) & (old.subsample_ref == SUB) & (old.key == KEY)]
         for scheme in SCHEMES:
             full = study_matrix(per[scheme])
             S = full.dropna()  # studies with a result in every config, as in plot_config_ranking.py
@@ -215,13 +231,15 @@ def main():
             best = int(np.argmax(mean))
             lo, hi = np.percentile(boot[:, [best]] - boot, [2.5, 97.5], axis=0)
             ind = (lo <= 0) & (hi >= 0)
-            o = old[old.scheme == scheme].set_index(["method", "reference"]).loc[list(zip(meth, ref))]
-            ok = (np.allclose(o.mean_macro_f1, mean) and np.allclose(o.ci_lo, np.percentile(boot, 2.5, axis=0))
-                  and np.allclose(o.ci_hi, np.percentile(boot, 97.5, axis=0))
-                  and (o.indistinguishable_from_best.to_numpy() == ind).all())
-            checks[f"{org}/{scheme}"] = dict(reproduces_ranking_tsv=bool(ok), n_configs=len(configs), n_studies=n_st,
-                                             n_indistinguishable_from_best=int(ind.sum()))
-            assert ok, f"{org} {scheme}: does not reproduce {ranking}"
+            ok = None
+            if ranking:
+                o = old[old.scheme == scheme].set_index(["method", "reference"]).loc[list(zip(meth, ref))]
+                ok = bool(np.allclose(o.mean_macro_f1, mean) and np.allclose(o.ci_lo, np.percentile(boot, 2.5, axis=0))
+                          and np.allclose(o.ci_hi, np.percentile(boot, 97.5, axis=0))
+                          and (o.indistinguishable_from_best.to_numpy() == ind).all())
+                assert ok, f"{org} {scheme}: does not reproduce {ranking}"
+            checks[f"{org}/{scheme}"] = dict(reproduces_ranking_tsv=ok, n_configs=len(configs), n_studies=n_st,
+                                             studies=list(S.index), n_indistinguishable_from_best=int(ind.sum()))
 
             c = rank_summary(boot, mean, configs)
             c.insert(1, "method", meth)

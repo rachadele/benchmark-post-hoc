@@ -1,0 +1,8 @@
+organism	subsample_ref	key	reference	n_missing_types_in_queries	missing_types_cells	frac_study_weighted	frac_pooled	frac_study_min	frac_study_max	n_studies	n_cells	n_cells_missing
+mus_musculus	500	subclass	AWMB1	0		0	0	0	0	7	6779	0
+mus_musculus	500	subclass	AITAEAOMPMCCT	4	DG (138);CA1-ProS (78);CA3 (46);Hippocampal glutamatergic (10)	0.0971429	0.0401239	0	0.68	7	6779	272
+mus_musculus	500	subclass	SRFACHR1	4	OPC (556);Neural stem cell (96);Macrophage (67);Pericyte (6)	0.081011	0.106948	0	0.187323	7	6779	725
+mus_musculus	500	subclass	SRFACHRSV	4	OPC (556);Neural stem cell (96);Macrophage (67);Pericyte (6)	0.081011	0.106948	0	0.187323	7	6779	725
+mus_musculus	500	subclass	WC	0		0	0	0	0	7	6779	0
+mus_musculus	500	subclass	ANY	8	OPC (556);DG (138);Neural stem cell (96);CA1-ProS (78);Macrophage (67);CA3 (46);Hippocampal glutamatergic (10);Pericyte (6)	0.178154	0.147072	0	0.6875	7	6779	997
+mus_musculus	500	subclass	NONE	0		0	0	0	0	7	6779	0

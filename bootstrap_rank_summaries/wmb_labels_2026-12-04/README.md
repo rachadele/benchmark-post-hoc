@@ -1,0 +1,5 @@
+# Bootstrap ranks with the Allen WMB reference (2026-12-04)
+
+We reran `../bootstrap_rank_summaries.py --organisms mus_musculus --mouse_summary <dir>` on `evaluation_summary.nf/2024-07-01/mus_musculus_wmb_labels`, which adds Allen whole mouse brain 10x (AWMB1) as a fifth mouse reference (annotation-benchmark branch wmb-labels). Settings were unchanged: subclass, 500 reference cells per type, threshold 0, 2,000 study resamples. No ranking.tsv exists for this input, so the reproduction check was skipped. The four other references' scores equalled the earlier run's.
+
+AWMB1 lacked no author type in the queries (`missing_type_coverage.tsv`), so its penalized and baseline scores were equal (0.891). The penalty union did not change, because the aggregated reference (WC) already held every type. Without the penalty, the Yao 2021 10x reference (SRFACHR1) ranked first among references in 86% of resamples and AWMB1 in 14%. With the penalty, AWMB1 ranked first in 100%, ahead of WC (0.838), which ranked first before WMB was added (`reference_rank_summary.tsv`).

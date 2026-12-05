@@ -1,0 +1,15 @@
+organism	scheme	study	n_configs	n_tied_top	tied_top_configs	focus_tied_top	top_config	top_f1	runner_up_config	runner_up_f1	top_gap	focus_config	focus_f1	focus_rank	in_overall_ranking
+mus_musculus	baseline	GSE124952	15	1	seurat|SRFACHR1|0	True	seurat|SRFACHR1|0	0.935586	seurat|WC|0	0.929448	0.00613715	seurat|SRFACHR1|0	0.935586	1	True
+mus_musculus	baseline	GSE181021.2	15	1	seurat|AWMB1|0	False	seurat|AWMB1|0	0.940756	scvi_rf|AWMB1|0	0.929919	0.0108366	seurat|SRFACHR1|0	0.920466	5	True
+mus_musculus	baseline	GSE185454	15	1	seurat|SRFACHR1|0	True	seurat|SRFACHR1|0	0.913928	seurat|WC|0	0.893634	0.0202944	seurat|SRFACHR1|0	0.913928	1	True
+mus_musculus	baseline	GSE199460.2	15	6	scvi_rf|SRFACHR1|0;scvi_rf|SRFACHRSV|0;seurat|AITAEAOMPMCCT|0;seurat|AWMB1|0;seurat|SRFACHR1|0;seurat|WC|0	True	scvi_rf|SRFACHR1|0	1	scvi_rf|SRFACHRSV|0	1	0	seurat|SRFACHR1|0	1	3.5	True
+mus_musculus	baseline	GSE214244.1	15	1	seurat|SRFACHR1|0	True	seurat|SRFACHR1|0	0.974243	scvi_knn|AWMB1|0	0.951184	0.0230589	seurat|SRFACHR1|0	0.974243	1	True
+mus_musculus	baseline	GSE247339.1	15	1	seurat|SRFACHR1|0	True	seurat|SRFACHR1|0	0.894506	scvi_knn|SRFACHR1|0	0.846277	0.048229	seurat|SRFACHR1|0	0.894506	1	True
+mus_musculus	baseline	GSE247339.2	15	1	seurat|SRFACHR1|0	True	seurat|SRFACHR1|0	0.888986	scvi_knn|SRFACHR1|0	0.88669	0.00229626	seurat|SRFACHR1|0	0.888986	1	True
+mus_musculus	penalized	GSE124952	15	1	seurat|WC|0	False	seurat|WC|0	0.929448	seurat|AWMB1|0	0.906085	0.0233636	seurat|SRFACHR1|0	0.843104	8	True
+mus_musculus	penalized	GSE181021.2	15	1	seurat|AWMB1|0	False	seurat|AWMB1|0	0.940756	scvi_rf|AWMB1|0	0.929919	0.0108366	seurat|SRFACHR1|0	0.788971	8	True
+mus_musculus	penalized	GSE185454	15	1	seurat|WC|0	False	seurat|WC|0	0.893634	seurat|AWMB1|0	0.885635	0.00799861	seurat|SRFACHR1|0	0.83806	5	True
+mus_musculus	penalized	GSE199460.2	15	6	scvi_rf|SRFACHR1|0;scvi_rf|SRFACHRSV|0;seurat|AITAEAOMPMCCT|0;seurat|AWMB1|0;seurat|SRFACHR1|0;seurat|WC|0	True	scvi_rf|SRFACHR1|0	1	scvi_rf|SRFACHRSV|0	1	0	seurat|SRFACHR1|0	1	3.5	True
+mus_musculus	penalized	GSE214244.1	15	1	scvi_knn|AWMB1|0	False	scvi_knn|AWMB1|0	0.951184	scvi_rf|AWMB1|0	0.93231	0.0188743	seurat|SRFACHR1|0	0.719066	10	True
+mus_musculus	penalized	GSE247339.1	15	1	scvi_rf|AWMB1|0	False	scvi_rf|AWMB1|0	0.807786	scvi_knn|AWMB1|0	0.794691	0.0130955	seurat|SRFACHR1|0	0.650383	9	True
+mus_musculus	penalized	GSE247339.2	15	1	scvi_knn|AWMB1|0	False	scvi_knn|AWMB1|0	0.852883	scvi_rf|AWMB1|0	0.836401	0.0164823	seurat|SRFACHR1|0	0.60742	10	True

@@ -1,0 +1,79 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/bootstrap_rank_summaries.py",
+ "script_sha256": "cc850a71a5403962de1c87e6b416357e012b666c46e99c42117c391e33cff487",
+ "command": "bootstrap_rank_summaries/bootstrap_rank_summaries.py --organisms mus_musculus --mouse_summary /space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_wmb_labels/100/dataset_id/SCT/gap_false --out_dir bootstrap_rank_summaries/wmb_labels_2026-12-04 --data_version census 2024-07-01; subclass, 500 ref cells/type, threshold 0; mouse mus_musculus_wmb_labels (5 refs incl. Allen WMB 10x)",
+ "timestamp": "2026-12-04T17:31:41-07:00",
+ "data_version": "census 2024-07-01; subclass, 500 ref cells/type, threshold 0; mouse mus_musculus_wmb_labels (5 refs incl. Allen WMB 10x)",
+ "settings": {
+  "subsample_ref": 500,
+  "key": "subclass",
+  "cutoff": 0,
+  "n_resamples": 2000,
+  "seed": 42,
+  "schemes": [
+   "baseline",
+   "penalized"
+  ],
+  "numpy": "1.26.0",
+  "pandas": "2.2.2"
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_wmb_labels/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "bb6ad0295dc9f1a198535cde1413961eff46aa800ce0d48e815a3a5d99dd5221",
+   "ingested": "2026-12-03T15:02:39-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_wmb_labels/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "86346f177c47b5d3568baf6220d246b1d50c681bb9bc02d8d87f1b92062ae06c",
+   "ingested": "2026-12-03T14:55:18-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/reference_coverage.py": {
+   "sha256": "1f973d2eeab85314a036d20e44415df9e02e42ef2269fdd1e9d75c92ac77ee29",
+   "ingested": "2026-11-24T12:15:15-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/bin/plot_config_ranking.py": {
+   "sha256": "c3c4a7d78030336d794762bad1ac980a038b53cf0fdea6247f868c245fa049c4",
+   "ingested": "2026-10-14T14:04:37-07:00"
+  }
+ },
+ "reproduction_checks": {
+  "mus_musculus/baseline": {
+   "reproduces_ranking_tsv": null,
+   "n_configs": 15,
+   "n_studies": 7,
+   "studies": [
+    "GSE124952",
+    "GSE181021.2",
+    "GSE185454",
+    "GSE199460.2",
+    "GSE214244.1",
+    "GSE247339.1",
+    "GSE247339.2"
+   ],
+   "n_indistinguishable_from_best": 1
+  },
+  "mus_musculus/penalized": {
+   "reproduces_ranking_tsv": null,
+   "n_configs": 15,
+   "n_studies": 7,
+   "studies": [
+    "GSE124952",
+    "GSE181021.2",
+    "GSE185454",
+    "GSE199460.2",
+    "GSE214244.1",
+    "GSE247339.1",
+    "GSE247339.2"
+   ],
+   "n_indistinguishable_from_best": 4
+  }
+ },
+ "outputs": {
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/config_rank_summary.tsv": "2ee5591234a465bc832047584b47c1649a5a72bca1c4ff269b7a8f2defe4a8b1",
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/classifier_rank_summary.tsv": "d8e7921302d1809b00bff5a818496eda0698d136e3456b690b2076e8b18f387d",
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/classifier_best_reference.tsv": "091bddfe591c94d5557be2fe487a8c784bf362a2bbc2a8654361a046a2c75b03",
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/reference_rank_summary.tsv": "b6a3ca5de8b1a88682ed51abdc7769a92019a75d939cd43fabef837357451c68",
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/per_study_top_configs.tsv": "a5b6c2ab5041afa1fc735377dd64cf209764cf045e47e68a7cb85d4a799a86e8",
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/missing_type_coverage.tsv": "343468581b732d84034f2c91b8358254c93ebad4af121076892d1a35dd1a78c9",
+  "bootstrap_rank_summaries/wmb_labels_2026-12-04/per_species_study_consistency.tsv": "bf9f59d296863cbccc54dcef12dc6f1e2651bcaa6ab13093c207ab6af7b921cb"
+ }
+}
