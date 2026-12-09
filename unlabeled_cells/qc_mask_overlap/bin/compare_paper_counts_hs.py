@@ -10,11 +10,14 @@ label_coverage hashed and records any drift in the manifest. Velmeshev-2019 sums
 pct_diff = 100 * (disk - paper) / paper. Comparisons are per study; cells are never pooled across studies.
 Writes results/homo_sapiens/paper_counts/paper_vs_disk.tsv and manifest.json.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, os, json, hashlib, datetime, subprocess, glob
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples"
+G = f"{paths.WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples"
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/homo_sapiens/paper_counts")
 ap.add_argument("--paper", default=f"{ROOT}/assets/paper_reported_counts_hs.tsv")

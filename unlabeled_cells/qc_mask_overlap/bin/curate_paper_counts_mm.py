@@ -5,10 +5,13 @@ Re-reads the local Zotero PDFs (zotero_pdfs/<key>/) with pdftotext, checks each 
 feeds) and that the quoted number equals paper_final_cells in assets/paper_reported_counts.tsv. Exit 1 on any miss.
 Run: python3 -I bin/curate_paper_counts_mm.py assets/paper_reported_counts_mm_quotes.tsv
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import csv, hashlib, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-Z = "/space/grp/rschwartz/rschwartz/zotero_pdfs"
-PT = "/home/rschwartz/anaconda3/envs/r4.3/bin/pdftotext"
+Z = f"{paths.WORKSPACE}/zotero_pdfs"
+PT = f"{paths.CONDA_ENVS}/r4.3/bin/pdftotext"
 rows = [  # study, pdf, page, quote, value derived from the quote, derivation
  ("GSE124952", "5KS3TSSZ/Bhattacherjee et al. - 2019 - Cell type-specific transcriptional programs in mouse prefrontal cortex during adolescence and addict.pdf", 15,
   "After clustering and manual assessment of double droplets a total of 24,822 cells were retained (11,886 saline and 12,936 cocaine).", 24822, "as stated"),

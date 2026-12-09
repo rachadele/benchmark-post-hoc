@@ -23,6 +23,9 @@ k_opt = the study's Youden-optimal combined cutoff (results/mad_optimal_k/mad_op
 rule exact, as stored there: 5 significant digits). Writes mad_celltype_loss_per_sample_optimal_k.tsv,
 mad_celltype_loss_per_sample_optimal_k_by_study.tsv, mad_celltype_loss_per_sample_optimal_k_summary.tsv.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import datetime, hashlib, json, subprocess, sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -32,7 +35,7 @@ ROOT, REPO = BIN.parent, BIN.parent.parent
 sys.path.insert(0, str(BIN))
 from studies import ORGANISMS  # noqa: E402
 
-META = Path("/space/grp/rschwartz/rschwartz/annotation-benchmark/meta")
+META = Path(f"{paths.WORKSPACE}/annotation-benchmark/meta")
 CMAP = {"homo_sapiens": META / "census_map_human.tsv", "mus_musculus": META / "census_map_mouse_author.tsv"}
 KS = (2.0, 5.0)
 METRICS = ["combined", "umi", "genes", "mito", "resid"]

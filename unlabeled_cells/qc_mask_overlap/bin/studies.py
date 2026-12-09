@@ -1,5 +1,8 @@
 """Study sets and Gemma input directories per organism, shared by the bin/ scripts."""
-GD = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf"
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
+GD = f"{paths.WORKSPACE}/get_gemma_data.nf"
 ORGANISMS = {
     # the seven mouse benchmarking studies
     "mus_musculus": {"gemma_dir": f"{GD}/study_names_mouse.txt_author_true_process_samples_true",

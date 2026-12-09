@@ -9,14 +9,17 @@ native ratio (cutoff_eval/README.md). unlabeled_qc/ tables hold labeled and unla
 h5ad: raw counts per query sample. Studies with author-unlabeled cells use the native-ratio h5ads (every cell of the sample),
 the rest the benchmark query h5ads (every cell has an author label).
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import glob, os
 
-R = "/cosmos/data/nextflow-eval-pipeline/results"
-GD = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf"
-UQ = "/cosmos/data/nextflow-eval-pipeline/unlabeled_queries"
+R = paths.NF_RESULTS
+GD = f"{paths.WORKSPACE}/get_gemma_data.nf"
+UQ = f"{paths.NF_DATA}/unlabeled_queries"
 REF = "whole_cortex"
 METHODS = ["scvi_rf", "scvi_knn", "seurat"]
-MITO_FILES = [f"{os.environ.get('SC_PIPELINE_DIR', '/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix')}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
+MITO_FILES = [f"{paths.SC_PIPELINE_DIR}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 
 ORG = {
     "homo_sapiens": {
