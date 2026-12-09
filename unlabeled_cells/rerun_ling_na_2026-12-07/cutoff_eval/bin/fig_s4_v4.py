@@ -41,14 +41,19 @@ Writes the PNG, layout_qa_v3.json and manifest_v3.json (input sha256s, git commi
 import argparse, datetime, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
 
-BPH = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc"
+_CODE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))   # <rerun>/cutoff_eval
+# figstyle.py: benchmark-post-hoc root (this copy sits at benchmark-post-hoc/unlabeled_cells/<rerun>/cutoff_eval/bin);
+# BPH overrides it, e.g. when run from the old unlabeled-cells location.
+BPH = os.environ.get("BPH", os.path.abspath(os.path.join(_CODE, "..", "..", "..")))
 sys.path.insert(0, BPH)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# Result tables: beside the code unless S4_DATA_DIR names the rerun directory that holds them.
+RERUN = os.environ.get("S4_DATA_DIR", os.path.dirname(_CODE))
+ROOT = os.path.join(RERUN, "cutoff_eval")
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
 ap.add_argument("--png", default=f"{ROOT}/results/manuscript_figure/unlabeled_cutoff_v4.png")
@@ -68,13 +73,13 @@ for o in ORGS:
         INPUTS[f"{o}/{k}"] = f"{ROOT}/results/{o}/{v}"
 INPUTS["opt"] = f"{ROOT}/results/manuscript_figure/optimal_threshold.tsv"
 INPUTS["auc_study"] = f"{ROOT}/results/manuscript_figure/auc_vs_delta_f1.tsv"  # per-study AUC (cutoff 0 rows)
-MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results"
+MAD_ROOT = f"{RERUN}/qc_mask_overlap/results"
 if a.mad:
     for o in ORGS:
         sub, tsv = ("mad_sweep_full", "mad_sweep_full.tsv") if a.mad_full else ("mad_sweep", "mad_sweep.tsv")
         INPUTS[f"{o}/mad"] = f"{MAD_ROOT}/{o}/{sub}/{tsv}"
         INPUTS[f"{o}/mad_auc"] = f"{MAD_ROOT}/{o}/{sub}/mad_auc.tsv"
-CQ_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/confidence_qc/results"
+CQ_ROOT = f"{RERUN}/confidence_qc/results"
 for o in ORGS:
     INPUTS[f"{o}/rho"] = f"{CQ_ROOT}/{o}/confidence_qc/rho_by_study.tsv"
 INPUTS["cq_manifest"] = f"{CQ_ROOT}/manifest.json"
