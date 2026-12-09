@@ -55,7 +55,7 @@ for o in ORGS:
         INPUTS[f"{o}/{k}"] = f"{ROOT}/results/{o}/{v}"
 INPUTS["opt"] = f"{ROOT}/results/manuscript_figure/optimal_threshold.tsv"
 INPUTS["auc_study"] = f"{ROOT}/results/manuscript_figure/auc_vs_delta_f1.tsv"  # per-study AUC (cutoff 0 rows)
-MAD_ROOT = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results"
+MAD_ROOT = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/results"
 if a.mad:
     for o in ORGS:
         sub, tsv = ("mad_sweep_full", "mad_sweep_full.tsv") if a.mad_full else ("mad_sweep", "mad_sweep.tsv")

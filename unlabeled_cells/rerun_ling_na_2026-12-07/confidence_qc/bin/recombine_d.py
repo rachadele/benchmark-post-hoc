@@ -1,7 +1,7 @@
 """Revert (2026-12-09, Rachel): d_combined = max of available MAD distances (mito only where chrM genes exist).
 Recomputes the column in the existing cell_qc.tsv.gz instead of rereading every h5ad."""
 import hashlib, json, datetime, pandas as pd
-D = "/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/confidence_qc/results/homo_sapiens/cell_qc"
+D = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results/homo_sapiens/cell_qc"
 f = f"{D}/cell_qc.tsv.gz"
 c = pd.read_csv(f, sep="\t", dtype={"sample_id": str, "cell_id": str})
 before = int(c.d_combined.isna().sum())

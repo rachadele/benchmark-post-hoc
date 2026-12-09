@@ -8,7 +8,7 @@ The pipeline flagged outliers in percent ribosomal and percent hemoglobin counts
 
 ## Methods
 
-We built Ensembl ID lists from NCBI gene_info (downloaded 2026-11-20): 86 ribosomal protein genes (RPL/RPS) and 10 hemoglobin genes in human, and 84 and 10 in mouse. They are saved in /space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/assets/ribo_hb_genes_{hs,mm}.tsv, with source JSON giving the URL and sha256, and were made by bin/make_ribo_hb_gene_lists.py.
+We built Ensembl ID lists from NCBI gene_info (downloaded 2026-11-20): 86 ribosomal protein genes (RPL/RPS) and 10 hemoglobin genes in human, and 84 and 10 in mouse. They are saved in /space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/assets/ribo_hb_genes_{hs,mm}.tsv, with source JSON giving the URL and sha256, and were made by bin/make_ribo_hb_gene_lists.py.
 
 bin/mad_sweep_ribo_hb.py scored each cell's per-sample MAD distance on the same cells as Figure S4. Percent ribo and percent Hb were upper-sided, with default 5 MADs. We also computed a combined score with ribo and Hb added (combined_ribo_hb) and kept the published combined score unchanged. AUCs for unlabeled vs labeled cells were computed per study and then averaged over studies. Outputs are in results/{homo_sapiens,mus_musculus}/mad_sweep_ribo_hb_full/ (mad_auc.tsv, mad_sweep_summary.tsv, manifest.json). The sc-pipeline-updates session ran it, and the work is not committed.
 

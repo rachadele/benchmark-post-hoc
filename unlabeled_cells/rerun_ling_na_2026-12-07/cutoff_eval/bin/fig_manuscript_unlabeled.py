@@ -43,7 +43,7 @@ FILES = {"roc": "confidence_distribution/confidence_roc.tsv", "conf": "confidenc
          "bins": "unknown_by_qc_bin/unknown_by_qc_bin.tsv", "bsum": "unknown_by_qc_bin/unknown_by_qc_bin_summary.tsv"}
 INPUTS = {f"{o}/{k}": f"{ROOT}/results/{o}/{v}" for o in ORGS for k, v in FILES.items()}
 for o in ORGS:
-    INPUTS[f"{o}/qcstudy"] = f"/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/{o}/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv"
+    INPUTS[f"{o}/qcstudy"] = f"/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/{o}/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv"
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 D = {o: {k: pd.read_csv(INPUTS[f"{o}/{k}"], sep="\t") for k in list(FILES) + ["qcstudy"]} for o in ORGS}
 if args.qc == "v2":  # per-cell QC of the native-ratio queries (bin/qc_distribution.py)

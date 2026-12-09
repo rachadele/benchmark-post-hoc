@@ -2,7 +2,7 @@
 # Downstream Figure S4 / Note 5 producers on the Ling-2024 NA rerun. Copies of the unlabeled-cells scripts (bin/ in each
 # subfolder) with input paths pointed at the new run; originals untouched. Run in tmux session ling_na_down.
 set -euo pipefail
-N=/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07
+N=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07
 py=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
 export PYTHONNOUSERSITE=1
 MF=$N/cutoff_eval/results/manuscript_figure; mkdir -p $MF

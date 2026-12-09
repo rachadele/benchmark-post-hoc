@@ -13,7 +13,7 @@ RES = f"{NF}/results/human_unlabeled_paper_studies_{TAG}/gap_false/ref_500"
 PRED = f"{NF}/predictions/human_unlabeled_paper_studies_{TAG}/ref_500"
 QDIR = f"{NF}/unlabeled_queries/human_ratio_native_{TAG}"
 WT = "/space/grp/rschwartz/rschwartz/annotation-benchmark-fix-unlabeled-na"
-OLD = "/space/grp/rschwartz/rschwartz/unlabeled-cells"
+OLD = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells"
 
 
 def sha(p):

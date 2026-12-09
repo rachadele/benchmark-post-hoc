@@ -2,7 +2,7 @@
 # Downstream Figure S4 / Note 5 producers on the Ling-2024 NA rerun. Copies of the unlabeled-cells scripts (bin/ in each
 # subfolder) with input paths pointed at the new run; originals untouched. Run in tmux session ling_na_rest (steps after Nextflow; s4 and optimal_threshold use bin/fastlist.py).
 set -euo pipefail
-N=/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07
+N=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07
 py=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
 export PYTHONNOUSERSITE=1
 MF=$N/cutoff_eval/results/manuscript_figure; mkdir -p $MF
@@ -17,5 +17,5 @@ cd $N/confidence_qc && $py bin/confidence_qc.py
 cd $N/cutoff_eval && $py bin/fig_s4_v4.py --mad_full --outdir $MF --png $MF/unlabeled_cutoff_v4_ling_na.png
 cd $N && $py -I note5_numbers.py
 echo "DOWNSTREAM_DONE $(date -Iseconds)"
-$py -I /space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/make_comparison.py > /space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/logs/make_comparison.log 2>&1
+$py -I /space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/make_comparison.py > /space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/logs/make_comparison.log 2>&1
 echo "ALL_DONE $(date -Iseconds)"

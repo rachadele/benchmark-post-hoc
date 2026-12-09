@@ -26,7 +26,7 @@ ORG = {
         "unlabeled_studies": ["GSE157827", "GSE211870", "GSE237718", "Ling-2024"],
         "deployed": f"{R}/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0",
         "unlabeled": f"{R}/human_unlabeled_paper_studies_ling_na_2026-12-07/gap_false/ref_500/cutoff_0",
-        "h5ad_native": "/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/cutoff_eval/h5ad_human",
+        "h5ad_native": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/cutoff_eval/h5ad_human",
         "h5ad_query": f"{GD}/all_homo_sapiens_samples/h5ad",
     },
     "mus_musculus": {
@@ -44,9 +44,9 @@ ORG = {
 # manifest (cutoff_eval/bin/fastlist.py); deployed runs and the mouse unlabeled run did not change, so their files come
 # from the inputs of the original confidence_qc manifest (OLD_MANIFEST), which lists every file the original run read.
 import json, sys  # noqa: E402
-sys.path.insert(0, "/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07/cutoff_eval/bin")
+sys.path.insert(0, "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/cutoff_eval/bin")
 from fastlist import unlabeled_files  # noqa: E402
-OLD_MANIFEST = "/space/grp/rschwartz/rschwartz/unlabeled-cells/confidence_qc/results/manifest.json"
+OLD_MANIFEST = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/confidence_qc/results/manifest.json"
 _OLD = None
 
 

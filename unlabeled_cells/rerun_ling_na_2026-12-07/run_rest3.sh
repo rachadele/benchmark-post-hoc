@@ -1,7 +1,7 @@
 #!/bin/bash
 # Finish after run_rest2.sh: fig_s4_v4 needs auc_vs_delta_f1.tsv, which fig_manuscript_unlabeled.py writes only with --qc v2.
 set -euo pipefail
-N=/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07
+N=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07
 py=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
 export PYTHONNOUSERSITE=1
 MF=$N/cutoff_eval/results/manuscript_figure

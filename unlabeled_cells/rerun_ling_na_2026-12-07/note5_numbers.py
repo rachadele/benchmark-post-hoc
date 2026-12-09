@@ -8,7 +8,7 @@ benchmark-tracking/docs/preflight_2026-12-07/B_unlabeled_compute.tsv. Writes not
 import os
 import pandas as pd
 
-OLD = "/space/grp/rschwartz/rschwartz/unlabeled-cells"
+OLD = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells"
 NEW = os.path.dirname(os.path.abspath(__file__))
 HS = "homo_sapiens"
 

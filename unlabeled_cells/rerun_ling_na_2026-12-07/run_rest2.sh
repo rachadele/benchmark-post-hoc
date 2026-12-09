@@ -3,7 +3,7 @@
 # (CHANGES_ling_mito.md, 2026-12-08). Run in tmux session ling_na_rest2. File lists come from cutoff_eval/bin/fastlist.py
 # and the original confidence_qc manifest; no listing of /cosmos result directories.
 set -euo pipefail
-N=/space/grp/rschwartz/rschwartz/unlabeled-cells/rerun_ling_na_2026-12-07
+N=/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07
 py=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
 export PYTHONNOUSERSITE=1
 MF=$N/cutoff_eval/results/manuscript_figure; mkdir -p $MF

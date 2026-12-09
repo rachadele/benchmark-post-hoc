@@ -34,7 +34,7 @@ from sources import ORG, METHODS, pred_files  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RES = f"{ROOT}/results"
-QCC = "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/{org}/qc_counts/{study}_cell_flags.tsv.gz"
+QCC = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/results/{org}/qc_counts/{study}_cell_flags.tsv.gz"
 MIN_CELLS = 20  # as confidence_qc.py
 MIN_MASKED = 5  # threshold-free metrics need at least this many masked cells per sample
 THRESH = [0.5, 0.75]
