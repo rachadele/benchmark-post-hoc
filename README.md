@@ -26,3 +26,7 @@ We moved every absolute path out of the scripts into `config/paths.env` (WORKSPA
 ## Manuscript outputs, license and citation
 
 These analyses produced Figures 3, S3, S5, S6, S7, S8 and S9; sc-manuscript `scripts/make_figures.sh` lists the script behind each. The scripts run with `$CONDA_ENVS/scanpyenv/bin/python`, so create the env from `envs/scanpyenv.yml` under that directory. The code is released under the Apache License 2.0 (`LICENSE`); cite it with `CITATION.cff`.
+
+## Sample metadata not in git
+
+Per-sample tables with sample attributes (`split_sample_composition.tsv`, `match_per_sample.tsv` under `unlabeled_cells/`) are not tracked. `unlabeled_cells/qc_mask_overlap/bin/split_composition.py` writes them from Gemma sample metadata; run it into DATA_ROOT before `compare_paper_counts.py`.

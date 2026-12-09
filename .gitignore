@@ -36,3 +36,6 @@ knn_hippocampal_subsample/pipeline_celltype_subsample/
 # rotated logs and editor backups
 *.log.[0-9]*
 *.bak_*
+# sample, donor and cell metadata: never commit (2026-12-09)
+**/split_sample_composition.tsv
+**/match_per_sample.tsv
