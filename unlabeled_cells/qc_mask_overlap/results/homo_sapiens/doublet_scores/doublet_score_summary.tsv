@@ -1,0 +1,2 @@
+organism	n_studies	mean_auc	median_auc	median_frac_labeled_doublet	median_frac_unlabeled_doublet
+homo_sapiens	3	0.62908	0.71269	0.010953	0.093635

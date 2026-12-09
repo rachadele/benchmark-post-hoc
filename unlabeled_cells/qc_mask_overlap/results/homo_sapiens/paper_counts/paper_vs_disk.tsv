@@ -1,0 +1,17 @@
+study	gemma_splits	paper	paper_final_cells	count_page	comparable	disk_samples	disk_samples_with_labels	disk_labeled	disk_total	frac_labeled	labeled_minus_paper	pct_diff_labeled	pct_diff_total	paper_scope
+GSE157827	GSE157827	Lau 2020 PNAS	169496	9.0	yes	21	21	169496	179392	0.9448	0	0.0	5.84	21 PFC samples (AD and NC)
+GSE180670	GSE180670	Larochelle 2021 PNAS			no count	4	4	15356	37326	0.4114				4 samples, cultured human oligodendrocytes
+GSE211870	GSE211870	Garza 2023 Sci Adv			no count	4	4	9651	11640	0.8291				4 samples, 5' snRNA-seq, adult PFC (3 donors)
+GSE237718	GSE237718	Li 2025 Neuron	343632	4.0	yes	56	56	343632	467194	0.7355	0	0.0	35.96	56 temporal cortex samples
+GSE180928.1	GSE180928.1	Lim 2022 Nat Commun	290525	8.0	no, pooled regions	12	12	31401	31401	1.0	-259124	-89.19	-89.19	cingulate cortex, caudate and nucleus accumbens pooled
+Ling-2024	Ling-2024	Ling 2024 Nature	1217965	2.0	yes	191	191	1217965	1228450	0.9915	0	0.0	0.86	191 donors, BA46
+Mathys-2023	Mathys-2023	Mathys 2023 Cell	2359994	4.0	yes	427	427	2359994	2359994	1.0	0	0.0	0.0	427 participants, PFC
+GSE144136	GSE144136	Nagy 2020 Nat Neurosci	78886	3.0	yes	34	34	78886	78886	1.0	0	0.0	0.0	34 dlPFC samples
+GSE174332	GSE174332	Pineda 2024 Cell	625973	4.0	no, pooled regions	66	66	380610	380610	1.0	-245363	-39.2	-39.2	145 samples, motor and prefrontal cortex pooled
+CMC	CMC	Emani 2024 Science (PsychENCODE)	502021	201.0	yes	100	100	456460	456460	1.0	-45561	-9.08	-9.08	PsychENCODE cohort, uniformly reprocessed
+DevBrain	DevBrain	Emani 2024 Science (PsychENCODE)	102936	201.0	yes	16	16	102936	102936	1.0	0	0.0	0.0	PsychENCODE cohort, uniformly reprocessed
+MultiomeBrain	MultiomeBrain	Emani 2024 Science (PsychENCODE)	134645	201.0	yes	21	21	134645	134645	1.0	0	0.0	0.0	PsychENCODE cohort, uniformly reprocessed
+PTSDBrainomics	PTSDBrainomics	Emani 2024 Science (PsychENCODE)	198572	201.0	yes	19	19	198572	198572	1.0	0	0.0	0.0	PsychENCODE cohort, uniformly reprocessed
+SZBDMulti-Seq	SZBDMulti-Seq	Emani 2024 Science (PsychENCODE)	484249	201.0	yes	72	72	603209	603209	1.0	118960	24.57	24.57	PsychENCODE cohort, uniformly reprocessed
+UCLA-ASD	UCLA-ASD	Emani 2024 Science (PsychENCODE)	448524	201.0	yes	52	52	438756	438756	1.0	-9768	-2.18	-2.18	PsychENCODE cohort, uniformly reprocessed
+Velmeshev-2019	Velmeshev-2019.1,Velmeshev-2019.2	Emani 2024 Science (PsychENCODE)	63635	201.0	yes	27	27	63635	63635	1.0	0	0.0	0.0	PsychENCODE cohort, uniformly reprocessed

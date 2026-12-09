@@ -1,0 +1,8 @@
+organism	study	n_labeled	n_unlabeled	n_samples	n_samples_auc	auc	auc_level	frac_labeled_doublet	frac_unlabeled_doublet	n_cells_unjoined
+mus_musculus	GSE124952	33659	7956	15	15	0.58175	per_sample_mean	0.0019063	0.055513	0
+mus_musculus	GSE181021.2	8997	12752	4	4	0.42923	per_sample_mean	0.020433	0.033311	0
+mus_musculus	GSE185454	14781	4040	4	4	0.53324	per_sample_mean	0.027643	0.072586	0
+mus_musculus	GSE199460.2	27920	13049	5	5	0.44467	per_sample_mean	4.4698e-05	0.004769	0
+mus_musculus	GSE214244.1	30113	15134	3	3	0.75826	per_sample_mean	0.0033947	0.045981	0
+mus_musculus	GSE247339.1	48639	108164	19	19	0.37951	per_sample_mean	0.00010057	7.9397e-05	0
+mus_musculus	GSE247339.2	44752	74965	18	18	0.43298	per_sample_mean	0.00070142	0.00081383	0

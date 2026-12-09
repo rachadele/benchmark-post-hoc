@@ -1,0 +1,8 @@
+study	verdict
+GSE124952	mito:gt:10 (unlabeled 41% vs labeled 0%); any paper threshold: unlabeled 62% vs labeled 7%; pipeline Scrublet (not the authors' method): unlabeled 6% vs labeled 0%
+GSE181021.2	genes:lt:800 (unlabeled 84% vs labeled 1%); any paper threshold: unlabeled 94% vs labeled 1%; pipeline Scrublet (not the authors' method): unlabeled 3% vs labeled 2%
+GSE185454	no computable paper threshold; pipeline Scrublet (not the authors' method): unlabeled 7% vs labeled 3%
+GSE199460.2	genes:lt:750 (unlabeled 16% vs labeled 0%); any paper threshold: unlabeled 16% vs labeled 0%; pipeline Scrublet (not the authors' method): unlabeled 0% vs labeled 0%
+GSE214244.1	none explain it (largest gap: mito:gt:5 (unlabeled 2% vs labeled 0%)); any paper threshold: unlabeled 2% vs labeled 0%; pipeline Scrublet (not the authors' method): unlabeled 5% vs labeled 0%
+GSE247339.1	genes:lt:200 (unlabeled 89% vs labeled 1%); any paper threshold: unlabeled 94% vs labeled 5%; pipeline Scrublet (not the authors' method): unlabeled 0% vs labeled 0%
+GSE247339.2	genes:lt:200 (unlabeled 83% vs labeled 1%); any paper threshold: unlabeled 88% vs labeled 6%; pipeline Scrublet (not the authors' method): unlabeled 0% vs labeled 0%

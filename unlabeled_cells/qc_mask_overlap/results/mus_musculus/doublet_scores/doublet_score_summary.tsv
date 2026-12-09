@@ -1,0 +1,2 @@
+organism	n_studies	mean_auc	median_auc	median_frac_labeled_doublet	median_frac_unlabeled_doublet
+mus_musculus	7	0.50852	0.44467	0.0019063	0.033311

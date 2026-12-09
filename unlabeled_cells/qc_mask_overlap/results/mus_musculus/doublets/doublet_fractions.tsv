@@ -1,0 +1,8 @@
+organism	study	n_labeled	n_unlabeled	frac_labeled_doublet	frac_unlabeled_doublet	n_samples
+mus_musculus	GSE124952	33659	7956	0.0019846	0.057159	15
+mus_musculus	GSE181021.2	8997	12752	0.020433	0.033311	4
+mus_musculus	GSE185454	14781	4040	0.027643	0.072586	4
+mus_musculus	GSE199460.2	27920	13049	4.4698e-05	0.004769	5
+mus_musculus	GSE214244.1	30113	15134	0.0033947	0.045981	3
+mus_musculus	GSE247339.1	48639	108164	0.00010057	7.9397e-05	19
+mus_musculus	GSE247339.2	44752	74965	0.00070142	0.00081383	18

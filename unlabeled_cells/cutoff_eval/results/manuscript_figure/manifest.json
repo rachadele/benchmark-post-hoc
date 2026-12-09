@@ -1,0 +1,50 @@
+{
+ "timestamp": "2026-11-03T11:56:08",
+ "git_commit": "7a6255ce070463ee909b8a845b1b0db60ec4f344",
+ "script_uncommitted_changes": false,
+ "qc_option": "auc",
+ "output": "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/manuscript_figure/fig_unlabeled_cutoff.png",
+ "data_version": {
+  "mus_musculus": {
+   "upstream_rebuilt_dir": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test_split/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs",
+   "upstream_eval_commit": "c7422c6a170460b54ebd8f322e29a57de9aa58a5"
+  },
+  "homo_sapiens": {
+   "upstream_rebuilt_dir": "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies/gap_false/ref_500/cutoff_0/rebuilt_cutoffs",
+   "upstream_eval_commit": "c7422c6a170460b54ebd8f322e29a57de9aa58a5"
+  },
+  "taxonomy": "annotation-benchmark main (split mouse glutamatergic family)"
+ },
+ "roc_vs_tradeoff_max_absdiff": 0.0,
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/confidence_distribution/confidence_roc.tsv": "4b1060a7644e0ed22211b987575aa6b245a09650733676e770a90638fc25ffbc",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/confidence_distribution/confidence_distribution.tsv": "234bab3fd8154d212b205bc8c25da79b33bf1a12d4c94ce58bdf5eae703bef53",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/cutoff_tradeoff/cutoff_tradeoff.tsv": "e39a12bbbf61b3118a9c5a433c20445f876505e97486285d12861a64a84d456c",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/auc_vs_qc/auc_vs_qc.tsv": "1ecc076c9afb18de9b0b7f51b9d6b7f93fa825ea63f93d53e15d10f905cf12ac",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/auc_vs_qc/auc_vs_qc_correlation.tsv": "3171ca870e0b35850d0965f9eaf0ca035f399a3b28305819bceee0811c21f189",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1.tsv": "c1140b7f6c63b85181c49828bb0095f880b38adbf3f458991933f47f3d042dc8",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1_correlation.tsv": "e872f89489fd8c500c98fadd9bd81a2ec5ef150a1b283053a8d6de618055936b",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/unknown_by_qc_bin/unknown_by_qc_bin.tsv": "4c04fe327abb7b71f34d945ba77fd4154b4a1cf1c73a3f6a6ea2fb8bdb51775b",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/mus_musculus/unknown_by_qc_bin/unknown_by_qc_bin_summary.tsv": "a2053225f2746e2261865c48f91d2475fd0ee4b7976649d2f230789c0f28e7a3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/confidence_distribution/confidence_roc.tsv": "d415ab73042ab63d1cc114e5d0a929575e957ad6e6c8650ae77357b9676379a4",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/confidence_distribution/confidence_distribution.tsv": "c9b7e9c9807d495ebf20ee167d9dbf64ce454f512ad44f5213581d5fe66d5d9b",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/cutoff_tradeoff/cutoff_tradeoff.tsv": "638c40224320780f5f5d22f79447e3ab6f36aae59d9f16018341738db434ae04",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/auc_vs_qc/auc_vs_qc.tsv": "a06edd85e945bf3830444d122a50f9b87c81d9c19b2e6ab4dc1530171bdd6a67",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/auc_vs_qc/auc_vs_qc_correlation.tsv": "41ac239491fab361abb160d259f51b73360b64aabc8ee0bd021e70a2f7f1df99",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1.tsv": "becdcb6f0d5a36d0b2b42b2715508f62fcff609059d6e49c523f504b5a6ecbeb",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/unlabeled_fraction_vs_f1/unlabeled_fraction_vs_f1_correlation.tsv": "fc9ebcedf04a1fa7104762fe7be3871fa23f335909446ad580a130101b0f57f4",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/unknown_by_qc_bin/unknown_by_qc_bin.tsv": "c73d7077faa3a418c5f950f9c569597c440ef15ad1495754bab1001f806204d3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/unknown_by_qc_bin/unknown_by_qc_bin_summary.tsv": "254e090f50b05e4b0e74cce0e678ccf34f406910044788ea38a0c254b6cb87af",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv": "4e38e417ffc23e8d7cdbaf8794074ae78cc4cbf9a58b4bd234a031962f0978a4",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv": "ba74d0c4e7e574260e6c428e0158e486250f6b0cdb6384802c1287352147a86a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "4b6ee504bbb32f05d6c60e715572c3b7136f9b8afbd2e3749b3e54b19ee08228"
+ },
+ "output_sha256": "7ad696fcfbbe28e3c384125c9494215f4e9d929c583659ab753b3ddcc7440855",
+ "layout_qa": {
+  "n_text": 46,
+  "width_mm": 183.0,
+  "height_mm": 154.0,
+  "failures": []
+ }
+}

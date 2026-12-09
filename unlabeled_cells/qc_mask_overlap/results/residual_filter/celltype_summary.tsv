@@ -1,0 +1,20 @@
+organism	family	n_studies	median_pct_flagged	mean_pct_flagged	min_pct_flagged	max_pct_flagged	median_ratio	mean_ratio	min_ratio	max_ratio
+homo_sapiens	Astrocyte	3	0.0055661	0.011367	0	0.028534	0.53427	0.53427	0.15217	0.91638
+homo_sapiens	GABAergic	3	0	0.0013163	0	0.003949	0.053979	0.053979	0	0.10796
+homo_sapiens	Glutamatergic	3	0.07263	0.051739	0	0.082587	2.3189	2.3189	1.9856	2.6523
+homo_sapiens	Microglia	3	0	0	0	0	0	0	0	0
+homo_sapiens	OPC	2	0.0033234	0.0033234	0	0.0066467	0.21346	0.21346	0.21346	0.21346
+homo_sapiens	Oligodendrocyte	3	0.002911	0.0034335	0	0.0073895	0.14775	0.14775	0.093488	0.20202
+homo_sapiens	Vascular	2	0.040833	0.040833	0	0.081666	1.1163	1.1163	0	2.2326
+mus_musculus	Astrocyte	6	0	0.13353	0	0.76628	0	0.62626	0	2.08
+mus_musculus	CNS macrophage	6	0	0.13692	0	0.82151	0	0.44599	0	2.2299
+mus_musculus	Cajal-Retzius cell	1	0	0	0	0	0	0	0	0
+mus_musculus	Cortical glutamatergic	3	0	0.019157	0	0.057471	0.86532	0.86532	0	1.7306
+mus_musculus	GABAergic	4	0	0	0	0	0	0	0	0
+mus_musculus	Hippocampal glutamatergic	1	0.029545	0.029545	0.029545	0.029545	1.4557	1.4557	1.4557	1.4557
+mus_musculus	Neural stem cell	2	0	0	0	0	0	0	0	0
+mus_musculus	Neuron	2	0.078823	0.078823	0	0.15765	11.758	11.758	0	23.517
+mus_musculus	OPC	6	0	0	0	0	0	0	0	0
+mus_musculus	Oligodendrocyte	6	0	0.078709	0	0.47226	0	0.25638	0	1.2819
+mus_musculus	Vascular	6	0.014145	0.31281	0	1.6623	1	1.7905	0	4.5122
+mus_musculus	unknown	1	0	0	0	0	0	0	0	0

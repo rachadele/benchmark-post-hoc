@@ -1,0 +1,2 @@
+rows_both	rows_metrics_only	rows_labels_only	nan_mismatch	max_abs_diff_f1
+16320	0	0	0	3.3306690738754696e-16

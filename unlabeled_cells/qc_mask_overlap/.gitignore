@@ -1,0 +1,5 @@
+CLAUDE.md
+*.log
+.nextflow*
+__pycache__/
+work/

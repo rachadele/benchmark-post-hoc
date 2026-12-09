@@ -1,0 +1,104 @@
+{
+ "timestamp": "2026-12-01T12:57:58",
+ "script": "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/bin/compare_paper_counts_hs.py",
+ "git_commit": "89c4c8618e98e46fb6b8c114f80576495c10c1f1",
+ "script_uncommitted_changes": false,
+ "data_version": "all_homo_sapiens_samples",
+ "label_coverage_timestamp": "2026-11-03T12:28:56",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/assets/paper_reported_counts_hs.tsv": "9c4272f8379c3db22407d12ed6b081c4f77432b26c5b09793f2d9a6eb982209a",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/label_coverage/label_coverage_by_sample.tsv": "ff90d71c34fc9459eac90dc722f2d1b3c5ceb7b1d0e8a9ce5e34eb3cffd6b552"
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/paper_counts/paper_vs_disk.tsv": "b46b67ca0f08614a923ca8f6ce082ebbf6d22a5f55d8088d69c11ace02ab423f"
+ },
+ "label_coverage_inputs_rechecked": 1139,
+ "label_coverage_inputs_changed": [],
+ "ingest_timestamps": {
+  "GSE157827": {
+   "cta_mtime": "2026-08-17T12:50:10",
+   "barcodes_mtime_min": "2026-08-17T12:49:25",
+   "barcodes_mtime_max": "2026-08-17T12:50:30"
+  },
+  "GSE180670": {
+   "cta_mtime": "2026-08-17T12:46:35",
+   "barcodes_mtime_min": "2026-08-17T12:46:34",
+   "barcodes_mtime_max": "2026-08-17T12:46:38"
+  },
+  "GSE211870": {
+   "cta_mtime": "2026-08-17T12:45:19",
+   "barcodes_mtime_min": "2026-08-17T12:45:15",
+   "barcodes_mtime_max": "2026-08-17T12:45:15"
+  },
+  "GSE237718": {
+   "cta_mtime": "2026-08-17T13:01:50",
+   "barcodes_mtime_min": "2026-08-17T13:01:35",
+   "barcodes_mtime_max": "2026-08-17T13:10:06"
+  },
+  "GSE180928.1": {
+   "cta_mtime": "2026-08-17T12:46:20",
+   "barcodes_mtime_min": "2026-08-17T12:45:45",
+   "barcodes_mtime_max": "2026-08-17T12:45:48"
+  },
+  "Ling-2024": {
+   "cta_mtime": "2026-08-17T13:43:01",
+   "barcodes_mtime_min": "2026-08-17T13:43:17",
+   "barcodes_mtime_max": "2026-08-17T13:56:11"
+  },
+  "Mathys-2023": {
+   "cta_mtime": "2026-08-17T14:48:49",
+   "barcodes_mtime_min": "2026-08-17T14:48:34",
+   "barcodes_mtime_max": "2026-08-17T15:10:33"
+  },
+  "GSE144136": {
+   "cta_mtime": "2026-08-17T12:48:00",
+   "barcodes_mtime_min": "2026-08-17T12:47:32",
+   "barcodes_mtime_max": "2026-08-17T12:48:04"
+  },
+  "GSE174332": {
+   "cta_mtime": "2026-08-17T13:00:12",
+   "barcodes_mtime_min": "2026-08-17T13:00:29",
+   "barcodes_mtime_max": "2026-08-17T13:07:35"
+  },
+  "CMC": {
+   "cta_mtime": "2026-08-17T13:01:52",
+   "barcodes_mtime_min": "2026-08-17T13:00:53",
+   "barcodes_mtime_max": "2026-08-17T13:08:32"
+  },
+  "DevBrain": {
+   "cta_mtime": "2026-08-17T12:49:05",
+   "barcodes_mtime_min": "2026-08-17T12:48:32",
+   "barcodes_mtime_max": "2026-08-17T12:48:48"
+  },
+  "MultiomeBrain": {
+   "cta_mtime": "2026-08-17T12:49:05",
+   "barcodes_mtime_min": "2026-08-17T12:48:33",
+   "barcodes_mtime_max": "2026-08-17T12:48:52"
+  },
+  "PTSDBrainomics": {
+   "cta_mtime": "2026-08-17T12:51:48",
+   "barcodes_mtime_min": "2026-08-17T12:51:14",
+   "barcodes_mtime_max": "2026-08-17T12:52:28"
+  },
+  "SZBDMulti-Seq": {
+   "cta_mtime": "2026-08-17T13:28:06",
+   "barcodes_mtime_min": "2026-08-17T13:20:58",
+   "barcodes_mtime_max": "2026-08-17T13:35:29"
+  },
+  "UCLA-ASD": {
+   "cta_mtime": "2026-08-17T12:56:40",
+   "barcodes_mtime_min": "2026-08-17T12:56:09",
+   "barcodes_mtime_max": "2026-08-17T12:56:51"
+  },
+  "Velmeshev-2019.1": {
+   "cta_mtime": "2026-08-17T12:45:49",
+   "barcodes_mtime_min": "2026-08-17T12:45:45",
+   "barcodes_mtime_max": "2026-08-17T12:45:48"
+  },
+  "Velmeshev-2019.2": {
+   "cta_mtime": "2026-08-17T12:48:00",
+   "barcodes_mtime_min": "2026-08-17T12:47:29",
+   "barcodes_mtime_max": "2026-08-17T12:47:44"
+  }
+ }
+}

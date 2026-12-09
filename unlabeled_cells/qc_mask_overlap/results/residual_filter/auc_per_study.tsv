@@ -1,0 +1,51 @@
+organism	study	metric	auc_unlabeled_higher	mean_per_sample_auc	n_samples_with_both
+homo_sapiens	GSE157827	resid	0.64512	0.83269	21
+homo_sapiens	GSE211870	resid	0.64835	0.65855	4
+homo_sapiens	GSE237718	resid	0.64637	0.6591	56
+mus_musculus	GSE124952	resid	0.60919	0.64758	15
+mus_musculus	GSE181021.2	resid	0.55664	0.54542	4
+mus_musculus	GSE185454	resid	0.55067	0.54961	4
+mus_musculus	GSE199460.2	resid	0.64209	0.63943	5
+mus_musculus	GSE214244.1	resid	0.5756	0.58042	3
+mus_musculus	GSE247339.1	resid	0.40912	0.39266	19
+mus_musculus	GSE247339.2	resid	0.46842	0.46576	18
+homo_sapiens	GSE211870	umi	0.96212		
+homo_sapiens	GSE211870	genes	0.9774		
+homo_sapiens	GSE211870	mito	0.57926		
+homo_sapiens	GSE211870	combined	0.87084		
+homo_sapiens	GSE157827	umi	0.66811		
+homo_sapiens	GSE157827	genes	0.6923		
+homo_sapiens	GSE157827	mito	0.65883		
+homo_sapiens	GSE157827	combined	0.75819		
+homo_sapiens	GSE237718	umi	0.6475		
+homo_sapiens	GSE237718	genes	0.65643		
+homo_sapiens	GSE237718	mito	0.67248		
+homo_sapiens	GSE237718	combined	0.73515		
+mus_musculus	GSE124952	umi	0.532		
+mus_musculus	GSE124952	genes	0.6052		
+mus_musculus	GSE124952	mito	0.68416		
+mus_musculus	GSE124952	combined	0.74867		
+mus_musculus	GSE181021.2	umi	0.45985		
+mus_musculus	GSE181021.2	genes	0.44624		
+mus_musculus	GSE181021.2	mito	0.64339		
+mus_musculus	GSE181021.2	combined	0.58331		
+mus_musculus	GSE185454	umi	0.62431		
+mus_musculus	GSE185454	genes	0.63384		
+mus_musculus	GSE185454	mito	0.85502		
+mus_musculus	GSE185454	combined	0.87436		
+mus_musculus	GSE199460.2	umi	0.58973		
+mus_musculus	GSE199460.2	genes	0.61738		
+mus_musculus	GSE199460.2	mito	0.51382		
+mus_musculus	GSE199460.2	combined	0.66192		
+mus_musculus	GSE214244.1	umi	0.66174		
+mus_musculus	GSE214244.1	genes	0.71555		
+mus_musculus	GSE214244.1	mito	0.81726		
+mus_musculus	GSE214244.1	combined	0.85602		
+mus_musculus	GSE247339.1	umi	0.36452		
+mus_musculus	GSE247339.1	genes	0.3215		
+mus_musculus	GSE247339.1	mito	0.66337		
+mus_musculus	GSE247339.1	combined	0.52683		
+mus_musculus	GSE247339.2	umi	0.55304		
+mus_musculus	GSE247339.2	genes	0.55226		
+mus_musculus	GSE247339.2	mito	0.70791		
+mus_musculus	GSE247339.2	combined	0.69342		

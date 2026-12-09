@@ -1,0 +1,88 @@
+{
+ "timestamp": "2026-11-20T10:54:47",
+ "git_commit": "da02c192d35cf0c9fe47bbc15b946e97f10f2286",
+ "script_sha256": "9a72cd9d1efa4a4e97e9dbc6ad34eed71316ad825c2ecfd91f5db381543bd6f5",
+ "data_version": {
+  "organism": "homo_sapiens",
+  "studies": [
+   "GSE157827",
+   "GSE211870",
+   "GSE237718"
+  ],
+  "mex_dir": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex",
+  "qc_per_cell_data_version": {
+   "organism": "homo_sapiens",
+   "h5ad_dir": "/cosmos/data/nextflow-eval-pipeline/unlabeled_queries/human_ratio_native/h5ad",
+   "studies": [
+    "GSE157827",
+    "GSE211870",
+    "GSE237718"
+   ]
+  },
+  "qc_per_cell_timestamp": "2026-11-03T13:05:13"
+ },
+ "scrublet": "sc.pp.scrublet, batch_key=sample_id unless a sample has <30 cells, defaults (random_state=0, automatic threshold)",
+ "auc_pooled": "doublet_score_auc_pooled.tsv: one AUC per study over all its cells, then mean/median/min/max over studies",
+ "auc": "unlabeled higher; per sample if >= 20 labeled and >= 20 unlabeled cells, mean within study; else per study",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/qc_distribution/qc_per_cell.tsv.gz": "d8efa6365ac9d91dae2f125d1baf59983a5c16ba9d59700ca2d9ba620916aac3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE157827_cell_flags.tsv.gz": "7b8db85649d61ebc8d719336abbf9322473bd1cfd4b592267569ffe5a1ddcec2",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE211870_cell_flags.tsv.gz": "d8e705f73733a22cf99a0b7e755f174b525534ec5792ba12f30cd10a3d7e4e8e",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE237718_cell_flags.tsv.gz": "1a82f63dae83e03a6ef9438f767ab748c469c6e3084b7c6628df7ba4235eb297"
+ },
+ "per_study_files": {
+  "GSE157827_doublet_scores.tsv.gz": {
+   "sha256": "34ce2a28477ea10f4001c1c22410fdc5e3cee9598f5c5749aea65deb6875297b",
+   "bytes": 1382745,
+   "in_git": true
+  },
+  "GSE157827_scrublet_thresholds.tsv": {
+   "sha256": "b7b405b4157b99ed942f515b8a454d5e467e6832fbf91ff15991ffccf98f12ca",
+   "bytes": 792,
+   "in_git": true
+  },
+  "GSE157827_score_manifest.json": {
+   "sha256": "b5ada21a52132cde06db11546d1f6f323e2c53a8bca67bfd10c932bfb8d10637",
+   "bytes": 12691,
+   "in_git": true
+  },
+  "GSE211870_doublet_scores.tsv.gz": {
+   "sha256": "ae7eb046597a6941a7c661a8bbdd0d59ce07f44641fe96ec8e981e4bc5bc41f5",
+   "bytes": 87116,
+   "in_git": true
+  },
+  "GSE211870_scrublet_thresholds.tsv": {
+   "sha256": "9c15146d450a9fce905c14da2d4cd56c1b679172db05f6e04181fbd19111fd78",
+   "bytes": 174,
+   "in_git": true
+  },
+  "GSE211870_score_manifest.json": {
+   "sha256": "0aa74616e1accf763637ccf09a8b2ebc2b4e4cce0aa095e38f7077e22556cab7",
+   "bytes": 2792,
+   "in_git": true
+  },
+  "GSE237718_doublet_scores.tsv.gz": {
+   "sha256": "f178659ca1604cfb5a9ae2c73b8b8aaedef2b29c5bb7cb2e201450ef04c053d6",
+   "bytes": 3588076,
+   "in_git": true
+  },
+  "GSE237718_scrublet_thresholds.tsv": {
+   "sha256": "e5269824b2bca70947d6842eb19acf726769d2342f68579da9f2d287eefa1f0b",
+   "bytes": 2120,
+   "in_git": true
+  },
+  "GSE237718_score_manifest.json": {
+   "sha256": "1acc0a1165ad55bec900f5cab66ef8c74c80e23d8677aa05839c4e2a9e09942c",
+   "bytes": 33264,
+   "in_git": true
+  }
+ },
+ "files_not_in_git_over_50MB": [],
+ "outputs": {
+  "doublet_score_auc_pooled.tsv": "01d8be1babe1172bf20930a154b9e40e52d9aa8b6b722a88fa049a59b00addb3",
+  "scrublet_reproduction.tsv": "65d5e80c730ef3af7c41dba4b418664007bdf86be90adb6bbde86dcf8f58b298",
+  "doublet_score_auc_per_sample.tsv": "151d1f98c90f0d9259828f20522fb1d53f07ecd0702b5c5f03ba659a1d5f3106",
+  "doublet_score_auc.tsv": "785e0470d1d08c48d10264a48494645bd1c7a25226b49c1fb3748471acf67ff7",
+  "doublet_score_summary.tsv": "2df1b5c05428c70f0109cff906e23b6189f7684e9097260091eb8bf7f4b3274e"
+ }
+}

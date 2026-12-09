@@ -1,0 +1,11 @@
+# Rerun copy (2026-12-07): code, run scripts and notes are tracked. Outputs stay on disk;
+# the small study-level tables Figure S4 reads are force-added (git add -f).
+results/
+results_*/
+work/
+logs/
+h5ad_human/
+.nextflow*
+__pycache__/
+*.bak
+*.pre_revert_*

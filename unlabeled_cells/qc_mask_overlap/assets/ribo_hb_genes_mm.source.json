@@ -1,0 +1,10 @@
+{
+ "ncbi_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Mus_musculus.gene_info.gz",
+ "ncbi_last_modified": "Fri, 20 Nov 2026 08:24:58 GMT",
+ "ncbi_sha256": "2280c9b66f916290a0753d97b262cd4160374092ff45409c65b41cbf22d5a770",
+ "downloaded": "2026-11-20T15:34:39",
+ "counts": {
+  "ribo": 84,
+  "hb": 10
+ }
+}

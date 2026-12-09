@@ -1,0 +1,4 @@
+method	n_labeled	n_unlabeled	n_studies	auc_unlabeled_lower
+scvi_knn	299200	33847	4	0.7447807210834252
+scvi_rf	299200	33847	4	0.7729527156471976
+seurat	299200	33847	4	0.700059011570864

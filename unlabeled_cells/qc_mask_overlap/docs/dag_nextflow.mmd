@@ -1,0 +1,27 @@
+flowchart TB
+    v0([QC_LABELED_VS_UNLABELED])
+    subgraph " "
+    v1[" "]
+    v3[" "]
+    v6[" "]
+    v9[" "]
+    v11[" "]
+    end
+    v2([SPLIT_COMPOSITION])
+    subgraph " "
+    v4["paper"]
+    v7["qc_counts"]
+    end
+    v5([COMPARE_PAPER_COUNTS])
+    v8([UNANNOTATED_CELLS])
+    v10([THRESHOLD_SWEEP])
+    v0 --> v2
+    v0 --> v1
+    v0 --> v5
+    v2 --> v5
+    v2 --> v3
+    v4 --> v5
+    v5 --> v6
+    v7 --> v8
+    v8 --> v9
+    v10 --> v11

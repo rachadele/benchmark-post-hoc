@@ -1,0 +1,26 @@
+{
+ "study": "GSE211870",
+ "batch_key": "sample_id",
+ "random_state": 0,
+ "skipped_samples": [],
+ "started_utc": "2026-11-19T21:13:03.985650+00:00",
+ "finished_utc": "2026-11-19T21:13:54.583899+00:00",
+ "scanpy": "1.11.5",
+ "python": "3.11.15",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036042_GSM6504776/matrix.mtx.gz": "2d46e6f4e84b95f1e6e642e7af1c411cda529a5d8bf605e79b7276b921c415aa",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036042_GSM6504776/features.tsv.gz": "33876ada4fc0bf096dcc93ca092dee1873e37b5f3e3eaf630b0e13ef962e5bbd",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036042_GSM6504776/barcodes.tsv.gz": "3fedeabf1d889d0090e8971172584c8dfa6dd9af636012cb9701d24e0a97b924",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036043_GSM6504778/matrix.mtx.gz": "d835d0c5d5f0dbb00b82915ae86a9e47268cfb7c946838db2ebee47089da972b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036043_GSM6504778/features.tsv.gz": "33876ada4fc0bf096dcc93ca092dee1873e37b5f3e3eaf630b0e13ef962e5bbd",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036043_GSM6504778/barcodes.tsv.gz": "d6c2320f432a6619a1a89a29b6ae3d7f25b946b1c29803938a8863965d4caaa0",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036044_GSM6504779/matrix.mtx.gz": "498527522fab4ef6300c06fe02e59ec931fb59d64a0780a53e0b34af06b8ae3a",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036044_GSM6504779/features.tsv.gz": "33876ada4fc0bf096dcc93ca092dee1873e37b5f3e3eaf630b0e13ef962e5bbd",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036044_GSM6504779/barcodes.tsv.gz": "da872bbb3ddda15a91777ffcf62096278b56e09be95ec65f759aeefe4ae119c4",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036045_GSM6504777/matrix.mtx.gz": "b671c4914cdb5283d7b5bef0442a6ee63d4d08dd49b4ae3e12afd4c4531535c6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036045_GSM6504777/features.tsv.gz": "33876ada4fc0bf096dcc93ca092dee1873e37b5f3e3eaf630b0e13ef962e5bbd",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/mex/GSE211870/1036045_GSM6504777/barcodes.tsv.gz": "724f2791508a23a0146918cc928a483e4abaaabfd3574b18ff19743d51ac6da8"
+ },
+ "script_sha256": "04a0c4bc1fef9d49059e8d2b26103324f895a8bbc9c9e67a520815213a259b3b",
+ "qc_counts_local_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
+}

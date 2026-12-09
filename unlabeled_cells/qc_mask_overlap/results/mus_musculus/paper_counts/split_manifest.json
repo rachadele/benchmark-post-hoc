@@ -1,0 +1,34 @@
+{
+ "timestamp": "2026-12-01T12:58:00",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv": "7d88047e8fcf01754c5ca06693e8a92ccbe70ba4940fce9dc80c8481747d6cb2",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE124952/GSE124952_sample_meta_std.tsv": "e2d30570848fc31b532e9f6463f56f5b2aaf32deca836c1b1f4eaed47b8f3827",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE181021.2/GSE181021.2_sample_meta_std.tsv": "f32a253f6cecf03261f61225683164b4105cf2d060a1e3a72c1f68575e0e6675",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE185454/GSE185454_sample_meta_std.tsv": "f6a67684a75a4f74d6d01a7429f00617dda7229d9bf5af0f39d486c32f2faaec",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE199460.2/GSE199460.2_sample_meta_std.tsv": "834aa52723b7d6a9d4ae5d208ef0d553f4d6c0e34e5258798ec72c0463bf8c7e",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE214244.1/GSE214244.1_sample_meta_std.tsv": "2746e70c77d600321cd534610f9811dd7d516e7875d3047766a2a306a97f5011",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE247339.1/GSE247339.1_sample_meta_std.tsv": "e0d3c1f63906dadd02442df169b30f739666875d701ef7047fb6c7b532cee526",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE247339.2/GSE247339.2_sample_meta_std.tsv": "030504b0e68b5d72e9ef4022d5b2273c7c1cf7eec015686f494f4b7e29ed87c6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments/GSE247339.1.celltypes.tsv": "98fe9a2472373223c1c37541a3b29efade3d20fc72b4a5d64d137655299cd299",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments/GSE247339.2.celltypes.tsv": "b9e47f6081a860dc5804de25ca8bcb3fc674d886f7e406eb7de46d9daf9ad05b"
+ },
+ "data_version": "study_names_mouse.txt_author_true_process_samples_true",
+ "git_commit": "89c4c8618e98e46fb6b8c114f80576495c10c1f1",
+ "script_uncommitted_changes": false,
+ "ingest_timestamps": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv": "2026-11-03T13:35:04",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE124952/GSE124952_sample_meta_std.tsv": "2026-10-28T12:50:09",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE181021.2/GSE181021.2_sample_meta_std.tsv": "2026-08-17T12:45:32",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE185454/GSE185454_sample_meta_std.tsv": "2026-10-28T13:00:15",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE199460.2/GSE199460.2_sample_meta_std.tsv": "2026-09-30T10:59:39",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE214244.1/GSE214244.1_sample_meta_std.tsv": "2026-08-17T12:47:01",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE247339.1/GSE247339.1_sample_meta_std.tsv": "2026-10-28T13:00:15",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/metadata_standardized/GSE247339.2/GSE247339.2_sample_meta_std.tsv": "2026-08-17T12:46:01",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments/GSE247339.1.celltypes.tsv": "2026-09-02T11:41:29",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/GSE247339_pre_groundtruth_backup_20260902/cell_type_assignments/GSE247339.2.celltypes.tsv": "2026-09-02T11:41:29"
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/paper_counts/split_sample_composition.tsv": "a6cc5efc70f844a7bb4a12c9241ff9bec9f54703c71c63f8dcc8f9d10167b1c5",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/paper_counts/split_group_counts.tsv": "7eae8f4c83b6cc4c913f0197e78e011a076452691f6749234672fb621c2f65fa"
+ }
+}

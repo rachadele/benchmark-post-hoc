@@ -1,0 +1,4 @@
+organism	study	n_labeled	n_unlabeled	frac_labeled_doublet	frac_unlabeled_doublet	n_samples
+homo_sapiens	GSE157827	169496	9896	0.041793	0.093635	21
+homo_sapiens	GSE211870	9651	1989	0.010953	0.0085192	4
+homo_sapiens	GSE237718	343632	123562	0.0050643	0.19722	56

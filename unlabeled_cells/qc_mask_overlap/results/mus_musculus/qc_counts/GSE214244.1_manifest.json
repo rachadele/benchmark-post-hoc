@@ -1,0 +1,34 @@
+{
+  "study": "GSE214244.1",
+  "doublet_status": "ok",
+  "skipped_samples": [
+    {
+      "sample_dir": "1161367_EC.APP.2",
+      "n_barcodes": 12803,
+      "reason": "all zero count matrix"
+    }
+  ],
+  "inputs_sha256": {
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/matrix.mtx.gz": "7a76d401413b040b3cc57962498df49381f699f44d6d6a85d79c71eab4e61749",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/features.tsv.gz": "aa69d758836d22b842259ee1fd9d57d249c57b321e69834ef2b02ca083b8acd6",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/barcodes.tsv.gz": "3128e332aa4d419a3395dd4e474c741a17b1b2efe7b9c834525ec822d5d6b425",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161365_EC.WT.1/matrix.mtx.gz": "7e9df59f2a7853fe1b4a5baf9a71f92d9c1583b235bd9258b5fb54cf5e767a60",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161365_EC.WT.1/features.tsv.gz": "aa69d758836d22b842259ee1fd9d57d249c57b321e69834ef2b02ca083b8acd6",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161365_EC.WT.1/barcodes.tsv.gz": "958942c664d4ea41013cab8a99edbf639247c7968421b48845173d9e2ff4c0b2",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/matrix.mtx.gz": "7453121284088febe65a8eec842e414bbc3d90f5e40561825a146f0283e85212",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/features.tsv.gz": "aa69d758836d22b842259ee1fd9d57d249c57b321e69834ef2b02ca083b8acd6",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/barcodes.tsv.gz": "9b0c147012f1e11ce148221c4c665f331d8f9b0e00ee20c2f1b48272e87c411e"
+  },
+  "generated_at_utc": "2026-11-03T20:42:36.620472+00:00",
+  "nmads": {
+    "mito": 20,
+    "umi": 5,
+    "genes": 5,
+    "counts": 5
+  },
+  "qc_utils_path": "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix/bin/qc_utils.py",
+  "qc_utils_sha256": "fad778685a30a3b9cda0ea9d9717223c19212d71b2b05d8fed6cd27ce7583a85",
+  "mito_rule": "ensembl_id",
+  "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "script_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
+}

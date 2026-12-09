@@ -1,0 +1,66 @@
+{
+ "timestamp": "2026-11-19T13:35:22",
+ "git_commit": "d7da66fc57bfbf5a0dda2f3fbac1a3da75d3b69e",
+ "script_sha256": "73713efbe36a3eb6c6bafcd30f7fd34d0080ae0df24c216b4b08a31ea85c9c8b",
+ "data_version": {
+  "organism": "homo_sapiens",
+  "studies": [
+   "GSE157827",
+   "GSE211870",
+   "GSE237718"
+  ],
+  "qc_per_cell_data_version": {
+   "organism": "homo_sapiens",
+   "h5ad_dir": "/cosmos/data/nextflow-eval-pipeline/unlabeled_queries/human_ratio_native/h5ad",
+   "studies": [
+    "GSE157827",
+    "GSE211870",
+    "GSE237718"
+   ]
+  },
+  "qc_per_cell_timestamp": "2026-11-03T13:05:13",
+  "flags_generated_at_utc": {
+   "GSE157827": "2026-11-03T19:51:03.727667+00:00",
+   "GSE211870": "2026-11-03T19:30:43.905993+00:00",
+   "GSE237718": "2026-11-03T20:32:28.983957+00:00"
+  }
+ },
+ "doublet_flag": "predicted_doublet from sc.pp.scrublet (automatic threshold), batch_key=sample_id unless a sample had <30 cells",
+ "aggregation": "per sample, mean over samples within study, median over studies",
+ "join": {
+  "GSE157827": {
+   "qc_per_cell": 179392,
+   "flags": 179392,
+   "joined": 179392,
+   "doublet_status": "ok"
+  },
+  "GSE211870": {
+   "qc_per_cell": 11640,
+   "flags": 11640,
+   "joined": 11640,
+   "doublet_status": "ok"
+  },
+  "GSE237718": {
+   "qc_per_cell": 467194,
+   "flags": 467194,
+   "joined": 467194,
+   "doublet_status": "ok"
+  }
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/mad_sweep/mad_auc.tsv": "b8bad4468e30cdf02801e1ce1e6cd436a5fbfd0eb0ce59845ca459cb37a6bb74",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/qc_distribution/qc_per_cell.tsv.gz": "d8efa6365ac9d91dae2f125d1baf59983a5c16ba9d59700ca2d9ba620916aac3",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/cutoff_eval/results/homo_sapiens/qc_distribution/manifest.json": "1d6cef83ade3dd3081bc8185082af38e2dee9169b008ab35aec500b19767c946",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE157827_cell_flags.tsv.gz": "7b8db85649d61ebc8d719336abbf9322473bd1cfd4b592267569ffe5a1ddcec2",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE157827_manifest.json": "7d122d58beaf86436da1c0c2c3537256941f81dd239a88e9e13d16f8a312f614",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE211870_cell_flags.tsv.gz": "d8e705f73733a22cf99a0b7e755f174b525534ec5792ba12f30cd10a3d7e4e8e",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE211870_manifest.json": "e76f5667922c34c3666207021408947999384dfe6840b21ccb85720d0a6cbebf",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE237718_cell_flags.tsv.gz": "1a82f63dae83e03a6ef9438f767ab748c469c6e3084b7c6628df7ba4235eb297",
+  "/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/homo_sapiens/qc_counts/GSE237718_manifest.json": "cecefa1a186eddde52e929a4d6a8bc9b679a69bf725c7525ccebf2fa7baa7c58"
+ },
+ "outputs": {
+  "doublet_fractions.tsv": "dd4746ca04a50638b7b23ab2405682b7c348b375b18f8eba1c0063a61aa6549b",
+  "doublet_fractions_per_sample.tsv": "1629208849f115d80da52724384585ba864c1ff2b4dff3386d488ca64d051617",
+  "doublet_fractions_summary.tsv": "d91529dda4291bebba69085cbbdc1239d52f38e6c13f5dc962cb5a11444e0b93"
+ }
+}

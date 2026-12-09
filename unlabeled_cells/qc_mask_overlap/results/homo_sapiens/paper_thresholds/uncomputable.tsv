@@ -1,0 +1,12 @@
+study	metric	page	quote	computable	note
+GSE237718	doublet	23	Ambient RNA contamination and doublets were computationally assessed using DecontX and DoubletFinder, respectively.	no: authors' doublet calls are not in Gemma; pipeline Scrublet (qc_counts predicted_doublet) reported instead where available	DoubletFinder
+GSE237718	ambient	23	Ambient RNA contamination and doublets were computationally assessed using DecontX and DoubletFinder, respectively.	no: DecontX contamination scores not in Gemma	
+GSE180928.1	cell_calling	17	we ﬁrst used the combined quality calls from the CellRanger algorithm as well as the DropEst algorithm.	no: CellRanger plus DropEst cell calls not in Gemma	
+GSE180928.1	other	17	Nuclei with percent exonic reads from all reads in the range of less 75% were included.	no: exonic read fraction needs reads	
+GSE180928.1	ambient	17	calling decontX() function with default parameters	no: decontX not in Gemma	
+Ling-2024	ambient	9	Ambient/ background RNA was removed from digital gene expression (DGE) matrices using CellBender	no: CellBender output not in Gemma	
+Ling-2024	doublet	10	Clusters expressing markers of more than one cell type were determined to be heterotypic doublets	no: cluster-based doublet removal and Dropulation donor calls not in Gemma	
+Mathys-2023	doublet	28	we called doublets using Scrublet75 and flagged and removed cells that were labeled as doublets	no: authors' doublet calls are not in Gemma; pipeline Scrublet (qc_counts predicted_doublet) reported instead where available	Scrublet (authors' own run)
+GSE144136	other	15	only the barcodes with a high probability (> 0.95) of belonging to either the putative “non-neuronal” or putative “neuronal” distributions	no: mixture-model fit on nUMI not reproduced	
+GSE174332	other	24	Further per-cluster filtering was performed by iteratively removing cells with abnormally low or high RNA content	no: per-cluster ACTIONet filtering	
+PsychENCODE	other	15	After filtering cells based on the lower bounds shown in fig. S6B	no: thresholds only in fig. S6B (image)	CMC, DevBrain, MultiomeBrain, PTSDBrainomics, SZBDMulti-Seq, UCLA-ASD, Velmeshev-2019.1/.2

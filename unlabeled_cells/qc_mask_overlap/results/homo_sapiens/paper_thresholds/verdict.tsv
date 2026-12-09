@@ -1,0 +1,9 @@
+study	verdict
+GSE144136	no unlabeled cells on disk
+GSE157827	umi:ge:20000 (unlabeled 60% vs labeled 0%); any paper threshold: unlabeled 95% vs labeled 0%; pipeline Scrublet (not the authors' method): unlabeled 9% vs labeled 4%
+GSE174332	no unlabeled cells on disk
+GSE180670	genes:lt:1000 (unlabeled 34% vs labeled 19%); any paper threshold: unlabeled 35% vs labeled 20%; pipeline Scrublet (not the authors' method): unlabeled 0% vs labeled 0%
+GSE180928.1	no unlabeled cells on disk
+GSE211870	genes:lt_mean_minus_k_sd:1 (unlabeled 71% vs labeled 1%); any paper threshold: unlabeled 98% vs labeled 1%; pipeline Scrublet (not the authors' method): unlabeled 1% vs labeled 1%
+GSE237718	mito:gt:5 (unlabeled 25% vs labeled 0%); any paper threshold: unlabeled 25% vs labeled 0%; pipeline Scrublet (not the authors' method): unlabeled 20% vs labeled 1%
+Mathys-2023	no unlabeled cells on disk
