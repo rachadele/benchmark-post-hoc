@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Are author-unlabeled cells low quality? Compare UMI and detected-gene counts of labeled vs unlabeled cells.
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/qc_labeled_vs_unlabeled.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/qc_labeled_vs_unlabeled.py
 Reads the raw Gemma mex matrices (genes x cells) and the author CTA files. A cell is labeled if its
 (sample_id, cell_id) appears in the author file. Writes per-sample percentiles (10/50/90) to
 qc_labeled_vs_unlabeled.tsv, a per-study summary to qc_labeled_vs_unlabeled_by_study.tsv, per-study

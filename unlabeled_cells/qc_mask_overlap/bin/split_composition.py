@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which samples (region, time point, treatment, genotype) does each Gemma split hold, and how many labeled cells each?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/split_composition.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/split_composition.py
 Joins Gemma's standardized sample metadata with per-sample labeled/unlabeled counts from
 results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, so split contents can be matched to the
 per-region or per-sample counts in the papers (docs/mouse_study_qc_from_papers.md).

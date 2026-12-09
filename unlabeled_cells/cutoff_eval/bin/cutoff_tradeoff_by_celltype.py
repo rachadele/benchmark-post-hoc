@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Cutoff trade-off per cell type: F1 of each subclass and its unknown rates as the probability cutoff rises.
 
-Run: standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/cutoff_tradeoff_by_celltype.py
+Run: standalone: $CONDA_ENVS/scanpyenv/bin/python bin/cutoff_tradeoff_by_celltype.py
 Reads rebuilt_per_label.tsv from the eval-pipeline's scripts/rebuild_cutoff_metrics.py (subclass counts per query and
 cutoff, rebuilt from the mouse cutoff 0 run) and rebuilt_label_metrics.tsv.gz (the pipeline's per-query,
 per-label F1, precision and recall; NaN when the label has no true cells in the query or no reference support).

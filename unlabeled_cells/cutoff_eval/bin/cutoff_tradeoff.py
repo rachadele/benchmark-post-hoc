@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """What does raising the probability cutoff buy and cost? Macro F1 of labeled cells vs unknown rates of both groups.
 
-Run: standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/cutoff_tradeoff.py
+Run: standalone: $CONDA_ENVS/scanpyenv/bin/python bin/cutoff_tradeoff.py
 Reads rebuilt_metrics.tsv and rebuilt_unlabeled_unknown.tsv written by the eval-pipeline's
 scripts/rebuild_cutoff_metrics.py (metrics rebuilt at each cutoff from the mouse cutoff 0 run; it reproduces the
 real cutoff 0.25 run exactly). Writes cutoff_tradeoff.tsv (per method and cutoff: mean macro F1 over queries at

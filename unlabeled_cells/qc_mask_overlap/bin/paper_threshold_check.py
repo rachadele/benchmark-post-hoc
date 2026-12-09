@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which of each paper's own QC thresholds do author-unlabeled cells fail, compared with labeled cells?
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/paper_threshold_check.py --organism <org> [--workers 16]
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/paper_threshold_check.py --organism <org> [--workers 16]
 Thresholds: assets/paper_qc_thresholds.tsv (bin/curate_paper_thresholds.py; PDF page + quote per row). Rows with
 computable == yes are evaluated on the raw Gemma mex matrices: genes = nonzero features, umi = total counts,
 mito = 100 * counts of every chrM gene in the pipeline's assets/mito_genes_{hs,mm}.tsv present in the sample (by

@@ -3,7 +3,7 @@
 own minimum-gene QC threshold? Human counterpart of the gene_floor rule in threshold_sweep.py, evaluated at the
 paper's floor instead of a grid.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/paper_gene_floor_hs.py
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/paper_gene_floor_hs.py
 Floors come from assets/paper_reported_counts_hs.tsv (gene_floor_rule: lt = genes < floor, le = genes <= floor,
 mean_minus_1sd = genes < per-sample mean - 1 SD of detected genes over all barcodes on disk, the Garza 2023 rule).
 Studies with no stated floor, or only a relative IQR rule (Mathys-2023), are skipped.

@@ -2,7 +2,7 @@
 """Human counterpart of compare_paper_counts.py: paper-reported final cell counts vs author-labeled and total
 barcodes on disk, for the nine human query studies plus the PsychENCODE cohorts (Emani 2024 Table S2).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/compare_paper_counts_hs.py
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/compare_paper_counts_hs.py
 Paper numbers: assets/paper_reported_counts_hs.tsv (from bin/curate_paper_counts_hs.py; page + quote per number).
 Disk numbers: results/homo_sapiens/label_coverage/label_coverage_by_sample.tsv (barcodes and author labels per
 sample, the same Gemma download the mouse comparison reads). The script re-hashes the barcode and CTA files that

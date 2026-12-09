@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Per-cell QC of author-unlabeled vs labeled cells in the native-ratio query h5ads (every cell Gemma has per sample).
 
-Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/qc_distribution.py
+Run: part of main.nf; standalone: $CONDA_ENVS/scanpyenv/bin/python bin/qc_distribution.py
   --organism <org> --h5ad <dir of <study>/<query>.h5ad> --studies <studies with unlabeled cells>
 For each cell: total UMI counts, detected genes (counts > 0) and percent of counts from mitochondrially encoded genes.
 Gemma names these without the MT- prefix (COX1, ND4), so they are picked by Ensembl ID (var_names): every chrM gene in the

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Figure S4 curves restricted to studies that have author-unlabeled cells (drops Ling-2024 from human).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/s4_restricted_curves.py --organism <org>
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/s4_restricted_curves.py --organism <org>
 Uses only studies whose per-cell tables hold both labeled and author-unlabeled cells, the same set as the AUC per study and
 the Youden-optimal thresholds. From the per-cell top scores (unlabeled_qc/*.unlabeled_cells.*.tsv.gz of the score run;
 mouse params.per_cell_results, human params.per_cell_results_human) it writes roc.tsv (fraction of labeled and of unlabeled

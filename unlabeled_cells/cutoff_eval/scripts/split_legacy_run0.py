@@ -17,7 +17,7 @@ Check: the same rewrite with the old hierarchy and relabel tables (--old_mapping
 every truth and predicted column of the old files exactly. It stops if subclass, class or global truth changes outside the coarse author labels, or if reference subclass, class
 or global counts change. It refuses to write into an existing --out.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/split_legacy_run0.py --out <new cutoff_0 dir>
+Run: $CONDA_ENVS/scanpyenv/bin/python scripts/split_legacy_run0.py --out <new cutoff_0 dir>
 """
 import sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))

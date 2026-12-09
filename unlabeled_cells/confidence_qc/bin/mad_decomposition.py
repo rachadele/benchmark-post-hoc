@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Is the human rho of confidence with the combined MAD distance (Figure S4E) set by % mito? Decomposes d_combined.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/mad_decomposition.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/mad_decomposition.py
 Cells as in Figure S4E (bin/confidence_qc.py, scope "all"): the human Note 5 run (sources.ORG unlabeled), its three studies
 with author-unlabeled cells, variants labeled_unlabeled_run (labeled cells only) and with_unlabeled (plus the sample's
 author-unlabeled cells); samples with at least MIN_CELLS cells. Distances from results/homo_sapiens/cell_qc/cell_qc.tsv.gz

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Are author-unlabeled cells called unknown more often than labeled cells of the same sequencing depth?
 
-Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/unknown_by_qc_bin.py
+Run: part of main.nf; standalone: $CONDA_ENVS/scanpyenv/bin/python bin/unknown_by_qc_bin.py
   --organism <org> --results <score cutoff dir holding <method>/<study>/<ref>/<query>/unlabeled_qc/*.unlabeled_cells.*.tsv.gz>
 Reads the per-cell tables (labeled and author-unlabeled cells, with confidence, total_counts and pct_counts_mito; written
 by classify_all.py write_unlabeled_unknown_rates; confidence does not depend on the cutoff of the run). Only studies with

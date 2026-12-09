@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Do the pipeline's default MAD filters remove many low-confidence cells?
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/lowconf_mad_overlap.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/lowconf_mad_overlap.py
 Cells as in Figure S4E (bin/confidence_qc.py, scope "all"): the Note 5 runs (sources.ORG "unlabeled"), their studies with
 author-unlabeled cells (3 human, 7 mouse), variants labeled_unlabeled_run (labeled cells only) and with_unlabeled (plus the
 sample's author-unlabeled cells), the three classifiers, samples with at least MIN_CELLS cells. Confidence = top-class

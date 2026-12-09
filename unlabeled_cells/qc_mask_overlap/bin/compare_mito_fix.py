@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Old (symbol prefix MT/mt/Mt) vs new (Ensembl ID) mito rule: % mito of labeled vs unlabeled cells and QC mask flags per study.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/compare_mito_fix.py --organism <org> [--old-commit 01283f5]
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/compare_mito_fix.py --organism <org> [--old-commit 01283f5]
 Old results are read from git at --old-commit (the last commit before the fix); new results from disk:
   results/<organism>/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv  (median over samples of per-sample median % mito)
   results/<organism>/qc_counts/<study>_cell_flags.tsv.gz                           (per-cell QC flags and mask)

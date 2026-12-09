@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """sc-manuscript Figure S4, draft v4: v3 (bin/fig_s4_v3.py, unchanged) plus panel E, classifier confidence against cell QC.
 
-Run (manuscript figure): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/fig_s4_v4.py --mad_full
+Run (manuscript figure): PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/fig_s4_v4.py --mad_full
 Panel E reads ../confidence_qc/results/<organism>/confidence_qc/rho_by_study.tsv (confidence_qc/bin/confidence_qc.py):
 per-study median over samples of the Spearman rho between top-class probability and the per-sample MAD distances of
 Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, upper side only), the pipeline's

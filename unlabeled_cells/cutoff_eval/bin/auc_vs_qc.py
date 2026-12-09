@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Does the confidence gap between labeled and unlabeled cells follow the QC difference between them?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/auc_vs_qc.py --table <confidence_distribution.tsv> --qc <qc_labeled_vs_unlabeled_by_study.tsv>
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/auc_vs_qc.py --table <confidence_distribution.tsv> --qc <qc_labeled_vs_unlabeled_by_study.tsv>
 Joins, per study, the AUC from confidence_distribution.tsv (chance that an unlabeled cell has lower confidence than a
 labeled cell, one value per method) with the QC of the same cells from mask-annotation-overlap
 (qc_labeled_vs_unlabeled_by_study.tsv). The QC measures are absolute shifts, so a change in either direction counts

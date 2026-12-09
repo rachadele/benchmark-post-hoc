@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Does a classifier's confidence (top-class probability) follow cell QC metrics? Spearman rho per sample, summarized per study.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/confidence_qc.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/confidence_qc.py
 (after bin/cell_qc.py for both organisms). Inputs are listed in bin/sources.py.
 For each classifier (scVI RF, scVI kNN, Seurat; whole_cortex reference, 500 cells per type, threshold 0) and each query
 sample, Spearman rho between each cell's confidence and each QC metric of results/<organism>/cell_qc/cell_qc.tsv.gz:

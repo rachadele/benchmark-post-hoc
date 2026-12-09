@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which author cell types does a stricter MAD filter remove? Labeled cells flagged at k = 2 vs k = 5, per cell type.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/mad_celltype_loss.py   (from qc_mask_overlap/; saved outputs only)
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/mad_celltype_loss.py   (from qc_mask_overlap/; saved outputs only)
 Per-cell MAD distances: results/<organism>/mad_sweep_full/cell_distances.tsv.gz (bin/mad_sweep.py --full_roc; per sample,
 log1p UMI and log1p genes two-sided, % mito upper side, d_resid the pipeline's genes-vs-counts residual; d_combined =
 largest available of the four). A cell is flagged at k

@@ -7,7 +7,7 @@ results of mad_sweep.py are not touched. Original description follows.
 
 Does MAD-based QC filtering flag author-unlabeled cells? A sweep framed like the confidence-threshold ROC of Figure S4A.
 
-Run: part of main.nf (MAD_SWEEP); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/mad_sweep.py --organism <org>
+Run: part of main.nf (MAD_SWEEP); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/mad_sweep.py --organism <org>
 Reads the raw Gemma mex matrices and author CTAs. Scored samples: non-empty matrix and at least one author label; cells with
 zero counts are dropped, as the pipeline does. Per sample, as in qc_utils.is_outlier (unscaled MAD), each cell gets a MAD
 distance per metric: |x - median| / MAD for log1p UMIs and log1p detected genes (two-sided), (x - median) / MAD for percent

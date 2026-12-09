@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """The sc-annotation pipeline's genes-vs-counts residual filter (counts_outlier) on its own, for the Figure S4 studies.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/residual_filter.py   (from qc_mask_overlap/; saved outputs only)
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/residual_filter.py   (from qc_mask_overlap/; saved outputs only)
 Filter (sc-annotation-pipeline bin/qc_utils.py get_lm and get_qc_metrics): per sample, fit y = log1p(n_genes) on
 x = log1p(total_counts) with np.polyfit(x, y, 1); res = y - fit; M = median_abs_deviation(res, scale="normal") (scaled MAD,
 unlike is_outlier); a cell is flagged when |res| > median(res) + k * M. Score: d_resid = (|res| - median(res)) / M, flagged

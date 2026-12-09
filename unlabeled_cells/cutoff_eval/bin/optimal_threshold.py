@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Is there one right confidence threshold? ROC-optimal threshold per study and classifier (draft for Rachel).
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/optimal_threshold.py [--png P] [--outdir D]
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/optimal_threshold.py [--png P] [--outdir D]
 Per-cell top scores come from the score tables that list labeled and author-unlabeled cells (unlabeled_qc/*.unlabeled_cells.*.tsv.gz;
 confidence does not depend on the run's cutoff): mouse params.per_cell_results, human params.per_cell_results_human (nextflow.config).
 Cells are pooled over references and queries of a study, as for the AUC in confidence_distribution. A cell is unknown when

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """sc-manuscript Figure S4, draft v3: author-unlabeled cells under a confidence threshold, human and mouse.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/fig_s4_v3.py [--png P]
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/fig_s4_v3.py [--png P]
 Every panel uses only studies with author-unlabeled cells (Ling-2024 is left out; bin/s4_restricted_curves.py).
 Reads, per organism, from results/<organism>/:
   s4_restricted/roc.tsv, auc.tsv                                          (A: unlabeled vs labeled cells called unknown)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Do the classifiers give author-unlabeled cells a lower top-class probability than labeled cells?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/confidence_distribution.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/confidence_distribution.py
 Reads the per-cell tables *.unlabeled_cells.*.tsv.gz that the eval-pipeline cutoff test (branch unlabeled-cells-cutoff)
 writes per query and reference (confidence = top-class probability, saved for every cell whatever the cutoff). Cells are
 pooled over queries, per method and study, in two groups: labeled and author_unlabeled. For each pair writes the

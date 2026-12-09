@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Does a sample's labeled-cell F1 follow how much of the sample the authors left unlabeled?
 
-Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/unlabeled_fraction_vs_f1.py
+Run: part of main.nf; standalone: $CONDA_ENVS/scanpyenv/bin/python bin/unlabeled_fraction_vs_f1.py
   --organism mus_musculus --h5ad <native-ratio query h5ad dir> --rebuilt <rebuilt_cutoffs dir> [--studies ...]
 x: per query sample, the fraction of the authors' cells (the native-ratio query h5ad, every cell Gemma has for the sample)
 that are author-unlabeled (obs column author_unlabeled). y: labeled-cell subclass macro F1 at cutoff 0 from
