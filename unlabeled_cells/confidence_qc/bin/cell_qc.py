@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Per-cell QC metrics and per-sample MAD distances for every cell that the classifiers scored (bin/sources.py).
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/cell_qc.py --organism <org> [--workers 16]
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/cell_qc.py --organism <org> [--workers 16]
 Same rules as qc_mask_overlap/bin/mad_sweep.py (Supplementary Methods, author-unlabeled cells), applied to the raw counts of
 each query sample's h5ad instead of the mex matrices: cells with zero counts are dropped; log1p total counts, log1p detected
 genes and percent mitochondrial counts, with mitochondrial genes the chrM genes of the sc-annotation pipeline's

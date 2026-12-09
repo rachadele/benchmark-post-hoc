@@ -17,27 +17,30 @@ Check: the same rewrite with the old hierarchy and relabel tables (--old_mapping
 every truth and predicted column of the old files exactly. It stops if subclass, class or global truth changes outside the coarse author labels, or if reference subclass, class
 or global counts change. It refuses to write into an existing --out.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python scripts/split_legacy_run0.py --out <new cutoff_0 dir>
+Run: $CONDA_ENVS/scanpyenv/bin/python scripts/split_legacy_run0.py --out <new cutoff_0 dir>
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, datetime, glob, hashlib, json, os, subprocess, sys
 import pandas as pd
 
-AB = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+AB = f"{paths.WORKSPACE}/annotation-benchmark"
 sys.path.insert(0, f"{AB}/lib")
 import contextlib, io  # noqa: E402
 from utils import aggregate_labels, map_valid_labels  # noqa: E402
 
 KEYS = ["subclass", "class", "family", "global"]
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
-OLD = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0"
-REFS = "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs"
+OLD = f"{paths.NF_RESULTS}/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0"
+REFS = f"{paths.NF_RESULTS}/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs"
 ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
 ap.add_argument("--run0", default=OLD)
 ap.add_argument("--refs", default=REFS)
 ap.add_argument("--mapping", default=f"{AB}/meta/census_map_mouse_author.tsv")
 ap.add_argument("--relabel_q_dir", default=f"{AB}/meta/relabel_mus_musculus")
 ap.add_argument("--old_mapping", required=True, help="hierarchy the old run used (annotation-benchmark 2d3ce91^ census_map_mouse_author.tsv)")
-ap.add_argument("--old_relabel_q_dir", default="/space/grp/rschwartz/rschwartz/nextflow_eval_pipeline/meta/relabel_mus_musculus")
+ap.add_argument("--old_relabel_q_dir", default=f"{paths.WORKSPACE}/nextflow_eval_pipeline/meta/relabel_mus_musculus")
 ap.add_argument("--out", required=True)
 ap.add_argument("--limit", type=int, default=None, help="only the first N files per method (smoke test)")
 a = ap.parse_args()

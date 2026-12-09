@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Cutoff trade-off per cell type: F1 of each subclass and its unknown rates as the probability cutoff rises.
 
-Run: standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/cutoff_tradeoff_by_celltype.py
+Run: standalone: $CONDA_ENVS/scanpyenv/bin/python bin/cutoff_tradeoff_by_celltype.py
 Reads rebuilt_per_label.tsv from the eval-pipeline's scripts/rebuild_cutoff_metrics.py (subclass counts per query and
 cutoff, rebuilt from the mouse cutoff 0 run) and rebuilt_label_metrics.tsv.gz (the pipeline's per-query,
 per-label F1, precision and recall; NaN when the label has no true cells in the query or no reference support).
@@ -12,13 +12,16 @@ cells are left out of the grid figure. Writes cutoff_tradeoff_by_celltype.tsv, c
 (input sha256s, git commit, data version), plus one figure per subclass that has labeled cells,
 figures/cutoff_tradeoff_by_celltype/<subclass>.png, in the style of cutoff_tradeoff.png (one panel per method). Tables and manifest go to results/mus_musculus/cutoff_tradeoff_by_celltype/, the figure to figures/.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-REBUILT = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs"
-EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+REBUILT = f"{paths.NF_RESULTS}/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0/rebuilt_cutoffs"
+EVAL_REPO = f"{paths.WORKSPACE}/annotation-benchmark"
 MAP = f"{EVAL_REPO}/meta/census_map_mouse_author.tsv"
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))

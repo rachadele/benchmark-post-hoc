@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which QC threshold masks the author-unannotated cells while keeping the annotated ones?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/threshold_sweep.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/threshold_sweep.py
 Works from the raw Gemma mex matrices, so it needs no pipeline output. Rules swept, each applied per sample:
   mad_nmads      pipeline-style two-sided MAD outlier on log1p UMIs OR log1p genes (qc_utils.is_outlier),
                  at a range of nmads (the pipeline uses 5 for both)

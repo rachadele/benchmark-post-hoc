@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Per-cell QC of author-unlabeled vs labeled cells in the native-ratio query h5ads (every cell Gemma has per sample).
 
-Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/qc_distribution.py
+Run: part of main.nf; standalone: $CONDA_ENVS/scanpyenv/bin/python bin/qc_distribution.py
   --organism <org> --h5ad <dir of <study>/<query>.h5ad> --studies <studies with unlabeled cells>
 For each cell: total UMI counts, detected genes (counts > 0) and percent of counts from mitochondrially encoded genes.
 Gemma names these without the MT- prefix (COX1, ND4), so they are picked by Ensembl ID (var_names): every chrM gene in the
@@ -11,11 +11,14 @@ are in the manifest, and pooling % mito across studies mixes these gene sets. Fi
 n_genes, pct_mito), qc_distribution_summary.tsv (per study and pooled: cells and the 10th, 25th, 50th, 75th and 90th
 percentiles of each measure per group) and manifest.json to --outdir.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, datetime, glob, hashlib, json, os, subprocess
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np, pandas as pd
 
-PIPE = os.environ.get("SC_PIPELINE_DIR", "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix")
+PIPE = paths.SC_PIPELINE_DIR
 MITO_FILES = [f"{PIPE}/assets/mito_genes_{o}.tsv" for o in ("hs", "mm")]
 _mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
 MITO_IDS = set(_mt["ensembl_id"])

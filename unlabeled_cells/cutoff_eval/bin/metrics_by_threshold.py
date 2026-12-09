@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Labeled-cell subclass macro F1, precision and recall per study, classifier and threshold, from the rebuilt label metrics.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/metrics_by_threshold.py --organism <org> [--rebuilt <rebuilt_cutoffs dir>]
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/metrics_by_threshold.py --organism <org> [--rebuilt <rebuilt_cutoffs dir>]
 Reads rebuilt_label_metrics.tsv.gz (per-label F1, precision and recall per query, reference and cutoff; written by
 nextflow_eval_pipeline/scripts/rebuild_cutoff_metrics.py; rebuilt_dir defaults to results/<organism>/cutoff_tradeoff/manifest.json).
 Per query, the macro average is the mean over labels with a value (labels absent from the reference or the query are NaN

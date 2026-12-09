@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Median % mito per study and group in qc_distribution_summary.tsv, before vs after the protein-coding-only mito rule.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/compare_qc_distribution_mito.py [--old-commit 01283f5]
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/compare_qc_distribution_mito.py [--old-commit 01283f5]
 Old: mouse chrM Ensembl range ENSMUSG00000064336-64372 (13 genes found, including mt-Rnr1/2 and missing mt-Nd4l), human
 13 protein-coding + 2 rRNA NCBI IDs. New: the 13 protein-coding chrM genes by Ensembl ID. Writes
 results/qc_distribution_mito_old_vs_new.tsv and its .manifest.json.

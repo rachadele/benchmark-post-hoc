@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Does a classifier's confidence (top-class probability) follow cell QC metrics? Spearman rho per sample, summarized per study.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/confidence_qc.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/confidence_qc.py
 (after bin/cell_qc.py for both organisms). Inputs are listed in bin/sources.py.
 For each classifier (scVI RF, scVI kNN, Seurat; whole_cortex reference, 500 cells per type, threshold 0) and each query
 sample, Spearman rho between each cell's confidence and each QC metric of results/<organism>/cell_qc/cell_qc.tsv.gz:
@@ -20,13 +20,16 @@ Writes results/<organism>/confidence_qc/rho_by_sample.tsv, rho_by_study.tsv; res
 over studies per organism, classifier, variant, scope and metric); results/figures/confidence_qc_scvi_rf.png with
 layout_qa.json; results/manifest.json (input and output sha256, git commit, data_version, timestamp).
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import datetime, glob, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sources import ORG, METHODS, pred_files  # noqa: E402
-BPH = "/space/grp/rschwartz/rschwartz/benchmark-post-hoc"
+BPH = f"{paths.WORKSPACE}/benchmark-post-hoc"
 sys.path.insert(0, BPH)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402

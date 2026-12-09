@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Compare author-labeled cell counts on disk with the final cell counts reported in each paper.
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/compare_paper_counts.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/compare_paper_counts.py
 Paper numbers are hand-curated in assets/paper_reported_counts.tsv (read from the PDFs by the
 laptop Zotero session; see the source column). Disk counts come from
 results/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled.tsv, summed over all non-empty samples (labeled or not). labeled_paper_comparable sums labeled cells over

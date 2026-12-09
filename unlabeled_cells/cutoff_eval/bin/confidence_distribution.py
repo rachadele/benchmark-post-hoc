@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Do the classifiers give author-unlabeled cells a lower top-class probability than labeled cells?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/confidence_distribution.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/confidence_distribution.py
 Reads the per-cell tables *.unlabeled_cells.*.tsv.gz that the eval-pipeline cutoff test (branch unlabeled-cells-cutoff)
 writes per query and reference (confidence = top-class probability, saved for every cell whatever the cutoff). Cells are
 pooled over queries, per method and study, in two groups: labeled and author_unlabeled. For each pair writes the
@@ -13,14 +13,17 @@ study), confidence_roc.tsv (fraction of labeled and of unlabeled cells with conf
 of 0.01, per method, pooled over studies; the pipeline calls a cell unknown when confidence <= cutoff), confidence_roc.png
 (unlabeled cells caught against labeled cells lost as the cutoff rises, one curve per method) and manifest.json (input sha256s, git commit, data version) to results/mus_musculus/confidence_distribution/, figure to figures/.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, glob, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
 from scipy.stats import ks_2samp, rankdata
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-RESULTS = "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25"
-EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+RESULTS = f"{paths.NF_RESULTS}/census-map-fixes_with_unlabeled_test/mus_musculus/ratio_native/ref_500/cutoff_0.25"
+EVAL_REPO = f"{paths.WORKSPACE}/annotation-benchmark"
 METHODS = ["scvi_knn", "scvi_rf", "seurat"]
 COLORS = {"labeled": "#1b9e77", "author_unlabeled": "#d95f02"}
 MCOLORS = {"scvi_knn": "#1b9e77", "scvi_rf": "#d95f02", "seurat": "#7570b3"}
@@ -45,7 +48,7 @@ def sha(p):
 
 inputs, frames = {}, []
 if args.stage1:
-    EVAL_REPO = "/space/grp/rschwartz/rschwartz/annotation-benchmark"
+    EVAL_REPO = f"{paths.WORKSPACE}/annotation-benchmark"
     for m in METHODS:
         for f in sorted(glob.glob(f"{args.stage1}/predictions/{m}/*/*/*/probs.tsv.gz")):
             o = glob.glob(f"{os.path.dirname(f)}/*.obs.relabel.tsv")

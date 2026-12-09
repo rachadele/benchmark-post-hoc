@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """How many Gemma barcodes per study carry an author label? Cheap screen (barcodes + CTA only, no matrices).
 
-Run: part of main.nf; standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/label_coverage.py --organism <org>
+Run: part of main.nf; standalone: $CONDA_ENVS/scanpyenv/bin/python bin/label_coverage.py --organism <org>
 Screens every study in the organism's get_gemma_data outdir; the human screen picked the human study set in
 bin/studies.py. A cell is labeled if its (sample_id, cell_id) appears in the author CTA with a
 non-empty, non-"unknown" label. Writes label_coverage_by_sample.tsv, label_coverage_by_study.tsv and manifest.json.

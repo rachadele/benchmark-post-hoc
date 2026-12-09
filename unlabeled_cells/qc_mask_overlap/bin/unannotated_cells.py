@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Author-unannotated cells in the mouse benchmarking studies: how many does the QC mask catch?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/unannotated_cells.py
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/unannotated_cells.py
 Universe of cells per study = barcodes in the Gemma mex folders (sample_id = folder prefix before '_').
 The author file lists annotated cells only, so a cell is unannotated if it is absent from the file
 or has an empty/NA/unknown label. Masks come from results/<organism>/qc_counts/<study>_cell_flags.tsv.gz for every study

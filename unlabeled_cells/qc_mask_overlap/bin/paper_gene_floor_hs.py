@@ -3,7 +3,7 @@
 own minimum-gene QC threshold? Human counterpart of the gene_floor rule in threshold_sweep.py, evaluated at the
 paper's floor instead of a grid.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/paper_gene_floor_hs.py
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/paper_gene_floor_hs.py
 Floors come from assets/paper_reported_counts_hs.tsv (gene_floor_rule: lt = genes < floor, le = genes <= floor,
 mean_minus_1sd = genes < per-sample mean - 1 SD of detected genes over all barcodes on disk, the Garza 2023 rule).
 Studies with no stated floor, or only a relative IQR rule (Mathys-2023), are skipped.
@@ -14,11 +14,14 @@ of that kind. Cells are never pooled across studies.
 Writes results/homo_sapiens/threshold_sweep/paper_gene_floor_per_sample.tsv, paper_gene_floor_by_study.tsv and
 paper_gene_floor_manifest.json (new names; the existing threshold_sweep outputs are left untouched).
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, glob, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd, scipy.io
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-G = "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples"
+G = f"{paths.WORKSPACE}/get_gemma_data.nf/all_homo_sapiens_samples"
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", default=f"{ROOT}/results/homo_sapiens/threshold_sweep")

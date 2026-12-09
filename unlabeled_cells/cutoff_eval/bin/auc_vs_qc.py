@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Does the confidence gap between labeled and unlabeled cells follow the QC difference between them?
 
-Run: part of main.nf (nextflow run main.nf); standalone: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/auc_vs_qc.py --table <confidence_distribution.tsv> --qc <qc_labeled_vs_unlabeled_by_study.tsv>
+Run: part of main.nf (nextflow run main.nf); standalone: $CONDA_ENVS/scanpyenv/bin/python bin/auc_vs_qc.py --table <confidence_distribution.tsv> --qc <qc_labeled_vs_unlabeled_by_study.tsv>
 Joins, per study, the AUC from confidence_distribution.tsv (chance that an unlabeled cell has lower confidence than a
 labeled cell, one value per method) with the QC of the same cells from mask-annotation-overlap
 (qc_labeled_vs_unlabeled_by_study.tsv). The QC measures are absolute shifts, so a change in either direction counts
@@ -11,6 +11,9 @@ row per method and study), auc_vs_qc_correlation.tsv (Pearson r and Spearman rho
 and QC measure), auc_vs_qc.png (AUC against each absolute shift, one row per measure, one panel per method, one point per
 study, with the least-squares line and the correlations) and manifest.json (input sha256s, git commit) to --outdir, figure to --figdir.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, os, json, hashlib, datetime, subprocess
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr, pearsonr
@@ -22,7 +25,7 @@ MCOLORS = {"scvi_knn": "#1b9e77", "scvi_rf": "#d95f02", "seurat": "#7570b3"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ap = argparse.ArgumentParser()
 ap.add_argument("--table", default=f"{ROOT}/results/mus_musculus/confidence_distribution/confidence_distribution.tsv")
-ap.add_argument("--qc", default="/space/grp/rschwartz/rschwartz/unlabeled-cells/qc_mask_overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv")
+ap.add_argument("--qc", default=f"{paths.REPO_STR}/qc_mask_overlap/results/mus_musculus/qc_labeled_vs_unlabeled/qc_labeled_vs_unlabeled_by_study.tsv")
 ap.add_argument("--outdir", default=f"{ROOT}/results/mus_musculus/auc_vs_qc")
 ap.add_argument("--figdir", default=f"{ROOT}/results/mus_musculus/auc_vs_qc/figures")
 args = ap.parse_args()

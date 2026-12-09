@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Fraction of author-labeled and author-unlabeled cells that Scrublet flags as doublets, from saved QC_COUNTS flags.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/doublet_fractions.py --organism <org>
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/doublet_fractions.py --organism <org>
 Reads results/<organism>/qc_counts/<study>_cell_flags.tsv.gz (predicted_doublet: Scrublet's own call from
 sc.pp.scrublet with its automatic threshold, run with batch_key=sample_id, i.e. per sample, in qc_counts_local.py) and
 ../cutoff_eval/results/<organism>/qc_distribution/qc_per_cell.tsv.gz (author_unlabeled per cell). Cells join on

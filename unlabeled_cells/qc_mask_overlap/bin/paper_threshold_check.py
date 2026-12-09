@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Which of each paper's own QC thresholds do author-unlabeled cells fail, compared with labeled cells?
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/paper_threshold_check.py --organism <org> [--workers 16]
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/paper_threshold_check.py --organism <org> [--workers 16]
 Thresholds: assets/paper_qc_thresholds.tsv (bin/curate_paper_thresholds.py; PDF page + quote per row). Rows with
 computable == yes are evaluated on the raw Gemma mex matrices: genes = nonzero features, umi = total counts,
 mito = 100 * counts of every chrM gene in the pipeline's assets/mito_genes_{hs,mm}.tsv present in the sample (by
@@ -19,6 +19,9 @@ GAP_MIN, "none explain it".
 Writes results/<org>/paper_thresholds/: fail_per_sample.tsv, fail_by_study.tsv, verdict.tsv, uncomputable.tsv,
 manifest.json (sha256 of inputs and outputs, data_version, ingest timestamps).
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import argparse, glob, os, json, hashlib, datetime, subprocess
 from multiprocessing import Pool
 import numpy as np, pandas as pd, scipy.io
@@ -27,7 +30,7 @@ from studies import ORGANISMS
 GAP_MIN = 0.10
 UNANNOT = {"", "na", "nan", "none", "unknown", "unassigned", "unlabeled", "unlabelled", "not annotated"}
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-PIPE = "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-mito-fix"
+PIPE = paths.SC_PIPELINE_DIR
 ap = argparse.ArgumentParser()
 ap.add_argument("--organism", required=True, choices=sorted(ORGANISMS))
 ap.add_argument("--thresholds", default=f"{ROOT}/assets/paper_qc_thresholds.tsv")

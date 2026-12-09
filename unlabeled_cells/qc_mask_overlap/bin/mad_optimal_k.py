@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Optimal MAD threshold per study and metric (Youden's J), set beside the confidence-threshold optimum of Figure S4.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/mad_optimal_k.py   (from qc_mask_overlap/; reads saved outputs only)
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/mad_optimal_k.py   (from qc_mask_overlap/; reads saved outputs only)
 MAD: for each Figure S4 study (in_fig_s4 in results/<organism>/mad_sweep_full/mad_sweep_full.tsv) and metric (combined, umi,
 genes, mito), a cell is flagged when its MAD distance > k. Two choices of k, both maximising J = TPR - FPR (TPR = unlabeled
 cells flagged / unlabeled, FPR = labeled cells flagged / labeled):

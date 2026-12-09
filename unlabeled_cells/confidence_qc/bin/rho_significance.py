@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Is the rho of top-class probability with the MAD distances (Figure S4E) different from zero?
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/rho_significance.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python bin/rho_significance.py
 Cells and samples as in Figure S4E (bin/confidence_qc.py, scope "all"): the Note 5 runs (sources.ORG "unlabeled"), the
 studies with author-unlabeled cells (3 human, 7 mouse), variants labeled_unlabeled_run and with_unlabeled, samples with at
 least MIN_CELLS cells; distances d_umi, d_genes (two-sided), d_mito (upper side only), d_resid (genes-vs-counts residual), d_combined (largest of the four) from

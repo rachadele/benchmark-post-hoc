@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """The sc-annotation pipeline's genes-vs-counts residual filter (counts_outlier) on its own, for the Figure S4 studies.
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/residual_filter.py   (from qc_mask_overlap/; saved outputs only)
+Run: $CONDA_ENVS/scanpyenv/bin/python bin/residual_filter.py   (from qc_mask_overlap/; saved outputs only)
 Filter (sc-annotation-pipeline bin/qc_utils.py get_lm and get_qc_metrics): per sample, fit y = log1p(n_genes) on
 x = log1p(total_counts) with np.polyfit(x, y, 1); res = y - fit; M = median_abs_deviation(res, scale="normal") (scaled MAD,
 unlike is_outlier); a cell is flagged when |res| > median(res) + k * M. Score: d_resid = (|res| - median(res)) / M, flagged
@@ -20,6 +20,9 @@ Writes results/residual_filter/: validation.tsv, auc_per_study.tsv, auc_summary.
 youden_summary.tsv, residual_only_per_study.tsv, residual_only_summary.tsv, celltype_per_study.tsv,
 celltype_summary.tsv, manifest.json.
 """
+import sys, pathlib
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[2] / "lib"))
+import paths  # noqa: E402  path roots: config/paths.env
 import ast, datetime, hashlib, json, subprocess
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -49,7 +52,7 @@ MIN_CELLS = ast.literal_eval(_const["MIN_CELLS"])
 NMADS = ast.literal_eval(next(n.value for n in ast.parse((BIN / "qc_counts_local.py").read_text()).body
                               if isinstance(n, ast.Assign) and getattr(n.targets[0], "id", "") == "NMADS"))
 K = NMADS["counts"]
-META = Path("/space/grp/rschwartz/rschwartz/annotation-benchmark/meta")
+META = Path(f"{paths.WORKSPACE}/annotation-benchmark/meta")
 CMAP = {"homo_sapiens": META / "census_map_human.tsv", "mus_musculus": META / "census_map_mouse_author.tsv"}
 import sys; sys.path.insert(0, str(BIN))
 from studies import ORGANISMS  # noqa: E402
