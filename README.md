@@ -22,3 +22,7 @@ Create the R env with `CONDA_CHANNEL_PRIORITY=strict conda env create -f envs/r-
 ## Paths
 
 We moved every absolute path out of the scripts into `config/paths.env` (WORKSPACE, MANUSCRIPT_DIR, NF_RESULTS, NF_WORK, CONDA_ENVS, and two inputs held outside the workspace). An environment variable with the same name overrides the file. Python scripts read it through `lib/bph_paths.py`, shell scripts through `config/load_paths.sh`, and the Nextflow configs read WORKSPACE from the environment. Paths inside this repository resolve from the repository root. The defaults point to the lab server locations as of December 2026. To run elsewhere, export the keys, for example `WORKSPACE=/data/repos MANUSCRIPT_DIR=/tmp/ms python plot_figures.py fig3`.
+
+## Manuscript outputs, license and citation
+
+These analyses produced Figures 3, S3, S5, S6, S7, S8 and S9; sc-manuscript `scripts/make_figures.sh` lists the script behind each. The scripts run with `$CONDA_ENVS/scanpyenv/bin/python`, so create the env from `envs/scanpyenv.yml` under that directory. The code is released under the Apache License 2.0 (`LICENSE`); cite it with `CITATION.cff`.
