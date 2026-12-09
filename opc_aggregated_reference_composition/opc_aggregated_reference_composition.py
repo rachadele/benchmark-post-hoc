@@ -2,7 +2,7 @@
 """Does the Aggregated (whole_cortex) mouse reference carry Yao 2021 OPC-like cells under Oligodendrocyte,
 and do they sit next to query author OPCs that the scVI classifiers call Oligodendrocyte?
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python opc_aggregated_reference_composition.py
+Run: $CONDA_ENVS/scanpyenv/bin/python opc_aggregated_reference_composition.py
 
 Part 1 (composition). Reads the cached Aggregated reference used by annotation-benchmark-mm-probs-2026-10-28
 (git_branch census-map-fixes, census 2024-07-01, split dataset_id, sub_50/100/500) and joins Allen cluster labels

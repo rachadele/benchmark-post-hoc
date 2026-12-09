@@ -6,7 +6,7 @@ sentence implies, then report mean +/- SD across studies (SD with ddof=1). For p
 cells are pooled within a sample, samples averaged within the study, then studies averaged. Shares of a
 label's calls (Note 6) are pooled within study because many samples have no calls of the label.
 
-Run (tmux, ~10 min): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python study_level_values.py
+Run (tmux, ~10 min): PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python study_level_values.py
 Writes study_level_values.tsv and manifest.json next to this script. --ref_size N (default 100) sets the reference
 cells per type of the Note 6 shares (F) and the Note 7 overall and per-classifier hippocampal rates (D); for N != 100
 the outputs are study_level_values_ref<N>.tsv and manifest_ref<N>.json. Other blocks do not depend on it.

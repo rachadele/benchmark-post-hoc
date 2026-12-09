@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Mouse Microglia and Macrophage precision, recall and F1 with the aggregated reference (whole cortex).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python microglia_precision_recall.py
+Run: $CONDA_ENVS/scanpyenv/bin/python microglia_precision_recall.py
 Reads the label_results.tsv.gz that Figure 3 uses (subclass key, support > 0, threshold 0) and averages
 samples -> studies -> mean over studies, as in Figure 3. Two settings: deployed (scvi_rf, 500 cells per type)
 and all (classifiers and reference sizes averaged within each sample first). Precision is undefined when a

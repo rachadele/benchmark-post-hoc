@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Human vascular and immune subclasses: reference cells, recall, precision and confusion (subclass, cutoff 0).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python vascular_immune_confusion.py
+Run: $CONDA_ENVS/scanpyenv/bin/python vascular_immune_confusion.py
 Metrics come from the label_results.tsv.gz of homo_sapiens_three_classifier_cmc_only (subclass key, author support
 > 0, cutoff 0, F1 not NaN, i.e. only references that contain the type). Recall and precision are plain means over
 sample x reference x size x classifier rows (precision_skip drops rows with no predictions of the type).

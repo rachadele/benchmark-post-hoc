@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Where author-labelled mouse OPCs go, by reference (subclass, cutoff 0, all four mouse references).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python opc_destinations_by_reference.py
+Run: $CONDA_ENVS/scanpyenv/bin/python opc_destinations_by_reference.py
 Reads the per-cell predictions that ../opc_precision_recall uses (PRED), for every reference including the two
 Yao 2021 isocortex/hippocampus references (no OPC label). For each sample x classifier x reference x reference size
 we take the proportion of author OPCs predicted OPC, Oligodendrocyte, Neural stem cell (neural progenitor) or other.

@@ -31,7 +31,7 @@ Variance decomposition: per cell type found in >= 2 studies, OLS of the study x 
 F1 on main effects of the five factors; share = type II sum of squares / total sum of squares;
 the residual holds all interactions.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python plot_figures.py fig3|figS3
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python plot_figures.py fig3|figS3
 Writes <fig>.png, <fig>_layout_qa.json, manifest_<fig>.json and the tables
 celltype_heatmap.tsv, sd_summary.tsv, unknown_by_celltype.tsv, variance_decomposition.tsv here.
 """

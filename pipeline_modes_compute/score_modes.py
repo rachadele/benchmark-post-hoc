@@ -25,7 +25,7 @@ Harmonization (annotation-benchmark main, read only):
 Cells scored: author-labelled cells predicted in both modes. The benchmark does not drop
 QC-masked cells, so neither do we (qc_mask = "all", used in the figure); a pooled-only
 sensitivity check drops cells with mask == true in the pipeline's QC mask (qc_mask = "unmasked").
-Rerun: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python score_modes.py
+Rerun: $CONDA_ENVS/scanpyenv/bin/python score_modes.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
 from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)

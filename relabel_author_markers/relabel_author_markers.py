@@ -10,7 +10,7 @@ Step 3: assemble mapping_draft.tsv from the curated per-cluster entries below (m
         ../gse144136_labels/markers_gse144136_mean_over_samples.tsv, ../relabel_marker_check/<study>/markers_mean_over_samples.tsv,
         and the step 1-2 outputs; current labels are read from annotation-benchmark/meta (read only).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python relabel_author_markers.py
+Run: $CONDA_ENVS/scanpyenv/bin/python relabel_author_markers.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
 from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)

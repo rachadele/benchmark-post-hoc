@@ -2,7 +2,7 @@
 """Write sc-manuscript/documents/averaging_audit.tsv: one row per summary number in manuscript.md and supplement.md,
 with its averaging unit and the study-level value read from study_level_values.tsv (this folder).
 Locations are found by searching each quoted phrase in the current files.
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python build_audit.py
+Run: $CONDA_ENVS/scanpyenv/bin/python build_audit.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
 from bph_paths import MANUSCRIPT_DIR, WORKSPACE  # noqa: E402  (config/paths.env)

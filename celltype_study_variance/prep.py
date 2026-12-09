@@ -9,7 +9,7 @@ cell type x study x classifier x reference x reference size x threshold.
 
 Output: study_config_f1.tsv.gz (one row per cell), prep_manifest.json.
 Run in tmux (reads ~300 MB gzipped TSV):
-  /home/rschwartz/anaconda3/envs/scanpyenv/bin/python prep.py
+  $CONDA_ENVS/scanpyenv/bin/python prep.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
 from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)

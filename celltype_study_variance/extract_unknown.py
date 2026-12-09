@@ -11,7 +11,7 @@ eight benchmark thresholds.
 
 Output: unknown_by_celltype_counts.tsv.gz, unknown_extract_manifest.json.
 Run in tmux (~92,000 small gzipped TSVs, thread pool):
-  PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python extract_unknown.py
+  PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python extract_unknown.py
 """
 import concurrent.futures as cf
 import datetime as dt

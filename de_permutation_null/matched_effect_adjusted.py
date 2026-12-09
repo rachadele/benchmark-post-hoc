@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Matched vs mismatched cell type pairs, adjusted for cell abundance (sc-manuscript Figures 4E and S7B).
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python matched_effect_adjusted.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python matched_effect_adjusted.py
 For each (test, arm) of pairs.tsv, OLS of per-pair Spearman rho on matched (0/1), with standard errors clustered
 by the first cell type of the pair (pairs.tsv celltype):
   unadjusted  rho ~ matched                              (coef = mean matched - mean mismatched rho)

@@ -5,7 +5,7 @@ Same per-sample metrics and destinations: this script imports it5n_all_types.one
 input paths at the rerun. N = 100 and 500 (the rerun has no N = 50). Writes *_querycells files next to the originals
 and manifest_querycells.json; the 100-cell files are not touched.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python it5n_all_types_querycells.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python it5n_all_types_querycells.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / "lib"))
 from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)

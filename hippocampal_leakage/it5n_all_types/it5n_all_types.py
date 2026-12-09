@@ -15,7 +15,7 @@ Destinations: raw reference label = argmax of probs.tsv.gz (what classify_all do
 <query>.obs.relabel.tsv, joined on cell_id to predicted_meta (which drops author-unlabeled cells). Per sample, the
 share of each author subclass's cells sent to each raw label; then mean over samples.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python it5n_all_types.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python it5n_all_types.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[2] / "lib"))
 from bph_paths import NF_RESULTS  # noqa: E402  (config/paths.env)

@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Are GSE247339 author "NPC" cells neuroblast/IP-like (like the motor cortex atlas Prog/IP) or astrocyte-like stem cells?
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python npc_markers.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python npc_markers.py
 Markers: share of cells with count > 0, for author NPC vs the same study's astrocytes, by study (GSE247339.1 hippocampal
 formation, GSE247339.2 cerebral cortex) and treatment (TBI, T4, sham); all cells of every sample (no subsampling).
 Reference: Prog/IP vs astrocytes in the motor cortex atlas 500-cell cache (census-map-fixes). Predictions: per-cell

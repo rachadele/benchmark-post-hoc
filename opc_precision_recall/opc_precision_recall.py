@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Mouse OPC precision, recall and confusion (subclass, threshold 0).
 
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python opc_precision_recall.py
+Run: $CONDA_ENVS/scanpyenv/bin/python opc_precision_recall.py
 Metrics come from the label_results.tsv.gz that Figure 3 uses (subclass key, author OPC support > 0, threshold 0).
 Only the motor cortex atlas and the aggregated reference contain OPCs. The averaging matches the recall in the
 Results text (kNN 0.745, RF 0.42, Seurat 0.46): a plain mean over every sample x reference x reference-size row,

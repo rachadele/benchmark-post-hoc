@@ -7,7 +7,7 @@ of the author microglia. The per-cell counts must reproduce the F1 table's suppo
 contain Microglia and Macrophage (ref_support > 0). Writes microglia_by_reference.tsv
 (method, reference, predicted_label, n_cells, n_type, pct, ref_has_microglia, ref_has_macrophage) and
 manifest_microglia.json.
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python microglia_destinations.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python microglia_destinations.py
 """
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
 from bph_paths import NF_RESULTS, WORKSPACE  # noqa: E402  (config/paths.env)

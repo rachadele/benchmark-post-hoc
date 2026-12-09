@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Spearman correlation of per-label F1 with cell counts at the deployed configuration (sc-manuscript Results, cell type section).
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python f1_vs_support.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python f1_vs_support.py
 Inputs: label_results.tsv.gz of the paper runs (human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy).
 Rows: subclass key, cutoff 0, aggregated reference ("whole cortex"), support > 0 and ref_support > 0 (labels the reference lacks have
 no F1). One point per query sample x label. For every classifier, at 500 reference cells per type (deployed) and, as a check, at 100

@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 """Summarize the knn/rf x subsample_ref runs on GSE124952.
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python summarize.py
+Run: $CONDA_ENVS/scanpyenv/bin/python summarize.py
 Writes summary.tsv (overall), per_sample.tsv, ref_counts.tsv, manifest.json in this folder."""
 import sys as _sys, pathlib as _pl; _sys.path.insert(0, str(_pl.Path(__file__).resolve().parents[1] / "lib"))
 from bph_paths import WORKSPACE  # noqa: E402  (config/paths.env)

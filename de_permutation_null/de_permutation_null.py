@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Chance-level null for the DE agreement correlations of sc-manuscript (DE section, Supplementary Note 8).
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python de_permutation_null.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python de_permutation_null.py
 Tests (both from psychENCODE-reanalysis/results_v2.1.2_limma, limma-voom, QC-masked pseudobulks):
   published  Emani et al. 2024 published DEGs vs our DE, Spearman rho of our moderated t (lfc/lfcSE) vs the published
              signed Wald statistic (lfc/lfcSE), four contrasts; arms author_labels, pipeline subclass, pipeline class.

@@ -8,7 +8,7 @@ zero filled where a sample sent no DG cell to L2/3-6 IT. Reads per_sample_metric
 per_sample_destinations{,_querycells}.tsv.gz. Writes compare_querycells.tsv, compare_querycells_dg_it.tsv and adds
 both to manifest_querycells.json.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python compare_querycells.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python compare_querycells.py
 """
 import hashlib
 import json

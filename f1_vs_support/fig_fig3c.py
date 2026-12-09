@@ -2,7 +2,7 @@
 """sc-manuscript Figure 3C: per-sample subclass F1 of the scVI random forest against cells of the type in the sample, stacked
 under Figure 3 panels A-B.
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python fig_fig3c.py --ab <panels A-B png>
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python fig_fig3c.py --ab <panels A-B png>
 Reads f1_vs_support_points.tsv.gz and f1_vs_support_spearman.tsv (from f1_vs_support.py; Figure 3's setting: scVI random
 forest, aggregated reference, 500 reference cells per type, threshold 0, subclass key, one point per query sample x label).
 Cells per sample are binned on a log2 scale (1, 2-3, 4-7, ..., 64-100); lines are the median F1 per bin and bands the

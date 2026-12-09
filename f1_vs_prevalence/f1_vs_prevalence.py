@@ -1,7 +1,7 @@
 #!/usr/bin/env python
 """Across cell types: study-level F1 against query prevalence and reference size (candidate for sc-manuscript Figure S3G).
 
-Run: PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanpyenv/bin/python f1_vs_prevalence.py
+Run: PYTHONNOUSERSITE=1 $CONDA_ENVS/scanpyenv/bin/python f1_vs_prevalence.py
 Inputs: label_results.tsv.gz of the paper runs (human homo_sapiens_three_classifier_cmc_only, mouse mus_musculus_split_taxonomy;
 the mouse dir falls back to gap_false.stale_seurat_ref50_* while the Seurat 50-cell rerun is pending, and the manifest records which).
 Rows: subclass key, cutoff 0, support > 0 and ref_support > 0, F1 not NaN. F1 per type: mean over samples within study x
