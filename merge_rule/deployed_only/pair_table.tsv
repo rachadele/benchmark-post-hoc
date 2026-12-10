@@ -1,0 +1,55 @@
+lineage	A	B	A_to_B	B_to_A	max_both	studies_with_A	studies_with_B	studies_with_either	testable	both_directions_testable	studies_reach_15	pass_15	studies_reaching_15	studies_reach_25	pass_25	studies_reaching_25	studies_reach_35	pass_35	studies_reaching_35	f1_A	f1_B	f1_merged
+excitatory	L2/3-6 IT	L5 ET	0.0	0.1351	0.1351	6	4	6	True	True	1	False	CMC	1	False	CMC	1	False	CMC	0.9892	0.8702	0.9872
+excitatory	L2/3-6 IT	L5/6 NP	0.0	0.0307	0.0307	6	3	6	True	True	0	False		0	False		0	False		0.9892	0.9595	0.9894
+excitatory	L2/3-6 IT	L6 CT	0.0	0.0176	0.0176	6	3	6	True	True	0	False		0	False		0	False		0.9892	0.8673	0.9795
+excitatory	L2/3-6 IT	L6b	0.0	0.1075	0.1075	6	5	6	True	True	1	False	GSE180928.1	1	False	GSE180928.1	1	False	GSE180928.1	0.9892	0.6999	0.9796
+excitatory	L5 ET	L5/6 NP	0.0	0.0005	0.0005	4	3	4	True	True	0	False		0	False		0	False		0.8702	0.9595	0.9607
+excitatory	L5 ET	L6 CT	0.0	0.0026	0.0026	4	3	4	True	True	0	False		0	False		0	False		0.8702	0.8673	0.8373
+excitatory	L5 ET	L6b	0.0	0.075	0.075	4	5	5	True	True	1	False	GSE180928.1	1	False	GSE180928.1	1	False	GSE180928.1	0.8702	0.6999	0.778
+excitatory	L5/6 NP	L6 CT	0.0023	0.0007	0.0023	3	3	3	True	True	0	False		0	False		0	False		0.9595	0.8673	0.9064
+excitatory	L5/6 NP	L6b	0.0051	0.0	0.0051	3	5	5	True	True	0	False		0	False		0	False		0.9595	0.6999	0.7163
+excitatory	L6 CT	L6b	0.1158	0.1288	0.1288	3	5	5	True	True	2	False	CMC;GSE174332	2	False	CMC;GSE174332	1	False	GSE174332	0.8673	0.6999	0.8249
+inhibitory	LAMP5	VIP	0.0027	0.0069	0.0069	3	5	5	True	True	0	False		0	False		0	False		0.9058	0.9377	0.9287
+inhibitory	LAMP5	SNCG	0.0611	0.048	0.0611	3	2	3	True	True	0	False		0	False		0	False		0.9058	0.7826	0.9282
+inhibitory	LAMP5	PAX6	0.0427	0.0409	0.0427	3	2	3	True	True	0	False		0	False		0	False		0.9058	0.8675	0.9151
+inhibitory	LAMP5	PVALB	0.002	0.0	0.002	3	6	6	True	True	0	False		0	False		0	False		0.9058	0.7422	0.7343
+inhibitory	LAMP5	SST	0.0059	0.029	0.029	3	6	6	True	True	1	False	GSE144136	0	False		0	False		0.9058	0.8841	0.9069
+inhibitory	Chandelier	LAMP5	0.0	0.0	0.0	3	3	4	True	True	0	False		0	False		0	False		0.9806	0.9058	0.9041
+inhibitory	SNCG	VIP	0.0279	0.044	0.044	2	5	5	True	True	0	False		0	False		0	False		0.7826	0.9377	0.9384
+inhibitory	PAX6	VIP	0.0204	0.0112	0.0204	2	5	5	True	True	0	False		0	False		0	False		0.8675	0.9377	0.9235
+inhibitory	PVALB	VIP	0.0017	0.0028	0.0028	6	5	6	True	True	0	False		0	False		0	False		0.7422	0.9377	0.8077
+inhibitory	SST	VIP	0.0013	0.0106	0.0106	6	5	6	True	True	0	False		0	False		0	False		0.8841	0.9377	0.9281
+inhibitory	Chandelier	VIP	0.0	0.0	0.0	3	5	5	True	True	0	False		0	False		0	False		0.9806	0.9377	0.91
+inhibitory	PAX6	SNCG	0.0208	0.1108	0.1108	2	2	3	True	True	1	False	Ling-2024	0	False		0	False		0.8675	0.7826	0.8125
+inhibitory	PVALB	SNCG	0.0061	0.0	0.0061	6	2	6	True	True	0	False		0	False		0	False		0.7422	0.7826	0.7166
+inhibitory	SNCG	SST	0.0	0.0126	0.0126	2	6	6	True	True	0	False		0	False		0	False		0.7826	0.8841	0.8499
+inhibitory	Chandelier	SNCG	0.0	0.0	0.0	3	2	4	True	True	0	False		0	False		0	False		0.9806	0.7826	0.8335
+inhibitory	PAX6	PVALB	0.0	0.0005	0.0005	2	6	6	True	True	0	False		0	False		0	False		0.8675	0.7422	0.7156
+inhibitory	PAX6	SST	0.0136	0.0341	0.0341	2	6	6	True	True	0	False		0	False		0	False		0.8675	0.8841	0.8913
+inhibitory	Chandelier	PAX6	0.0	0.0	0.0	3	2	3	True	True	0	False		0	False		0	False		0.9806	0.8675	0.9393
+inhibitory	PVALB	SST	0.0328	0.0209	0.0328	6	6	6	True	True	0	False		0	False		0	False		0.7422	0.8841	0.8621
+inhibitory	Chandelier	PVALB	0.0116	0.1017	0.1017	3	6	6	True	True	2	False	GSE144136;Ling-2024	1	False	GSE144136	1	False	GSE144136	0.9806	0.7422	0.8333
+inhibitory	Chandelier	SST	0.0027	0.0	0.0027	3	6	6	True	True	0	False		0	False		0	False		0.9806	0.8841	0.8584
+glia	Astrocyte	Oligodendrocyte	0.004	0.0014	0.004	9	9	9	True	True	0	False		0	False		0	False		0.9602	0.9626	0.968
+glia	Astrocyte	OPC	0.0006	0.0062	0.0062	9	8	9	True	True	0	False		0	False		0	False		0.9602	0.9439	0.9575
+glia	OPC	Oligodendrocyte	0.0042	0.0092	0.0092	8	9	9	True	True	0	False		0	False		0	False		0.9439	0.9626	0.9644
+vascular	Endothelial	Pericyte	0.0519	0.0064	0.0519	7	2	7	True	True	1	False	Ling-2024	1	False	Ling-2024	1	False	Ling-2024	0.6574	0.4673	0.646
+vascular	Endothelial	SMC	0.0401	0.0278	0.0401	7	2	7	True	True	0	False		0	False		0	False		0.6574	0.6065	0.6873
+vascular	Endothelial	VLMC	0.0844	0.0	0.0844	7	1	7	True	False	1	False	GSE157827	1	False	GSE157827	1	False	GSE157827	0.6574	0.9245	0.7186
+vascular	Endothelial	Erythroid	0.0257		0.0257	7	0	7	True	False	0	False		0	False		0	False		0.6574		0.6829
+vascular	Pericyte	SMC	0.0128	0.0208	0.0208	2	2	2	True	True	0	False		0	False		0	False		0.4673	0.6065	0.5496
+vascular	Pericyte	VLMC	0.5333	0.0	0.5333	2	1	2	True	False	2	True	CMC;Mathys-2023	2	True	CMC;Mathys-2023	2	True	CMC;Mathys-2023	0.4673	0.9245	0.9786
+vascular	Erythroid	Pericyte		0.0	0.0	0	2	2	True	False	0	False		0	False		0	False			0.4673	0.4673
+vascular	SMC	VLMC	0.1806	0.0	0.1806	2	1	2	True	False	1	False	CMC	1	False	CMC	0	False		0.6065	0.9245	0.8971
+vascular	Erythroid	SMC		0.0	0.0	0	2	2	True	False	0	False		0	False		0	False			0.6065	0.6065
+vascular	Erythroid	VLMC		0.0	0.0	0	1	1	False	False	0	False		0	False		0	False			0.9245	0.9245
+immune	Macrophage	Microglia		0.0	0.0	0	9	9	True	False	0	False		0	False		0	False			0.7394	0.7384
+immune	Microglia	Myeloid	0.0		0.0	9	0	9	True	False	0	False		0	False		0	False		0.7394		0.7394
+immune	B Cell	Microglia		0.0	0.0	0	9	9	True	False	0	False		0	False		0	False			0.7394	0.7394
+immune	Microglia	T Cell	0.0	0.0102	0.0102	9	2	9	True	True	0	False		0	False		0	False		0.7394	0.9571	0.7399
+immune	Macrophage	Myeloid				0	0	0	False	False	0	False		0	False		0	False				
+immune	B Cell	Macrophage				0	0	0	False	False	0	False		0	False		0	False				
+immune	Macrophage	T Cell		0.0	0.0	0	2	2	True	False	0	False		0	False		0	False			0.9571	0.9571
+immune	B Cell	Myeloid				0	0	0	False	False	0	False		0	False		0	False				
+immune	Myeloid	T Cell		0.0238	0.0238	0	2	2	True	False	0	False		0	False		0	False			0.9571	0.9796
+immune	B Cell	T Cell		0.0102	0.0102	0	2	2	True	False	0	False		0	False		0	False			0.9571	0.9673

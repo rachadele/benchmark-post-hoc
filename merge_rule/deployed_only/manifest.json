@@ -1,0 +1,24 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/deployed_only/deployed_rule.py",
+ "script_sha256": "6b588b05361b89ce4fd604973fc78e0bc146bfb45db2f30e4aa26e522b31c98f",
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole cortex reference; relabel_2026-11-20 scoring; psychENCODE v2.2.0 and subclassvasc 2026-12-09",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs.tsv": "9722aeaff85a521a1775d1b01eb89d0431cdea5530495b76514db188655837c5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs_by_study.tsv": "cb9e6e62d999c68318ef19e79d6c8f79a0280fa22fb0376696255f23864c3c68",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merge_pairs.tsv": "a612f18f118e542dc338d736c7b6eeadb37699e5c5727edad2b2cb91ca9882e9",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "156b1739edc93bcaa99654bf4c981169d7581e5d7a69888345ccc01e62fc4022",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_by_type.tsv": "5b7e6d39cda56798c81f4e533e3599e4a7a56839b6e8022d56ce7937b22c0a03",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/today_merges_vs_rule.tsv": "125996e90cb0b4f5bdc5cbc782b59f036a0782f11e7b9682a6583d262f27d102",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvasc_limma_10cohort_2026-12-09/logs/run_all.log": "fd6f653a50e9e62c6c1f4a7286c0f6cc608e78204f14501ce90a2264114088e4",
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/subclassvasc2_20261209T1307/gemma/canary_console.log": "c955e4be6a7b61775030168c6dcfa8e8f516abe582b052df5017d7a9a4f8e74d",
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/subclassvasc2_20261209T1307/gemma/batch_console.log": "517dbc5430358e1e7a528ef949adc042e92eac4b872f4d6a5ca826b2f6498187"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/deployed_only/pair_table.tsv": "01939c1ee0631b11d2b4f1527f22b78b720276425a7368984782cc3a90b59650",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/deployed_only/groups_by_x.tsv": "09d916b9a0a12bea4b754d27013edbf7e69ae46ba7b8fd4c08b7dc09f9468b0c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/deployed_only/group_effects.tsv": "b51de6d0294d2d27ec5f987cf93d48270301cef278a2fe3eb7c75594d7fd3f0f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/deployed_only/rerun_needs.tsv": "d70f4a1f5f31b11bb0fdf78991c017d6ca3d222d791f55268124072e671244cd",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/deployed_only/fig_confusion_deployed.png": "472c31f262cc76c5012b381e9a900e8365f71f2b8e9e517e033e96be5489c51e"
+ },
+ "timestamp": "2026-12-10T11:29:03-07:00"
+}
