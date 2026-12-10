@@ -1,0 +1,22 @@
+row	agree_1	agree_2	agree_3	agree_4	agree_merged
+Myeloid – T Cell					
+Endo + PC + SMC + VLMC	0.8463	0.7543	0.7491	0.5589	0.9515
+Endo – Erythroid	0.8463				
+Endo – SMC	0.8463	0.7491			
+Endo – PC	0.8463	0.7543			
+Endo – VLMC	0.8463	0.5589			
+SMC – VLMC	0.7491	0.5589			
+PC – VLMC	0.7543	0.5589			
+LAMP5 – SST	0.8525	0.6602			
+PVALB – SST	0.9846	0.6602			
+PAX6 – SST	0.8879	0.6602			
+LAMP5 – PAX6	0.8525	0.8879			
+VIP – SNCG	0.9557	0.8985			
+LAMP5 – SNCG	0.8525	0.8985			
+PVALB – Chand	0.9846	0.9762			
+SNCG – PAX6	0.8985	0.8879			
+IT – L5/6 NP	0.8231	0.9582			
+L5 ET – L6b	0.6482	0.9466			
+IT – L6b	0.8231	0.9466			
+L6 CT – L6b	0.9027	0.9466			
+IT – L5 ET	0.8231	0.6482			

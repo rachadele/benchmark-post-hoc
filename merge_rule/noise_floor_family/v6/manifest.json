@@ -1,0 +1,45 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/fig_noise_floor_family_v6.py",
+ "script_sha256": "14ccf2a42d8582610995c6b74492cf776c149ea3f207ad38ddc20298fae8f1a4",
+ "reused_code": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/noise_floor_family.py": "3eccbf8fb000f54f8dd0f83471216583006a404697900eec6a4ee91e3a59aae0"
+ },
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; relabel_2026-11-20 scoring; tables from ../manifest.json; panel D: PsychENCODE 10-cohort limma-voom, sc-annotation-pipeline v2.2.0 subclass labels (results_v2.2.0_limma_10cohort_2026-12) and subclassvasc merged labels (results_subclassvasc_limma_10cohort_2026-12-09)",
+ "palette_sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/assumed_distinct_pairs.tsv": "69f0f1c57db7d5a9f57f9e2a25e70b9a5cc4dcbcb0cba8b39d67f73e594eda95",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/top5_assumed_distinct.tsv": "31b6d980b894d035d3a4310f3af2a5d8a975572b72c883048f65b37955ae67d6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/candidates.tsv": "0c099d99df9a7bb43f486ca26b870359bac385237c483b50751de7d3a47a61db",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/floor.tsv": "b7035fd41dd1004d631484bbf5fba63056f42a01df5ebd5a28d1a5721dd59452",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/de_types.tsv": "ea003c4409fc91525cba59f5de45b3aa761a1848902eda27f52cace464fa5a64",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_reproducibility/merge_vs_members.tsv": "158d926ba49125baee053aacbc46b9fcbd3d53adf872a1644c5138dfc3083481",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "156b1739edc93bcaa99654bf4c981169d7581e5d7a69888345ccc01e62fc4022",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_by_type.tsv": "5b7e6d39cda56798c81f4e533e3599e4a7a56839b6e8022d56ce7937b22c0a03",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.2.0_limma_10cohort_2026-12/de_10cohort/comparison/subclass/average_corr/combined/combined_filtered_corr.tsv": "c3d7d501fb0029099e769fdcda9508d51fdb251e3274ced3bbb3fee772a48c5e",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.2.0_limma_10cohort_2026-12/de_10cohort/de_agreement_vs_annotation/celltype_summary.tsv": "0016585cf4efd262b9faed778b9109945733d6fcdfb58a0149b4867d4bec1b2b",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvasc_limma_10cohort_2026-12-09/de_10cohort/merged/de_agreement/celltype_merged.tsv": "a19b602152e2540cf1bd6726ad01d4f9f0ff676f5bc857d3c1c3540a040eab13"
+ },
+ "inputs_mtime": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/assumed_distinct_pairs.tsv": "2026-12-10T15:14:26.949898-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/top5_assumed_distinct.tsv": "2026-12-10T15:14:26.953899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/candidates.tsv": "2026-12-10T15:14:26.956899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/floor.tsv": "2026-12-10T15:14:26.951899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/de_types.tsv": "2026-12-10T15:14:26.960899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_reproducibility/merge_vs_members.tsv": "2026-12-10T16:17:24.917581-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "2026-12-10T11:23:49.381306-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_by_type.tsv": "2026-12-10T11:23:51.836462-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.2.0_limma_10cohort_2026-12/de_10cohort/comparison/subclass/average_corr/combined/combined_filtered_corr.tsv": "2026-12-03T18:10:35.179883-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_v2.2.0_limma_10cohort_2026-12/de_10cohort/de_agreement_vs_annotation/celltype_summary.tsv": "2026-12-03T18:16:54.244897-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvasc_limma_10cohort_2026-12-09/de_10cohort/merged/de_agreement/celltype_merged.tsv": "2026-12-09T16:02:55.131332-07:00"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/fig_noise_floor_family.png": "ed7665228913b68aa8ed864e2945d275d0500b058b29776afc10817589372e1b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/fig_noise_floor_family.md": "4ad05e3e59ac9bb77be6a513745013242cd51e377fc24207f0de487b500d8faa",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/panel_c_values.tsv": "7de4a15873af3255cd29a766e4f7171980b347aea3d537090df0a4fbdbeba1f4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/panel_d_values.tsv": "db2edc30940a5dbc9da3abbc8c56c1acc2675927e93f7bba37b93cc557b691ab",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/panel_d_by_type.tsv": "2952a44e750b5c8570b13b6fac5ea8c713b714d573c18af4119011e0a0510beb",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v6/fig_noise_floor_family_qa.json": "d773385dd2c6fa3f878a80de562cd4772a9fb596d32b950c164dcb7278cda08a"
+ },
+ "started": "2026-12-10T16:26:35-07:00",
+ "finished": "2026-12-10T16:26:40-07:00"
+}
