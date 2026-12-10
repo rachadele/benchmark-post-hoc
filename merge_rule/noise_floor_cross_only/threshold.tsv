@@ -1,0 +1,2 @@
+percentile	X	X_boot_lo	X_boot_hi	p95	p90	n_assumed_distinct	n_boot	seed	f1_check_max_abs_diff
+99	0.0491	0.015	0.0914	0.0015	0.0	240	2000	1	0.0

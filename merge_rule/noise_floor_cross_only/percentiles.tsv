@@ -1,0 +1,9 @@
+floor_set	n_pairs	statistic	value	boot_lo	boot_hi
+all 240	240	p90	0.0	0.0	0.0
+all 240	240	p95	0.0015	0.0	0.003
+all 240	240	p99	0.0491	0.015	0.0914
+all 240	240	max	0.1667	0.1042	0.5
+without top 3	237	p90	0.0	0.0	0.0
+without top 3	237	p95	0.0002	0.0	0.0003
+without top 3	237	p99	0.0186	0.0087	0.0257
+without top 3	237	max	0.0282	0.019	0.0791

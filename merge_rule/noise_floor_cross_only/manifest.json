@@ -1,0 +1,21 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/noise_floor_cross_only.py",
+ "script_sha256": "2a653b1fe391e6cd78b9a43072a49c27475bcd2b43bfe7e368db841521d29c8c",
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; relabel_2026-11-20 scoring; psychENCODE v2.2.0 DE labels",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "156b1739edc93bcaa99654bf4c981169d7581e5d7a69888345ccc01e62fc4022",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_by_type.tsv": "5b7e6d39cda56798c81f4e533e3599e4a7a56839b6e8022d56ce7937b22c0a03"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/threshold.tsv": "dd77aa689e1e3cee4b108b09b21e4a6c4d988e235e9ae0dcb6299db41bd4dc06",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/percentiles.tsv": "4018c2b29b5648e93d9b1ee4c61a1da2722988e29f198e0675d4c3c65168ff15",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/top10_assumed_distinct.tsv": "731220a8498be936ef123d0dafdc7bc63514ec637460d60fd69c8181627a3b74",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/pairs_all.tsv": "747397631f396e53325cb0e96f47addbd851145677b0486e55f08bae2a6e1a47",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/candidates.tsv": "7868749ff0eebbb62862a5182a3c089115fc7d7ca74387385e99ab4a4cd36b9e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/sensitivity.tsv": "ec357ef04f4e36a32b1529ab29fb263f708ba97bc9925f4918e3158b7b9d43ce",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_noise_floor_cross_only.png": "5274aae2e794a91faf561a1615c09d77eb31de57c95b6fe393f90a56693b9f96"
+ },
+ "started": "2026-12-10T14:50:00-07:00",
+ "finished": "2026-12-10T14:50:14-07:00"
+}
