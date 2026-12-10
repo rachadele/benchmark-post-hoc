@@ -1,0 +1,218 @@
+unit	contrast	mean_rho	sd_rho	n_pairs	median_genes
+Astro	Age_death	0.0685	0.1358	35	16864.0000
+Astro	Biological_Sex_male_vs_female	0.0251	0.1071	35	16864.0000
+Astro	Disorder_ASD_vs_Control	-0.1278	0.1036	5	15440.0000
+Astro	Disorder_Bipolar.Disorder_vs_Control	0.0996		1	17762.0000
+Astro	Disorder_Schizophrenia_vs_Control	0.0500	0.1225	3	17762.0000
+Chand	Age_death	0.1997	0.1879	21	13800.0000
+Chand	Biological_Sex_male_vs_female	0.0021	0.0960	21	13800.0000
+Chand	Disorder_ASD_vs_Control	0.0476	0.0682	3	12748.0000
+Chand	Disorder_Bipolar.Disorder_vs_Control	0.1720		1	13794.0000
+Chand	Disorder_Schizophrenia_vs_Control	-0.0075	0.0296	3	13794.0000
+Endo	Age_death	0.1628	0.0784	21	12710.0000
+Endo	Biological_Sex_male_vs_female	0.0158	0.0737	21	12710.0000
+Endo	Disorder_ASD_vs_Control	0.0444	0.1502	3	12371.0000
+Endo	Disorder_Bipolar.Disorder_vs_Control	0.0204		1	13197.0000
+Endo	Disorder_Schizophrenia_vs_Control	0.0197	0.0770	3	12704.0000
+Endo + Erythroid	Age_death	0.1441	0.1011	21	12723.0000
+Endo + Erythroid	Biological_Sex_male_vs_female	0.0276	0.1037	21	12723.0000
+Endo + Erythroid	Disorder_ASD_vs_Control	0.0454	0.2073	3	12446.0000
+Endo + Erythroid	Disorder_Bipolar.Disorder_vs_Control	0.0990		1	14333.0000
+Endo + Erythroid	Disorder_Schizophrenia_vs_Control	0.0099	0.0685	3	12710.0000
+Endo + PC	Age_death	0.2152	0.1132	21	14233.0000
+Endo + PC	Biological_Sex_male_vs_female	0.0245	0.1010	21	14233.0000
+Endo + PC	Disorder_ASD_vs_Control	0.0629	0.2110	3	13865.0000
+Endo + PC	Disorder_Bipolar.Disorder_vs_Control	0.0042		1	14644.0000
+Endo + PC	Disorder_Schizophrenia_vs_Control	0.0216	0.0390	3	14206.0000
+Endo + PC + SMC + VLMC	Age_death	0.0964	0.2007	28	15779.5000
+Endo + PC + SMC + VLMC	Biological_Sex_male_vs_female	-0.0074	0.0974	28	15779.5000
+Endo + PC + SMC + VLMC	Disorder_ASD_vs_Control	0.0887	0.2124	3	14169.0000
+Endo + PC + SMC + VLMC	Disorder_Bipolar.Disorder_vs_Control	0.0932		1	16798.0000
+Endo + PC + SMC + VLMC	Disorder_Schizophrenia_vs_Control	0.0386	0.0023	3	15764.0000
+Endo + SMC	Age_death	0.1845	0.0834	21	13311.0000
+Endo + SMC	Biological_Sex_male_vs_female	0.0033	0.0812	21	13311.0000
+Endo + SMC	Disorder_ASD_vs_Control	0.0479	0.1957	3	12716.0000
+Endo + SMC	Disorder_Bipolar.Disorder_vs_Control	-0.0664		1	14892.0000
+Endo + SMC	Disorder_Schizophrenia_vs_Control	0.0240	0.0669	3	13291.0000
+Endo + VLMC	Age_death	0.0738	0.1707	28	14867.0000
+Endo + VLMC	Biological_Sex_male_vs_female	-0.0102	0.1161	28	14867.0000
+Endo + VLMC	Disorder_ASD_vs_Control	0.0663	0.1175	3	12732.0000
+Endo + VLMC	Disorder_Bipolar.Disorder_vs_Control	0.1379		1	16344.0000
+Endo + VLMC	Disorder_Schizophrenia_vs_Control	0.0297	0.0594	3	15408.0000
+IT	Age_death	0.1502	0.1631	35	19681.0000
+IT	Biological_Sex_male_vs_female	0.0587	0.1197	35	19681.0000
+IT	Disorder_ASD_vs_Control	-0.1074	0.1678	5	19093.0000
+IT	Disorder_Bipolar.Disorder_vs_Control	0.2272		1	19864.0000
+IT	Disorder_Schizophrenia_vs_Control	0.0040	0.1102	3	19864.0000
+IT + L5 ET	Age_death	0.1502	0.1624	35	19692.0000
+IT + L5 ET	Biological_Sex_male_vs_female	0.0584	0.1191	35	19692.0000
+IT + L5 ET	Disorder_ASD_vs_Control	-0.1063	0.1609	5	19099.0000
+IT + L5 ET	Disorder_Bipolar.Disorder_vs_Control	0.2271		1	19876.0000
+IT + L5 ET	Disorder_Schizophrenia_vs_Control	0.0047	0.1097	3	19876.0000
+IT + L5/6 NP	Age_death	0.1485	0.1630	35	19713.0000
+IT + L5/6 NP	Biological_Sex_male_vs_female	0.0592	0.1193	35	19713.0000
+IT + L5/6 NP	Disorder_ASD_vs_Control	-0.1058	0.1679	5	19123.0000
+IT + L5/6 NP	Disorder_Bipolar.Disorder_vs_Control	0.2254		1	19900.0000
+IT + L5/6 NP	Disorder_Schizophrenia_vs_Control	0.0061	0.1023	3	19900.0000
+IT + L6b	Age_death	0.1477	0.1638	35	19710.0000
+IT + L6b	Biological_Sex_male_vs_female	0.0557	0.1177	35	19710.0000
+IT + L6b	Disorder_ASD_vs_Control	-0.1080	0.1686	5	19143.0000
+IT + L6b	Disorder_Bipolar.Disorder_vs_Control	0.2315		1	19929.0000
+IT + L6b	Disorder_Schizophrenia_vs_Control	0.0019	0.1131	3	19929.0000
+L5 ET	Age_death	0.0364	0.1372	10	14606.5000
+L5 ET	Biological_Sex_male_vs_female	-0.0269	0.0789	10	14606.5000
+L5 ET	Disorder_ASD_vs_Control	-0.0955		1	14407.0000
+L5 ET	Disorder_Schizophrenia_vs_Control	0.1380		1	14662.0000
+L5 ET + L6b	Age_death	0.1183	0.1023	21	16852.0000
+L5 ET + L6b	Biological_Sex_male_vs_female	0.0255	0.1079	21	16852.0000
+L5 ET + L6b	Disorder_ASD_vs_Control	0.0416	0.0646	3	16197.0000
+L5 ET + L6b	Disorder_Bipolar.Disorder_vs_Control	0.2106		1	17730.0000
+L5 ET + L6b	Disorder_Schizophrenia_vs_Control	0.0643	0.0724	3	17730.0000
+L5/6 NP	Age_death	0.1278	0.0985	21	15351.0000
+L5/6 NP	Biological_Sex_male_vs_female	0.0049	0.1349	21	15351.0000
+L5/6 NP	Disorder_ASD_vs_Control	0.0390	0.1185	3	13933.0000
+L5/6 NP	Disorder_Bipolar.Disorder_vs_Control	0.1256		1	15998.0000
+L5/6 NP	Disorder_Schizophrenia_vs_Control	0.0180	0.0557	3	15998.0000
+L6 CT	Age_death	0.1198	0.1314	21	16312.0000
+L6 CT	Biological_Sex_male_vs_female	0.0263	0.1023	21	16312.0000
+L6 CT	Disorder_ASD_vs_Control	0.0225	0.1297	3	15065.0000
+L6 CT	Disorder_Bipolar.Disorder_vs_Control	0.1301		1	16454.0000
+L6 CT	Disorder_Schizophrenia_vs_Control	0.0342	0.0821	3	16454.0000
+L6 CT + L6b	Age_death	0.1291	0.1390	21	17522.0000
+L6 CT + L6b	Biological_Sex_male_vs_female	0.0306	0.1196	21	17522.0000
+L6 CT + L6b	Disorder_ASD_vs_Control	-0.0332	0.1538	3	16683.0000
+L6 CT + L6b	Disorder_Bipolar.Disorder_vs_Control	0.2225		1	18034.0000
+L6 CT + L6b	Disorder_Schizophrenia_vs_Control	0.0739	0.1046	3	18034.0000
+L6b	Age_death	0.1139	0.1213	21	16343.0000
+L6b	Biological_Sex_male_vs_female	0.0280	0.1209	21	16343.0000
+L6b	Disorder_ASD_vs_Control	-0.0654	0.1234	3	15785.0000
+L6b	Disorder_Bipolar.Disorder_vs_Control	0.2120		1	17467.0000
+L6b	Disorder_Schizophrenia_vs_Control	0.0785	0.0637	3	17467.0000
+LAMP5	Age_death	0.1295	0.1546	27	16225.0000
+LAMP5	Biological_Sex_male_vs_female	0.0036	0.1202	27	16225.0000
+LAMP5	Disorder_ASD_vs_Control	0.0169	0.1582	5	14874.0000
+LAMP5	Disorder_Bipolar.Disorder_vs_Control	0.1842		1	16508.0000
+LAMP5	Disorder_Schizophrenia_vs_Control	-0.0079	0.0536	3	16508.0000
+LAMP5 + PAX6	Age_death	0.1224	0.1585	27	16599.0000
+LAMP5 + PAX6	Biological_Sex_male_vs_female	0.0041	0.1113	27	16599.0000
+LAMP5 + PAX6	Disorder_ASD_vs_Control	0.0156	0.1763	5	15310.0000
+LAMP5 + PAX6	Disorder_Bipolar.Disorder_vs_Control	0.1874		1	16902.0000
+LAMP5 + PAX6	Disorder_Schizophrenia_vs_Control	0.0032	0.0371	3	16902.0000
+LAMP5 + SNCG	Age_death	0.1212	0.1607	27	16848.0000
+LAMP5 + SNCG	Biological_Sex_male_vs_female	0.0003	0.1309	27	16848.0000
+LAMP5 + SNCG	Disorder_ASD_vs_Control	-0.0037	0.1810	5	15426.0000
+LAMP5 + SNCG	Disorder_Bipolar.Disorder_vs_Control	0.2120		1	17024.0000
+LAMP5 + SNCG	Disorder_Schizophrenia_vs_Control	0.0150	0.0515	3	17024.0000
+LAMP5 + SNCG + PAX6	Age_death	0.1122	0.1613	27	17077.0000
+LAMP5 + SNCG + PAX6	Biological_Sex_male_vs_female	0.0017	0.1255	27	17077.0000
+LAMP5 + SNCG + PAX6	Disorder_ASD_vs_Control	-0.0064	0.1898	5	15717.0000
+LAMP5 + SNCG + PAX6	Disorder_Bipolar.Disorder_vs_Control	0.2134		1	17266.0000
+LAMP5 + SNCG + PAX6	Disorder_Schizophrenia_vs_Control	0.0160	0.0421	3	17266.0000
+LAMP5 + SST	Age_death	0.0776	0.2471	35	17601.0000
+LAMP5 + SST	Biological_Sex_male_vs_female	0.0039	0.1344	35	17601.0000
+LAMP5 + SST	Disorder_ASD_vs_Control	0.0025	0.1710	5	16597.0000
+LAMP5 + SST	Disorder_Bipolar.Disorder_vs_Control	0.2701		1	17936.0000
+LAMP5 + SST	Disorder_Schizophrenia_vs_Control	0.0235	0.0563	3	17936.0000
+Macrophage	Age_death	0.0418	0.0991	21	9678.0000
+Macrophage	Biological_Sex_male_vs_female	-0.0140	0.0902	21	9678.0000
+Macrophage	Disorder_ASD_vs_Control	-0.1504	0.1079	3	8646.0000
+Macrophage	Disorder_Bipolar.Disorder_vs_Control	0.0792		1	9635.0000
+Macrophage	Disorder_Schizophrenia_vs_Control	-0.0135	0.1244	3	9635.0000
+Micro	Age_death	0.0381	0.3114	28	13916.0000
+Micro	Biological_Sex_male_vs_female	-0.0168	0.1082	28	13916.0000
+Micro	Disorder_ASD_vs_Control	-0.1463	0.1235	3	12043.0000
+Micro	Disorder_Bipolar.Disorder_vs_Control	-0.0968		1	14892.0000
+Micro	Disorder_Schizophrenia_vs_Control	0.0439	0.0745	3	14784.0000
+OPC	Age_death	0.1097	0.1505	35	15209.0000
+OPC	Biological_Sex_male_vs_female	-0.0073	0.1059	35	15209.0000
+OPC	Disorder_ASD_vs_Control	-0.0371	0.1121	5	14881.0000
+OPC	Disorder_Bipolar.Disorder_vs_Control	0.0986		1	16105.0000
+OPC	Disorder_Schizophrenia_vs_Control	0.0105	0.0812	3	16105.0000
+Oligo	Age_death	0.0185	0.1824	35	16410.0000
+Oligo	Biological_Sex_male_vs_female	-0.0058	0.1100	35	16410.0000
+Oligo	Disorder_ASD_vs_Control	0.0101	0.1111	5	14194.0000
+Oligo	Disorder_Bipolar.Disorder_vs_Control	-0.0088		1	17795.0000
+Oligo	Disorder_Schizophrenia_vs_Control	-0.0188	0.0949	3	17795.0000
+PAX6	Age_death	0.0959	0.1568	15	13961.0000
+PAX6	Biological_Sex_male_vs_female	-0.0308	0.1299	15	13961.0000
+PAX6	Disorder_ASD_vs_Control	0.0801		1	13961.0000
+PAX6	Disorder_Bipolar.Disorder_vs_Control	0.0483		1	13811.0000
+PAX6	Disorder_Schizophrenia_vs_Control	-0.0544	0.0844	3	13811.0000
+PAX6 + SST	Age_death	0.0763	0.2629	35	17059.0000
+PAX6 + SST	Biological_Sex_male_vs_female	0.0033	0.1426	35	17059.0000
+PAX6 + SST	Disorder_ASD_vs_Control	-0.0082	0.1627	5	16086.0000
+PAX6 + SST	Disorder_Bipolar.Disorder_vs_Control	0.2573		1	17448.0000
+PAX6 + SST	Disorder_Schizophrenia_vs_Control	0.0736	0.0626	3	17448.0000
+PC	Age_death	0.1000	0.1303	21	12383.0000
+PC	Biological_Sex_male_vs_female	-0.0077	0.0874	21	12383.0000
+PC	Disorder_ASD_vs_Control	0.0479	0.1951	3	12615.0000
+PC	Disorder_Bipolar.Disorder_vs_Control	0.0213		1	11900.0000
+PC	Disorder_Schizophrenia_vs_Control	0.0273	0.0520	3	11900.0000
+PC + SMC	Age_death	0.1215	0.1318	21	12939.0000
+PC + SMC	Biological_Sex_male_vs_female	-0.0141	0.0922	21	12939.0000
+PC + SMC	Disorder_ASD_vs_Control	0.0349	0.1975	3	12908.0000
+PC + SMC	Disorder_Bipolar.Disorder_vs_Control	-0.1090		1	14233.0000
+PC + SMC	Disorder_Schizophrenia_vs_Control	-0.0124	0.0758	3	12777.0000
+PC + VLMC	Age_death	0.0714	0.1918	28	14769.5000
+PC + VLMC	Biological_Sex_male_vs_female	-0.0099	0.1091	28	14769.5000
+PC + VLMC	Disorder_ASD_vs_Control	0.0072	0.2194	3	12918.0000
+PC + VLMC	Disorder_Bipolar.Disorder_vs_Control	-0.0200		1	15408.0000
+PC + VLMC	Disorder_Schizophrenia_vs_Control	0.0482	0.0525	3	15093.0000
+PVALB	Age_death	0.1571	0.1480	27	17012.0000
+PVALB	Biological_Sex_male_vs_female	0.0080	0.1017	27	17012.0000
+PVALB	Disorder_ASD_vs_Control	0.0169	0.1709	5	16011.0000
+PVALB	Disorder_Bipolar.Disorder_vs_Control	0.2214		1	17354.0000
+PVALB	Disorder_Schizophrenia_vs_Control	0.0038	0.0479	3	17354.0000
+PVALB + Chand	Age_death	0.1625	0.1453	27	17244.0000
+PVALB + Chand	Biological_Sex_male_vs_female	0.0103	0.1024	27	17244.0000
+PVALB + Chand	Disorder_ASD_vs_Control	0.0127	0.1869	5	16271.0000
+PVALB + Chand	Disorder_Bipolar.Disorder_vs_Control	0.2241		1	17541.0000
+PVALB + Chand	Disorder_Schizophrenia_vs_Control	-0.0104	0.0445	3	17541.0000
+PVALB + SST	Age_death	0.0884	0.2275	35	17865.0000
+PVALB + SST	Biological_Sex_male_vs_female	0.0077	0.1230	35	17865.0000
+PVALB + SST	Disorder_ASD_vs_Control	-0.0058	0.1746	5	17021.0000
+PVALB + SST	Disorder_Bipolar.Disorder_vs_Control	0.2520		1	18173.0000
+PVALB + SST	Disorder_Schizophrenia_vs_Control	-0.0199	0.0871	3	18173.0000
+SMC	Age_death	0.0669	0.0846	3	13117.0000
+SMC	Biological_Sex_male_vs_female	-0.0504	0.0370	3	13117.0000
+SMC	Disorder_ASD_vs_Control	0.1801		1	14601.0000
+SMC + VLMC	Age_death	0.0080	0.1494	21	14522.0000
+SMC + VLMC	Biological_Sex_male_vs_female	-0.0194	0.1238	21	14522.0000
+SMC + VLMC	Disorder_ASD_vs_Control	0.1888		1	15157.0000
+SMC + VLMC	Disorder_Bipolar.Disorder_vs_Control	-0.1480		1	14920.0000
+SMC + VLMC	Disorder_Schizophrenia_vs_Control	0.0008	0.0488	3	14839.0000
+SNCG	Age_death	0.1791	0.1601	21	14514.0000
+SNCG	Biological_Sex_male_vs_female	-0.0149	0.1422	21	14514.0000
+SNCG	Disorder_ASD_vs_Control	0.0489	0.1184	3	13184.0000
+SNCG	Disorder_Bipolar.Disorder_vs_Control	0.1746		1	14512.0000
+SNCG	Disorder_Schizophrenia_vs_Control	0.0532	0.0702	3	14512.0000
+SNCG + PAX6	Age_death	0.2207	0.1493	21	15692.0000
+SNCG + PAX6	Biological_Sex_male_vs_female	-0.0106	0.1223	21	15692.0000
+SNCG + PAX6	Disorder_ASD_vs_Control	0.0535	0.1528	3	14247.0000
+SNCG + PAX6	Disorder_Bipolar.Disorder_vs_Control	0.1797		1	15692.0000
+SNCG + PAX6	Disorder_Schizophrenia_vs_Control	0.0808	0.0339	3	15692.0000
+SST	Age_death	0.0840	0.2666	35	16737.0000
+SST	Biological_Sex_male_vs_female	0.0033	0.1478	35	16737.0000
+SST	Disorder_ASD_vs_Control	0.0020	0.1517	5	15792.0000
+SST	Disorder_Bipolar.Disorder_vs_Control	0.2877		1	17191.0000
+SST	Disorder_Schizophrenia_vs_Control	0.0867	0.0730	3	17191.0000
+VIP	Age_death	0.0500	0.2237	35	16963.0000
+VIP	Biological_Sex_male_vs_female	-0.0028	0.1486	35	16963.0000
+VIP	Disorder_ASD_vs_Control	-0.0281	0.1729	5	15777.0000
+VIP	Disorder_Bipolar.Disorder_vs_Control	0.2065		1	17081.0000
+VIP	Disorder_Schizophrenia_vs_Control	0.1068	0.1474	3	17081.0000
+VIP + SNCG	Age_death	0.0455	0.2209	35	17260.0000
+VIP + SNCG	Biological_Sex_male_vs_female	-0.0041	0.1421	35	17260.0000
+VIP + SNCG	Disorder_ASD_vs_Control	-0.0423	0.1820	5	16095.0000
+VIP + SNCG	Disorder_Bipolar.Disorder_vs_Control	0.2232		1	17383.0000
+VIP + SNCG	Disorder_Schizophrenia_vs_Control	0.1014	0.1246	3	17383.0000
+VLMC	Age_death	0.0099	0.1447	21	12794.0000
+VLMC	Biological_Sex_male_vs_female	0.0031	0.1147	15	13869.0000
+VLMC	Disorder_ASD_vs_Control	0.0329		1	12263.0000
+VLMC	Disorder_Bipolar.Disorder_vs_Control	-0.0685		1	13907.0000
+VLMC	Disorder_Schizophrenia_vs_Control	0.0301	0.0741	3	13907.0000
+Vascular (subclassvasc run)	Age_death	0.0949	0.2035	28	15999.0000
+Vascular (subclassvasc run)	Biological_Sex_male_vs_female	-0.0037	0.1067	28	15999.0000
+Vascular (subclassvasc run)	Disorder_ASD_vs_Control	0.0868	0.2419	3	14187.0000
+Vascular (subclassvasc run)	Disorder_Bipolar.Disorder_vs_Control	0.1267		1	16884.0000
+Vascular (subclassvasc run)	Disorder_Schizophrenia_vs_Control	0.0369	0.0129	3	15772.0000
