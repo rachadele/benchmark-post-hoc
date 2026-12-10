@@ -1,0 +1,7 @@
+merge	kind	members	all_15	all_25	all_35	with_15	with_25	with_35	dep_15	dep_25	dep_35
+vascular four-way	confusion	Endothelial + Pericyte + SMC + VLMC	partial: Pericyte + SMC + VLMC	partial: Pericyte + SMC + VLMC	partial: Pericyte + SMC + VLMC	partial: Pericyte + VLMC	fail	fail	partial: Pericyte + VLMC	partial: Pericyte + VLMC	partial: Pericyte + VLMC
+pericyte + VLMC only	confusion	Pericyte + VLMC	pass	pass	pass	pass	fail	fail	pass	pass	pass
+immune (non-microglial)	confusion	Macrophage + Myeloid + B Cell + T Cell	T Cell joins Microglia instead	T Cell joins Microglia instead	T Cell joins Microglia instead	fail	fail	fail	fail	fail	fail
+IT pooling	taxonomy	L2.3_IT + L4_IT + L5_IT + L6_IT + L6_IT_Car3	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)
+Lamp5 + Lamp5 Lhx6	taxonomy	Lamp5 + Lamp5_Lhx6	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)
+Sst + Sst Chodl	taxonomy	Sst + Sst_Chodl	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)	forced (no reference split)

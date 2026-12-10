@@ -1,0 +1,11 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/fig_confusion.py",
+ "script_sha256": "ec1c1ba99312411b14a7cc4eb7c6533079a574090f50ee241dd405851ed2b2bc",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs.tsv": "9722aeaff85a521a1775d1b01eb89d0431cdea5530495b76514db188655837c5"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/fig_confusion.png": "6fb9f9d40826b7a6a1d4c809d84f2af0b48495904fbc47ba6ccc9b0ce2298ede"
+ },
+ "timestamp": "2026-12-10T11:24:03-07:00"
+}

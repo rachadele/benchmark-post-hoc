@@ -1,0 +1,1559 @@
+A	B	study	rate	setting
+Astrocyte	Astrocyte	CMC	1.0	deployed
+Astrocyte	Astrocyte	GSE144136	0.7938	deployed
+Astrocyte	Astrocyte	GSE157827	0.9915	deployed
+Astrocyte	Astrocyte	GSE174332	1.0	deployed
+Astrocyte	Astrocyte	GSE180928.1	0.8462	deployed
+Astrocyte	Astrocyte	GSE211870	1.0	deployed
+Astrocyte	Astrocyte	GSE237718	0.9977	deployed
+Astrocyte	Astrocyte	Ling-2024	0.9971	deployed
+Astrocyte	Astrocyte	Mathys-2023	0.9994	deployed
+Astrocyte	OPC	CMC	0.0	deployed
+Astrocyte	OPC	GSE144136	0.0053	deployed
+Astrocyte	OPC	GSE157827	0.0	deployed
+Astrocyte	OPC	GSE174332	0.0	deployed
+Astrocyte	OPC	GSE180928.1	0.0	deployed
+Astrocyte	OPC	GSE211870	0.0	deployed
+Astrocyte	OPC	GSE237718	0.0	deployed
+Astrocyte	OPC	Ling-2024	0.0	deployed
+Astrocyte	OPC	Mathys-2023	0.0	deployed
+Astrocyte	Oligodendrocyte	CMC	0.0	deployed
+Astrocyte	Oligodendrocyte	GSE144136	0.0034	deployed
+Astrocyte	Oligodendrocyte	GSE157827	0.0024	deployed
+Astrocyte	Oligodendrocyte	GSE174332	0.0	deployed
+Astrocyte	Oligodendrocyte	GSE180928.1	0.0278	deployed
+Astrocyte	Oligodendrocyte	GSE211870	0.0	deployed
+Astrocyte	Oligodendrocyte	GSE237718	0.0023	deployed
+Astrocyte	Oligodendrocyte	Ling-2024	0.0	deployed
+Astrocyte	Oligodendrocyte	Mathys-2023	0.0	deployed
+Chandelier	Chandelier	CMC	1.0	deployed
+Chandelier	Chandelier	GSE174332	1.0	deployed
+Chandelier	Chandelier	Mathys-2023	0.957	deployed
+Chandelier	LAMP5	CMC	0.0	deployed
+Chandelier	LAMP5	GSE174332	0.0	deployed
+Chandelier	LAMP5	Mathys-2023	0.0	deployed
+Chandelier	PAX6	CMC	0.0	deployed
+Chandelier	PAX6	GSE174332	0.0	deployed
+Chandelier	PAX6	Mathys-2023	0.0	deployed
+Chandelier	PVALB	CMC	0.0	deployed
+Chandelier	PVALB	GSE174332	0.0	deployed
+Chandelier	PVALB	Mathys-2023	0.0349	deployed
+Chandelier	SNCG	CMC	0.0	deployed
+Chandelier	SNCG	GSE174332	0.0	deployed
+Chandelier	SNCG	Mathys-2023	0.0	deployed
+Chandelier	SST	CMC	0.0	deployed
+Chandelier	SST	GSE174332	0.0	deployed
+Chandelier	SST	Mathys-2023	0.0081	deployed
+Chandelier	VIP	CMC	0.0	deployed
+Chandelier	VIP	GSE174332	0.0	deployed
+Chandelier	VIP	Mathys-2023	0.0	deployed
+Endothelial	Endothelial	CMC	0.963	deployed
+Endothelial	Endothelial	GSE144136	0.8194	deployed
+Endothelial	Endothelial	GSE157827	0.2687	deployed
+Endothelial	Endothelial	GSE174332	1.0	deployed
+Endothelial	Endothelial	GSE180928.1	0.0	deployed
+Endothelial	Endothelial	Ling-2024	0.4018	deployed
+Endothelial	Endothelial	Mathys-2023	0.9797	deployed
+Endothelial	Erythroid	CMC	0.0	deployed
+Endothelial	Erythroid	GSE144136	0.0833	deployed
+Endothelial	Erythroid	GSE157827	0.0	deployed
+Endothelial	Erythroid	GSE174332	0.0	deployed
+Endothelial	Erythroid	GSE180928.1	0.0	deployed
+Endothelial	Erythroid	Ling-2024	0.0964	deployed
+Endothelial	Erythroid	Mathys-2023	0.0	deployed
+Endothelial	Pericyte	CMC	0.0	deployed
+Endothelial	Pericyte	GSE144136	0.0	deployed
+Endothelial	Pericyte	GSE157827	0.0	deployed
+Endothelial	Pericyte	GSE174332	0.0	deployed
+Endothelial	Pericyte	GSE180928.1	0.0	deployed
+Endothelial	Pericyte	Ling-2024	0.3601	deployed
+Endothelial	Pericyte	Mathys-2023	0.0029	deployed
+Endothelial	SMC	CMC	0.0	deployed
+Endothelial	SMC	GSE144136	0.0972	deployed
+Endothelial	SMC	GSE157827	0.0364	deployed
+Endothelial	SMC	GSE174332	0.0	deployed
+Endothelial	SMC	GSE180928.1	0.0291	deployed
+Endothelial	SMC	Ling-2024	0.1096	deployed
+Endothelial	SMC	Mathys-2023	0.0087	deployed
+Endothelial	VLMC	CMC	0.0	deployed
+Endothelial	VLMC	GSE144136	0.0	deployed
+Endothelial	VLMC	GSE157827	0.5585	deployed
+Endothelial	VLMC	GSE174332	0.0	deployed
+Endothelial	VLMC	GSE180928.1	0.0	deployed
+Endothelial	VLMC	Ling-2024	0.032	deployed
+Endothelial	VLMC	Mathys-2023	0.0	deployed
+L2/3-6 IT	L2/3-6 IT	CMC	0.9876	deployed
+L2/3-6 IT	L2/3-6 IT	GSE144136	0.9844	deployed
+L2/3-6 IT	L2/3-6 IT	GSE174332	0.9993	deployed
+L2/3-6 IT	L2/3-6 IT	GSE180928.1	0.9946	deployed
+L2/3-6 IT	L2/3-6 IT	Ling-2024	0.9992	deployed
+L2/3-6 IT	L2/3-6 IT	Mathys-2023	0.9769	deployed
+L2/3-6 IT	L5 ET	CMC	0.0	deployed
+L2/3-6 IT	L5 ET	GSE144136	0.0	deployed
+L2/3-6 IT	L5 ET	GSE174332	0.0	deployed
+L2/3-6 IT	L5 ET	GSE180928.1	0.0	deployed
+L2/3-6 IT	L5 ET	Ling-2024	0.0	deployed
+L2/3-6 IT	L5 ET	Mathys-2023	0.0	deployed
+L2/3-6 IT	L5/6 NP	CMC	0.0	deployed
+L2/3-6 IT	L5/6 NP	GSE144136	0.0	deployed
+L2/3-6 IT	L5/6 NP	GSE174332	0.0	deployed
+L2/3-6 IT	L5/6 NP	GSE180928.1	0.0	deployed
+L2/3-6 IT	L5/6 NP	Ling-2024	0.0	deployed
+L2/3-6 IT	L5/6 NP	Mathys-2023	0.0	deployed
+L2/3-6 IT	L6 CT	CMC	0.0	deployed
+L2/3-6 IT	L6 CT	GSE144136	0.0	deployed
+L2/3-6 IT	L6 CT	GSE174332	0.0	deployed
+L2/3-6 IT	L6 CT	GSE180928.1	0.0	deployed
+L2/3-6 IT	L6 CT	Ling-2024	0.0	deployed
+L2/3-6 IT	L6 CT	Mathys-2023	0.0	deployed
+L2/3-6 IT	L6b	CMC	0.0	deployed
+L2/3-6 IT	L6b	GSE144136	0.0	deployed
+L2/3-6 IT	L6b	GSE174332	0.0	deployed
+L2/3-6 IT	L6b	GSE180928.1	0.0	deployed
+L2/3-6 IT	L6b	Ling-2024	0.0	deployed
+L2/3-6 IT	L6b	Mathys-2023	0.0	deployed
+L2/3-6 IT	deep layer non-IT	CMC	0.0114	deployed
+L2/3-6 IT	deep layer non-IT	GSE144136	0.0093	deployed
+L2/3-6 IT	deep layer non-IT	GSE174332	0.0	deployed
+L2/3-6 IT	deep layer non-IT	GSE180928.1	0.0054	deployed
+L2/3-6 IT	deep layer non-IT	Ling-2024	0.0006	deployed
+L2/3-6 IT	deep layer non-IT	Mathys-2023	0.0213	deployed
+L5 ET	L2/3-6 IT	CMC	0.4333	deployed
+L5 ET	L2/3-6 IT	GSE174332	0.0	deployed
+L5 ET	L2/3-6 IT	Ling-2024	0.0714	deployed
+L5 ET	L2/3-6 IT	Mathys-2023	0.0357	deployed
+L5 ET	L5 ET	CMC	0.5667	deployed
+L5 ET	L5 ET	GSE174332	1.0	deployed
+L5 ET	L5 ET	Ling-2024	0.9286	deployed
+L5 ET	L5 ET	Mathys-2023	0.9643	deployed
+L5 ET	L5/6 NP	CMC	0.0	deployed
+L5 ET	L5/6 NP	GSE174332	0.0	deployed
+L5 ET	L5/6 NP	Ling-2024	0.0	deployed
+L5 ET	L5/6 NP	Mathys-2023	0.0	deployed
+L5 ET	L6 CT	CMC	0.0	deployed
+L5 ET	L6 CT	GSE174332	0.0	deployed
+L5 ET	L6 CT	Ling-2024	0.0	deployed
+L5 ET	L6 CT	Mathys-2023	0.0	deployed
+L5 ET	L6b	CMC	0.0	deployed
+L5 ET	L6b	GSE174332	0.0	deployed
+L5 ET	L6b	Ling-2024	0.0	deployed
+L5 ET	L6b	Mathys-2023	0.0	deployed
+L5/6 NP	L2/3-6 IT	CMC	0.0538	deployed
+L5/6 NP	L2/3-6 IT	Ling-2024	0.0139	deployed
+L5/6 NP	L2/3-6 IT	Mathys-2023	0.0243	deployed
+L5/6 NP	L5 ET	CMC	0.0	deployed
+L5/6 NP	L5 ET	Ling-2024	0.0	deployed
+L5/6 NP	L5 ET	Mathys-2023	0.0015	deployed
+L5/6 NP	L5/6 NP	CMC	0.9154	deployed
+L5/6 NP	L5/6 NP	Ling-2024	0.9861	deployed
+L5/6 NP	L5/6 NP	Mathys-2023	0.9672	deployed
+L5/6 NP	L6 CT	CMC	0.0	deployed
+L5/6 NP	L6 CT	Ling-2024	0.0	deployed
+L5/6 NP	L6 CT	Mathys-2023	0.0069	deployed
+L5/6 NP	L6b	CMC	0.0154	deployed
+L5/6 NP	L6b	Ling-2024	0.0	deployed
+L5/6 NP	L6b	Mathys-2023	0.0	deployed
+L6 CT	L2/3-6 IT	CMC	0.0287	deployed
+L6 CT	L2/3-6 IT	Ling-2024	0.0	deployed
+L6 CT	L2/3-6 IT	Mathys-2023	0.0242	deployed
+L6 CT	L5 ET	CMC	0.0077	deployed
+L6 CT	L5 ET	Ling-2024	0.0	deployed
+L6 CT	L5 ET	Mathys-2023	0.0	deployed
+L6 CT	L5/6 NP	CMC	0.0	deployed
+L6 CT	L5/6 NP	Ling-2024	0.0	deployed
+L6 CT	L5/6 NP	Mathys-2023	0.002	deployed
+L6 CT	L6 CT	CMC	0.6557	deployed
+L6 CT	L6 CT	Ling-2024	0.9959	deployed
+L6 CT	L6 CT	Mathys-2023	0.9384	deployed
+L6 CT	L6b	CMC	0.3079	deployed
+L6 CT	L6b	Ling-2024	0.0041	deployed
+L6 CT	L6b	Mathys-2023	0.0354	deployed
+L6b	L2/3-6 IT	CMC	0.0161	deployed
+L6b	L2/3-6 IT	GSE174332	0.0	deployed
+L6b	L2/3-6 IT	GSE180928.1	0.5	deployed
+L6b	L2/3-6 IT	Ling-2024	0.0033	deployed
+L6b	L2/3-6 IT	Mathys-2023	0.0179	deployed
+L6b	L5 ET	CMC	0.0	deployed
+L6b	L5 ET	GSE174332	0.0	deployed
+L6b	L5 ET	GSE180928.1	0.375	deployed
+L6b	L5 ET	Ling-2024	0.0	deployed
+L6b	L5 ET	Mathys-2023	0.0	deployed
+L6b	L5/6 NP	CMC	0.0	deployed
+L6b	L5/6 NP	GSE174332	0.0	deployed
+L6b	L5/6 NP	GSE180928.1	0.0	deployed
+L6b	L5/6 NP	Ling-2024	0.0	deployed
+L6b	L5/6 NP	Mathys-2023	0.0	deployed
+L6b	L6 CT	CMC	0.1608	deployed
+L6b	L6 CT	GSE174332	0.4439	deployed
+L6b	L6 CT	GSE180928.1	0.0	deployed
+L6b	L6 CT	Ling-2024	0.0267	deployed
+L6b	L6 CT	Mathys-2023	0.0128	deployed
+L6b	L6b	CMC	0.8231	deployed
+L6b	L6b	GSE174332	0.5561	deployed
+L6b	L6b	GSE180928.1	0.125	deployed
+L6b	L6b	Ling-2024	0.97	deployed
+L6b	L6b	Mathys-2023	0.9693	deployed
+LAMP5	Chandelier	CMC	0.0	deployed
+LAMP5	Chandelier	Ling-2024	0.0	deployed
+LAMP5	Chandelier	Mathys-2023	0.0	deployed
+LAMP5	LAMP5	CMC	0.9404	deployed
+LAMP5	LAMP5	Ling-2024	0.876	deployed
+LAMP5	LAMP5	Mathys-2023	0.8379	deployed
+LAMP5	PAX6	CMC	0.0102	deployed
+LAMP5	PAX6	Ling-2024	0.1122	deployed
+LAMP5	PAX6	Mathys-2023	0.0058	deployed
+LAMP5	PVALB	CMC	0.0019	deployed
+LAMP5	PVALB	Ling-2024	0.0	deployed
+LAMP5	PVALB	Mathys-2023	0.004	deployed
+LAMP5	SNCG	CMC	0.032	deployed
+LAMP5	SNCG	Ling-2024	0.0118	deployed
+LAMP5	SNCG	Mathys-2023	0.1396	deployed
+LAMP5	SST	CMC	0.0156	deployed
+LAMP5	SST	Ling-2024	0.0	deployed
+LAMP5	SST	Mathys-2023	0.0022	deployed
+LAMP5	VIP	CMC	0.0	deployed
+LAMP5	VIP	Ling-2024	0.0	deployed
+LAMP5	VIP	Mathys-2023	0.0081	deployed
+Microglia	B Cell	CMC	0.0	deployed
+Microglia	B Cell	GSE144136	0.0	deployed
+Microglia	B Cell	GSE157827	0.0	deployed
+Microglia	B Cell	GSE174332	0.0	deployed
+Microglia	B Cell	GSE180928.1	0.0	deployed
+Microglia	B Cell	GSE211870	0.0	deployed
+Microglia	B Cell	GSE237718	0.0	deployed
+Microglia	B Cell	Ling-2024	0.0	deployed
+Microglia	B Cell	Mathys-2023	0.0	deployed
+Microglia	Macrophage	CMC	0.0	deployed
+Microglia	Macrophage	GSE144136	0.0	deployed
+Microglia	Macrophage	GSE157827	0.0	deployed
+Microglia	Macrophage	GSE174332	0.0	deployed
+Microglia	Macrophage	GSE180928.1	0.0	deployed
+Microglia	Macrophage	GSE211870	0.0	deployed
+Microglia	Macrophage	GSE237718	0.0	deployed
+Microglia	Macrophage	Ling-2024	0.0	deployed
+Microglia	Macrophage	Mathys-2023	0.0	deployed
+Microglia	Microglia	CMC	0.7928	deployed
+Microglia	Microglia	GSE144136	0.3358	deployed
+Microglia	Microglia	GSE157827	0.737	deployed
+Microglia	Microglia	GSE174332	0.9403	deployed
+Microglia	Microglia	GSE180928.1	0.5292	deployed
+Microglia	Microglia	GSE211870	0.6833	deployed
+Microglia	Microglia	GSE237718	0.9195	deployed
+Microglia	Microglia	Ling-2024	0.4324	deployed
+Microglia	Microglia	Mathys-2023	0.8313	deployed
+Microglia	Myeloid	CMC	0.0	deployed
+Microglia	Myeloid	GSE144136	0.0	deployed
+Microglia	Myeloid	GSE157827	0.0	deployed
+Microglia	Myeloid	GSE174332	0.0	deployed
+Microglia	Myeloid	GSE180928.1	0.0	deployed
+Microglia	Myeloid	GSE211870	0.0	deployed
+Microglia	Myeloid	GSE237718	0.0	deployed
+Microglia	Myeloid	Ling-2024	0.0	deployed
+Microglia	Myeloid	Mathys-2023	0.0	deployed
+Microglia	T Cell	CMC	0.0	deployed
+Microglia	T Cell	GSE144136	0.0	deployed
+Microglia	T Cell	GSE157827	0.0	deployed
+Microglia	T Cell	GSE174332	0.0	deployed
+Microglia	T Cell	GSE180928.1	0.0	deployed
+Microglia	T Cell	GSE211870	0.0	deployed
+Microglia	T Cell	GSE237718	0.0	deployed
+Microglia	T Cell	Ling-2024	0.0	deployed
+Microglia	T Cell	Mathys-2023	0.0	deployed
+OPC	Astrocyte	CMC	0.0	deployed
+OPC	Astrocyte	GSE144136	0.0	deployed
+OPC	Astrocyte	GSE174332	0.0	deployed
+OPC	Astrocyte	GSE180928.1	0.05	deployed
+OPC	Astrocyte	GSE211870	0.0	deployed
+OPC	Astrocyte	GSE237718	0.0	deployed
+OPC	Astrocyte	Ling-2024	0.0	deployed
+OPC	Astrocyte	Mathys-2023	0.0	deployed
+OPC	OPC	CMC	1.0	deployed
+OPC	OPC	GSE144136	0.7947	deployed
+OPC	OPC	GSE174332	1.0	deployed
+OPC	OPC	GSE180928.1	0.6559	deployed
+OPC	OPC	GSE211870	1.0	deployed
+OPC	OPC	GSE237718	1.0	deployed
+OPC	OPC	Ling-2024	0.999	deployed
+OPC	OPC	Mathys-2023	0.9996	deployed
+OPC	Oligodendrocyte	CMC	0.0	deployed
+OPC	Oligodendrocyte	GSE144136	0.0	deployed
+OPC	Oligodendrocyte	GSE174332	0.0	deployed
+OPC	Oligodendrocyte	GSE180928.1	0.0333	deployed
+OPC	Oligodendrocyte	GSE211870	0.0	deployed
+OPC	Oligodendrocyte	GSE237718	0.0	deployed
+OPC	Oligodendrocyte	Ling-2024	0.0	deployed
+OPC	Oligodendrocyte	Mathys-2023	0.0	deployed
+Oligodendrocyte	Astrocyte	CMC	0.0	deployed
+Oligodendrocyte	Astrocyte	GSE144136	0.0126	deployed
+Oligodendrocyte	Astrocyte	GSE157827	0.0	deployed
+Oligodendrocyte	Astrocyte	GSE174332	0.0	deployed
+Oligodendrocyte	Astrocyte	GSE180928.1	0.0	deployed
+Oligodendrocyte	Astrocyte	GSE211870	0.0	deployed
+Oligodendrocyte	Astrocyte	GSE237718	0.0	deployed
+Oligodendrocyte	Astrocyte	Ling-2024	0.0	deployed
+Oligodendrocyte	Astrocyte	Mathys-2023	0.0	deployed
+Oligodendrocyte	OPC	CMC	0.0	deployed
+Oligodendrocyte	OPC	GSE144136	0.0	deployed
+Oligodendrocyte	OPC	GSE157827	0.0095	deployed
+Oligodendrocyte	OPC	GSE174332	0.0	deployed
+Oligodendrocyte	OPC	GSE180928.1	0.0729	deployed
+Oligodendrocyte	OPC	GSE211870	0.0	deployed
+Oligodendrocyte	OPC	GSE237718	0.0	deployed
+Oligodendrocyte	OPC	Ling-2024	0.0	deployed
+Oligodendrocyte	OPC	Mathys-2023	0.0	deployed
+Oligodendrocyte	Oligodendrocyte	CMC	1.0	deployed
+Oligodendrocyte	Oligodendrocyte	GSE144136	0.7855	deployed
+Oligodendrocyte	Oligodendrocyte	GSE157827	0.9883	deployed
+Oligodendrocyte	Oligodendrocyte	GSE174332	1.0	deployed
+Oligodendrocyte	Oligodendrocyte	GSE180928.1	0.8835	deployed
+Oligodendrocyte	Oligodendrocyte	GSE211870	1.0	deployed
+Oligodendrocyte	Oligodendrocyte	GSE237718	0.9987	deployed
+Oligodendrocyte	Oligodendrocyte	Ling-2024	0.9973	deployed
+Oligodendrocyte	Oligodendrocyte	Mathys-2023	0.9999	deployed
+PAX6	Chandelier	CMC	0.0	deployed
+PAX6	Chandelier	Mathys-2023	0.0	deployed
+PAX6	LAMP5	CMC	0.0625	deployed
+PAX6	LAMP5	Mathys-2023	0.0192	deployed
+PAX6	PAX6	CMC	0.9062	deployed
+PAX6	PAX6	Mathys-2023	0.9022	deployed
+PAX6	PVALB	CMC	0.0	deployed
+PAX6	PVALB	Mathys-2023	0.0	deployed
+PAX6	SNCG	CMC	0.0	deployed
+PAX6	SNCG	Mathys-2023	0.0417	deployed
+PAX6	SST	CMC	0.0	deployed
+PAX6	SST	Mathys-2023	0.0272	deployed
+PAX6	VIP	CMC	0.0312	deployed
+PAX6	VIP	Mathys-2023	0.0096	deployed
+PVALB	Chandelier	CMC	0.0113	deployed
+PVALB	Chandelier	GSE144136	0.4236	deployed
+PVALB	Chandelier	GSE174332	0.0	deployed
+PVALB	Chandelier	GSE180928.1	0.0	deployed
+PVALB	Chandelier	Ling-2024	0.1751	deployed
+PVALB	Chandelier	Mathys-2023	0.0	deployed
+PVALB	LAMP5	CMC	0.0	deployed
+PVALB	LAMP5	GSE144136	0.0	deployed
+PVALB	LAMP5	GSE174332	0.0	deployed
+PVALB	LAMP5	GSE180928.1	0.0	deployed
+PVALB	LAMP5	Ling-2024	0.0	deployed
+PVALB	LAMP5	Mathys-2023	0.0	deployed
+PVALB	PAX6	CMC	0.0027	deployed
+PVALB	PAX6	GSE144136	0.0	deployed
+PVALB	PAX6	GSE174332	0.0	deployed
+PVALB	PAX6	GSE180928.1	0.0	deployed
+PVALB	PAX6	Ling-2024	0.0	deployed
+PVALB	PAX6	Mathys-2023	0.0	deployed
+PVALB	PVALB	CMC	0.9125	deployed
+PVALB	PVALB	GSE144136	0.4783	deployed
+PVALB	PVALB	GSE174332	0.905	deployed
+PVALB	PVALB	GSE180928.1	0.25	deployed
+PVALB	PVALB	Ling-2024	0.8044	deployed
+PVALB	PVALB	Mathys-2023	0.9861	deployed
+PVALB	SNCG	CMC	0.0019	deployed
+PVALB	SNCG	GSE144136	0.0345	deployed
+PVALB	SNCG	GSE174332	0.0	deployed
+PVALB	SNCG	GSE180928.1	0.0	deployed
+PVALB	SNCG	Ling-2024	0.0	deployed
+PVALB	SNCG	Mathys-2023	0.0	deployed
+PVALB	SST	CMC	0.0577	deployed
+PVALB	SST	GSE144136	0.0172	deployed
+PVALB	SST	GSE174332	0.095	deployed
+PVALB	SST	GSE180928.1	0.0	deployed
+PVALB	SST	Ling-2024	0.0171	deployed
+PVALB	SST	Mathys-2023	0.0096	deployed
+PVALB	VIP	CMC	0.0105	deployed
+PVALB	VIP	GSE144136	0.0	deployed
+PVALB	VIP	GSE174332	0.0	deployed
+PVALB	VIP	GSE180928.1	0.0	deployed
+PVALB	VIP	Ling-2024	0.0	deployed
+PVALB	VIP	Mathys-2023	0.0	deployed
+Pericyte	Endothelial	CMC	0.0	deployed
+Pericyte	Endothelial	Mathys-2023	0.0128	deployed
+Pericyte	Erythroid	CMC	0.0	deployed
+Pericyte	Erythroid	Mathys-2023	0.0	deployed
+Pericyte	Pericyte	CMC	0.4473	deployed
+Pericyte	Pericyte	Mathys-2023	0.4476	deployed
+Pericyte	SMC	CMC	0.0	deployed
+Pericyte	SMC	Mathys-2023	0.0256	deployed
+Pericyte	VLMC	CMC	0.5527	deployed
+Pericyte	VLMC	Mathys-2023	0.5139	deployed
+SMC	Endothelial	CMC	0.0	deployed
+SMC	Endothelial	Mathys-2023	0.0556	deployed
+SMC	Erythroid	CMC	0.0	deployed
+SMC	Erythroid	Mathys-2023	0.0	deployed
+SMC	Pericyte	CMC	0.0	deployed
+SMC	Pericyte	Mathys-2023	0.0417	deployed
+SMC	SMC	CMC	0.3333	deployed
+SMC	SMC	Mathys-2023	0.875	deployed
+SMC	VLMC	CMC	0.3333	deployed
+SMC	VLMC	Mathys-2023	0.0278	deployed
+SNCG	Chandelier	CMC	0.0	deployed
+SNCG	Chandelier	Ling-2024	0.0	deployed
+SNCG	LAMP5	CMC	0.0866	deployed
+SNCG	LAMP5	Ling-2024	0.0094	deployed
+SNCG	PAX6	CMC	0.0574	deployed
+SNCG	PAX6	Ling-2024	0.1642	deployed
+SNCG	PVALB	CMC	0.0	deployed
+SNCG	PVALB	Ling-2024	0.0	deployed
+SNCG	SNCG	CMC	0.826	deployed
+SNCG	SNCG	Ling-2024	0.8006	deployed
+SNCG	SST	CMC	0.0	deployed
+SNCG	SST	Ling-2024	0.0	deployed
+SNCG	VIP	CMC	0.0301	deployed
+SNCG	VIP	Ling-2024	0.0258	deployed
+SST	Chandelier	CMC	0.0	deployed
+SST	Chandelier	GSE144136	0.0	deployed
+SST	Chandelier	GSE174332	0.0	deployed
+SST	Chandelier	GSE180928.1	0.0	deployed
+SST	Chandelier	Ling-2024	0.0	deployed
+SST	Chandelier	Mathys-2023	0.0	deployed
+SST	LAMP5	CMC	0.012	deployed
+SST	LAMP5	GSE144136	0.1608	deployed
+SST	LAMP5	GSE174332	0.0	deployed
+SST	LAMP5	GSE180928.1	0.0	deployed
+SST	LAMP5	Ling-2024	0.0	deployed
+SST	LAMP5	Mathys-2023	0.0008	deployed
+SST	PAX6	CMC	0.006	deployed
+SST	PAX6	GSE144136	0.1219	deployed
+SST	PAX6	GSE174332	0.0	deployed
+SST	PAX6	GSE180928.1	0.0	deployed
+SST	PAX6	Ling-2024	0.0	deployed
+SST	PAX6	Mathys-2023	0.0765	deployed
+SST	PVALB	CMC	0.0322	deployed
+SST	PVALB	GSE144136	0.025	deployed
+SST	PVALB	GSE174332	0.0172	deployed
+SST	PVALB	GSE180928.1	0.0	deployed
+SST	PVALB	Ling-2024	0.0478	deployed
+SST	PVALB	Mathys-2023	0.0033	deployed
+SST	SNCG	CMC	0.0	deployed
+SST	SNCG	GSE144136	0.0511	deployed
+SST	SNCG	GSE174332	0.0	deployed
+SST	SNCG	GSE180928.1	0.0	deployed
+SST	SNCG	Ling-2024	0.0	deployed
+SST	SNCG	Mathys-2023	0.0242	deployed
+SST	SST	CMC	0.9437	deployed
+SST	SST	GSE144136	0.5967	deployed
+SST	SST	GSE174332	0.9828	deployed
+SST	SST	GSE180928.1	0.8889	deployed
+SST	SST	Ling-2024	0.9503	deployed
+SST	SST	Mathys-2023	0.8875	deployed
+SST	VIP	CMC	0.0	deployed
+SST	VIP	GSE144136	0.0	deployed
+SST	VIP	GSE174332	0.0	deployed
+SST	VIP	GSE180928.1	0.0	deployed
+SST	VIP	Ling-2024	0.0	deployed
+SST	VIP	Mathys-2023	0.0077	deployed
+T Cell	B Cell	GSE174332	0.0	deployed
+T Cell	B Cell	Mathys-2023	0.0204	deployed
+T Cell	Macrophage	GSE174332	0.0	deployed
+T Cell	Macrophage	Mathys-2023	0.0	deployed
+T Cell	Microglia	GSE174332	0.0	deployed
+T Cell	Microglia	Mathys-2023	0.0204	deployed
+T Cell	Myeloid	GSE174332	0.0	deployed
+T Cell	Myeloid	Mathys-2023	0.0476	deployed
+T Cell	T Cell	GSE174332	1.0	deployed
+T Cell	T Cell	Mathys-2023	0.9116	deployed
+VIP	Chandelier	CMC	0.0	deployed
+VIP	Chandelier	GSE144136	0.0	deployed
+VIP	Chandelier	GSE174332	0.0	deployed
+VIP	Chandelier	Ling-2024	0.0	deployed
+VIP	Chandelier	Mathys-2023	0.0	deployed
+VIP	LAMP5	CMC	0.0304	deployed
+VIP	LAMP5	GSE144136	0.0027	deployed
+VIP	LAMP5	GSE174332	0.0	deployed
+VIP	LAMP5	Ling-2024	0.0	deployed
+VIP	LAMP5	Mathys-2023	0.0014	deployed
+VIP	PAX6	CMC	0.0118	deployed
+VIP	PAX6	GSE144136	0.0392	deployed
+VIP	PAX6	GSE174332	0.0	deployed
+VIP	PAX6	Ling-2024	0.0011	deployed
+VIP	PAX6	Mathys-2023	0.004	deployed
+VIP	PVALB	CMC	0.0138	deployed
+VIP	PVALB	GSE144136	0.0	deployed
+VIP	PVALB	GSE174332	0.0	deployed
+VIP	PVALB	Ling-2024	0.0	deployed
+VIP	PVALB	Mathys-2023	0.0	deployed
+VIP	SNCG	CMC	0.0524	deployed
+VIP	SNCG	GSE144136	0.1087	deployed
+VIP	SNCG	GSE174332	0.0	deployed
+VIP	SNCG	Ling-2024	0.0287	deployed
+VIP	SNCG	Mathys-2023	0.0301	deployed
+VIP	SST	CMC	0.0095	deployed
+VIP	SST	GSE144136	0.0264	deployed
+VIP	SST	GSE174332	0.0	deployed
+VIP	SST	Ling-2024	0.0035	deployed
+VIP	SST	Mathys-2023	0.0138	deployed
+VIP	VIP	CMC	0.8764	deployed
+VIP	VIP	GSE144136	0.7791	deployed
+VIP	VIP	GSE174332	1.0	deployed
+VIP	VIP	Ling-2024	0.9656	deployed
+VIP	VIP	Mathys-2023	0.9463	deployed
+VLMC	Endothelial	CMC	0.0	deployed
+VLMC	Erythroid	CMC	0.0	deployed
+VLMC	Pericyte	CMC	0.0	deployed
+VLMC	SMC	CMC	0.0	deployed
+VLMC	VLMC	CMC	1.0	deployed
+Astrocyte	Astrocyte	CMC	0.9818	all_refs
+Astrocyte	Astrocyte	GSE144136	0.7525	all_refs
+Astrocyte	Astrocyte	GSE157827	0.9695	all_refs
+Astrocyte	Astrocyte	GSE174332	0.982	all_refs
+Astrocyte	Astrocyte	GSE180928.1	0.8471	all_refs
+Astrocyte	Astrocyte	GSE211870	0.9477	all_refs
+Astrocyte	Astrocyte	GSE237718	0.9811	all_refs
+Astrocyte	Astrocyte	Ling-2024	0.9777	all_refs
+Astrocyte	Astrocyte	Mathys-2023	0.9829	all_refs
+Astrocyte	OPC	CMC	0.0	all_refs
+Astrocyte	OPC	GSE144136	0.006	all_refs
+Astrocyte	OPC	GSE157827	0.0	all_refs
+Astrocyte	OPC	GSE174332	0.0	all_refs
+Astrocyte	OPC	GSE180928.1	0.0022	all_refs
+Astrocyte	OPC	GSE211870	0.0	all_refs
+Astrocyte	OPC	GSE237718	0.0	all_refs
+Astrocyte	OPC	Ling-2024	0.0	all_refs
+Astrocyte	OPC	Mathys-2023	0.0	all_refs
+Astrocyte	Oligodendrocyte	CMC	0.0	all_refs
+Astrocyte	Oligodendrocyte	GSE144136	0.0055	all_refs
+Astrocyte	Oligodendrocyte	GSE157827	0.0024	all_refs
+Astrocyte	Oligodendrocyte	GSE174332	0.0	all_refs
+Astrocyte	Oligodendrocyte	GSE180928.1	0.0143	all_refs
+Astrocyte	Oligodendrocyte	GSE211870	0.0	all_refs
+Astrocyte	Oligodendrocyte	GSE237718	0.0019	all_refs
+Astrocyte	Oligodendrocyte	Ling-2024	0.0	all_refs
+Astrocyte	Oligodendrocyte	Mathys-2023	0.0	all_refs
+Chandelier	Chandelier	CMC	0.9044	all_refs
+Chandelier	Chandelier	GSE174332	0.9091	all_refs
+Chandelier	Chandelier	Mathys-2023	0.8649	all_refs
+Chandelier	LAMP5	CMC	0.0023	all_refs
+Chandelier	LAMP5	GSE174332	0.0	all_refs
+Chandelier	LAMP5	Mathys-2023	0.0044	all_refs
+Chandelier	PAX6	CMC	0.0	all_refs
+Chandelier	PAX6	GSE174332	0.0	all_refs
+Chandelier	PAX6	Mathys-2023	0.0005	all_refs
+Chandelier	PVALB	CMC	0.0932	all_refs
+Chandelier	PVALB	GSE174332	0.0909	all_refs
+Chandelier	PVALB	Mathys-2023	0.119	all_refs
+Chandelier	SNCG	CMC	0.0	all_refs
+Chandelier	SNCG	GSE174332	0.0	all_refs
+Chandelier	SNCG	Mathys-2023	0.0	all_refs
+Chandelier	SST	CMC	0.0	all_refs
+Chandelier	SST	GSE174332	0.0	all_refs
+Chandelier	SST	Mathys-2023	0.0108	all_refs
+Chandelier	VIP	CMC	0.0	all_refs
+Chandelier	VIP	GSE174332	0.0	all_refs
+Chandelier	VIP	Mathys-2023	0.0	all_refs
+Endothelial	Endothelial	CMC	0.9501	all_refs
+Endothelial	Endothelial	GSE144136	0.7361	all_refs
+Endothelial	Endothelial	GSE157827	0.3285	all_refs
+Endothelial	Endothelial	GSE174332	0.9807	all_refs
+Endothelial	Endothelial	GSE180928.1	0.0058	all_refs
+Endothelial	Endothelial	Ling-2024	0.6022	all_refs
+Endothelial	Endothelial	Mathys-2023	0.957	all_refs
+Endothelial	Erythroid	CMC	0.0	all_refs
+Endothelial	Erythroid	GSE144136	0.0152	all_refs
+Endothelial	Erythroid	GSE157827	0.0032	all_refs
+Endothelial	Erythroid	GSE174332	0.0	all_refs
+Endothelial	Erythroid	GSE180928.1	0.0	all_refs
+Endothelial	Erythroid	Ling-2024	0.0195	all_refs
+Endothelial	Erythroid	Mathys-2023	0.0	all_refs
+Endothelial	Pericyte	CMC	0.0	all_refs
+Endothelial	Pericyte	GSE144136	0.0063	all_refs
+Endothelial	Pericyte	GSE157827	0.0399	all_refs
+Endothelial	Pericyte	GSE174332	0.0	all_refs
+Endothelial	Pericyte	GSE180928.1	0.0	all_refs
+Endothelial	Pericyte	Ling-2024	0.0954	all_refs
+Endothelial	Pericyte	Mathys-2023	0.0005	all_refs
+Endothelial	SMC	CMC	0.0	all_refs
+Endothelial	SMC	GSE144136	0.0114	all_refs
+Endothelial	SMC	GSE157827	0.023	all_refs
+Endothelial	SMC	GSE174332	0.0	all_refs
+Endothelial	SMC	GSE180928.1	0.0045	all_refs
+Endothelial	SMC	Ling-2024	0.0153	all_refs
+Endothelial	SMC	Mathys-2023	0.0016	all_refs
+Endothelial	VLMC	CMC	0.0067	all_refs
+Endothelial	VLMC	GSE144136	0.0922	all_refs
+Endothelial	VLMC	GSE157827	0.3399	all_refs
+Endothelial	VLMC	GSE174332	0.0	all_refs
+Endothelial	VLMC	GSE180928.1	0.0008	all_refs
+Endothelial	VLMC	Ling-2024	0.2146	all_refs
+Endothelial	VLMC	Mathys-2023	0.0012	all_refs
+L2/3-6 IT	L2/3-6 IT	CMC	0.9769	all_refs
+L2/3-6 IT	L2/3-6 IT	GSE144136	0.9758	all_refs
+L2/3-6 IT	L2/3-6 IT	GSE174332	0.9978	all_refs
+L2/3-6 IT	L2/3-6 IT	GSE180928.1	0.9889	all_refs
+L2/3-6 IT	L2/3-6 IT	Ling-2024	0.9856	all_refs
+L2/3-6 IT	L2/3-6 IT	Mathys-2023	0.9653	all_refs
+L2/3-6 IT	L5 ET	CMC	0.0	all_refs
+L2/3-6 IT	L5 ET	GSE144136	0.0	all_refs
+L2/3-6 IT	L5 ET	GSE174332	0.0	all_refs
+L2/3-6 IT	L5 ET	GSE180928.1	0.0	all_refs
+L2/3-6 IT	L5 ET	Ling-2024	0.0	all_refs
+L2/3-6 IT	L5 ET	Mathys-2023	0.0	all_refs
+L2/3-6 IT	L5/6 NP	CMC	0.0	all_refs
+L2/3-6 IT	L5/6 NP	GSE144136	0.0	all_refs
+L2/3-6 IT	L5/6 NP	GSE174332	0.0	all_refs
+L2/3-6 IT	L5/6 NP	GSE180928.1	0.0	all_refs
+L2/3-6 IT	L5/6 NP	Ling-2024	0.0	all_refs
+L2/3-6 IT	L5/6 NP	Mathys-2023	0.0	all_refs
+L2/3-6 IT	L6 CT	CMC	0.0	all_refs
+L2/3-6 IT	L6 CT	GSE144136	0.0	all_refs
+L2/3-6 IT	L6 CT	GSE174332	0.0	all_refs
+L2/3-6 IT	L6 CT	GSE180928.1	0.0	all_refs
+L2/3-6 IT	L6 CT	Ling-2024	0.0	all_refs
+L2/3-6 IT	L6 CT	Mathys-2023	0.0	all_refs
+L2/3-6 IT	L6b	CMC	0.0	all_refs
+L2/3-6 IT	L6b	GSE144136	0.0	all_refs
+L2/3-6 IT	L6b	GSE174332	0.0	all_refs
+L2/3-6 IT	L6b	GSE180928.1	0.0	all_refs
+L2/3-6 IT	L6b	Ling-2024	0.0	all_refs
+L2/3-6 IT	L6b	Mathys-2023	0.0	all_refs
+L2/3-6 IT	deep layer non-IT	CMC	0.0214	all_refs
+L2/3-6 IT	deep layer non-IT	GSE144136	0.0161	all_refs
+L2/3-6 IT	deep layer non-IT	GSE174332	0.0005	all_refs
+L2/3-6 IT	deep layer non-IT	GSE180928.1	0.0075	all_refs
+L2/3-6 IT	deep layer non-IT	Ling-2024	0.0128	all_refs
+L2/3-6 IT	deep layer non-IT	Mathys-2023	0.0335	all_refs
+L5 ET	L2/3-6 IT	CMC	0.4576	all_refs
+L5 ET	L2/3-6 IT	GSE174332	0.0019	all_refs
+L5 ET	L2/3-6 IT	Ling-2024	0.0736	all_refs
+L5 ET	L2/3-6 IT	Mathys-2023	0.0487	all_refs
+L5 ET	L5 ET	CMC	0.5424	all_refs
+L5 ET	L5 ET	GSE174332	0.9981	all_refs
+L5 ET	L5 ET	Ling-2024	0.9199	all_refs
+L5 ET	L5 ET	Mathys-2023	0.9448	all_refs
+L5 ET	L5/6 NP	CMC	0.0	all_refs
+L5 ET	L5/6 NP	GSE174332	0.0	all_refs
+L5 ET	L5/6 NP	Ling-2024	0.0	all_refs
+L5 ET	L5/6 NP	Mathys-2023	0.0	all_refs
+L5 ET	L6 CT	CMC	0.0	all_refs
+L5 ET	L6 CT	GSE174332	0.0	all_refs
+L5 ET	L6 CT	Ling-2024	0.0022	all_refs
+L5 ET	L6 CT	Mathys-2023	0.0065	all_refs
+L5 ET	L6b	CMC	0.0	all_refs
+L5 ET	L6b	GSE174332	0.0	all_refs
+L5 ET	L6b	Ling-2024	0.0043	all_refs
+L5 ET	L6b	Mathys-2023	0.0	all_refs
+L5/6 NP	L2/3-6 IT	CMC	0.0373	all_refs
+L5/6 NP	L2/3-6 IT	Ling-2024	0.0088	all_refs
+L5/6 NP	L2/3-6 IT	Mathys-2023	0.0181	all_refs
+L5/6 NP	L5 ET	CMC	0.01	all_refs
+L5/6 NP	L5 ET	Ling-2024	0.0004	all_refs
+L5/6 NP	L5 ET	Mathys-2023	0.0035	all_refs
+L5/6 NP	L5/6 NP	CMC	0.9189	all_refs
+L5/6 NP	L5/6 NP	Ling-2024	0.9903	all_refs
+L5/6 NP	L5/6 NP	Mathys-2023	0.9712	all_refs
+L5/6 NP	L6 CT	CMC	0.0028	all_refs
+L5/6 NP	L6 CT	Ling-2024	0.0	all_refs
+L5/6 NP	L6 CT	Mathys-2023	0.0045	all_refs
+L5/6 NP	L6b	CMC	0.0126	all_refs
+L5/6 NP	L6b	Ling-2024	0.0	all_refs
+L5/6 NP	L6b	Mathys-2023	0.0004	all_refs
+L6 CT	L2/3-6 IT	CMC	0.0582	all_refs
+L6 CT	L2/3-6 IT	Ling-2024	0.0065	all_refs
+L6 CT	L2/3-6 IT	Mathys-2023	0.0322	all_refs
+L6 CT	L5 ET	CMC	0.0028	all_refs
+L6 CT	L5 ET	Ling-2024	0.0	all_refs
+L6 CT	L5 ET	Mathys-2023	0.0007	all_refs
+L6 CT	L5/6 NP	CMC	0.0	all_refs
+L6 CT	L5/6 NP	Ling-2024	0.0	all_refs
+L6 CT	L5/6 NP	Mathys-2023	0.0014	all_refs
+L6 CT	L6 CT	CMC	0.6554	all_refs
+L6 CT	L6 CT	Ling-2024	0.9763	all_refs
+L6 CT	L6 CT	Mathys-2023	0.917	all_refs
+L6 CT	L6b	CMC	0.2836	all_refs
+L6 CT	L6b	Ling-2024	0.0172	all_refs
+L6 CT	L6b	Mathys-2023	0.0487	all_refs
+L6b	L2/3-6 IT	CMC	0.0126	all_refs
+L6b	L2/3-6 IT	GSE174332	0.0274	all_refs
+L6b	L2/3-6 IT	GSE180928.1	0.6534	all_refs
+L6b	L2/3-6 IT	Ling-2024	0.0148	all_refs
+L6b	L2/3-6 IT	Mathys-2023	0.0253	all_refs
+L6b	L5 ET	CMC	0.0018	all_refs
+L6b	L5 ET	GSE174332	0.0027	all_refs
+L6b	L5 ET	GSE180928.1	0.1364	all_refs
+L6b	L5 ET	Ling-2024	0.0003	all_refs
+L6b	L5 ET	Mathys-2023	0.0002	all_refs
+L6b	L5/6 NP	CMC	0.0	all_refs
+L6b	L5/6 NP	GSE174332	0.0	all_refs
+L6b	L5/6 NP	GSE180928.1	0.0	all_refs
+L6b	L5/6 NP	Ling-2024	0.0	all_refs
+L6b	L5/6 NP	Mathys-2023	0.0	all_refs
+L6b	L6 CT	CMC	0.1704	all_refs
+L6b	L6 CT	GSE174332	0.4207	all_refs
+L6b	L6 CT	GSE180928.1	0.108	all_refs
+L6b	L6 CT	Ling-2024	0.0536	all_refs
+L6b	L6 CT	Mathys-2023	0.0354	all_refs
+L6b	L6b	CMC	0.8152	all_refs
+L6b	L6b	GSE174332	0.5491	all_refs
+L6b	L6b	GSE180928.1	0.0909	all_refs
+L6b	L6b	Ling-2024	0.9313	all_refs
+L6b	L6b	Mathys-2023	0.939	all_refs
+LAMP5	Chandelier	CMC	0.0004	all_refs
+LAMP5	Chandelier	Ling-2024	0.0	all_refs
+LAMP5	Chandelier	Mathys-2023	0.0	all_refs
+LAMP5	LAMP5	CMC	0.9113	all_refs
+LAMP5	LAMP5	Ling-2024	0.8401	all_refs
+LAMP5	LAMP5	Mathys-2023	0.8204	all_refs
+LAMP5	PAX6	CMC	0.0179	all_refs
+LAMP5	PAX6	Ling-2024	0.1056	all_refs
+LAMP5	PAX6	Mathys-2023	0.0118	all_refs
+LAMP5	PVALB	CMC	0.0021	all_refs
+LAMP5	PVALB	Ling-2024	0.0	all_refs
+LAMP5	PVALB	Mathys-2023	0.0028	all_refs
+LAMP5	SNCG	CMC	0.0459	all_refs
+LAMP5	SNCG	Ling-2024	0.0476	all_refs
+LAMP5	SNCG	Mathys-2023	0.1283	all_refs
+LAMP5	SST	CMC	0.0145	all_refs
+LAMP5	SST	Ling-2024	0.0005	all_refs
+LAMP5	SST	Mathys-2023	0.0047	all_refs
+LAMP5	VIP	CMC	0.0079	all_refs
+LAMP5	VIP	Ling-2024	0.0061	all_refs
+LAMP5	VIP	Mathys-2023	0.0306	all_refs
+Microglia	B Cell	CMC	0.0	all_refs
+Microglia	B Cell	GSE144136	0.0	all_refs
+Microglia	B Cell	GSE157827	0.0	all_refs
+Microglia	B Cell	GSE174332	0.0	all_refs
+Microglia	B Cell	GSE180928.1	0.0	all_refs
+Microglia	B Cell	GSE211870	0.0	all_refs
+Microglia	B Cell	GSE237718	0.0	all_refs
+Microglia	B Cell	Ling-2024	0.0	all_refs
+Microglia	B Cell	Mathys-2023	0.0	all_refs
+Microglia	Macrophage	CMC	0.0	all_refs
+Microglia	Macrophage	GSE144136	0.0	all_refs
+Microglia	Macrophage	GSE157827	0.0	all_refs
+Microglia	Macrophage	GSE174332	0.0	all_refs
+Microglia	Macrophage	GSE180928.1	0.0	all_refs
+Microglia	Macrophage	GSE211870	0.0	all_refs
+Microglia	Macrophage	GSE237718	0.0	all_refs
+Microglia	Macrophage	Ling-2024	0.0	all_refs
+Microglia	Macrophage	Mathys-2023	0.0	all_refs
+Microglia	Microglia	CMC	0.9519	all_refs
+Microglia	Microglia	GSE144136	0.7323	all_refs
+Microglia	Microglia	GSE157827	0.8153	all_refs
+Microglia	Microglia	GSE174332	0.9617	all_refs
+Microglia	Microglia	GSE180928.1	0.7453	all_refs
+Microglia	Microglia	GSE211870	0.8894	all_refs
+Microglia	Microglia	GSE237718	0.9629	all_refs
+Microglia	Microglia	Ling-2024	0.8384	all_refs
+Microglia	Microglia	Mathys-2023	0.9479	all_refs
+Microglia	Myeloid	CMC	0.0	all_refs
+Microglia	Myeloid	GSE144136	0.0	all_refs
+Microglia	Myeloid	GSE157827	0.0	all_refs
+Microglia	Myeloid	GSE174332	0.0	all_refs
+Microglia	Myeloid	GSE180928.1	0.0	all_refs
+Microglia	Myeloid	GSE211870	0.0	all_refs
+Microglia	Myeloid	GSE237718	0.0	all_refs
+Microglia	Myeloid	Ling-2024	0.0	all_refs
+Microglia	Myeloid	Mathys-2023	0.0	all_refs
+Microglia	T Cell	CMC	0.0	all_refs
+Microglia	T Cell	GSE144136	0.0	all_refs
+Microglia	T Cell	GSE157827	0.0	all_refs
+Microglia	T Cell	GSE174332	0.0	all_refs
+Microglia	T Cell	GSE180928.1	0.0	all_refs
+Microglia	T Cell	GSE211870	0.0	all_refs
+Microglia	T Cell	GSE237718	0.0	all_refs
+Microglia	T Cell	Ling-2024	0.0	all_refs
+Microglia	T Cell	Mathys-2023	0.0	all_refs
+OPC	Astrocyte	CMC	0.0	all_refs
+OPC	Astrocyte	GSE144136	0.0059	all_refs
+OPC	Astrocyte	GSE174332	0.0	all_refs
+OPC	Astrocyte	GSE180928.1	0.0389	all_refs
+OPC	Astrocyte	GSE211870	0.0	all_refs
+OPC	Astrocyte	GSE237718	0.0	all_refs
+OPC	Astrocyte	Ling-2024	0.0	all_refs
+OPC	Astrocyte	Mathys-2023	0.0001	all_refs
+OPC	OPC	CMC	0.9895	all_refs
+OPC	OPC	GSE144136	0.6928	all_refs
+OPC	OPC	GSE174332	0.9988	all_refs
+OPC	OPC	GSE180928.1	0.5386	all_refs
+OPC	OPC	GSE211870	0.9975	all_refs
+OPC	OPC	GSE237718	0.9943	all_refs
+OPC	OPC	Ling-2024	0.9652	all_refs
+OPC	OPC	Mathys-2023	0.9937	all_refs
+OPC	Oligodendrocyte	CMC	0.0	all_refs
+OPC	Oligodendrocyte	GSE144136	0.005	all_refs
+OPC	Oligodendrocyte	GSE174332	0.0	all_refs
+OPC	Oligodendrocyte	GSE180928.1	0.0391	all_refs
+OPC	Oligodendrocyte	GSE211870	0.0	all_refs
+OPC	Oligodendrocyte	GSE237718	0.0	all_refs
+OPC	Oligodendrocyte	Ling-2024	0.0001	all_refs
+OPC	Oligodendrocyte	Mathys-2023	0.0	all_refs
+Oligodendrocyte	Astrocyte	CMC	0.0	all_refs
+Oligodendrocyte	Astrocyte	GSE144136	0.0248	all_refs
+Oligodendrocyte	Astrocyte	GSE157827	0.0004	all_refs
+Oligodendrocyte	Astrocyte	GSE174332	0.0	all_refs
+Oligodendrocyte	Astrocyte	GSE180928.1	0.0063	all_refs
+Oligodendrocyte	Astrocyte	GSE211870	0.0	all_refs
+Oligodendrocyte	Astrocyte	GSE237718	0.0003	all_refs
+Oligodendrocyte	Astrocyte	Ling-2024	0.005	all_refs
+Oligodendrocyte	Astrocyte	Mathys-2023	0.0001	all_refs
+Oligodendrocyte	OPC	CMC	0.0001	all_refs
+Oligodendrocyte	OPC	GSE144136	0.0018	all_refs
+Oligodendrocyte	OPC	GSE157827	0.0087	all_refs
+Oligodendrocyte	OPC	GSE174332	0.0	all_refs
+Oligodendrocyte	OPC	GSE180928.1	0.0392	all_refs
+Oligodendrocyte	OPC	GSE211870	0.0	all_refs
+Oligodendrocyte	OPC	GSE237718	0.0002	all_refs
+Oligodendrocyte	OPC	Ling-2024	0.0	all_refs
+Oligodendrocyte	OPC	Mathys-2023	0.0002	all_refs
+Oligodendrocyte	Oligodendrocyte	CMC	0.996	all_refs
+Oligodendrocyte	Oligodendrocyte	GSE144136	0.7463	all_refs
+Oligodendrocyte	Oligodendrocyte	GSE157827	0.9792	all_refs
+Oligodendrocyte	Oligodendrocyte	GSE174332	0.9991	all_refs
+Oligodendrocyte	Oligodendrocyte	GSE180928.1	0.82	all_refs
+Oligodendrocyte	Oligodendrocyte	GSE211870	0.9996	all_refs
+Oligodendrocyte	Oligodendrocyte	GSE237718	0.9964	all_refs
+Oligodendrocyte	Oligodendrocyte	Ling-2024	0.9384	all_refs
+Oligodendrocyte	Oligodendrocyte	Mathys-2023	0.9983	all_refs
+PAX6	Chandelier	CMC	0.0	all_refs
+PAX6	Chandelier	Mathys-2023	0.0	all_refs
+PAX6	LAMP5	CMC	0.0227	all_refs
+PAX6	LAMP5	Mathys-2023	0.0082	all_refs
+PAX6	PAX6	CMC	0.8097	all_refs
+PAX6	PAX6	Mathys-2023	0.8464	all_refs
+PAX6	PVALB	CMC	0.0	all_refs
+PAX6	PVALB	Mathys-2023	0.0	all_refs
+PAX6	SNCG	CMC	0.0881	all_refs
+PAX6	SNCG	Mathys-2023	0.1014	all_refs
+PAX6	SST	CMC	0.0085	all_refs
+PAX6	SST	Mathys-2023	0.0217	all_refs
+PAX6	VIP	CMC	0.071	all_refs
+PAX6	VIP	Mathys-2023	0.0214	all_refs
+PVALB	Chandelier	CMC	0.0115	all_refs
+PVALB	Chandelier	GSE144136	0.3794	all_refs
+PVALB	Chandelier	GSE174332	0.0014	all_refs
+PVALB	Chandelier	GSE180928.1	0.0	all_refs
+PVALB	Chandelier	Ling-2024	0.1587	all_refs
+PVALB	Chandelier	Mathys-2023	0.0	all_refs
+PVALB	LAMP5	CMC	0.0011	all_refs
+PVALB	LAMP5	GSE144136	0.0	all_refs
+PVALB	LAMP5	GSE174332	0.0	all_refs
+PVALB	LAMP5	GSE180928.1	0.0455	all_refs
+PVALB	LAMP5	Ling-2024	0.0003	all_refs
+PVALB	LAMP5	Mathys-2023	0.0005	all_refs
+PVALB	PAX6	CMC	0.0024	all_refs
+PVALB	PAX6	GSE144136	0.0	all_refs
+PVALB	PAX6	GSE174332	0.0	all_refs
+PVALB	PAX6	GSE180928.1	0.0795	all_refs
+PVALB	PAX6	Ling-2024	0.0	all_refs
+PVALB	PAX6	Mathys-2023	0.0003	all_refs
+PVALB	PVALB	CMC	0.8851	all_refs
+PVALB	PVALB	GSE144136	0.5088	all_refs
+PVALB	PVALB	GSE174332	0.9139	all_refs
+PVALB	PVALB	GSE180928.1	0.0455	all_refs
+PVALB	PVALB	Ling-2024	0.8073	all_refs
+PVALB	PVALB	Mathys-2023	0.9798	all_refs
+PVALB	SNCG	CMC	0.0014	all_refs
+PVALB	SNCG	GSE144136	0.0094	all_refs
+PVALB	SNCG	GSE174332	0.0014	all_refs
+PVALB	SNCG	GSE180928.1	0.0227	all_refs
+PVALB	SNCG	Ling-2024	0.0	all_refs
+PVALB	SNCG	Mathys-2023	0.0002	all_refs
+PVALB	SST	CMC	0.0851	all_refs
+PVALB	SST	GSE144136	0.0341	all_refs
+PVALB	SST	GSE174332	0.0827	all_refs
+PVALB	SST	GSE180928.1	0.0682	all_refs
+PVALB	SST	Ling-2024	0.0297	all_refs
+PVALB	SST	Mathys-2023	0.0157	all_refs
+PVALB	VIP	CMC	0.0109	all_refs
+PVALB	VIP	GSE144136	0.0141	all_refs
+PVALB	VIP	GSE174332	0.0	all_refs
+PVALB	VIP	GSE180928.1	0.0	all_refs
+PVALB	VIP	Ling-2024	0.0	all_refs
+PVALB	VIP	Mathys-2023	0.0	all_refs
+Pericyte	Endothelial	CMC	0.0	all_refs
+Pericyte	Endothelial	Mathys-2023	0.0332	all_refs
+Pericyte	Erythroid	CMC	0.0	all_refs
+Pericyte	Erythroid	Mathys-2023	0.0	all_refs
+Pericyte	Pericyte	CMC	0.2071	all_refs
+Pericyte	Pericyte	Mathys-2023	0.2015	all_refs
+Pericyte	SMC	CMC	0.0	all_refs
+Pericyte	SMC	Mathys-2023	0.0039	all_refs
+Pericyte	VLMC	CMC	0.716	all_refs
+Pericyte	VLMC	Mathys-2023	0.6887	all_refs
+SMC	Endothelial	CMC	0.0	all_refs
+SMC	Endothelial	Mathys-2023	0.1326	all_refs
+SMC	Erythroid	CMC	0.0	all_refs
+SMC	Erythroid	Mathys-2023	0.0	all_refs
+SMC	Pericyte	CMC	0.0606	all_refs
+SMC	Pericyte	Mathys-2023	0.0455	all_refs
+SMC	SMC	CMC	0.0606	all_refs
+SMC	SMC	Mathys-2023	0.1641	all_refs
+SMC	VLMC	CMC	0.4848	all_refs
+SMC	VLMC	Mathys-2023	0.5303	all_refs
+SNCG	Chandelier	CMC	0.0	all_refs
+SNCG	Chandelier	Ling-2024	0.0	all_refs
+SNCG	LAMP5	CMC	0.0535	all_refs
+SNCG	LAMP5	Ling-2024	0.0037	all_refs
+SNCG	PAX6	CMC	0.0615	all_refs
+SNCG	PAX6	Ling-2024	0.165	all_refs
+SNCG	PVALB	CMC	0.0	all_refs
+SNCG	PVALB	Ling-2024	0.0	all_refs
+SNCG	SNCG	CMC	0.7446	all_refs
+SNCG	SNCG	Ling-2024	0.6921	all_refs
+SNCG	SST	CMC	0.0012	all_refs
+SNCG	SST	Ling-2024	0.0084	all_refs
+SNCG	VIP	CMC	0.1391	all_refs
+SNCG	VIP	Ling-2024	0.1298	all_refs
+SST	Chandelier	CMC	0.0	all_refs
+SST	Chandelier	GSE144136	0.0	all_refs
+SST	Chandelier	GSE174332	0.0	all_refs
+SST	Chandelier	GSE180928.1	0.0	all_refs
+SST	Chandelier	Ling-2024	0.0	all_refs
+SST	Chandelier	Mathys-2023	0.0	all_refs
+SST	LAMP5	CMC	0.0077	all_refs
+SST	LAMP5	GSE144136	0.126	all_refs
+SST	LAMP5	GSE174332	0.0	all_refs
+SST	LAMP5	GSE180928.1	0.0	all_refs
+SST	LAMP5	Ling-2024	0.0	all_refs
+SST	LAMP5	Mathys-2023	0.0004	all_refs
+SST	PAX6	CMC	0.0071	all_refs
+SST	PAX6	GSE144136	0.1184	all_refs
+SST	PAX6	GSE174332	0.0	all_refs
+SST	PAX6	GSE180928.1	0.0	all_refs
+SST	PAX6	Ling-2024	0.0	all_refs
+SST	PAX6	Mathys-2023	0.0717	all_refs
+SST	PVALB	CMC	0.035	all_refs
+SST	PVALB	GSE144136	0.0254	all_refs
+SST	PVALB	GSE174332	0.018	all_refs
+SST	PVALB	GSE180928.1	0.0	all_refs
+SST	PVALB	Ling-2024	0.0487	all_refs
+SST	PVALB	Mathys-2023	0.0012	all_refs
+SST	SNCG	CMC	0.0005	all_refs
+SST	SNCG	GSE144136	0.0786	all_refs
+SST	SNCG	GSE174332	0.0005	all_refs
+SST	SNCG	GSE180928.1	0.0455	all_refs
+SST	SNCG	Ling-2024	0.0001	all_refs
+SST	SNCG	Mathys-2023	0.0258	all_refs
+SST	SST	CMC	0.9442	all_refs
+SST	SST	GSE144136	0.59	all_refs
+SST	SST	GSE174332	0.981	all_refs
+SST	SST	GSE180928.1	0.8636	all_refs
+SST	SST	Ling-2024	0.9495	all_refs
+SST	SST	Mathys-2023	0.8893	all_refs
+SST	VIP	CMC	0.0005	all_refs
+SST	VIP	GSE144136	0.0145	all_refs
+SST	VIP	GSE174332	0.0	all_refs
+SST	VIP	GSE180928.1	0.0	all_refs
+SST	VIP	Ling-2024	0.0001	all_refs
+SST	VIP	Mathys-2023	0.0111	all_refs
+T Cell	B Cell	GSE174332	0.0	all_refs
+T Cell	B Cell	Mathys-2023	0.0037	all_refs
+T Cell	Macrophage	GSE174332	0.0	all_refs
+T Cell	Macrophage	Mathys-2023	0.0019	all_refs
+T Cell	Microglia	GSE174332	0.5455	all_refs
+T Cell	Microglia	Mathys-2023	0.569	all_refs
+T Cell	Myeloid	GSE174332	0.0	all_refs
+T Cell	Myeloid	Mathys-2023	0.0087	all_refs
+T Cell	T Cell	GSE174332	0.1818	all_refs
+T Cell	T Cell	Mathys-2023	0.1657	all_refs
+VIP	Chandelier	CMC	0.0	all_refs
+VIP	Chandelier	GSE144136	0.0	all_refs
+VIP	Chandelier	GSE174332	0.0	all_refs
+VIP	Chandelier	Ling-2024	0.0002	all_refs
+VIP	Chandelier	Mathys-2023	0.0	all_refs
+VIP	LAMP5	CMC	0.0257	all_refs
+VIP	LAMP5	GSE144136	0.0019	all_refs
+VIP	LAMP5	GSE174332	0.0	all_refs
+VIP	LAMP5	Ling-2024	0.0	all_refs
+VIP	LAMP5	Mathys-2023	0.0007	all_refs
+VIP	PAX6	CMC	0.0216	all_refs
+VIP	PAX6	GSE144136	0.0415	all_refs
+VIP	PAX6	GSE174332	0.0	all_refs
+VIP	PAX6	Ling-2024	0.0014	all_refs
+VIP	PAX6	Mathys-2023	0.0055	all_refs
+VIP	PVALB	CMC	0.0094	all_refs
+VIP	PVALB	GSE144136	0.0	all_refs
+VIP	PVALB	GSE174332	0.0	all_refs
+VIP	PVALB	Ling-2024	0.0	all_refs
+VIP	PVALB	Mathys-2023	0.0	all_refs
+VIP	SNCG	CMC	0.0418	all_refs
+VIP	SNCG	GSE144136	0.0923	all_refs
+VIP	SNCG	GSE174332	0.0056	all_refs
+VIP	SNCG	Ling-2024	0.029	all_refs
+VIP	SNCG	Mathys-2023	0.0342	all_refs
+VIP	SST	CMC	0.0135	all_refs
+VIP	SST	GSE144136	0.0125	all_refs
+VIP	SST	GSE174332	0.0	all_refs
+VIP	SST	Ling-2024	0.0029	all_refs
+VIP	SST	Mathys-2023	0.0089	all_refs
+VIP	VIP	CMC	0.8836	all_refs
+VIP	VIP	GSE144136	0.8069	all_refs
+VIP	VIP	GSE174332	0.9944	all_refs
+VIP	VIP	Ling-2024	0.9613	all_refs
+VIP	VIP	Mathys-2023	0.9465	all_refs
+VLMC	Endothelial	CMC	0.0182	all_refs
+VLMC	Erythroid	CMC	0.0	all_refs
+VLMC	Pericyte	CMC	0.0	all_refs
+VLMC	SMC	CMC	0.0	all_refs
+VLMC	VLMC	CMC	0.6861	all_refs
+Astrocyte	Astrocyte	CMC	0.9818	refs_with_A
+Astrocyte	Astrocyte	GSE144136	0.7525	refs_with_A
+Astrocyte	Astrocyte	GSE157827	0.9695	refs_with_A
+Astrocyte	Astrocyte	GSE174332	0.982	refs_with_A
+Astrocyte	Astrocyte	GSE180928.1	0.8471	refs_with_A
+Astrocyte	Astrocyte	GSE211870	0.9477	refs_with_A
+Astrocyte	Astrocyte	GSE237718	0.9811	refs_with_A
+Astrocyte	Astrocyte	Ling-2024	0.9777	refs_with_A
+Astrocyte	Astrocyte	Mathys-2023	0.9829	refs_with_A
+Astrocyte	OPC	CMC	0.0	refs_with_A
+Astrocyte	OPC	GSE144136	0.006	refs_with_A
+Astrocyte	OPC	GSE157827	0.0	refs_with_A
+Astrocyte	OPC	GSE174332	0.0	refs_with_A
+Astrocyte	OPC	GSE180928.1	0.0022	refs_with_A
+Astrocyte	OPC	GSE211870	0.0	refs_with_A
+Astrocyte	OPC	GSE237718	0.0	refs_with_A
+Astrocyte	OPC	Ling-2024	0.0	refs_with_A
+Astrocyte	OPC	Mathys-2023	0.0	refs_with_A
+Astrocyte	Oligodendrocyte	CMC	0.0	refs_with_A
+Astrocyte	Oligodendrocyte	GSE144136	0.0055	refs_with_A
+Astrocyte	Oligodendrocyte	GSE157827	0.0024	refs_with_A
+Astrocyte	Oligodendrocyte	GSE174332	0.0	refs_with_A
+Astrocyte	Oligodendrocyte	GSE180928.1	0.0143	refs_with_A
+Astrocyte	Oligodendrocyte	GSE211870	0.0	refs_with_A
+Astrocyte	Oligodendrocyte	GSE237718	0.0019	refs_with_A
+Astrocyte	Oligodendrocyte	Ling-2024	0.0	refs_with_A
+Astrocyte	Oligodendrocyte	Mathys-2023	0.0	refs_with_A
+Chandelier	Chandelier	CMC	0.9949	refs_with_A
+Chandelier	Chandelier	GSE174332	1.0	refs_with_A
+Chandelier	Chandelier	Mathys-2023	0.9513	refs_with_A
+Chandelier	LAMP5	CMC	0.0	refs_with_A
+Chandelier	LAMP5	GSE174332	0.0	refs_with_A
+Chandelier	LAMP5	Mathys-2023	0.0038	refs_with_A
+Chandelier	PAX6	CMC	0.0	refs_with_A
+Chandelier	PAX6	GSE174332	0.0	refs_with_A
+Chandelier	PAX6	Mathys-2023	0.0005	refs_with_A
+Chandelier	PVALB	CMC	0.0051	refs_with_A
+Chandelier	PVALB	GSE174332	0.0	refs_with_A
+Chandelier	PVALB	Mathys-2023	0.0333	refs_with_A
+Chandelier	SNCG	CMC	0.0	refs_with_A
+Chandelier	SNCG	GSE174332	0.0	refs_with_A
+Chandelier	SNCG	Mathys-2023	0.0	refs_with_A
+Chandelier	SST	CMC	0.0	refs_with_A
+Chandelier	SST	GSE174332	0.0	refs_with_A
+Chandelier	SST	Mathys-2023	0.0105	refs_with_A
+Chandelier	VIP	CMC	0.0	refs_with_A
+Chandelier	VIP	GSE174332	0.0	refs_with_A
+Chandelier	VIP	Mathys-2023	0.0	refs_with_A
+Endothelial	Endothelial	CMC	0.9501	refs_with_A
+Endothelial	Endothelial	GSE144136	0.7361	refs_with_A
+Endothelial	Endothelial	GSE157827	0.3285	refs_with_A
+Endothelial	Endothelial	GSE174332	0.9807	refs_with_A
+Endothelial	Endothelial	GSE180928.1	0.0058	refs_with_A
+Endothelial	Endothelial	Ling-2024	0.6022	refs_with_A
+Endothelial	Endothelial	Mathys-2023	0.957	refs_with_A
+Endothelial	Erythroid	CMC	0.0	refs_with_A
+Endothelial	Erythroid	GSE144136	0.0152	refs_with_A
+Endothelial	Erythroid	GSE157827	0.0032	refs_with_A
+Endothelial	Erythroid	GSE174332	0.0	refs_with_A
+Endothelial	Erythroid	GSE180928.1	0.0	refs_with_A
+Endothelial	Erythroid	Ling-2024	0.0195	refs_with_A
+Endothelial	Erythroid	Mathys-2023	0.0	refs_with_A
+Endothelial	Pericyte	CMC	0.0	refs_with_A
+Endothelial	Pericyte	GSE144136	0.0063	refs_with_A
+Endothelial	Pericyte	GSE157827	0.0399	refs_with_A
+Endothelial	Pericyte	GSE174332	0.0	refs_with_A
+Endothelial	Pericyte	GSE180928.1	0.0	refs_with_A
+Endothelial	Pericyte	Ling-2024	0.0954	refs_with_A
+Endothelial	Pericyte	Mathys-2023	0.0005	refs_with_A
+Endothelial	SMC	CMC	0.0	refs_with_A
+Endothelial	SMC	GSE144136	0.0114	refs_with_A
+Endothelial	SMC	GSE157827	0.023	refs_with_A
+Endothelial	SMC	GSE174332	0.0	refs_with_A
+Endothelial	SMC	GSE180928.1	0.0045	refs_with_A
+Endothelial	SMC	Ling-2024	0.0153	refs_with_A
+Endothelial	SMC	Mathys-2023	0.0016	refs_with_A
+Endothelial	VLMC	CMC	0.0067	refs_with_A
+Endothelial	VLMC	GSE144136	0.0922	refs_with_A
+Endothelial	VLMC	GSE157827	0.3399	refs_with_A
+Endothelial	VLMC	GSE174332	0.0	refs_with_A
+Endothelial	VLMC	GSE180928.1	0.0008	refs_with_A
+Endothelial	VLMC	Ling-2024	0.2146	refs_with_A
+Endothelial	VLMC	Mathys-2023	0.0012	refs_with_A
+L2/3-6 IT	L2/3-6 IT	CMC	0.9769	refs_with_A
+L2/3-6 IT	L2/3-6 IT	GSE144136	0.9758	refs_with_A
+L2/3-6 IT	L2/3-6 IT	GSE174332	0.9978	refs_with_A
+L2/3-6 IT	L2/3-6 IT	GSE180928.1	0.9889	refs_with_A
+L2/3-6 IT	L2/3-6 IT	Ling-2024	0.9856	refs_with_A
+L2/3-6 IT	L2/3-6 IT	Mathys-2023	0.9653	refs_with_A
+L2/3-6 IT	L5 ET	CMC	0.0	refs_with_A
+L2/3-6 IT	L5 ET	GSE144136	0.0	refs_with_A
+L2/3-6 IT	L5 ET	GSE174332	0.0	refs_with_A
+L2/3-6 IT	L5 ET	GSE180928.1	0.0	refs_with_A
+L2/3-6 IT	L5 ET	Ling-2024	0.0	refs_with_A
+L2/3-6 IT	L5 ET	Mathys-2023	0.0	refs_with_A
+L2/3-6 IT	L5/6 NP	CMC	0.0	refs_with_A
+L2/3-6 IT	L5/6 NP	GSE144136	0.0	refs_with_A
+L2/3-6 IT	L5/6 NP	GSE174332	0.0	refs_with_A
+L2/3-6 IT	L5/6 NP	GSE180928.1	0.0	refs_with_A
+L2/3-6 IT	L5/6 NP	Ling-2024	0.0	refs_with_A
+L2/3-6 IT	L5/6 NP	Mathys-2023	0.0	refs_with_A
+L2/3-6 IT	L6 CT	CMC	0.0	refs_with_A
+L2/3-6 IT	L6 CT	GSE144136	0.0	refs_with_A
+L2/3-6 IT	L6 CT	GSE174332	0.0	refs_with_A
+L2/3-6 IT	L6 CT	GSE180928.1	0.0	refs_with_A
+L2/3-6 IT	L6 CT	Ling-2024	0.0	refs_with_A
+L2/3-6 IT	L6 CT	Mathys-2023	0.0	refs_with_A
+L2/3-6 IT	L6b	CMC	0.0	refs_with_A
+L2/3-6 IT	L6b	GSE144136	0.0	refs_with_A
+L2/3-6 IT	L6b	GSE174332	0.0	refs_with_A
+L2/3-6 IT	L6b	GSE180928.1	0.0	refs_with_A
+L2/3-6 IT	L6b	Ling-2024	0.0	refs_with_A
+L2/3-6 IT	L6b	Mathys-2023	0.0	refs_with_A
+L2/3-6 IT	deep layer non-IT	CMC	0.0214	refs_with_A
+L2/3-6 IT	deep layer non-IT	GSE144136	0.0161	refs_with_A
+L2/3-6 IT	deep layer non-IT	GSE174332	0.0005	refs_with_A
+L2/3-6 IT	deep layer non-IT	GSE180928.1	0.0075	refs_with_A
+L2/3-6 IT	deep layer non-IT	Ling-2024	0.0128	refs_with_A
+L2/3-6 IT	deep layer non-IT	Mathys-2023	0.0335	refs_with_A
+L5 ET	L2/3-6 IT	CMC	0.4576	refs_with_A
+L5 ET	L2/3-6 IT	GSE174332	0.0019	refs_with_A
+L5 ET	L2/3-6 IT	Ling-2024	0.0736	refs_with_A
+L5 ET	L2/3-6 IT	Mathys-2023	0.0487	refs_with_A
+L5 ET	L5 ET	CMC	0.5424	refs_with_A
+L5 ET	L5 ET	GSE174332	0.9981	refs_with_A
+L5 ET	L5 ET	Ling-2024	0.9199	refs_with_A
+L5 ET	L5 ET	Mathys-2023	0.9448	refs_with_A
+L5 ET	L5/6 NP	CMC	0.0	refs_with_A
+L5 ET	L5/6 NP	GSE174332	0.0	refs_with_A
+L5 ET	L5/6 NP	Ling-2024	0.0	refs_with_A
+L5 ET	L5/6 NP	Mathys-2023	0.0	refs_with_A
+L5 ET	L6 CT	CMC	0.0	refs_with_A
+L5 ET	L6 CT	GSE174332	0.0	refs_with_A
+L5 ET	L6 CT	Ling-2024	0.0022	refs_with_A
+L5 ET	L6 CT	Mathys-2023	0.0065	refs_with_A
+L5 ET	L6b	CMC	0.0	refs_with_A
+L5 ET	L6b	GSE174332	0.0	refs_with_A
+L5 ET	L6b	Ling-2024	0.0043	refs_with_A
+L5 ET	L6b	Mathys-2023	0.0	refs_with_A
+L5/6 NP	L2/3-6 IT	CMC	0.0373	refs_with_A
+L5/6 NP	L2/3-6 IT	Ling-2024	0.0088	refs_with_A
+L5/6 NP	L2/3-6 IT	Mathys-2023	0.0181	refs_with_A
+L5/6 NP	L5 ET	CMC	0.01	refs_with_A
+L5/6 NP	L5 ET	Ling-2024	0.0004	refs_with_A
+L5/6 NP	L5 ET	Mathys-2023	0.0035	refs_with_A
+L5/6 NP	L5/6 NP	CMC	0.9189	refs_with_A
+L5/6 NP	L5/6 NP	Ling-2024	0.9903	refs_with_A
+L5/6 NP	L5/6 NP	Mathys-2023	0.9712	refs_with_A
+L5/6 NP	L6 CT	CMC	0.0028	refs_with_A
+L5/6 NP	L6 CT	Ling-2024	0.0	refs_with_A
+L5/6 NP	L6 CT	Mathys-2023	0.0045	refs_with_A
+L5/6 NP	L6b	CMC	0.0126	refs_with_A
+L5/6 NP	L6b	Ling-2024	0.0	refs_with_A
+L5/6 NP	L6b	Mathys-2023	0.0004	refs_with_A
+L6 CT	L2/3-6 IT	CMC	0.0582	refs_with_A
+L6 CT	L2/3-6 IT	Ling-2024	0.0065	refs_with_A
+L6 CT	L2/3-6 IT	Mathys-2023	0.0322	refs_with_A
+L6 CT	L5 ET	CMC	0.0028	refs_with_A
+L6 CT	L5 ET	Ling-2024	0.0	refs_with_A
+L6 CT	L5 ET	Mathys-2023	0.0007	refs_with_A
+L6 CT	L5/6 NP	CMC	0.0	refs_with_A
+L6 CT	L5/6 NP	Ling-2024	0.0	refs_with_A
+L6 CT	L5/6 NP	Mathys-2023	0.0014	refs_with_A
+L6 CT	L6 CT	CMC	0.6554	refs_with_A
+L6 CT	L6 CT	Ling-2024	0.9763	refs_with_A
+L6 CT	L6 CT	Mathys-2023	0.917	refs_with_A
+L6 CT	L6b	CMC	0.2836	refs_with_A
+L6 CT	L6b	Ling-2024	0.0172	refs_with_A
+L6 CT	L6b	Mathys-2023	0.0487	refs_with_A
+L6b	L2/3-6 IT	CMC	0.0126	refs_with_A
+L6b	L2/3-6 IT	GSE174332	0.0274	refs_with_A
+L6b	L2/3-6 IT	GSE180928.1	0.6534	refs_with_A
+L6b	L2/3-6 IT	Ling-2024	0.0148	refs_with_A
+L6b	L2/3-6 IT	Mathys-2023	0.0253	refs_with_A
+L6b	L5 ET	CMC	0.0018	refs_with_A
+L6b	L5 ET	GSE174332	0.0027	refs_with_A
+L6b	L5 ET	GSE180928.1	0.1364	refs_with_A
+L6b	L5 ET	Ling-2024	0.0003	refs_with_A
+L6b	L5 ET	Mathys-2023	0.0002	refs_with_A
+L6b	L5/6 NP	CMC	0.0	refs_with_A
+L6b	L5/6 NP	GSE174332	0.0	refs_with_A
+L6b	L5/6 NP	GSE180928.1	0.0	refs_with_A
+L6b	L5/6 NP	Ling-2024	0.0	refs_with_A
+L6b	L5/6 NP	Mathys-2023	0.0	refs_with_A
+L6b	L6 CT	CMC	0.1704	refs_with_A
+L6b	L6 CT	GSE174332	0.4207	refs_with_A
+L6b	L6 CT	GSE180928.1	0.108	refs_with_A
+L6b	L6 CT	Ling-2024	0.0536	refs_with_A
+L6b	L6 CT	Mathys-2023	0.0354	refs_with_A
+L6b	L6b	CMC	0.8152	refs_with_A
+L6b	L6b	GSE174332	0.5491	refs_with_A
+L6b	L6b	GSE180928.1	0.0909	refs_with_A
+L6b	L6b	Ling-2024	0.9313	refs_with_A
+L6b	L6b	Mathys-2023	0.939	refs_with_A
+LAMP5	Chandelier	CMC	0.0004	refs_with_A
+LAMP5	Chandelier	Ling-2024	0.0	refs_with_A
+LAMP5	Chandelier	Mathys-2023	0.0	refs_with_A
+LAMP5	LAMP5	CMC	0.9113	refs_with_A
+LAMP5	LAMP5	Ling-2024	0.8401	refs_with_A
+LAMP5	LAMP5	Mathys-2023	0.8204	refs_with_A
+LAMP5	PAX6	CMC	0.0179	refs_with_A
+LAMP5	PAX6	Ling-2024	0.1056	refs_with_A
+LAMP5	PAX6	Mathys-2023	0.0118	refs_with_A
+LAMP5	PVALB	CMC	0.0021	refs_with_A
+LAMP5	PVALB	Ling-2024	0.0	refs_with_A
+LAMP5	PVALB	Mathys-2023	0.0028	refs_with_A
+LAMP5	SNCG	CMC	0.0459	refs_with_A
+LAMP5	SNCG	Ling-2024	0.0476	refs_with_A
+LAMP5	SNCG	Mathys-2023	0.1283	refs_with_A
+LAMP5	SST	CMC	0.0145	refs_with_A
+LAMP5	SST	Ling-2024	0.0005	refs_with_A
+LAMP5	SST	Mathys-2023	0.0047	refs_with_A
+LAMP5	VIP	CMC	0.0079	refs_with_A
+LAMP5	VIP	Ling-2024	0.0061	refs_with_A
+LAMP5	VIP	Mathys-2023	0.0306	refs_with_A
+Microglia	B Cell	CMC	0.0	refs_with_A
+Microglia	B Cell	GSE144136	0.0	refs_with_A
+Microglia	B Cell	GSE157827	0.0	refs_with_A
+Microglia	B Cell	GSE174332	0.0	refs_with_A
+Microglia	B Cell	GSE180928.1	0.0	refs_with_A
+Microglia	B Cell	GSE211870	0.0	refs_with_A
+Microglia	B Cell	GSE237718	0.0	refs_with_A
+Microglia	B Cell	Ling-2024	0.0	refs_with_A
+Microglia	B Cell	Mathys-2023	0.0	refs_with_A
+Microglia	Macrophage	CMC	0.0	refs_with_A
+Microglia	Macrophage	GSE144136	0.0	refs_with_A
+Microglia	Macrophage	GSE157827	0.0	refs_with_A
+Microglia	Macrophage	GSE174332	0.0	refs_with_A
+Microglia	Macrophage	GSE180928.1	0.0	refs_with_A
+Microglia	Macrophage	GSE211870	0.0	refs_with_A
+Microglia	Macrophage	GSE237718	0.0	refs_with_A
+Microglia	Macrophage	Ling-2024	0.0	refs_with_A
+Microglia	Macrophage	Mathys-2023	0.0	refs_with_A
+Microglia	Microglia	CMC	0.9519	refs_with_A
+Microglia	Microglia	GSE144136	0.7323	refs_with_A
+Microglia	Microglia	GSE157827	0.8153	refs_with_A
+Microglia	Microglia	GSE174332	0.9617	refs_with_A
+Microglia	Microglia	GSE180928.1	0.7453	refs_with_A
+Microglia	Microglia	GSE211870	0.8894	refs_with_A
+Microglia	Microglia	GSE237718	0.9629	refs_with_A
+Microglia	Microglia	Ling-2024	0.8384	refs_with_A
+Microglia	Microglia	Mathys-2023	0.9479	refs_with_A
+Microglia	Myeloid	CMC	0.0	refs_with_A
+Microglia	Myeloid	GSE144136	0.0	refs_with_A
+Microglia	Myeloid	GSE157827	0.0	refs_with_A
+Microglia	Myeloid	GSE174332	0.0	refs_with_A
+Microglia	Myeloid	GSE180928.1	0.0	refs_with_A
+Microglia	Myeloid	GSE211870	0.0	refs_with_A
+Microglia	Myeloid	GSE237718	0.0	refs_with_A
+Microglia	Myeloid	Ling-2024	0.0	refs_with_A
+Microglia	Myeloid	Mathys-2023	0.0	refs_with_A
+Microglia	T Cell	CMC	0.0	refs_with_A
+Microglia	T Cell	GSE144136	0.0	refs_with_A
+Microglia	T Cell	GSE157827	0.0	refs_with_A
+Microglia	T Cell	GSE174332	0.0	refs_with_A
+Microglia	T Cell	GSE180928.1	0.0	refs_with_A
+Microglia	T Cell	GSE211870	0.0	refs_with_A
+Microglia	T Cell	GSE237718	0.0	refs_with_A
+Microglia	T Cell	Ling-2024	0.0	refs_with_A
+Microglia	T Cell	Mathys-2023	0.0	refs_with_A
+OPC	Astrocyte	CMC	0.0	refs_with_A
+OPC	Astrocyte	GSE144136	0.0059	refs_with_A
+OPC	Astrocyte	GSE174332	0.0	refs_with_A
+OPC	Astrocyte	GSE180928.1	0.0389	refs_with_A
+OPC	Astrocyte	GSE211870	0.0	refs_with_A
+OPC	Astrocyte	GSE237718	0.0	refs_with_A
+OPC	Astrocyte	Ling-2024	0.0	refs_with_A
+OPC	Astrocyte	Mathys-2023	0.0001	refs_with_A
+OPC	OPC	CMC	0.9895	refs_with_A
+OPC	OPC	GSE144136	0.6928	refs_with_A
+OPC	OPC	GSE174332	0.9988	refs_with_A
+OPC	OPC	GSE180928.1	0.5386	refs_with_A
+OPC	OPC	GSE211870	0.9975	refs_with_A
+OPC	OPC	GSE237718	0.9943	refs_with_A
+OPC	OPC	Ling-2024	0.9652	refs_with_A
+OPC	OPC	Mathys-2023	0.9937	refs_with_A
+OPC	Oligodendrocyte	CMC	0.0	refs_with_A
+OPC	Oligodendrocyte	GSE144136	0.005	refs_with_A
+OPC	Oligodendrocyte	GSE174332	0.0	refs_with_A
+OPC	Oligodendrocyte	GSE180928.1	0.0391	refs_with_A
+OPC	Oligodendrocyte	GSE211870	0.0	refs_with_A
+OPC	Oligodendrocyte	GSE237718	0.0	refs_with_A
+OPC	Oligodendrocyte	Ling-2024	0.0001	refs_with_A
+OPC	Oligodendrocyte	Mathys-2023	0.0	refs_with_A
+Oligodendrocyte	Astrocyte	CMC	0.0	refs_with_A
+Oligodendrocyte	Astrocyte	GSE144136	0.0248	refs_with_A
+Oligodendrocyte	Astrocyte	GSE157827	0.0004	refs_with_A
+Oligodendrocyte	Astrocyte	GSE174332	0.0	refs_with_A
+Oligodendrocyte	Astrocyte	GSE180928.1	0.0063	refs_with_A
+Oligodendrocyte	Astrocyte	GSE211870	0.0	refs_with_A
+Oligodendrocyte	Astrocyte	GSE237718	0.0003	refs_with_A
+Oligodendrocyte	Astrocyte	Ling-2024	0.005	refs_with_A
+Oligodendrocyte	Astrocyte	Mathys-2023	0.0001	refs_with_A
+Oligodendrocyte	OPC	CMC	0.0001	refs_with_A
+Oligodendrocyte	OPC	GSE144136	0.0018	refs_with_A
+Oligodendrocyte	OPC	GSE157827	0.0087	refs_with_A
+Oligodendrocyte	OPC	GSE174332	0.0	refs_with_A
+Oligodendrocyte	OPC	GSE180928.1	0.0392	refs_with_A
+Oligodendrocyte	OPC	GSE211870	0.0	refs_with_A
+Oligodendrocyte	OPC	GSE237718	0.0002	refs_with_A
+Oligodendrocyte	OPC	Ling-2024	0.0	refs_with_A
+Oligodendrocyte	OPC	Mathys-2023	0.0002	refs_with_A
+Oligodendrocyte	Oligodendrocyte	CMC	0.996	refs_with_A
+Oligodendrocyte	Oligodendrocyte	GSE144136	0.7463	refs_with_A
+Oligodendrocyte	Oligodendrocyte	GSE157827	0.9792	refs_with_A
+Oligodendrocyte	Oligodendrocyte	GSE174332	0.9991	refs_with_A
+Oligodendrocyte	Oligodendrocyte	GSE180928.1	0.82	refs_with_A
+Oligodendrocyte	Oligodendrocyte	GSE211870	0.9996	refs_with_A
+Oligodendrocyte	Oligodendrocyte	GSE237718	0.9964	refs_with_A
+Oligodendrocyte	Oligodendrocyte	Ling-2024	0.9384	refs_with_A
+Oligodendrocyte	Oligodendrocyte	Mathys-2023	0.9983	refs_with_A
+PAX6	Chandelier	CMC	0.0	refs_with_A
+PAX6	Chandelier	Mathys-2023	0.0	refs_with_A
+PAX6	LAMP5	CMC	0.0219	refs_with_A
+PAX6	LAMP5	Mathys-2023	0.009	refs_with_A
+PAX6	PAX6	CMC	0.8906	refs_with_A
+PAX6	PAX6	Mathys-2023	0.9311	refs_with_A
+PAX6	PVALB	CMC	0.0	refs_with_A
+PAX6	PVALB	Mathys-2023	0.0	refs_with_A
+PAX6	SNCG	CMC	0.0031	refs_with_A
+PAX6	SNCG	Mathys-2023	0.0135	refs_with_A
+PAX6	SST	CMC	0.0094	refs_with_A
+PAX6	SST	Mathys-2023	0.0229	refs_with_A
+PAX6	VIP	CMC	0.075	refs_with_A
+PAX6	VIP	Mathys-2023	0.0226	refs_with_A
+PVALB	Chandelier	CMC	0.0115	refs_with_A
+PVALB	Chandelier	GSE144136	0.3794	refs_with_A
+PVALB	Chandelier	GSE174332	0.0014	refs_with_A
+PVALB	Chandelier	GSE180928.1	0.0	refs_with_A
+PVALB	Chandelier	Ling-2024	0.1587	refs_with_A
+PVALB	Chandelier	Mathys-2023	0.0	refs_with_A
+PVALB	LAMP5	CMC	0.0011	refs_with_A
+PVALB	LAMP5	GSE144136	0.0	refs_with_A
+PVALB	LAMP5	GSE174332	0.0	refs_with_A
+PVALB	LAMP5	GSE180928.1	0.0455	refs_with_A
+PVALB	LAMP5	Ling-2024	0.0003	refs_with_A
+PVALB	LAMP5	Mathys-2023	0.0005	refs_with_A
+PVALB	PAX6	CMC	0.0024	refs_with_A
+PVALB	PAX6	GSE144136	0.0	refs_with_A
+PVALB	PAX6	GSE174332	0.0	refs_with_A
+PVALB	PAX6	GSE180928.1	0.0795	refs_with_A
+PVALB	PAX6	Ling-2024	0.0	refs_with_A
+PVALB	PAX6	Mathys-2023	0.0003	refs_with_A
+PVALB	PVALB	CMC	0.8851	refs_with_A
+PVALB	PVALB	GSE144136	0.5088	refs_with_A
+PVALB	PVALB	GSE174332	0.9139	refs_with_A
+PVALB	PVALB	GSE180928.1	0.0455	refs_with_A
+PVALB	PVALB	Ling-2024	0.8073	refs_with_A
+PVALB	PVALB	Mathys-2023	0.9798	refs_with_A
+PVALB	SNCG	CMC	0.0014	refs_with_A
+PVALB	SNCG	GSE144136	0.0094	refs_with_A
+PVALB	SNCG	GSE174332	0.0014	refs_with_A
+PVALB	SNCG	GSE180928.1	0.0227	refs_with_A
+PVALB	SNCG	Ling-2024	0.0	refs_with_A
+PVALB	SNCG	Mathys-2023	0.0002	refs_with_A
+PVALB	SST	CMC	0.0851	refs_with_A
+PVALB	SST	GSE144136	0.0341	refs_with_A
+PVALB	SST	GSE174332	0.0827	refs_with_A
+PVALB	SST	GSE180928.1	0.0682	refs_with_A
+PVALB	SST	Ling-2024	0.0297	refs_with_A
+PVALB	SST	Mathys-2023	0.0157	refs_with_A
+PVALB	VIP	CMC	0.0109	refs_with_A
+PVALB	VIP	GSE144136	0.0141	refs_with_A
+PVALB	VIP	GSE174332	0.0	refs_with_A
+PVALB	VIP	GSE180928.1	0.0	refs_with_A
+PVALB	VIP	Ling-2024	0.0	refs_with_A
+PVALB	VIP	Mathys-2023	0.0	refs_with_A
+Pericyte	Endothelial	CMC	0.0	refs_with_A
+Pericyte	Endothelial	Mathys-2023	0.0192	refs_with_A
+Pericyte	Erythroid	CMC	0.0	refs_with_A
+Pericyte	Erythroid	Mathys-2023	0.0	refs_with_A
+Pericyte	Pericyte	CMC	0.7595	refs_with_A
+Pericyte	Pericyte	Mathys-2023	0.739	refs_with_A
+Pericyte	SMC	CMC	0.0	refs_with_A
+Pericyte	SMC	Mathys-2023	0.0142	refs_with_A
+Pericyte	VLMC	CMC	0.1842	refs_with_A
+Pericyte	VLMC	Mathys-2023	0.1756	refs_with_A
+SMC	Endothelial	CMC	0.0	refs_with_A
+SMC	Endothelial	Mathys-2023	0.0556	refs_with_A
+SMC	Erythroid	CMC	0.0	refs_with_A
+SMC	Erythroid	Mathys-2023	0.0	refs_with_A
+SMC	Pericyte	CMC	0.1667	refs_with_A
+SMC	Pericyte	Mathys-2023	0.0278	refs_with_A
+SMC	SMC	CMC	0.3333	refs_with_A
+SMC	SMC	Mathys-2023	0.9028	refs_with_A
+SMC	VLMC	CMC	0.1667	refs_with_A
+SMC	VLMC	Mathys-2023	0.0139	refs_with_A
+SNCG	Chandelier	CMC	0.0	refs_with_A
+SNCG	Chandelier	Ling-2024	0.0	refs_with_A
+SNCG	LAMP5	CMC	0.0517	refs_with_A
+SNCG	LAMP5	Ling-2024	0.0035	refs_with_A
+SNCG	PAX6	CMC	0.0606	refs_with_A
+SNCG	PAX6	Ling-2024	0.1654	refs_with_A
+SNCG	PVALB	CMC	0.0	refs_with_A
+SNCG	PVALB	Ling-2024	0.0	refs_with_A
+SNCG	SNCG	CMC	0.8191	refs_with_A
+SNCG	SNCG	Ling-2024	0.7613	refs_with_A
+SNCG	SST	CMC	0.0013	refs_with_A
+SNCG	SST	Ling-2024	0.0093	refs_with_A
+SNCG	VIP	CMC	0.0673	refs_with_A
+SNCG	VIP	Ling-2024	0.0594	refs_with_A
+SST	Chandelier	CMC	0.0	refs_with_A
+SST	Chandelier	GSE144136	0.0	refs_with_A
+SST	Chandelier	GSE174332	0.0	refs_with_A
+SST	Chandelier	GSE180928.1	0.0	refs_with_A
+SST	Chandelier	Ling-2024	0.0	refs_with_A
+SST	Chandelier	Mathys-2023	0.0	refs_with_A
+SST	LAMP5	CMC	0.0077	refs_with_A
+SST	LAMP5	GSE144136	0.126	refs_with_A
+SST	LAMP5	GSE174332	0.0	refs_with_A
+SST	LAMP5	GSE180928.1	0.0	refs_with_A
+SST	LAMP5	Ling-2024	0.0	refs_with_A
+SST	LAMP5	Mathys-2023	0.0004	refs_with_A
+SST	PAX6	CMC	0.0071	refs_with_A
+SST	PAX6	GSE144136	0.1184	refs_with_A
+SST	PAX6	GSE174332	0.0	refs_with_A
+SST	PAX6	GSE180928.1	0.0	refs_with_A
+SST	PAX6	Ling-2024	0.0	refs_with_A
+SST	PAX6	Mathys-2023	0.0717	refs_with_A
+SST	PVALB	CMC	0.035	refs_with_A
+SST	PVALB	GSE144136	0.0254	refs_with_A
+SST	PVALB	GSE174332	0.018	refs_with_A
+SST	PVALB	GSE180928.1	0.0	refs_with_A
+SST	PVALB	Ling-2024	0.0487	refs_with_A
+SST	PVALB	Mathys-2023	0.0012	refs_with_A
+SST	SNCG	CMC	0.0005	refs_with_A
+SST	SNCG	GSE144136	0.0786	refs_with_A
+SST	SNCG	GSE174332	0.0005	refs_with_A
+SST	SNCG	GSE180928.1	0.0455	refs_with_A
+SST	SNCG	Ling-2024	0.0001	refs_with_A
+SST	SNCG	Mathys-2023	0.0258	refs_with_A
+SST	SST	CMC	0.9442	refs_with_A
+SST	SST	GSE144136	0.59	refs_with_A
+SST	SST	GSE174332	0.981	refs_with_A
+SST	SST	GSE180928.1	0.8636	refs_with_A
+SST	SST	Ling-2024	0.9495	refs_with_A
+SST	SST	Mathys-2023	0.8893	refs_with_A
+SST	VIP	CMC	0.0005	refs_with_A
+SST	VIP	GSE144136	0.0145	refs_with_A
+SST	VIP	GSE174332	0.0	refs_with_A
+SST	VIP	GSE180928.1	0.0	refs_with_A
+SST	VIP	Ling-2024	0.0001	refs_with_A
+SST	VIP	Mathys-2023	0.0111	refs_with_A
+T Cell	B Cell	GSE174332	0.0	refs_with_A
+T Cell	B Cell	Mathys-2023	0.0204	refs_with_A
+T Cell	Macrophage	GSE174332	0.0	refs_with_A
+T Cell	Macrophage	Mathys-2023	0.0102	refs_with_A
+T Cell	Microglia	GSE174332	0.0	refs_with_A
+T Cell	Microglia	Mathys-2023	0.0102	refs_with_A
+T Cell	Myeloid	GSE174332	0.0	refs_with_A
+T Cell	Myeloid	Mathys-2023	0.0476	refs_with_A
+T Cell	T Cell	GSE174332	1.0	refs_with_A
+T Cell	T Cell	Mathys-2023	0.9116	refs_with_A
+VIP	Chandelier	CMC	0.0	refs_with_A
+VIP	Chandelier	GSE144136	0.0	refs_with_A
+VIP	Chandelier	GSE174332	0.0	refs_with_A
+VIP	Chandelier	Ling-2024	0.0002	refs_with_A
+VIP	Chandelier	Mathys-2023	0.0	refs_with_A
+VIP	LAMP5	CMC	0.0257	refs_with_A
+VIP	LAMP5	GSE144136	0.0019	refs_with_A
+VIP	LAMP5	GSE174332	0.0	refs_with_A
+VIP	LAMP5	Ling-2024	0.0	refs_with_A
+VIP	LAMP5	Mathys-2023	0.0007	refs_with_A
+VIP	PAX6	CMC	0.0216	refs_with_A
+VIP	PAX6	GSE144136	0.0415	refs_with_A
+VIP	PAX6	GSE174332	0.0	refs_with_A
+VIP	PAX6	Ling-2024	0.0014	refs_with_A
+VIP	PAX6	Mathys-2023	0.0055	refs_with_A
+VIP	PVALB	CMC	0.0094	refs_with_A
+VIP	PVALB	GSE144136	0.0	refs_with_A
+VIP	PVALB	GSE174332	0.0	refs_with_A
+VIP	PVALB	Ling-2024	0.0	refs_with_A
+VIP	PVALB	Mathys-2023	0.0	refs_with_A
+VIP	SNCG	CMC	0.0418	refs_with_A
+VIP	SNCG	GSE144136	0.0923	refs_with_A
+VIP	SNCG	GSE174332	0.0056	refs_with_A
+VIP	SNCG	Ling-2024	0.029	refs_with_A
+VIP	SNCG	Mathys-2023	0.0342	refs_with_A
+VIP	SST	CMC	0.0135	refs_with_A
+VIP	SST	GSE144136	0.0125	refs_with_A
+VIP	SST	GSE174332	0.0	refs_with_A
+VIP	SST	Ling-2024	0.0029	refs_with_A
+VIP	SST	Mathys-2023	0.0089	refs_with_A
+VIP	VIP	CMC	0.8836	refs_with_A
+VIP	VIP	GSE144136	0.8069	refs_with_A
+VIP	VIP	GSE174332	0.9944	refs_with_A
+VIP	VIP	Ling-2024	0.9613	refs_with_A
+VIP	VIP	Mathys-2023	0.9465	refs_with_A
+VLMC	Endothelial	CMC	0.0182	refs_with_A
+VLMC	Erythroid	CMC	0.0	refs_with_A
+VLMC	Pericyte	CMC	0.0	refs_with_A
+VLMC	SMC	CMC	0.0	refs_with_A
+VLMC	VLMC	CMC	0.6861	refs_with_A
+Chandelier	Chandelier	CMC	0.0	refs_without_A
+Chandelier	Chandelier	GSE174332	0.0	refs_without_A
+Chandelier	Chandelier	Mathys-2023	0.0	refs_without_A
+Chandelier	LAMP5	CMC	0.0256	refs_without_A
+Chandelier	LAMP5	GSE174332	0.0	refs_without_A
+Chandelier	LAMP5	Mathys-2023	0.0108	refs_without_A
+Chandelier	PAX6	CMC	0.0	refs_without_A
+Chandelier	PAX6	GSE174332	0.0	refs_without_A
+Chandelier	PAX6	Mathys-2023	0.0	refs_without_A
+Chandelier	PVALB	CMC	0.9744	refs_without_A
+Chandelier	PVALB	GSE174332	1.0	refs_without_A
+Chandelier	PVALB	Mathys-2023	0.9758	refs_without_A
+Chandelier	SNCG	CMC	0.0	refs_without_A
+Chandelier	SNCG	GSE174332	0.0	refs_without_A
+Chandelier	SNCG	Mathys-2023	0.0	refs_without_A
+Chandelier	SST	CMC	0.0	refs_without_A
+Chandelier	SST	GSE174332	0.0	refs_without_A
+Chandelier	SST	Mathys-2023	0.0134	refs_without_A
+Chandelier	VIP	CMC	0.0	refs_without_A
+Chandelier	VIP	GSE174332	0.0	refs_without_A
+Chandelier	VIP	Mathys-2023	0.0	refs_without_A
+PAX6	Chandelier	CMC	0.0	refs_without_A
+PAX6	Chandelier	Mathys-2023	0.0	refs_without_A
+PAX6	LAMP5	CMC	0.0312	refs_without_A
+PAX6	LAMP5	Mathys-2023	0.0	refs_without_A
+PAX6	PAX6	CMC	0.0	refs_without_A
+PAX6	PAX6	Mathys-2023	0.0	refs_without_A
+PAX6	PVALB	CMC	0.0	refs_without_A
+PAX6	PVALB	Mathys-2023	0.0	refs_without_A
+PAX6	SNCG	CMC	0.9375	refs_without_A
+PAX6	SNCG	Mathys-2023	0.9808	refs_without_A
+PAX6	SST	CMC	0.0	refs_without_A
+PAX6	SST	Mathys-2023	0.0096	refs_without_A
+PAX6	VIP	CMC	0.0312	refs_without_A
+PAX6	VIP	Mathys-2023	0.0096	refs_without_A
+Pericyte	Endothelial	CMC	0.0	refs_without_A
+Pericyte	Endothelial	Mathys-2023	0.0385	refs_without_A
+Pericyte	Erythroid	CMC	0.0	refs_without_A
+Pericyte	Erythroid	Mathys-2023	0.0	refs_without_A
+Pericyte	Pericyte	CMC	0.0	refs_without_A
+Pericyte	Pericyte	Mathys-2023	0.0	refs_without_A
+Pericyte	SMC	CMC	0.0	refs_without_A
+Pericyte	SMC	Mathys-2023	0.0	refs_without_A
+Pericyte	VLMC	CMC	0.9155	refs_without_A
+Pericyte	VLMC	Mathys-2023	0.8811	refs_without_A
+SMC	Endothelial	CMC	0.0	refs_without_A
+SMC	Endothelial	Mathys-2023	0.1497	refs_without_A
+SMC	Erythroid	CMC	0.0	refs_without_A
+SMC	Erythroid	Mathys-2023	0.0	refs_without_A
+SMC	Pericyte	CMC	0.037	refs_without_A
+SMC	Pericyte	Mathys-2023	0.0494	refs_without_A
+SMC	SMC	CMC	0.0	refs_without_A
+SMC	SMC	Mathys-2023	0.0	refs_without_A
+SMC	VLMC	CMC	0.5556	refs_without_A
+SMC	VLMC	Mathys-2023	0.6451	refs_without_A
+SNCG	Chandelier	CMC	0.0	refs_without_A
+SNCG	Chandelier	Ling-2024	0.0	refs_without_A
+SNCG	LAMP5	CMC	0.071	refs_without_A
+SNCG	LAMP5	Ling-2024	0.0059	refs_without_A
+SNCG	PAX6	CMC	0.071	refs_without_A
+SNCG	PAX6	Ling-2024	0.1607	refs_without_A
+SNCG	PVALB	CMC	0.0	refs_without_A
+SNCG	PVALB	Ling-2024	0.0	refs_without_A
+SNCG	SNCG	CMC	0.0	refs_without_A
+SNCG	SNCG	Ling-2024	0.0	refs_without_A
+SNCG	SST	CMC	0.0	refs_without_A
+SNCG	SST	Ling-2024	0.0	refs_without_A
+SNCG	VIP	CMC	0.8579	refs_without_A
+SNCG	VIP	Ling-2024	0.8335	refs_without_A
+T Cell	B Cell	GSE174332	0.0	refs_without_A
+T Cell	B Cell	Mathys-2023	0.0	refs_without_A
+T Cell	Macrophage	GSE174332	0.0	refs_without_A
+T Cell	Macrophage	Mathys-2023	0.0	refs_without_A
+T Cell	Microglia	GSE174332	0.6667	refs_without_A
+T Cell	Microglia	Mathys-2023	0.6931	refs_without_A
+T Cell	Myeloid	GSE174332	0.0	refs_without_A
+T Cell	Myeloid	Mathys-2023	0.0	refs_without_A
+T Cell	T Cell	GSE174332	0.0	refs_without_A
+T Cell	T Cell	Mathys-2023	0.0	refs_without_A

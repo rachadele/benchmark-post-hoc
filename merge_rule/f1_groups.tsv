@@ -1,0 +1,212 @@
+group	f1	f1_sd_across_studies	n_studies	author_cells	setting
+Astrocyte	0.9602	0.0699	9	8179	deployed
+Astrocyte + OPC	0.9575	0.0778	9	12047	deployed
+Astrocyte + Oligodendrocyte	0.968	0.06	9	30793	deployed
+B Cell + Microglia	0.7394	0.1956	9	3114	deployed
+B Cell + T Cell	0.9673	0.0462	2	63	deployed
+Chandelier	0.9806	0.0207	3	343	deployed
+Chandelier + LAMP5	0.9041	0.0844	4	2354	deployed
+Chandelier + PAX6	0.9393	0.0527	3	504	deployed
+Chandelier + PVALB	0.8333	0.2871	6	3229	deployed
+Chandelier + SNCG	0.8335	0.1365	4	749	deployed
+Chandelier + SST	0.8584	0.1415	6	2238	deployed
+Chandelier + VIP	0.91	0.0817	5	2895	deployed
+Endothelial	0.6574	0.3896	7	668	deployed
+Endothelial + Erythroid	0.6829	0.3911	7	668	deployed
+Endothelial + Pericyte	0.646	0.3476	7	812	deployed
+Endothelial + Pericyte + SMC + VLMC	0.8208	0.3429	7	898	deployed
+Endothelial + SMC	0.6873	0.3623	7	710	deployed
+Endothelial + VLMC	0.7186	0.3548	7	712	deployed
+Erythroid + Pericyte	0.4673	0.0083	2	144	deployed
+Erythroid + SMC	0.6065	0.3863	2	42	deployed
+Erythroid + VLMC	0.9245		1	44	deployed
+L2/3-6 IT	0.9892	0.0092	6	29628	deployed
+L2/3-6 IT + L5 ET	0.9872	0.0125	6	29747	deployed
+L2/3-6 IT + L5/6 NP	0.9894	0.0092	6	30158	deployed
+L2/3-6 IT + L6 CT	0.9795	0.0162	6	30434	deployed
+L2/3-6 IT + L6b	0.9796	0.0153	6	30599	deployed
+L5 ET	0.8702	0.1952	4	119	deployed
+L5 ET + L5/6 NP	0.9607	0.0436	4	649	deployed
+L5 ET + L6 CT	0.8373	0.1519	4	925	deployed
+L5 ET + L6b	0.778	0.2013	5	1090	deployed
+L5/6 NP	0.9595	0.033	3	530	deployed
+L5/6 NP + L6 CT	0.9064	0.1126	3	1336	deployed
+L5/6 NP + L6b	0.7163	0.3363	5	1501	deployed
+L6 CT	0.8673	0.175	3	806	deployed
+L6 CT + L6b	0.8249	0.3681	5	1777	deployed
+L6b	0.6999	0.3302	5	971	deployed
+LAMP5	0.9058	0.0227	3	2011	deployed
+LAMP5 + PAX6	0.9151	0.0355	3	2172	deployed
+LAMP5 + PVALB	0.7343	0.2931	6	4897	deployed
+LAMP5 + SNCG	0.9282	0.0329	3	2417	deployed
+LAMP5 + SST	0.9069	0.0569	6	3906	deployed
+LAMP5 + VIP	0.9287	0.068	5	4563	deployed
+Macrophage + Microglia	0.7384	0.1968	9	3114	deployed
+Macrophage + Myeloid + B Cell + T Cell	0.9898	0.0144	2	63	deployed
+Macrophage + T Cell	0.9571	0.0606	2	63	deployed
+Microglia	0.7394	0.1957	9	3114	deployed
+Microglia + Myeloid	0.7394	0.1956	9	3114	deployed
+Microglia + T Cell	0.7399	0.1961	9	3177	deployed
+Myeloid + T Cell	0.9796	0.0289	2	63	deployed
+OPC	0.9439	0.1106	8	3868	deployed
+OPC + Oligodendrocyte	0.9644	0.067	9	26482	deployed
+Oligodendrocyte	0.9626	0.0694	9	22614	deployed
+PAX6	0.8675	0.0101	2	161	deployed
+PAX6 + PVALB	0.7156	0.2936	6	3047	deployed
+PAX6 + SNCG	0.8125	0.0277	3	567	deployed
+PAX6 + SST	0.8913	0.0803	6	2056	deployed
+PAX6 + VIP	0.9235	0.0524	5	2713	deployed
+PVALB	0.7422	0.2917	6	2886	deployed
+PVALB + SNCG	0.7166	0.2832	6	3292	deployed
+PVALB + SST	0.8621	0.1705	6	4781	deployed
+PVALB + VIP	0.8077	0.2798	6	5438	deployed
+Pericyte	0.4673	0.0083	2	144	deployed
+Pericyte + SMC	0.5496	0.1145	2	186	deployed
+Pericyte + VLMC	0.9786	0.0241	2	188	deployed
+SMC	0.6065	0.3863	2	42	deployed
+SMC + VLMC	0.8971	0.0247	2	86	deployed
+SNCG	0.7826	0.0009	2	406	deployed
+SNCG + SST	0.8499	0.1087	6	2301	deployed
+SNCG + VIP	0.9384	0.0451	5	2958	deployed
+SST	0.8841	0.1127	6	1895	deployed
+SST + VIP	0.9281	0.0501	6	4447	deployed
+T Cell	0.9571	0.0606	2	63	deployed
+VIP	0.9377	0.0592	5	2552	deployed
+VLMC	0.9245		1	44	deployed
+Astrocyte	0.9378	0.0744	9	89969	all_refs
+Astrocyte + OPC	0.9378	0.0854	9	132517	all_refs
+Astrocyte + Oligodendrocyte	0.9551	0.071	9	338723	all_refs
+B Cell + Microglia	0.8847	0.0734	9	34254	all_refs
+B Cell + T Cell	0.1759	0.0084	2	693	all_refs
+Chandelier	0.8845	0.0223	3	3773	all_refs
+Chandelier + LAMP5	0.8679	0.059	4	25894	all_refs
+Chandelier + PAX6	0.8491	0.0531	3	5544	all_refs
+Chandelier + PVALB	0.7914	0.3704	6	35519	all_refs
+Chandelier + SNCG	0.7349	0.139	4	8239	all_refs
+Chandelier + SST	0.8397	0.1313	6	24618	all_refs
+Chandelier + VIP	0.8957	0.0661	5	31845	all_refs
+Endothelial	0.6712	0.3594	7	7348	all_refs
+Endothelial + Erythroid	0.6767	0.3595	7	7348	all_refs
+Endothelial + Pericyte	0.6007	0.3107	7	8932	all_refs
+Endothelial + Pericyte + SMC + VLMC	0.767	0.3383	7	9878	all_refs
+Endothelial + SMC	0.6474	0.3302	7	7810	all_refs
+Endothelial + VLMC	0.7152	0.3233	7	7832	all_refs
+Erythroid + Pericyte	0.2065	0.0053	2	1584	all_refs
+Erythroid + SMC	0.1128	0.0738	2	462	all_refs
+Erythroid + VLMC	0.6196		1	484	all_refs
+L2/3-6 IT	0.9808	0.0111	6	325908	all_refs
+L2/3-6 IT + L5 ET	0.9797	0.0128	6	327217	all_refs
+L2/3-6 IT + L5/6 NP	0.981	0.0112	6	331738	all_refs
+L2/3-6 IT + L6 CT	0.9712	0.0156	6	334774	all_refs
+L2/3-6 IT + L6b	0.9746	0.0118	6	336589	all_refs
+L5 ET	0.8552	0.2004	4	1309	all_refs
+L5 ET + L5/6 NP	0.9619	0.0376	4	7139	all_refs
+L5 ET + L6 CT	0.8212	0.1457	4	10175	all_refs
+L5 ET + L6b	0.7164	0.2797	5	11990	all_refs
+L5/6 NP	0.9636	0.0332	3	5830	all_refs
+L5/6 NP + L6 CT	0.9019	0.0986	3	14696	all_refs
+L5/6 NP + L6b	0.6976	0.3482	5	16511	all_refs
+L6 CT	0.8518	0.1612	3	8866	all_refs
+L6 CT + L6b	0.8278	0.3332	5	19547	all_refs
+L6b	0.6765	0.3364	5	10681	all_refs
+LAMP5	0.8893	0.0248	3	22121	all_refs
+LAMP5 + PAX6	0.8961	0.03	3	23892	all_refs
+LAMP5 + PVALB	0.7071	0.3401	6	53867	all_refs
+LAMP5 + SNCG	0.9046	0.0341	3	26587	all_refs
+LAMP5 + SST	0.8868	0.0667	6	42966	all_refs
+LAMP5 + VIP	0.9249	0.0602	5	50193	all_refs
+Macrophage + Microglia	0.8846	0.0737	9	34254	all_refs
+Macrophage + Myeloid + B Cell + T Cell	0.1809	0.0013	2	693	all_refs
+Macrophage + T Cell	0.175	0.0097	2	693	all_refs
+Microglia	0.8847	0.0734	9	34254	all_refs
+Microglia + Myeloid	0.8847	0.0734	9	34254	all_refs
+Microglia + T Cell	0.8858	0.0744	9	34947	all_refs
+Myeloid + T Cell	0.1781	0.0052	2	693	all_refs
+OPC	0.9092	0.1619	8	42548	all_refs
+OPC + Oligodendrocyte	0.9476	0.0881	9	291302	all_refs
+Oligodendrocyte	0.9469	0.0863	9	248754	all_refs
+PAX6	0.7705	0.0486	2	1771	all_refs
+PAX6 + PVALB	0.693	0.3233	6	33517	all_refs
+PAX6 + SNCG	0.7581	0.0231	3	6237	all_refs
+PAX6 + SST	0.8732	0.0813	6	22616	all_refs
+PAX6 + VIP	0.9154	0.0493	5	29843	all_refs
+PVALB	0.7077	0.3568	6	31746	all_refs
+PVALB + SNCG	0.6793	0.3358	6	36212	all_refs
+PVALB + SST	0.8434	0.193	6	52591	all_refs
+PVALB + VIP	0.7683	0.3576	6	59818	all_refs
+Pericyte	0.2065	0.0053	2	1584	all_refs
+Pericyte + SMC	0.2069	0.0025	2	2046	all_refs
+Pericyte + VLMC	0.8557	0.0362	2	2068	all_refs
+SMC	0.1128	0.0738	2	462	all_refs
+SMC + VLMC	0.6479	0.0432	2	946	all_refs
+SNCG	0.6742	0.0274	2	4466	all_refs
+SNCG + SST	0.8413	0.1036	6	25311	all_refs
+SNCG + VIP	0.9304	0.0465	5	32538	all_refs
+SST	0.87	0.1107	6	20845	all_refs
+SST + VIP	0.9138	0.05	6	48917	all_refs
+T Cell	0.174	0.011	2	693	all_refs
+VIP	0.9289	0.0541	5	28072	all_refs
+VLMC	0.6196		1	484	all_refs
+Astrocyte	0.9378	0.0744	9	89969	all_refs_with_type
+Astrocyte + OPC	0.9378	0.0854	9	132517	all_refs_with_type
+Astrocyte + Oligodendrocyte	0.9551	0.071	9	338723	all_refs_with_type
+Chandelier	0.973	0.0245	3	3430	all_refs_with_type
+Chandelier + LAMP5	0.8927	0.0942	4	23540	all_refs_with_type
+Chandelier + PAX6	0.9274	0.064	3	4536	all_refs_with_type
+Chandelier + PVALB	0.7912	0.3685	6	32290	all_refs_with_type
+Chandelier + SNCG	0.8084	0.1529	4	7490	all_refs_with_type
+Chandelier + SST	0.8461	0.1382	6	22380	all_refs_with_type
+Chandelier + VIP	0.9036	0.078	5	28950	all_refs_with_type
+Endothelial	0.6712	0.3594	7	7348	all_refs_with_type
+Endothelial + Pericyte	0.6915	0.3494	7	2436	all_refs_with_type
+Endothelial + Pericyte + SMC + VLMC	0.8193	0.3429	7	1796	all_refs_with_type
+Endothelial + SMC	0.6823	0.3594	7	1420	all_refs_with_type
+Endothelial + VLMC	0.7152	0.3233	7	7832	all_refs_with_type
+L2/3-6 IT	0.9808	0.0111	6	325908	all_refs_with_type
+L2/3-6 IT + L5 ET	0.9797	0.0128	6	327217	all_refs_with_type
+L2/3-6 IT + L5/6 NP	0.981	0.0112	6	331738	all_refs_with_type
+L2/3-6 IT + L6 CT	0.9712	0.0156	6	334774	all_refs_with_type
+L2/3-6 IT + L6b	0.9746	0.0118	6	336589	all_refs_with_type
+L5 ET	0.8552	0.2004	4	1309	all_refs_with_type
+L5 ET + L5/6 NP	0.9619	0.0376	4	7139	all_refs_with_type
+L5 ET + L6 CT	0.8212	0.1457	4	10175	all_refs_with_type
+L5 ET + L6b	0.7164	0.2797	5	11990	all_refs_with_type
+L5/6 NP	0.9636	0.0332	3	5830	all_refs_with_type
+L5/6 NP + L6 CT	0.9019	0.0986	3	14696	all_refs_with_type
+L5/6 NP + L6b	0.6976	0.3482	5	16511	all_refs_with_type
+L6 CT	0.8518	0.1612	3	8866	all_refs_with_type
+L6 CT + L6b	0.8278	0.3332	5	19547	all_refs_with_type
+L6b	0.6765	0.3364	5	10681	all_refs_with_type
+LAMP5	0.8893	0.0248	3	22121	all_refs_with_type
+LAMP5 + PAX6	0.9003	0.0286	3	21720	all_refs_with_type
+LAMP5 + PVALB	0.7071	0.3401	6	53867	all_refs_with_type
+LAMP5 + SNCG	0.9164	0.0291	3	24170	all_refs_with_type
+LAMP5 + SST	0.8868	0.0667	6	42966	all_refs_with_type
+LAMP5 + VIP	0.9249	0.0602	5	50193	all_refs_with_type
+Microglia	0.8847	0.0734	9	34254	all_refs_with_type
+Microglia + T Cell	0.6554	0.2247	9	6354	all_refs_with_type
+OPC	0.9092	0.1619	8	42548	all_refs_with_type
+OPC + Oligodendrocyte	0.9476	0.0881	9	291302	all_refs_with_type
+Oligodendrocyte	0.9469	0.0863	9	248754	all_refs_with_type
+PAX6	0.8475	0.0535	2	1610	all_refs_with_type
+PAX6 + PVALB	0.695	0.3198	6	30470	all_refs_with_type
+PAX6 + SNCG	0.7853	0.0118	3	5103	all_refs_with_type
+PAX6 + SST	0.8826	0.0834	6	20560	all_refs_with_type
+PAX6 + VIP	0.9177	0.0487	5	27130	all_refs_with_type
+PVALB	0.7077	0.3568	6	31746	all_refs_with_type
+PVALB + SNCG	0.6763	0.3398	6	32920	all_refs_with_type
+PVALB + SST	0.8434	0.193	6	52591	all_refs_with_type
+PVALB + VIP	0.7683	0.3576	6	59818	all_refs_with_type
+Pericyte	0.7571	0.0194	2	432	all_refs_with_type
+Pericyte + SMC	0.7582	0.0552	2	372	all_refs_with_type
+Pericyte + VLMC	0.8732	0.0583	2	564	all_refs_with_type
+SMC	0.6204	0.4059	2	84	all_refs_with_type
+SMC + VLMC	0.9195	0.0172	2	172	all_refs_with_type
+SNCG	0.7416	0.0302	2	4060	all_refs_with_type
+SNCG + SST	0.8458	0.1017	6	23010	all_refs_with_type
+SNCG + VIP	0.9296	0.0468	5	29580	all_refs_with_type
+SST	0.87	0.1107	6	20845	all_refs_with_type
+SST + VIP	0.9138	0.05	6	48917	all_refs_with_type
+T Cell	0.9571	0.0606	2	126	all_refs_with_type
+VIP	0.9289	0.0541	5	28072	all_refs_with_type
+VLMC	0.6196		1	484	all_refs_with_type

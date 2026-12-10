@@ -1,0 +1,15 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/build_counts.py",
+ "script_sha256": "4a8af4dc4ce90e75ef4ede7f371f3978619e0ad167291aa2574de34b06c82a8c",
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; relabel predictions for GSE144136, GSE174332, GSE180928.1, knn-and-ma-et-al for the other six studies",
+ "started": "2026-12-10T10:57:45-07:00",
+ "finished": "2026-12-10T11:14:54-07:00",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/relabel_rescore_2026-11-20/regenerated/fig3_figS3/unknown_fraction_counts_relabel.tsv.gz": "7a65172c028d6a7d86fc532af1d01d61382dd97fd2276ae8f6c3c5eafd0d43a7"
+ },
+ "n_files": 10021,
+ "n_files_sha_ok": 10021,
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c"
+ }
+}

@@ -1,0 +1,13 @@
+version	merged_groups	max_residual_confusion_all_refs	max_residual_pair	n_de_types	gemma_failed_subsets	thin_de_types_median_lt10_cells	matches_existing_run	de_reruns_needed
+v2.2.0 plain subclass	-	0.7024	Pericyte / VLMC (2 studies)	21	10	5	v2.2.0 plain subclass (21)	none
+today (subclassvasc)	Endothelial + Pericyte + SMC + VLMC	0.5572	Microglia / T Cell (9 studies)	18	10	2	subclassvasc (18)	none
+pericyte + VLMC only	Pericyte + VLMC	0.5572	Microglia / T Cell (9 studies)	20	10	4	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule all >= 15%	L6 CT + L6b; Pericyte + SMC + VLMC; Microglia + T Cell	0.1467	L2/3-6 IT / L6b (6 studies)	17	10	2	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule all >= 25%	Pericyte + SMC + VLMC; Microglia + T Cell	0.1576	L6 CT / L6b (5 studies)	18	10	2	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule all >= 35%	Pericyte + SMC + VLMC; Microglia + T Cell	0.1576	L6 CT / L6b (5 studies)	18	10	2	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule with >= 15%	L6 CT + L6b; Pericyte + VLMC	0.5572	Microglia / T Cell (9 studies)	19	10	4	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule with >= 25%	-	0.7024	Pericyte / VLMC (2 studies)	21	10	5	v2.2.0 plain subclass (21)	none
+rule with >= 35%	-	0.7024	Pericyte / VLMC (2 studies)	21	10	5	v2.2.0 plain subclass (21)	none
+rule dep >= 15%	Pericyte + VLMC	0.5572	Microglia / T Cell (9 studies)	20	10	4	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule dep >= 25%	Pericyte + VLMC	0.5572	Microglia / T Cell (9 studies)	20	10	4	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
+rule dep >= 35%	Pericyte + VLMC	0.5572	Microglia / T Cell (9 studies)	20	10	4	none	psychENCODE-reanalysis 10-cohort DE with this label map (pipeline and author arms); Gemma subclassvasc CTA + DEA
