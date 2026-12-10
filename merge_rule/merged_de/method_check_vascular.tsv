@@ -1,0 +1,17 @@
+side	contrast	genes_mine	genes_run	genes_shared	spearman_t
+pipeline	Disorder_Schizophrenia_vs_Control	19531	19577	19531	0.98945
+pipeline	Disorder_Bipolar.Disorder_vs_Control	19531	19577	19531	0.99607
+pipeline	Disorder_ASD_vs_Control	19531	19577	19531	0.98829
+pipeline	Disorder_MDD_vs_Control	19531	19577	19531	0.97804
+pipeline	Disorder_PTSD_vs_Control	19531	19577	19531	0.95212
+pipeline	Disorder_Williams.Syndrome_vs_Control	19531	19577	19531	0.99756
+pipeline	Age_death	19531	19577	19531	0.99901
+pipeline	Biological_Sex_male_vs_female	19531	19577	19531	0.98674
+author	Disorder_Schizophrenia_vs_Control	19464	19464	19464	1.00000
+author	Disorder_Bipolar.Disorder_vs_Control	19464	19464	19464	1.00000
+author	Disorder_ASD_vs_Control	19464	19464	19464	1.00000
+author	Disorder_MDD_vs_Control	19464	19464	19464	1.00000
+author	Disorder_PTSD_vs_Control	19464	19464	19464	1.00000
+author	Disorder_Williams.Syndrome_vs_Control	19464	19464	19464	1.00000
+author	Age_death	19464	19464	19464	1.00000
+author	Biological_Sex_male_vs_female	19464	19464	19464	1.00000

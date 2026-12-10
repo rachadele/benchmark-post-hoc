@@ -1,0 +1,309 @@
+#!/usr/bin/env python3
+"""v7 (Rachel, 2026-12-10, unattended task, with changes relayed by manuscript-server): copied from ../v6.
+
+Panel D is now agreement with the PUBLISHED PsychENCODE DE tables (Emani et al., source_data/DEGs; Schizophrenia,
+Bipolar, ASD, Aging), read from ../../merged_de/published_agreement.tsv (published_agreement.py; statistic and gene
+matching as Figure S10, compare_de_results.py). Dots: each type's own pooled 10-cohort DE against its author types'
+published tables; black bar: the merged pooled DE (summed pseudobulks, merged_de.py) against an equal-weight Stouffer
+combination of all members' published Wald z (a derived reference). Both use the contrasts where every member has a
+published table; rows where a member has none get no bar, rows where no member has one are blank.
+The four-way vascular row of v6 is removed (its numbers stay in the tables). Panel C is unchanged (matched cohort
+pairs); panel_c_values.tsv adds the all-pairs values from ../../de_reproducibility/reproducibility_by_type.tsv.
+
+v5: panel C, DE reproducibility between cohort pairs. v4: family names beside the sidebar. v3: sidebar by family.
+Reads cached tables only. Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I fig_noise_floor_family_v7.py
+"""
+import datetime as dt
+import hashlib
+import importlib.util
+import json
+import os
+
+import matplotlib.transforms as mtransforms
+import numpy as np
+from matplotlib.patches import Rectangle
+import pandas as pd
+
+V7 = os.path.dirname(os.path.abspath(__file__))
+HERE = os.path.dirname(V7)  # noise_floor_family: cached tables
+MR = os.path.dirname(HERE)  # merge_rule
+DR = os.path.join(MR, "de_reproducibility")
+PE = "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis"
+PUBT = os.path.join(MR, "merged_de", "published_agreement.tsv")
+REPRO_ALL = os.path.join(DR, "reproducibility_by_type.tsv")
+
+_spec = importlib.util.spec_from_file_location("nff", f"{HERE}/noise_floor_family.py")
+nff = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(nff)
+fs, plt, Line2D = nff.fs, nff.plt, nff.Line2D
+FAMPAL, FAMSHORT, FALLBACK, FLOOR, LINE, short = nff.FAMPAL, nff.FAMSHORT, nff.FALLBACK, nff.FLOOR, nff.LINE, nff.short
+
+
+def sha(p):
+    return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+
+def label_blocks(fig, ax, tr, blocks, x_strip=0.012, w_strip=0.018):
+    """As v4/v5: write each family name beside its sidebar block; assert no overlap with tick labels or clipping."""
+    fig.canvas.draw()
+    r = fig.canvas.get_renderer()
+    ticks = [t.get_window_extent(r) for t in ax.get_yticklabels() if t.get_text()]
+    fbox = fig.bbox
+    placed = []
+    for name, lo, hi in blocks:
+        ylo, yhi = tr.transform((0, lo - 0.42))[1], tr.transform((0, hi + 0.42))[1]
+        t = fig.text(x_strip + w_strip + 0.006, (lo + hi) / 2, name, transform=tr, rotation=90, ha="left",
+                     va="center", color="#333333")
+        bb = t.get_window_extent(r)
+        if bb.height > (yhi - ylo) or any(bb.overlaps(k) for k in ticks):
+            t.remove()
+            t = fig.text(x_strip, lo - 0.5, name, transform=tr, ha="left", va="top", color="#333333")
+            bb = t.get_window_extent(r)
+        assert not any(bb.overlaps(k) for k in ticks), f"family label {name} overlaps a tick label"
+        assert not any(bb.overlaps(p) for p in placed), f"family label {name} overlaps another family label"
+        assert bb.x0 >= fbox.x0 and bb.x1 <= fbox.x1 and bb.y0 >= fbox.y0 and bb.y1 <= fbox.y1, f"{name} clipped"
+        placed.append(bb)
+    return placed
+
+
+def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt):
+    out, capf = f"{V7}/fig_noise_floor_family.png", f"{V7}/fig_noise_floor_family.md"
+    show = cand[(cand.s >= 0.5 * X99) | cand.above_floor_2plus].copy()
+    famorder = [f for f in FAMSHORT if f in set(show.family_A)]
+    f1d = f1g[f1g.setting == "deployed"].set_index("group").f1
+    # row 0 is at the bottom: first family on top, highest confusion on top
+    show = pd.concat([show[show.family_A == f].sort_values("s") for f in famorder[::-1]]).reset_index(drop=True)
+    show["four"] = False
+    pairs = show[~show.four]
+    types = []
+    for f in famorder:
+        for r in pairs[pairs.family_A == f].sort_values("s", ascending=False).itertuples():
+            for t, v in ((r.A, r.f1_A), (r.B, r.f1_B)):
+                if pd.notna(v) and t not in types:
+                    types.append(t)
+    tcol = {t: (FALLBACK[t], "fallback") if t in FALLBACK else (fs.color(t, "class"), "palette") for t in types}
+    for f in famorder:
+        cs = [tcol[t][0] for t in types if t in set(pairs[pairs.family_A == f][["A", "B"]].values.ravel())]
+        assert len(cs) == len(set(cs)), f"repeated colour within {f}"
+
+    def members(r):
+        return [r.A, r.B]
+
+    def rowlabel(r):
+        return f"{short(r.A)} – {short(r.B)}"
+
+    W = fs.FULL_W * 1.65
+    fig = plt.figure(figsize=(W, fs.FULL_W * (0.62 + 0.04 * len(show))))
+    gsp = fig.add_gridspec(1, 4, width_ratios=[1.35, 1, 1, 1.3], left=0.2, right=0.94, bottom=0.25, top=0.96,
+                           wspace=0.32)
+    ax, bx, cx, dx = (fig.add_subplot(gsp[i]) for i in range(4))
+    rng = np.random.default_rng(0)
+    y0 = -1.8
+    v = 100 * ad.s.values
+    ax.boxplot([v], positions=[y0], vert=False, widths=0.9, showfliers=False, medianprops=dict(color="black"),
+               boxprops=dict(color="#555555"), whiskerprops=dict(color="#555555"), capprops=dict(color="#555555"))
+    jit = pd.Series(rng.uniform(-0.35, 0.35, len(v)), index=ad.index)
+    ax.scatter(v, y0 + jit.values, s=9, c=FLOOR, alpha=0.7, lw=0, zorder=3)
+    out_pairs = top5[top5.s >= X99].head(3)
+    place = [("left", "top", -0.55, None), ("left", "bottom", 0.5, None), ("right", "top", -0.55, 100 * X99)]
+    for (ha, va, dy, xl), r in zip(place, out_pairs.itertuples()):
+        i = ad.index[(ad.A == r.A) & (ad.B == r.B)].item()
+        ax.scatter(100 * r.s, y0 + jit[i], s=14, c="black", lw=0, zorder=4)
+        ax.annotate(f"{short(r.A)}–{short(r.B)}", (100 * r.s if xl is None else xl, y0 + dy),
+                    xytext=(-4 if xl is not None else -2, 0), textcoords="offset points", ha=ha, va=va, zorder=5)
+    for k, r in enumerate(show.itertuples()):
+        if r.four:  # no confusion value for the four-way row
+            continue
+        col = fs.color(FAMPAL[r.family_A], "family")
+        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=1.6)
+        ax.scatter(100 * r.s, k, s=30, color=col, zorder=4, marker="o" if r.above_floor_2plus else "D",
+                   edgecolor="white", lw=0.4)
+    tr = mtransforms.blended_transform_factory(fig.transFigure, ax.transData)
+    for f in famorder:
+        ks = show.index[show.family_A == f]
+        fig.add_artist(Rectangle((0.012, ks.min() - 0.42), 0.014, ks.max() - ks.min() + 0.84, transform=tr,
+                                 color=fs.color(FAMPAL[f], "family"), lw=0, clip_on=False))
+    ax.axvline(100 * X99, color=LINE, lw=1.2, ls="--", zorder=1)
+    ax.annotate(f"Noise floor {100 * X99:.1f}%", (100 * X99, len(show) - 0.3), xytext=(-3, 0),
+                textcoords="offset points", color=LINE, va="bottom", ha="right")
+    ax.set_xscale("symlog", linthresh=1)
+    ax.set_xlim(-0.2, 100)
+    ax.set_xticks([0, 1, 3, 10, 30, 100], ["0", "1", "3", "10", "30", "100"])
+    ax.set_yticks(list(range(len(show))) + [y0], [rowlabel(r) for r in show.itertuples()]
+                  + [f"Pairs that should\nbe distinct ({len(ad)})"])
+    ax.set_ylim(y0 - 1.6, len(show) + 1.2)
+    ax.set_xlabel("Confusion, max of both directions (%)")
+
+    def dots(axis, k, vals, merged):
+        """grey line through the dots and the merged value; one dot per type; black bar if merged is not NaN"""
+        xs = [x for _, x in vals if pd.notna(x)] + ([merged] if pd.notna(merged) else [])
+        if not xs:
+            return
+        axis.plot([min(xs), max(xs)], [k, k], color="#BDBDBD", lw=1, zorder=1)
+        for t, x in vals:
+            if pd.notna(x):
+                axis.scatter(x, k, s=26, facecolor=tcol[t][0], edgecolor="#333333", lw=0.6, zorder=2)
+        if pd.notna(merged):
+            axis.scatter(merged, k, s=40, color="black", marker="|", zorder=3, lw=2)
+
+    for k, r in enumerate(show.itertuples()):
+        vals = [(r.A, r.f1_A), (r.B, r.f1_B)]
+        dots(bx, k, vals, r.f1_merged)
+    lo = min(0.4, np.floor(10 * np.nanmin(pairs[["f1_A", "f1_B", "f1_merged"]].values)) / 10)
+    bx.set_xlim(lo - 0.05, 1.02)
+    bx.set_xlabel("Deployed F1")
+
+    # C: DE reproducibility (mean Spearman rho of moderated t between cohort pairs), matched cohort pairs
+    mvi = mvm.set_index("merge")
+    crow = []
+    for k, r in enumerate(show.itertuples()):
+        mem = [short(t) for t in members(r)]
+        key = next((m for m in mvi.index if set(mvi.loc[m, "members"].split(" + ")) == set(mem)
+                                              and not m.startswith("Vascular")), None)
+        assert key is not None, f"no reproducibility row for {mem}"
+        d = mvi.loc[key]
+        n = int(d.n_matched_pairs)
+        vs = [d[f"rho_{m}"] if n else np.nan for m in mem]
+        vm = d.rho_merged if n else np.nan
+        crow.append((" + ".join(mem), key, n, *(vs + [np.nan] * (4 - len(vs))), vm))
+        if not n:
+            continue
+        dots(cx, k, list(zip(members(r), vs)), vm)
+        cx.annotate(f"{n}", (1.0, k), xycoords=("axes fraction", "data"), xytext=(2, 0),
+                    textcoords="offset points", va="center", ha="left", color="#555555")
+    cv = np.array([x for c in crow for x in c[3:]], dtype=float)
+    cx.set_xlim(max(0, np.floor(20 * np.nanmin(cv)) / 20 - 0.03), np.ceil(20 * np.nanmax(cv)) / 20 + 0.02)
+    cx.set_xlabel("DE reproducibility (ρ)")
+    cx.annotate("Cohort\npairs", (1.0, len(show) - 0.3), xycoords=("axes fraction", "data"), xytext=(2, 0),
+                textcoords="offset points", va="bottom", ha="left", color="#555555")
+
+    # D: agreement with the published DE tables (dots: each type; bar: merged DE vs combined published z)
+    pt = {frozenset((q.member_1, q.member_2)): q for q in pubt.itertuples() if pd.isna(q.member_3)}
+    drow = []
+    for k, r in enumerate(show.itertuples()):
+        q = pt[frozenset((short(r.A), short(r.B)))]
+        order = [q.member_1, q.member_2]
+        vals = [(t, getattr(q, f"sep_{order.index(short(t)) + 1}")) for t in (r.A, r.B)]
+        vm = q.merged_vs_combined
+        nc = int(q.n_contrasts) if pd.notna(q.n_contrasts) else max(int(q.n_contrasts_1), int(q.n_contrasts_2))
+        drow.append((rowlabel(r), vals[0][1], vals[1][1], vm, nc, q.published_contrasts_all_members
+                     if isinstance(q.published_contrasts_all_members, str) else ""))
+        if all(pd.isna(x) for _, x in vals):
+            continue
+        dots(dx, k, vals, vm)
+        dx.annotate(f"{nc}", (1.0, k), xycoords=("axes fraction", "data"), xytext=(2, 0),
+                    textcoords="offset points", va="center", ha="left", color="#555555")
+    dv = np.array([x for c in drow for x in c[1:4]], dtype=float)
+    dx.set_xlim(max(0, np.floor(10 * np.nanmin(dv)) / 10 - 0.03), np.ceil(10 * np.nanmax(dv)) / 10 + 0.02)
+    dx.set_xlabel("Agreement with published DE\n(all cohorts pooled)")
+    dx.annotate("Con-\ntrasts", (1.0, len(show) - 0.3), xycoords=("axes fraction", "data"), xytext=(2, 0),
+                textcoords="offset points", va="bottom", ha="left", color="#555555")
+
+    for a in (bx, cx, dx):
+        a.set_ylim(ax.get_ylim())
+        a.set_yticks([])
+        a.spines["left"].set_visible(False)
+
+    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
+         Line2D([], [], color="#555555", marker="o", ls="", ms=5),
+         Line2D([], [], color="#555555", marker="D", ls="", ms=5),
+         Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
+    labs = ["Pair that should be distinct", "Above the noise floor in 2 or more studies",
+            "Above the noise floor in fewer than 2 studies", "If merged (B, C, D)"]
+    H = fig.get_size_inches()[1]
+    fig.legend(h, labs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.95 / H + 0.01), handletextpad=0.4,
+               columnspacing=1.0)
+    ht = [Line2D([], [], marker="o", ls="", ms=5.5, mfc=tcol[t][0], mec="#333333", mew=0.6) for t in types]
+    fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=9, bbox_to_anchor=(0.5, 0.0),
+               handletextpad=0.2, columnspacing=0.8, title="Each type (B, C, D), coloured by cell type")
+    label_blocks(fig, ax, tr, [(FAMSHORT[f], show.index[show.family_A == f].min(),
+                                show.index[show.family_A == f].max()) for f in famorder], w_strip=0.014)
+    rr = fig.canvas.get_renderer()
+    strip_x1 = fig.transFigure.transform((0.012 + 0.014, 0))[0]
+    for t in ax.get_yticklabels():
+        assert t.get_window_extent(rr).x0 > strip_x1 + 2, f"tick label {t.get_text()!r} overlaps the sidebar"
+    fs.letter(fig, 0.05, H - 0.05, "A")
+    for a, L in ((bx, "B"), (cx, "C"), (dx, "D")):
+        fs.letter(fig, W * (a.get_position().x0 + 0.005), H - 0.05, L)
+    fs.save(fig, out, qa_json=f"{V7}/fig_noise_floor_family_qa.json")
+
+    p = ptab.set_index(["floor_set", "statistic"]).value
+    words = "zero one two three four five six seven eight nine ten".split()
+    npass = int(pairs.above_floor_2plus.sum())
+    outs = ", ".join(f"{short(r.A)}–{short(r.B)}" for r in out_pairs.itertuples())
+    cr = pd.DataFrame([c for c in crow if c[2]], columns=["m", "k", "n", "a", "b", "c", "d", "rm"])
+    gain = cr.rm - cr[["a", "b"]].max(axis=1)
+    nodata = [c[0].replace(" + ", "–") for c in crow if not c[2]]
+    dd = pd.DataFrame(drow, columns=["row", "a", "b", "m", "n", "contrasts"])
+    both = dd[dd.m.notna()]
+    dgain = both.m - both[["a", "b"]].max(axis=1)
+    one = dd[dd.m.isna() & (dd.a.notna() | dd.b.notna())].row.tolist()
+    none = dd[dd.a.isna() & dd.b.isna()].row.tolist()
+    better = both[dgain > 0].row.tolist()
+    cap = f"""# fig_noise_floor_family.png
+
+![](fig_noise_floor_family.png)
+
+**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only. Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `panel_c_values.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
+
+**How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). Circles are pairs above the floor in two or more studies, diamonds in fewer. The x axis of A is linear below 1% and logarithmic above. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
+
+**What it shows.** {words[npass].capitalize() if npass <= 10 else npass} candidate pairs were above the noise floor in two or more studies; pooling them would give {nde} DE types (today 18): {"; ".join(" + ".join(short(t) for t in g) for g in groups) or "none"}. In C, DE reproducibility was low for every type of the pairs (ρ {cr[['a', 'b']].min().min():.2f} to {cr[['a', 'b']].max().max():.2f}); the merged type differed from the more reproducible of its two types by {gain.min():+.2f} to {gain.max():+.2f}. {' and '.join(nodata)} have no value in C (fewer than ten donors with ten or more cells in two cohorts). In D, {words[len(both)] if len(both) <= 10 else len(both)} pairs had published tables for both types; the merged DE differed from the better type by {dgain.min():+.2f} to {dgain.max():+.2f} ({"higher for " + ", ".join(better) if better else "never higher"}). {", ".join(one)} have a published table for one type only and no bar; {", ".join(none)} have none and are blank.
+
+Source: `fig_noise_floor_family_v7.py`; tables in `..` (written by `../noise_floor_family.py`), `../../f1_groups.tsv`, `../../de_reproducibility/merge_vs_members.tsv` and `reproducibility_by_type.tsv` (written by `summarize_reproducibility.py`), `../../merged_de/published_agreement.tsv` (written by `published_agreement.py` from the pooled DE of `merged_de.py`). Panel values: `panel_c_values.tsv`, `panel_d_values.tsv`. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level in A; class level in B to D, with fallback colours listed in the script for {", ".join(short(t) for t in types if tcol[t][1] == "fallback")}).
+"""
+    open(capf, "w").write(cap)
+    return out, capf, crow, drow
+
+
+def main():
+    started = dt.datetime.now().astimezone().isoformat(timespec="seconds")
+    ins = {k: f"{HERE}/{k}" for k in ("assumed_distinct_pairs.tsv", "top5_assumed_distinct.tsv", "candidates.tsv",
+                                      "floor.tsv", "de_types.tsv")}
+    ad = pd.read_csv(ins["assumed_distinct_pairs.tsv"], sep="\t")
+    top5 = pd.read_csv(ins["top5_assumed_distinct.tsv"], sep="\t")
+    cand = pd.read_csv(ins["candidates.tsv"], sep="\t")
+    ptab = pd.read_csv(ins["floor.tsv"], sep="\t")
+    X99 = ptab.query("floor_set == 'all assumed distinct' and statistic == 'p99'").value.item()
+    de = pd.read_csv(ins["de_types.tsv"], sep="\t")
+    r = de[de.rule.str.startswith("family floor p99")].iloc[0]
+    groups = [g.split(" + ") for g in r.groups.split("; ")] if r.groups != "none" else []
+    ins["merge_vs_members.tsv"] = f"{DR}/merge_vs_members.tsv"
+    ins["reproducibility_by_type.tsv"] = REPRO_ALL
+    ins["f1_groups.tsv"] = f"{MR}/f1_groups.tsv"
+    ins["published_agreement.tsv"] = PUBT
+    mvm = pd.read_csv(ins["merge_vs_members.tsv"], sep="\t")
+    f1g = pd.read_csv(ins["f1_groups.tsv"], sep="\t")
+    pubt = pd.read_csv(PUBT, sep="\t")
+    png, cap, crow, drow = figure(ad, top5, cand, X99, ptab, groups, int(r.n_de_types), mvm, f1g, pubt)
+    allp = pd.read_csv(REPRO_ALL, sep="\t").set_index("unit")
+    cv = pd.DataFrame(crow, columns=["row", "merge_vs_members_row", "matched_cohort_pairs", "rho_1", "rho_2", "rho_3",
+                                     "rho_4", "rho_merged"]).drop(columns=["rho_3", "rho_4"])
+    mem = cv.merge_vs_members_row.str.split(" + ", regex=False)
+    cv["rho_all_pairs_1"] = [allp.reproducibility.get(m[0]) for m in mem]
+    cv["rho_all_pairs_2"] = [allp.reproducibility.get(m[1]) for m in mem]
+    cv["rho_all_pairs_merged"] = [allp.reproducibility.get(k) for k in cv.merge_vs_members_row]
+    cv["n_cohort_pairs_merged_all"] = [allp.n_cohort_pairs.get(k) for k in cv.merge_vs_members_row]
+    cv.to_csv(f"{V7}/panel_c_values.tsv", sep="\t", index=False, float_format="%.4f")
+    pd.DataFrame(drow, columns=["row", "published_1", "published_2", "merged_vs_combined_published", "n_contrasts",
+                                "contrasts"]).to_csv(f"{V7}/panel_d_values.tsv", sep="\t", index=False,
+                                                     float_format="%.4f")
+    outs = (png, cap, f"{V7}/panel_c_values.tsv", f"{V7}/panel_d_values.tsv", f"{V7}/fig_noise_floor_family_qa.json")
+    json.dump({"script": os.path.abspath(__file__), "script_sha256": sha(os.path.abspath(__file__)),
+               "reused_code": {nff.__file__: sha(nff.__file__)},
+               "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; "
+                               "relabel_2026-11-20 scoring; tables from ../manifest.json; panel D: Emani et al. "
+                               "published DEGs vs PsychENCODE 10-cohort limma-voom on sc-annotation-pipeline v2.2.0 "
+                               "subclass pseudobulks (results_v2.2.0_limma_10cohort_2026-12), merges by summed pseudobulks",
+               "palette_sha256": sha(fs.PALETTE_TSV),
+               "inputs_sha256": {p: sha(p) for p in ins.values()},
+               "inputs_mtime": {p: dt.datetime.fromtimestamp(os.path.getmtime(p)).astimezone().isoformat()
+                                for p in ins.values()},
+               "outputs_sha256": {p: sha(p) for p in outs},
+               "started": started, "finished": dt.datetime.now().astimezone().isoformat(timespec="seconds")},
+              open(f"{V7}/manifest.json", "w"), indent=1)
+    print(open(cap).read())
+
+
+if __name__ == "__main__":
+    main()

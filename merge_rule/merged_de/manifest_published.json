@@ -1,0 +1,28 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_agreement.py",
+ "script_sha256": "9affe4392023c82d8d2618b6f0e0108008450bebc4afd0922f2306dce5a0d1a3",
+ "data_version": "Emani et al. published DEGs (source_data/DEGs); v2.2.0 10-cohort limma pipeline DE",
+ "created": "2026-12-10T16:53:24.939088-07:00",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/Schizophrenia_DEGcombined.csv": "6fa753c8edc0122dfb8af0deede2f273f5297de817b7065fd218432085a6cecf",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/Bipolar_DEGcombined.csv": "143f69a89e3b684aa59bbef8cb588f9085d1701d4c8b2e4b4e6706cb5dee0d2d",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/ASD_DEGcombined.csv": "0179b5178e65dbd04aa42a541c7caf94e8359ad6b7b283478d7e9e2d63517970",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/Aging_DEGcombined.csv": "cde783cb1c33be8cdc483db7dc13122510ae59ad3e39840bbbd4aa36fd10b723",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/author_de_comparison/results_v2.2.0_limma_10cohort_2026-12/de_10cohort/limma_voom_pipeline_v2.2.0_subclass/de_comparison_summary.tsv": "bbe9027231b7b04863fc066b81db04688f06e93c0ef20575593c4a2c0a2ce325",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/assets/author_to_pipeline_map.subclass.json": "a6df2ab72f1508793efdc2e9f0cd21059fd82428c9e5dd2003626143c8ede82a"
+ },
+ "inputs_mtime": {
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/Schizophrenia_DEGcombined.csv": "2025-05-26T14:21:36.388034-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/Bipolar_DEGcombined.csv": "2025-05-26T14:21:35.903003-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/ASD_DEGcombined.csv": "2025-05-26T14:21:35.448974-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/source_data/DEGs/Aging_DEGcombined.csv": "2023-09-01T07:45:37-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/author_de_comparison/results_v2.2.0_limma_10cohort_2026-12/de_10cohort/limma_voom_pipeline_v2.2.0_subclass/de_comparison_summary.tsv": "2026-12-03T17:21:41.160985-07:00",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/assets/author_to_pipeline_map.subclass.json": "2026-10-27T17:42:26.332544-07:00"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_agreement.tsv": "1b88a16c455852db6a7aedd72be2bacf6046802eede92738d0d621d46229a746",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_agreement_long.tsv": "5653dd670da57bb84e0fecac484b865c6fd2a1373f282b26eb7b06805f636ffa",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_check_vs_s10.tsv": "02d492b33d9e0342446146b08c2f59ab2abb408af7460ca0d481712d51d9e50d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_check_vs_s10.json": "a4731533e52846c46fc1e0cbba270a0e3da279d29eb60cd441484c4fdaba6f32"
+ }
+}

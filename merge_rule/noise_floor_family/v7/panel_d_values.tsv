@@ -1,0 +1,21 @@
+row	published_1	published_2	merged_vs_combined_published	n_contrasts	contrasts
+Myeloid – T Cell				0	
+Endo – Erythroid	0.3237			1	
+Endo – SMC	0.3237			1	
+Endo – PC	0.3237			1	
+Endo – VLMC	0.3237			1	
+SMC – VLMC				0	
+PC – VLMC				0	
+LAMP5 – SST	0.4547	0.5157	0.5183	4	Schizophrenia;Bipolar;ASD;Aging
+PVALB – SST	0.5187	0.5157	0.5214	4	Schizophrenia;Bipolar;ASD;Aging
+PAX6 – SST		0.5157		4	
+LAMP5 – PAX6	0.4547			4	
+VIP – SNCG	0.4428	0.3298	0.4383	4	Schizophrenia;Bipolar;ASD;Aging
+LAMP5 – SNCG	0.4547	0.3298	0.5020	4	Schizophrenia;Bipolar;ASD;Aging
+PVALB – Chand	0.5399	0.3202	0.4868	3	Schizophrenia;Bipolar;Aging
+SNCG – PAX6	0.3298			4	
+IT – L5/6 NP	0.5137	0.4367	0.6211	3	Schizophrenia;Bipolar;Aging
+L5 ET – L6b		0.5841		3	
+IT – L6b	0.5137	0.5841	0.6306	3	Schizophrenia;Bipolar;Aging
+L6 CT – L6b	0.4639	0.5841	0.5755	3	Schizophrenia;Bipolar;Aging
+IT – L5 ET	0.5180			4	

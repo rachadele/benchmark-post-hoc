@@ -1,0 +1,62 @@
+{
+ "members": [
+  "Endo",
+  "PC",
+  "SMC",
+  "VLMC",
+  "Erythroid"
+ ],
+ "donors": 304,
+ "per_contrast": {
+  "Disorder_Schizophrenia_vs_Control": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Disorder_Bipolar.Disorder_vs_Control": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Disorder_ASD_vs_Control": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Disorder_MDD_vs_Control": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Disorder_PTSD_vs_Control": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Disorder_Williams.Syndrome_vs_Control": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Age_death": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  },
+  "Biological_Sex_male_vs_female": {
+   "genes_mine": 19577,
+   "genes_run": 19577,
+   "genes_shared": 19577,
+   "spearman_t": 1.0
+  }
+ },
+ "min_spearman_t": 1.0,
+ "pass": true
+}

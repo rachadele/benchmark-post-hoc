@@ -1,0 +1,8 @@
+{
+ "min_spearman_t_pipeline": 0.9521234586936835,
+ "min_spearman_t_author": 0.9999999999999999,
+ "contrasts_compared": 8,
+ "agreement_mine": 0.9432606507488661,
+ "agreement_subclassvasc_run": 0.951461,
+ "pass": false
+}
