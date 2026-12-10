@@ -1,0 +1,37 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/noise_floor_family.py",
+ "script_sha256": "3eccbf8fb000f54f8dd0f83471216583006a404697900eec6a4ee91e3a59aae0",
+ "reused_code": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/noise_floor_cross_only.py": "2a653b1fe391e6cd78b9a43072a49c27475bcd2b43bfe7e368db841521d29c8c"
+ },
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; relabel_2026-11-20 scoring; psychENCODE v2.2.0 DE labels; families from rename table",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "156b1739edc93bcaa99654bf4c981169d7581e5d7a69888345ccc01e62fc4022",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_by_type.tsv": "5b7e6d39cda56798c81f4e533e3599e4a7a56839b6e8022d56ce7937b22c0a03",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_homo_sapiens.tsv": "ec27173886d2d3fc3bc95e6f5d26cc95b3e54fc91015047dee424bc6ed67a154",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/percentiles.tsv": "4018c2b29b5648e93d9b1ee4c61a1da2722988e29f198e0675d4c3c65168ff15",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/sensitivity.tsv": "ec357ef04f4e36a32b1529ab29fb263f708ba97bc9925f4918e3158b7b9d43ce",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/candidates.tsv": "7868749ff0eebbb62862a5182a3c089115fc7d7ca74387385e99ab4a4cd36b9e"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/type_family.tsv": "06f36d8914ac10980a90a32acaa472e6114d968afd30aa8c4794b5656d725521",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/assumed_distinct_pairs.tsv": "69f0f1c57db7d5a9f57f9e2a25e70b9a5cc4dcbcb0cba8b39d67f73e594eda95",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/floor.tsv": "b7035fd41dd1004d631484bbf5fba63056f42a01df5ebd5a28d1a5721dd59452",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/top5_assumed_distinct.tsv": "31b6d980b894d035d3a4310f3af2a5d8a975572b72c883048f65b37955ae67d6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/candidates.tsv": "0c099d99df9a7bb43f486ca26b870359bac385237c483b50751de7d3a47a61db",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/rule_pairs.tsv": "a384b76acd05c0ced506134c04709c7024eb8b38ee59edf5c6f9944fcc079281",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/de_types.tsv": "ea003c4409fc91525cba59f5de45b3aa761a1848902eda27f52cace464fa5a64",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/it_l6b_micro_tcell.tsv": "0e2e6a42b7daa20f2419c4cdd218c7e194d6a9ee0ecd2f38c0df6117ea8e0e31",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/delta_vs_lineage.tsv": "7c0a51992763227f0c4dbcc7f0c226bcb6b6fb738abc8c9fb517d636288c9ec1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/pairs_all.tsv": "450a1e8ab92987dfa3df0c3ed9d283df2b4d1b721530b86e3ac018996be66d02",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/fig_noise_floor_family.png": "03481a3fb4979a3f0ce9196e199fa569ba94c59a4a2484afd7c7fafa9db38d6d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/fig_noise_floor_family.md": "dc2f77381b31b723c1caa2363b8b3000008cc1d4d55acc631259fca37148b868"
+ },
+ "n_boot": 2000,
+ "seed": 1,
+ "f1_check_max_abs_diff": 4.966299796194118e-05,
+ "started": "2026-12-10T15:14:15-07:00",
+ "finished": "2026-12-10T15:14:29-07:00"
+}

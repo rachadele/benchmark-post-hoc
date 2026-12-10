@@ -1,0 +1,4 @@
+rule	n_de_types	groups	f1_merged
+today (subclassvasc)	18	Endothelial + Pericyte + SMC + VLMC	
+no merge	21	none	
+family floor p99 0.0467, >= 2 studies	15	Pericyte + VLMC; L2/3-6 IT + L5 ET; L6 CT + L6b; LAMP5 + SNCG + PAX6; PVALB + Chandelier	0.979; 0.987; 0.825; 0.959; 0.833

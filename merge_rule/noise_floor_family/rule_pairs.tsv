@@ -1,0 +1,7 @@
+A	B	family_A	s	ci_lo	ci_hi	studies_above_floor	f1_A	f1_B	f1_merged	f1_gain	f1_gain_below_0.02
+Pericyte	VLMC	brain vascular cell	0.5333	0.434	0.6285	2	0.4673	0.9245	0.9786	0.0541	False
+L2/3-6 IT	L5 ET	glutamatergic neuron	0.1351	0.0595	0.2202	2	0.9892	0.8702	0.9872	-0.002	True
+L6 CT	L6b	glutamatergic neuron	0.1288	0.1099	0.1575	2	0.8673	0.6999	0.8249	-0.0424	True
+SNCG	PAX6	GABAergic interneuron	0.1108	0.0789	0.1444	2	0.7826	0.8675	0.8125	-0.055	True
+PVALB	Chandelier	GABAergic interneuron	0.1017	0.0767	0.1268	2	0.7422	0.9806	0.8333	-0.1472	True
+LAMP5	SNCG	GABAergic interneuron	0.0611	0.0518	0.0778	2	0.9058	0.7826	0.9282	0.0224	False

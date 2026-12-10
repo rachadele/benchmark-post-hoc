@@ -1,0 +1,26 @@
+benchmark_type	subclass_cell_type	class_cell_type	family_cell_type
+L2/3-6 IT	L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 intratelencephalic projecting glutamatergic neuron	glutamatergic neuron
+L5 ET	L5 extratelencephalic projecting glutamatergic cortical neuron	deep layer non-IT	glutamatergic neuron
+L5/6 NP	near-projecting glutamatergic cortical neuron	deep layer non-IT	glutamatergic neuron
+L6 CT	corticothalamic-projecting glutamatergic cortical neuron	deep layer non-IT	glutamatergic neuron
+L6b	L6b glutamatergic cortical neuron	deep layer non-IT	glutamatergic neuron
+LAMP5	lamp5 GABAergic cortical interneuron	lamp5 GABAergic cortical interneuron	GABAergic interneuron
+VIP	VIP GABAergic interneuron	VIP GABAergic interneuron	GABAergic interneuron
+SNCG	sncg GABAergic cortical interneuron	sncg GABAergic cortical interneuron	GABAergic interneuron
+PAX6	PAX6 GABAergic cortical interneuron	PAX6 GABAergic cortical interneuron	GABAergic interneuron
+PVALB	pvalb GABAergic cortical interneuron	pvalb GABAergic cortical interneuron	GABAergic interneuron
+SST	sst GABAergic cortical interneuron	sst GABAergic cortical interneuron	GABAergic interneuron
+Chandelier	chandelier pvalb GABAergic cortical interneuron	chandelier pvalb GABAergic cortical interneuron	GABAergic interneuron
+Astrocyte	astrocyte	astrocyte	astrocyte
+Oligodendrocyte	oligodendrocyte	oligodendrocyte	oligodendrocyte
+OPC	oligodendrocyte precursor cell	oligodendrocyte precursor cell	oligodendrocyte precursor cell
+Endothelial	endothelial cell	brain vascular cell	brain vascular cell
+Pericyte	pericyte	brain vascular cell	brain vascular cell
+SMC	smooth muscle cell	brain vascular cell	brain vascular cell
+VLMC	vascular leptomeningeal cell	brain vascular cell	brain vascular cell
+Erythroid	erythroid lineage cell	brain vascular cell	brain vascular cell
+Microglia	microglial cell	microglial cell	microglial cell
+Macrophage	macrophage	immune	immune
+Myeloid	myeloid cell	immune	immune
+B Cell	B cell	immune	immune
+T Cell	T cell	immune	immune

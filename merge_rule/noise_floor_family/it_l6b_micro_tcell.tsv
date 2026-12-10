@@ -1,0 +1,3 @@
+A	B	family_A	family_B	set	s	ci_lo	ci_hi	studies_nonzero	studies_above_floor	floor_p99_without_pair	rank_in_floor_set
+L2/3-6 IT	L6b	glutamatergic neuron	glutamatergic neuron	candidate (same family)	0.1075	0.0048	0.2099	4	1.0		
+Microglia	T Cell	microglial cell	immune	assumed distinct	0.0102	0.0	0.0349	1		0.0471	10.0
