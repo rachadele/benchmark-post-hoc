@@ -22,8 +22,10 @@ cells across samples or studies). Per organism: median over studies.
 Writes results/<organism>/confidence_qc/rho_by_sample.tsv, rho_by_study.tsv; results/rho_summary.tsv (median, min and max
 over studies per organism, classifier, variant, scope and metric); results/figures/confidence_qc_scvi_rf.png with
 layout_qa.json; results/manifest.json (input and output sha256, git commit, data_version, timestamp).
+--from_cache (2026-12-09): read cells from results/conf_cache/<organism>.parquet (bin/build_conf_cache.py, one pass
+over the prediction tables) instead of the prediction tables; the manifest then lists the cache and its manifest as inputs.
 """
-import datetime, glob, hashlib, json, os, subprocess, sys
+import argparse, datetime, glob, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
 from scipy.stats import spearmanr
 
@@ -42,6 +44,21 @@ METRICS = ["log1p_total_counts", "log1p_n_genes", "pct_mito", "d_umi", "d_genes"
 MNAME = {"log1p_total_counts": "UMI counts", "log1p_n_genes": "Detected genes", "pct_mito": "% mitochondrial counts"}
 VARIANTS = ["labeled", "labeled_unlabeled_run", "with_unlabeled"]
 INPUTS = {}
+ap = argparse.ArgumentParser(); ap.add_argument("--from_cache", action="store_true"); ARGS = ap.parse_args()
+CACHE_DIR = f"{RES}/conf_cache"
+_CACHE = {}
+
+
+def load_cache(org, run, method, study):
+    """Same cells and columns as load(), from the local cache."""
+    if org not in _CACHE:
+        f = f"{CACHE_DIR}/{org}.parquet"
+        INPUTS[f] = sha(f); INPUTS[f"{CACHE_DIR}/manifest.json"] = sha(f"{CACHE_DIR}/manifest.json")
+        c = pd.read_parquet(f)
+        for k in ["run", "method", "study", "subclass", "family"]: c[k] = c[k].astype(object)
+        _CACHE[org] = {k: g.drop(columns=["run", "method"]) for k, g in c.groupby(["run", "method", "study"], sort=False)}
+    d = _CACHE[org].get((run, method, study))
+    return pd.DataFrame() if d is None else d.reset_index(drop=True)
 
 
 def sha(p):
@@ -115,7 +132,7 @@ for org, o in ORG.items():
         for variant in VARIANTS:
             run, studies = ("deployed", o["studies"]) if variant == "labeled" else ("unlabeled", o["unlabeled_studies"])
             for st in studies:
-                d = load(org, run, m, st)
+                d = (load_cache if ARGS.from_cache else load)(org, run, m, st)
                 if d.empty: continue
                 if variant == "labeled_unlabeled_run": d = d[~d.author_unlabeled]
                 n0 = len(d)
@@ -185,7 +202,7 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "script_uncommitted_changes": bool(git(ROOT, "status", "--porcelain", "--", os.path.abspath(__file__))),
            "data_version": {org: {"deployed": o["deployed"], "unlabeled": o["unlabeled"], "reference": "whole_cortex",
                                   "ref_cells_per_type": 500, "cutoff": 0} for org, o in ORG.items()},
-           "settings": {"min_cells": MIN_CELLS, "min_type_cells": MIN_TYPE, "metrics": METRICS},
+           "settings": {"from_cache": ARGS.from_cache, "min_cells": MIN_CELLS, "min_type_cells": MIN_TYPE, "metrics": METRICS},
            "outputs": {p: sha(p) for p in outs}, "n_inputs": len(INPUTS),
            "inputs": {**INPUTS, fs.PALETTE_TSV: sha(fs.PALETTE_TSV), f"{BPH}/figstyle.py": sha(f"{BPH}/figstyle.py")}},
           open(f"{RES}/manifest.json", "w"), indent=1)
