@@ -1,0 +1,7 @@
+floor_set	n_pairs	statistic	value	boot_lo	boot_hi
+all 154	154	p95	0.0067	0.0029	0.0129
+all 154	154	p99	0.0964	0.0618	0.1478
+all 154	154	max	0.1959	0.1244	0.3137
+without one-study pairs	143	p95	0.0027	0.0016	0.0052
+without one-study pairs	143	p99	0.0725	0.0587	0.0921
+without one-study pairs	143	max	0.1959	0.1225	0.3137

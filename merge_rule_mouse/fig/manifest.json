@@ -1,0 +1,19 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/fig/fig_merge_rule_mouse.py",
+ "script_sha256": "60331d839af09c21d85c6cea863b6e3c77506204dd66e75fc64c8ff27456c8ec",
+ "data_version": "census 2024-07-01; mouse; scvi_rf; ref_500; cutoff 0; deployed whole_cortex (aggregated); annotation-benchmark-mm-probs-2026-10-28 (tables from ../manifest.json)",
+ "palette_sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/candidates.tsv": "5510c712702ab9f3d15aec171f11af7c2c76f04fef59018266d029288a4c8e06",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/pairs_all.tsv": "654b3b8e80d3a32d2474b8efdd9246f63dacf6e98323c6863c83c111bd8ffa48",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/percentiles.tsv": "a8e9a5aeaef8341ba899b247ec0d22bada32d608382330344f0b84a943385450",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/top10_assumed_distinct.tsv": "13c56305443f479be82a07aad0404456dbebc99df46070b39187e09ab1a1df1e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/threshold.tsv": "b177facac73d9ff3a3336881407d87ec2c77fed29e2601900dfb50eb2facaf9f"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/fig/fig_merge_rule_mouse.png": "64be497aa2836293e53c2a6f217a035c001d570c97b3cafa6cdaba00d85e3a87",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/fig/fig_merge_rule_mouse.md": "e4c4d54736826b58c4323c32b840abc7f28dadf2abbd7492ca2e9c5cdd879776"
+ },
+ "started": "2026-12-10T15:13:11-07:00",
+ "finished": "2026-12-10T15:13:12-07:00"
+}

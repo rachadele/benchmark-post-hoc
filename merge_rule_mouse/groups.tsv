@@ -1,0 +1,3 @@
+rule	group	n_types	f1_merged
+above floor in >= 2 studies	Microglia + Macrophage	2	0.9871
+above floor and F1 gain >= 0.02	Microglia + Macrophage	2	0.9871

@@ -1,0 +1,25 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/merge_rule_mouse.py",
+ "script_sha256": "30c2c43a4b968b08ead0b8a467d084bc1bafe8fbc32d24aaab7cb388cf29d46e",
+ "data_version": "census 2024-07-01; mouse; scvi_rf; ref_500; cutoff 0; deployed whole_cortex (aggregated); annotation-benchmark-mm-probs-2026-10-28 score_split_allcutoffs; coverage from mus_musculus_split_taxonomy label_results",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": "0524407e13c223108baf096db3f5ab143cdcce467b93947a1a250f7e5cbf9a34",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_info/2024-07-01/mus_musculus_cell_type_info.tsv": "6b7bc2b284002183716d71252f6403ce3fd9edab60461cc1f6985ff429d59cfc",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_mus_musculus.tsv": "ed17d8738290f43b1d71287d6e82621724b6235a44e315e28a89fd41e61719f6"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/threshold.tsv": "b177facac73d9ff3a3336881407d87ec2c77fed29e2601900dfb50eb2facaf9f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/percentiles.tsv": "a8e9a5aeaef8341ba899b247ec0d22bada32d608382330344f0b84a943385450",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/top10_assumed_distinct.tsv": "13c56305443f479be82a07aad0404456dbebc99df46070b39187e09ab1a1df1e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/pairs_all.tsv": "654b3b8e80d3a32d2474b8efdd9246f63dacf6e98323c6863c83c111bd8ffa48",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/candidates.tsv": "5510c712702ab9f3d15aec171f11af7c2c76f04fef59018266d029288a4c8e06",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/groups.tsv": "9955a1154684bb54df5dad02043dedc272c2d099d1a83b0661dbe3bd6900e3bb",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/coverage.tsv": "21e42d70097d5ee51ccbd91f09bf2d32091bcdb8c4e4bbd85b5744ed9aafa32a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/vascular_coarse_calls.tsv": "be442e809850030184cb794b9c511c9790eb00838ed719c7f2f09b935a453be8",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/author_cells_by_study.tsv": "f1006a8654f1f60e9795d0371518f87e74f9449e3366738c7f9726cfa2751020"
+ },
+ "started": "2026-12-10T15:11:48-07:00",
+ "finished": "2026-12-10T15:11:55-07:00"
+}

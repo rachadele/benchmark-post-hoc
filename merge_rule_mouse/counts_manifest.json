@@ -1,0 +1,16 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/build_counts.py",
+ "script_sha256": "c4a88bcf24fb8e71f7fc20965214ebbe9319c516be998ef7c4e28ae9ce4b7046",
+ "data_version": "census 2024-07-01; mouse; scvi_rf; ref_500; cutoff 0; annotation-benchmark-mm-probs-2026-10-28 score_split_allcutoffs (split taxonomy)",
+ "started": "2026-12-10T15:07:23-07:00",
+ "finished": "2026-12-10T15:08:02-07:00",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/relabel_rescore_2026-11-20/regenerated/fig3_figS3/unknown_fraction_counts_relabel.tsv.gz": "7a65172c028d6a7d86fc532af1d01d61382dd97fd2276ae8f6c3c5eafd0d43a7"
+ },
+ "n_files": 272,
+ "n_files_sha_ok": 272,
+ "n_cells": 27116,
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94"
+ }
+}

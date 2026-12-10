@@ -1,0 +1,2 @@
+reference	percentile	X	X_boot_lo	X_boot_hi	X_without_one_study	n_one_study_pairs	n_assumed_distinct	n_studies	n_samples	n_boot	seed
+whole_cortex	99	0.0964	0.0618	0.1478	0.0725	11	154	7	68	2000	1

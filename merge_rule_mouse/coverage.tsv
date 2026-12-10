@@ -1,0 +1,27 @@
+type	family	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4	whole_cortex	refs_lacking
+L2/3-6 IT	glutamatergic neuron	195284	645985	27175	868444	
+L5 ET	glutamatergic neuron	6643	18443	1787	26873	
+NP	glutamatergic neuron	12475	36185	2424	51084	
+CT	glutamatergic neuron	62674	154521	5501	222696	
+L6b	glutamatergic neuron	5801	35319	2348	43468	
+CA1-ProS	glutamatergic neuron	0	15897	1704	17601	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types
+CA2-IG-FC	glutamatergic neuron	0	328	19	347	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types
+CA3	glutamatergic neuron	0	1675	322	1997	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types
+DG	glutamatergic neuron	0	58948	2474	61422	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types
+SUB-ProS	glutamatergic neuron	0	4187	471	4658	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types
+Cajal-Retzius cell	glutamatergic neuron	16	277	38	331	
+LAMP5	GABAergic interneuron	12656	42144	4430	59230	
+PVALB	GABAergic interneuron	14706	30461	3581	48748	
+SNCG	GABAergic interneuron	2594	13877	1419	17890	
+SST	GABAergic interneuron	15733	47428	5366	68527	
+VIP	GABAergic interneuron	15961	43684	5735	65380	
+Astrocyte	astrocyte	18905	3899	963	23767	
+Oligodendrocyte	oligodendrocyte	21549	8987	229	30765	
+OPC	oligodendrocyte precursor cell	5097	0	0	5097	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x;Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4
+Neural stem cell	neural stem cell	246	0	0	246	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x;Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4
+Endothelial	brain vascular cell	3483	960	193	4636	
+Pericyte	brain vascular cell	1450	0	0	1450	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x;Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4
+SMC	brain vascular cell	47	288	121	456	
+VLMC	brain vascular cell	2404	152	116	2672	
+Microglia	central nervous system macrophage	55	955	177	1187	
+Macrophage	central nervous system macrophage	8408	0	0	8408	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x;Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4
