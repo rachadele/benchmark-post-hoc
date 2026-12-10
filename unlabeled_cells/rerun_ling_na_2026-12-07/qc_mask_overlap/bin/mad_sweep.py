@@ -13,8 +13,10 @@ get_qc_metrics): per sample, y = log1p(genes) fit on x = log1p(UMIs) with np.pol
 M = median_abs_deviation(res, scale="normal") (scaled MAD, as the pipeline), d_resid = (|res| - median(res)) / M, so
 d_resid > k is exactly the pipeline rule |res| > median(res) + k * M (as bin/residual_filter.py); at k = 5 it is checked
 against the saved counts_outlier flags (manifest resid_validation). A cell is flagged at nmads k when
-its distance exceeds k; "combined" flags a cell when any available metric (UMI, genes, mito, resid) exceeds k, and its
-score is the largest of the four distances. Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5,
+its distance exceeds k. "combined" (cutoff-normalized max, Rachel 2026-12-09): d_combined = max over the available
+metrics of d_i / c_i, with c_i the pipeline cutoffs (UMI 5, genes 5, mito 20, resid 5; mito only where chrM genes exist),
+so d_combined > 1 is exactly the pipeline's MAD mask at defaults. In the sweep the combined filter at MAD cutoff k flags a
+cell when d_combined > k / 5, so the k = 5 point equals the defaults (checked per cell, manifest combined_default_check). Settings: k from 1 to 5 in steps of 0.5, plus the pipeline defaults (UMI 5,
 genes 5, mito 20, resid 5; combined = any of these, the pipeline's MAD mask). "pipeline_mask" is the full pipeline mask at defaults from QC_COUNTS
 (results/<organism>/qc_counts/<study>_cell_flags.tsv.gz: also the genes-vs-counts band and scrublet).
 TPR = unlabeled cells flagged / unlabeled cells; FPR = labeled cells flagged / labeled cells (as Figure S4A: unlabeled vs
@@ -29,6 +31,11 @@ cell is flagged and the curve reaches (1, 1); a step-0.05 grid from below the sm
 are negative below the median); 100 log-spaced k from 10 to past the largest finite distance; +inf, so no cell is flagged
 and the curve reaches (0, 0); plus the "default" rows), mad_auc.tsv (rank AUC, the same statistic as in mad_sweep/, and
 auc_trapezoid, the area under each study's dense curve as a check), mad_sweep_summary.tsv and manifest.json.
+mad_auc.tsv also holds auc_sample_mean: rank AUC per sample (samples with both groups), mean over samples in the study
+(n_samples_auc), beside the study AUC that pools cells within the study (the Note 5 method).
+With --from_distances <cell_distances.tsv.gz> the mex matrices are not read: d_umi, d_genes, d_mito, d_resid and
+pipeline_mask come from that table, d_combined is recomputed, and the default point is checked against the per-metric
+pipeline flags of QC_COUNTS (umi_outlier | genes_outlier | mito_outlier | counts_outlier).
 """
 import argparse, glob, os, subprocess, json, hashlib, datetime
 from studies import add_organism_args, resolve
@@ -37,6 +44,14 @@ from scipy.stats import median_abs_deviation, rankdata
 
 NMADS = list(np.arange(1, 5.01, 0.5))
 DEFAULTS = {"umi": 5, "genes": 5, "mito": 20, "resid": 5}  # nextflow.config nmads (resid = "counts")
+DIST_COLS = ["d_umi", "d_genes", "d_mito", "d_resid"]
+K_REF = 5  # combined sweep: flag when d_combined > k / K_REF, so k = 5 reproduces the pipeline defaults
+
+
+def norm_max(t):
+    """Cutoff-normalized combined score: max over available metrics of d_i / c_i (NaN d_mito is skipped)."""
+    return pd.concat([t[f"d_{m}"] / DEFAULTS[m] for m in DEFAULTS], axis=1).max(axis=1)
+
 METRICS = ["umi", "genes", "mito", "resid", "combined"]
 FPR_REF = 0.27  # median labeled-cell FPR at each study's Youden-optimal confidence threshold (Supplementary Note 5)
 FIG_S4_EXCLUDE = {"GSE180670"}  # human study with unlabeled cells that Figure S4 does not use (not in the eval-pipeline run)
@@ -47,6 +62,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("--outdir", help="default: results/<organism>/mad_sweep (mad_sweep_full with --full_roc)")
 ap.add_argument("--full_roc", action="store_true", help="dense k grid over the full distance range, per-cell distances saved")
 ap.add_argument("--qc-counts", help="QC_COUNTS flags (default: results/<organism>/qc_counts)")
+ap.add_argument("--from_distances", help="per-cell distance table (cell_distances.tsv.gz) to reuse instead of the mex matrices")
 add_organism_args(ap)
 args = ap.parse_args()
 G, STUDIES = resolve(args)
@@ -94,7 +110,7 @@ manifest["mito_rule"] = "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm
 manifest["mito_genes_present_by_study"] = {}
 manifest["samples_without_mito_genes"] = []  # % mito NA, left out of the mito metric
 cells = []
-for s in STUDIES:
+for s in ([] if args.from_distances else STUDIES):
     ap_ = f"{G}/cell_type_assignments/{s}.celltypes.tsv"; manifest["inputs"][ap_] = sha(ap_)
     a = pd.read_csv(ap_, sep="\t", dtype=str)
     a = a[a["cell_type"].notna() & ~a["cell_type"].str.strip().isin(["", "NA"])]  # rerun_ling_na: empty or "NA" label = unlabeled
@@ -124,13 +140,43 @@ for s in STUDIES:
                           "d_umi": mad_dist(np.log1p(umi[keep])), "d_genes": mad_dist(np.log1p(genes[keep])),
                           "d_mito": mad_dist(pm, upper_only=True) if mito.any() else np.nan,
                           "d_resid": resid_dist(np.log1p(umi[keep]), np.log1p(genes[keep]))})
-        c["d_combined"] = c[["d_umi", "d_genes", "d_mito", "d_resid"]].max(axis=1)
+        c["d_combined"] = norm_max(c)
         idx = pd.MultiIndex.from_arrays([c.sample_id, c.cell_id])
         c["pipeline_mask"] = mask.reindex(idx).values
         c["counts_outlier_saved"] = cflag.reindex(idx).values
         cells.append(c)
         print(s, sid, f"{keep.sum()} cells", flush=True)
-c = pd.concat(cells, ignore_index=True)
+if args.from_distances:  # reuse the per-cell distances; flags of QC_COUNTS read for the default-point check
+    manifest["from_distances"] = {"path": os.path.realpath(args.from_distances), "sha256": sha(args.from_distances)}
+    manifest["inputs"][os.path.realpath(args.from_distances)] = manifest["from_distances"]["sha256"]
+    c = pd.read_csv(args.from_distances, sep="\t", dtype={"sample_id": str, "cell_id": str})
+    c["unlabeled"] = c.unlabeled.astype(str) == "True"
+    c["pipeline_mask"] = c.pipeline_mask.astype(str) == "True"
+    old_ok = np.allclose(c[DIST_COLS].max(axis=1), c.d_combined, rtol=1e-5, equal_nan=True)
+    manifest["from_distances"]["input_d_combined_was_raw_max"] = bool(old_ok)
+    c["d_combined"] = norm_max(c)
+    for k in ("mito_genes_present_by_study", "samples_without_mito_genes", "skipped_samples"):
+        manifest[k] = "see the manifest.json of the run that wrote the --from_distances table"
+    fl = []
+    for s in c.study.unique():
+        qf = f"{QCC}/{s}_cell_flags.tsv.gz"; manifest["inputs"][qf] = sha(qf)
+        fl.append(pd.read_csv(qf, sep="\t", dtype={"sample_id": str, "cell_id": str},
+                              usecols=["sample_id", "cell_id", "umi_outlier", "genes_outlier", "mito_outlier", "counts_outlier"]))
+    fl = pd.concat(fl).drop_duplicates(["sample_id", "cell_id"]).set_index(["sample_id", "cell_id"])
+    pipe = fl.astype(str).eq("True").any(axis=1).reindex(pd.MultiIndex.from_arrays([c.sample_id, c.cell_id]))
+    ok = pipe.notna().values
+    mine = (c.d_combined > 1).values  # = (d_combined > k / K_REF) at k = 5
+    orr = ((c.d_umi > DEFAULTS["umi"]) | (c.d_genes > DEFAULTS["genes"]) | (c.d_mito > DEFAULTS["mito"]) | (c.d_resid > DEFAULTS["resid"])).values
+    manifest["combined_default_check"] = {
+        "rule": "d_combined > 1 vs OR of the four per-metric default flags, and vs the pipeline's saved MAD flags",
+        "cells": int(len(c)), "disagree_with_or_of_metric_flags": int((mine != orr).sum()),
+        "cells_with_saved_flags": int(ok.sum()), "flagged_normmax": int(mine[ok].sum()),
+        "flagged_pipeline": int(pipe.values[ok].astype(bool).sum()),
+        "disagree_with_pipeline": int((mine[ok] != pipe.values[ok].astype(bool)).sum())}
+    print("combined default check:", manifest["combined_default_check"], flush=True)
+    c["counts_outlier_saved"] = fl["counts_outlier"].astype(str).eq("True").reindex(pd.MultiIndex.from_arrays([c.sample_id, c.cell_id])).values
+else:
+    c = pd.concat(cells, ignore_index=True)
 manifest["pipeline_mask_unmatched_cells"] = int(c["pipeline_mask"].isna().sum())
 _v = c.dropna(subset=["counts_outlier_saved"])
 _agree = (_v.d_resid > DEFAULTS["resid"]).values == _v.counts_outlier_saved.astype(bool).values
@@ -152,12 +198,14 @@ if args.full_roc:
 
 
 def flags(t, metric, k):
+    """Cells flagged. Combined at MAD cutoff k: d_combined > k / K_REF (K_REF = 5), i.e. max_i(d_i / c_i) > k / 5, so
+    k = 5 gives d_combined > 1 = any metric past its pipeline default (UMI 5, genes 5, mito 20, resid 5)."""
     if k == "default":
         if metric == "combined":
             return ((t.d_umi > DEFAULTS["umi"]) | (t.d_genes > DEFAULTS["genes"]) | (t.d_mito > DEFAULTS["mito"])
                     | (t.d_resid > DEFAULTS["resid"]))
         return t[f"d_{metric}"] > DEFAULTS[metric]
-    return t[f"d_{metric}"] > k
+    return t[f"d_{metric}"] > (k / K_REF if metric == "combined" else k)
 
 
 rows, aucs = [], []
@@ -175,10 +223,14 @@ for s, t in groups:
             if k == "default":
                 m = flags(t, metric, k).values; tp, fp = m[u].mean(), m[~u].mean()
             else:
-                tp = 1 - np.searchsorted(du, k, side="right") / len(du); fp = 1 - np.searchsorted(dl, k, side="right") / len(dl)
+                kk = k / K_REF if metric == "combined" else k  # combined: d_combined > k / 5 (see flags)
+                tp = 1 - np.searchsorted(du, kk, side="right") / len(du); fp = 1 - np.searchsorted(dl, kk, side="right") / len(dl)
             rows.append({"study": s, "metric": metric, "nmads": k, "n_labeled": int((~u).sum()), "n_unlabeled": int(u.sum()),
                          "tpr_unlabeled_flagged": tp, "fpr_labeled_flagged": fp})
-        aucs.append({"study": s, "metric": metric, "auc_unlabeled_higher": auc(d, u)})
+        sa = [auc(g[f"d_{metric}"].values, g.unlabeled.values) for _, g in t.groupby("sample_id")]
+        sa = [x for x in sa if np.isfinite(x)]  # samples with both groups
+        aucs.append({"study": s, "metric": metric, "auc_unlabeled_higher": auc(d, u),
+                     "auc_sample_mean": np.mean(sa) if sa and s != "pooled_fig_s4" else np.nan, "n_samples_auc": len(sa)})
         if args.full_roc:  # area under the dense curve; matches the rank AUC when the grid separates the distinct distances
             r_ = pd.DataFrame(rows[-len(NMADS) - 1:-1])
             aucs[-1]["auc_trapezoid"] = getattr(np, "trapezoid", getattr(np, "trapz", None))(r_.tpr_unlabeled_flagged.values[::-1], r_.fpr_labeled_flagged.values[::-1])

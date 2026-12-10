@@ -15,6 +15,9 @@ min and max, per organism, filter and method) and manifest.json.
 Ling-2024 rule (2026-12-08, rerun copy): a study with no finite d_mito (no chrM genes in its Gemma matrices; Ling-2024)
 is left out of mad_mito and of mad_combined, because its d_combined would silently omit mito. Any other study x metric
 with no finite distance is skipped too. Skips go to stdout and to manifest.json ("skipped").
+Combined (cutoff-normalized max, Rachel 2026-12-09): d_combined = max_i(d_i / c_i), c = 5 (UMI, genes, resid), 20 (mito),
+as bin/mad_sweep.py. Its threshold is reported on the MAD-cutoff scale k of the sweep (flag when d_combined > k / 5), so
+the exact rule stores 5 x the optimal d_combined cut and the grid rule the sweep's k; k = 5 is the pipeline default.
 """
 import datetime, hashlib, json, subprocess
 from pathlib import Path
@@ -69,6 +72,8 @@ for o in ORGS:
                 skipped.append({"organism": o, "study": s, "filter": f"mad_{m}", "reason": why})
                 continue
             k, tpr, fpr, j = youden_upper(t[f"d_{m}"].values, t.unlabeled.values)
+            if m == "combined":
+                k = 5 * k  # d_combined > k_norm  <=>  MAD cutoff k = 5 * k_norm (mad_sweep.py K_REF)
             rows.append({"organism": o, "study": s, "filter": f"mad_{m}", "rule": "exact", "threshold": k,
                          "pct_unlabeled_flagged": 100 * tpr, "pct_labeled_flagged": 100 * fpr, "youden_j": j})
             g = sw[(sw.study == s) & (sw.metric == m) & ~sw.nmads.isin(["default", "inf", "-inf"])].copy()

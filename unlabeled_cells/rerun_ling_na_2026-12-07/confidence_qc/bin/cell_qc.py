@@ -10,7 +10,8 @@ distances are computed over every cell of the sample (unscaled SciPy median_abs_
 log counts and log genes, (x - median) / MAD for percent mito (upper side only), and the pipeline's genes-vs-counts residual
 (qc_utils.get_lm: log1p genes fit on log1p counts with np.polyfit, M = scaled MAD of the residuals, d_resid =
 (|res| - median(res)) / M, so d_resid > 5 is the pipeline's counts_outlier band; as qc_mask_overlap/bin/mad_sweep.py);
-combined = the largest of the four (NA when the sample has no chrM genes, e.g. Ling-2024; rerun copy, 2026-12-08).
+combined = cutoff-normalized max, max(d_umi / 5, d_genes / 5, d_mito / 20, d_resid / 5) over the available distances
+(Rachel 2026-12-09; d_combined > 1 is the pipeline's MAD mask at defaults; mito enters only where chrM genes exist).
 For studies with author-unlabeled cells the h5ad holds every cell of the sample (native-ratio queries), so the distances
 match Note 5; for the others every cell has an author label. Only cells present in a prediction table are written.
 Writes results/<organism>/cell_qc/cell_qc.tsv.gz (study, sample_id, cell_id, author_unlabeled, total_counts, n_genes,
@@ -34,6 +35,7 @@ OUT = a.outdir or f"{ROOT}/results/{a.organism}/cell_qc"
 os.makedirs(OUT, exist_ok=True)
 _mt = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in MITO_FILES])
 MITO_IDS = set(_mt["ensembl_id"])
+CUT = {"d_umi": 5, "d_genes": 5, "d_mito": 20, "d_resid": 5}  # pipeline nmads; d_combined = max(d / cutoff)
 
 
 def sha(p):
@@ -77,9 +79,9 @@ def one(job):
     d["d_umi"], d["d_genes"] = mad_dist(d.log1p_total_counts.values), mad_dist(d.log1p_n_genes.values)
     d["d_mito"] = mad_dist(pm, upper_only=True) if mt.any() else np.nan
     d["d_resid"] = resid_dist(d.log1p_total_counts.values, d.log1p_n_genes.values)
-    d["d_combined"] = d[["d_umi", "d_genes", "d_mito", "d_resid"]].max(axis=1)
-    # 2026-12-09 (Rachel): reverted the 2026-12-08 NA rule. d_combined is the max of the available distances; mito enters
+    # 2026-12-09 (Rachel): cutoff-normalized max of the available distances (pipeline cutoffs 5, 5, 20, 5); mito enters
     # only for samples with chrM genes (CMC, GSE144136, GSE180928.1, Mathys-2023, Ling-2024 have none in Gemma).
+    d["d_combined"] = pd.concat([d[k] / v for k, v in CUT.items()], axis=1).max(axis=1)
     return d, sha(p), sorted(x.var.loc[mt, "feature_name"].astype(str)), int((~keep).sum())
 
 

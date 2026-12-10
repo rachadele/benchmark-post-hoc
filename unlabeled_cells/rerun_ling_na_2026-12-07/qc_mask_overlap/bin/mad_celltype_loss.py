@@ -4,7 +4,7 @@
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python bin/mad_celltype_loss.py   (from qc_mask_overlap/; saved outputs only)
 Per-cell MAD distances: results/<organism>/mad_sweep_full/cell_distances.tsv.gz (bin/mad_sweep.py --full_roc; per sample,
 log1p UMI and log1p genes two-sided, % mito upper side, d_resid the pipeline's genes-vs-counts residual; d_combined =
-largest available of the four). A cell is flagged at k
+cutoff-normalized max of the available four, max(d / c) with c = 5, 5, 20, 5, compared on the k scale as 5 x d_combined). A cell is flagged at k
 when its distance > k. Labeled cells only (unlabeled = False), Figure S4 studies only (as mad_optimal_k.py).
 Author cell type: <gemma_dir>/cell_type_assignments/<study>.celltypes.tsv (bin/studies.py), mapped to the benchmark
 subclass with annotation-benchmark/meta/relabel_{homo_sapiens,mus_musculus}/<study>_relabel.tsv, then to the census-map
@@ -69,6 +69,9 @@ for o in ("homo_sapiens", "mus_musculus"):
     studies = sorted(s for s in sw.loc[sw.in_fig_s4.astype(str) == "True", "study"].unique() if not s.startswith("pooled"))
     cd = pd.read_csv(cd_f, sep="\t", dtype={"sample_id": str, "cell_id": str})
     cd = cd[(cd.unlabeled.astype(str) == "False") & cd.study.isin(studies)]
+    # d_combined is the cutoff-normalized max (mad_sweep.py, 2026-12-09); x 5 puts it on the MAD-cutoff scale k of the
+    # sweep and of mad_optimal_k.py, so "d_combined > k" below flags max_i(d_i / c_i) > k / 5 (k = 5: pipeline defaults)
+    cd["d_combined"] = 5 * cd["d_combined"]
     fam = family_lookup(CMAP[o])
     for s in studies:
         ct_f = Path(ORGANISMS[o]["gemma_dir"]) / f"cell_type_assignments/{s}.celltypes.tsv"

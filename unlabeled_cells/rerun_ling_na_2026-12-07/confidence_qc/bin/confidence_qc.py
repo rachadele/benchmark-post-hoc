@@ -7,9 +7,10 @@ For each classifier (scVI RF, scVI kNN, Seurat; whole_cortex reference, 500 cell
 sample, Spearman rho between each cell's confidence and each QC metric of results/<organism>/cell_qc/cell_qc.tsv.gz:
 log1p total counts, log1p detected genes and percent mitochondrial counts (Note 5 metrics; rho is the same for the
 counts and for their logs), and the per-sample MAD distances of Note 5 (d_umi, d_genes two-sided, d_mito upper side,
-d_resid the pipeline's genes-vs-counts residual (bin/cell_qc.py), d_combined the largest of the four). Rerun copy
-(2026-12-08): d_mito and d_combined are NA for samples without chrM genes (Ling-2024), so Ling has NA rho for both and
-drops out of their summaries; study x metric rows with no finite rho are logged ("SKIP"). Cell sets ("variant"):
+d_resid the pipeline's genes-vs-counts residual (bin/cell_qc.py), d_combined the cutoff-normalized max
+max(d_umi / 5, d_genes / 5, d_mito / 20, d_resid / 5) over the available distances, Rachel 2026-12-09). d_mito is NA for
+samples without chrM genes (Ling-2024), so Ling has NA rho for d_mito; study x metric rows with no finite rho are
+logged ("SKIP"). Cell sets ("variant"):
   labeled               deployed benchmark run, author-labeled cells (9 human, 7 mouse studies)
   labeled_unlabeled_run the Note 5 run, its labeled cells only (3 human, 7 mouse studies)
   with_unlabeled        the Note 5 run, labeled cells plus the sample's author-unlabeled cells at their native ratio

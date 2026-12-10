@@ -5,7 +5,8 @@ Run (manuscript figure): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanp
 Panel E reads ../confidence_qc/results/<organism>/confidence_qc/rho_by_study.tsv (confidence_qc/bin/confidence_qc.py):
 per-study median over samples of the Spearman rho between top-class probability and the per-sample MAD distances of
 Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, upper side only), the pipeline's
-genes-vs-counts residual (d_resid) and combined (d_combined, the largest of the four), scope "all", for the labeled cells of
+genes-vs-counts residual (d_resid) and combined (d_combined, the cutoff-normalized max: max(d_umi / 5, d_genes / 5,
+d_mito / 20, d_resid / 5) over the available distances, Rachel 2026-12-09), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
 drawn as D: per classifier (x groups, labelled under the bottom row), a white box for labeled cells only and a grey box
@@ -27,7 +28,8 @@ genes, % mito (chrM genes by Ensembl ID) and their combination, nmads 1 to 5 in 
 studies of the fraction of unlabeled and of labeled cells flagged, on panel A's axes; circles at the pipeline defaults.
 With --mad_full (implies --mad), B draws the full empirical curve instead: qc_mask_overlap/results/<organism>/mad_sweep_full/
 mad_sweep_full.tsv and mad_auc.tsv (bin/mad_sweep.py --full_roc; adds the pipeline's genes-vs-counts residual, and
-combined is the largest of the four distances, the pipeline's MAD mask at defaults), median over studies at each k of a dense grid from
+combined is the cutoff-normalized max of the four distances; at MAD cutoff k it flags cells with d_combined > k / 5, so
+k = 5 and the circle are the pipeline's MAD mask at defaults), median over studies at each k of a dense grid from
 -inf (every cell flagged, (1, 1)) to +inf (none flagged, (0, 0)); the combined mean-over-studies AUC sits in the lower
 right (k values are not marked; their median points are printed to stdout). Panel A then also draws each curve's last step, from the last
 threshold below 1 to cutoff 1 (every cell unknown, the point (1, 1)).

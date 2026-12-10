@@ -6,7 +6,8 @@ Cells as in Figure S4E (bin/confidence_qc.py, scope "all"): the human Note 5 run
 with author-unlabeled cells, variants labeled_unlabeled_run (labeled cells only) and with_unlabeled (plus the sample's
 author-unlabeled cells); samples with at least MIN_CELLS cells. Distances from results/homo_sapiens/cell_qc/cell_qc.tsv.gz
 (bin/cell_qc.py): d_umi and d_genes two-sided, d_mito upper side only, d_resid (genes-vs-counts residual),
-d_combined = max of the four.
+d_combined = cutoff-normalized max of the four, max(d_umi/5, d_genes/5, d_mito/20, d_resid/5) (2026-12-09); the
+shares below are computed on the normalized distances, and d_no_mito = max(d_umi/5, d_genes/5, d_resid/5).
 Per sample: the share of cells whose d_combined is set by each distance (ties split equally among the tied distances),
 Spearman rho of confidence with d_umi, d_genes, d_mito, d_resid, d_combined and with d_no_mito = max(d_umi, d_genes, d_resid).
 Per study: median over samples. Per classifier and variant: median over studies (no pooling of cells).
@@ -46,8 +47,9 @@ def rho(x, y):  # as confidence_qc.py
 qcf = f"{ROOT}/results/{ORGN}/cell_qc/cell_qc.tsv.gz"; INPUTS[qcf] = sha(qcf)
 qc = pd.read_csv(qcf, sep="\t", dtype={"sample_id": str, "cell_id": str})[["sample_id", "cell_id"] + DIST + ["d_combined"]]
 # verify the combined rule against the stored column
-assert np.allclose(qc[DIST].max(axis=1), qc.d_combined, equal_nan=True)
-qc["d_no_mito"] = qc[["d_umi", "d_genes", "d_resid"]].max(axis=1)
+CUTV = np.array([5, 5, 20, 5], float)  # DIST order: umi, genes, mito, resid
+assert np.allclose(np.nanmax(qc[DIST].values / CUTV, axis=1), qc.d_combined, rtol=1e-5, equal_nan=True)
+qc["d_no_mito"] = (qc[["d_umi", "d_genes", "d_resid"]] / [5, 5, 5]).max(axis=1)
 
 rows = []
 for m in METHODS:
@@ -66,7 +68,7 @@ for m in METHODS:
             assert len(d) == n0, (m, st, v)
             for sid, s in d.groupby("sample_id"):
                 if len(s) < MIN_CELLS: continue
-                D = s[DIST].values.astype(float)
+                D = s[DIST].values.astype(float) / CUTV
                 mx = np.nanmax(D, axis=1)
                 tie = (D == mx[:, None])  # NaN never equals; inf == inf counts as a tie
                 share = (tie / tie.sum(axis=1, keepdims=True)).mean(axis=0)
@@ -108,5 +110,5 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
                             "ref_cells_per_type": 500, "cutoff": 0, "confidence_qc_manifest_timestamp": cq["timestamp"],
                             "confidence_qc_git_commit": cq["git_commit"]},
            "settings": {"min_cells": MIN_CELLS, "variants": VARIANTS, "studies": ORG[ORGN]["unlabeled_studies"],
-                        "combined_rule": "max(d_umi two-sided, d_genes two-sided, d_mito upper only, d_resid); ties split equally"},
+                        "combined_rule": "max(d_umi/5 two-sided, d_genes/5 two-sided, d_mito/20 upper only, d_resid/5); ties split equally"},
            "outputs": outs, "inputs": INPUTS}, open(f"{OD}/mad_decomposition_manifest.json", "w"), indent=1)

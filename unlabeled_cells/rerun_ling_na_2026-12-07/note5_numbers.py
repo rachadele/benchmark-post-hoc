@@ -41,24 +41,31 @@ def numbers(root):
     for m, g in h.groupby("method"):
         add(f"human {m} optimal threshold median (Fig S4C dot)", "Figure S4C", round(g.optimal_threshold.median(), 3), src)
         add(f"human {m} optimal threshold range", "Figure S4C", f"{g.optimal_threshold.min():.3f}-{g.optimal_threshold.max():.3f}", src)
-    # MAD AUC, human: mean over Figure S4 studies
-    src = "qc_mask_overlap/results/homo_sapiens/mad_sweep_full/mad_auc.tsv"
-    m = rd(root, src)
-    m = m[m.in_fig_s4 & ~m.study.str.startswith("pooled")]
-    # Ling-2024 rule (rerun copy, 2026-12-08): studies with no mito AUC (no chrM genes) are left out of mito and combined
-    nomito = set(m.study) - set(m.loc[(m.metric == "mito") & m.auc_unlabeled_higher.notna(), "study"])
-    m = m[~(m.study.isin(nomito) & m.metric.isin(["mito", "combined"]))]
-    for k, v in m.groupby("metric").auc_unlabeled_higher.mean().items():
-        add(f"MAD AUC human {k} (mean over studies)", "supplement.md:91", round(v, 3), src)
-    add("human studies in MAD AUC", "supplement.md:91", int(m.study.nunique()), src)
-    for k, g in m.groupby("metric"):
-        add(f"human studies in MAD AUC {k}", "supplement.md:91", int(g.study.nunique()), src)
-    add("human studies excluded from mito and combined MAD", "supplement.md:91", ",".join(sorted(nomito)) or "none", src)
+    # MAD AUC: mean over Figure S4 studies. auc_unlabeled_higher pools cells within a study (the Note 5 method, kept for
+    # comparability); auc_sample_mean (mad_sweep.py, 2026-12-09) is per sample, mean over samples, then mean over studies.
+    # combined = cutoff-normalized max (max_i d_i / c_i, c = 5, 5, 20, 5) from 2026-12-09; raw max before.
+    for org, lab in (("homo_sapiens", "human"), ("mus_musculus", "mouse")):
+        src = f"qc_mask_overlap/results/{org}/mad_sweep_full/mad_auc.tsv"
+        m = rd(root, src)
+        m = m[m.in_fig_s4 & ~m.study.str.startswith("pooled")]
+        # Ling-2024 rule (rerun copy, 2026-12-08): studies with no mito AUC (no chrM genes) are left out of mito and combined
+        nomito = set(m.study) - set(m.loc[(m.metric == "mito") & m.auc_unlabeled_higher.notna(), "study"])
+        m = m[~(m.study.isin(nomito) & m.metric.isin(["mito", "combined"]))]
+        for k, v in m.groupby("metric").auc_unlabeled_higher.mean().items():
+            add(f"MAD AUC {lab} {k} (mean over studies)", "supplement.md:91", round(v, 3), src)
+        if "auc_sample_mean" in m:
+            for k, v in m.groupby("metric").auc_sample_mean.mean().items():
+                add(f"MAD AUC {lab} {k} (per sample, mean over samples then studies)", "supplement.md:91", round(v, 3), src)
+        add(f"{lab} studies in MAD AUC", "supplement.md:91", int(m.study.nunique()), src)
+        for k, g in m.groupby("metric"):
+            add(f"{lab} studies in MAD AUC {k}", "supplement.md:91", int(g.study.nunique()), src)
+        add(f"{lab} studies excluded from mito and combined MAD", "supplement.md:91", ",".join(sorted(nomito)) or "none", src)
     # combined MAD at its optimum, human
     src = "qc_mask_overlap/results/mad_optimal_k/optimal_threshold_summary.tsv"
     s = rd(root, src).query("organism == @HS and filter == 'mad_combined' and rule == 'exact'").iloc[0]
     add("human combined MAD optimum: median % unlabeled flagged", "supplement.md:91", round(s.median_pct_unlabeled_flagged, 1), src)
     add("human combined MAD optimum: median % labeled flagged", "supplement.md:91", round(s.median_pct_labeled_flagged, 1), src)
+    # from 2026-12-09 the combined threshold is on the MAD-cutoff scale k (flag when max_i d_i / c_i > k / 5; mad_optimal_k.py)
     add("human combined MAD optimal k median", "supplement.md:91 (one to two MADs)", round(s.median_threshold, 2), src)
     add("human studies in combined MAD optimum", "supplement.md:91", int(s.n_studies), src)
     # default mask and residual filter, human
