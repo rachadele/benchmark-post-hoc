@@ -1,0 +1,13 @@
+noise_set	level	n	median	p95	p99	max
+all noise	sample (ordered pair)	197346	0.0	0.0	0.0	1.0
+all noise	study (ordered pair)	2018	0.0	0.0	0.0272	0.8395
+all noise	across studies (ordered pair)	423	0.0	0.0013	0.0267	0.1667
+all noise	pair statistic s	247	0.0	0.0067	0.0479	0.1667
+cross-lineage	sample (ordered pair)	187755	0.0	0.0	0.0	1.0
+cross-lineage	study (ordered pair)	1935	0.0	0.0	0.009	0.8395
+cross-lineage	across studies (ordered pair)	409	0.0	0.0001	0.0215	0.1667
+cross-lineage	pair statistic s	240	0.0	0.0015	0.0491	0.1667
+sibling distinct	sample (ordered pair)	9591	0.0	0.0	0.0	1.0
+sibling distinct	study (ordered pair)	83	0.0	0.0301	0.0573	0.0729
+sibling distinct	across studies (ordered pair)	14	0.0021	0.0167	0.0279	0.0307
+sibling distinct	pair statistic s	7	0.0062	0.0242	0.0294	0.0307

@@ -1,0 +1,4 @@
+version	groups	n_de_types	f1_merged
+no merge	none	21	
+today (subclassvasc)	Endothelial + Pericyte + SMC + VLMC	18	0.821
+noise rule X = 0.048	Pericyte + VLMC; L2/3-6 IT + L5 ET; L6 CT + L6b; LAMP5 + SNCG + PAX6; PVALB + Chandelier	15	0.979; 0.987; 0.825; 0.959; 0.833

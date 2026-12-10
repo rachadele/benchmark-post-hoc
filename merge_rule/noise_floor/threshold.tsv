@@ -1,0 +1,2 @@
+percentile	X	X_boot_lo	X_boot_hi	p95	n_noise_pairs	n_cross	n_sibling_distinct	n_boot	seed	f1_check_max_abs_diff
+99	0.0479	0.0203	0.0877	0.0067	247	240	7	2000	1	0.0

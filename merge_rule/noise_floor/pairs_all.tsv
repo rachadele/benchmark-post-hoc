@@ -1,0 +1,291 @@
+A	B	kind	lineage_A	lineage_B	A_to_B	B_to_A	s	ci_lo	ci_hi	studies_with_data	max_study	f1_A	f1_B	f1_merged	noise
+L2/3-6 IT	L5 ET	sibling	excitatory	excitatory	0.0	0.1351	0.1351	0.0595	0.2202	6	0.4333	0.9892	0.8702	0.9872	False
+L2/3-6 IT	L5/6 NP	sibling	excitatory	excitatory	0.0	0.0307	0.0307	0.0128	0.0514	6	0.0538	0.9892	0.9595	0.9894	True
+L2/3-6 IT	L6 CT	sibling	excitatory	excitatory	0.0	0.0176	0.0176	0.0067	0.0318	6	0.0287	0.9892	0.8673	0.9795	False
+L2/3-6 IT	L6b	sibling	excitatory	excitatory	0.0	0.1075	0.1075	0.0048	0.2099	6	0.5	0.9892	0.6999	0.9796	False
+L2/3-6 IT	LAMP5	cross-lineage	excitatory	inhibitory	0.0001	0.0003	0.0003	0.0	0.0008	6	0.0009	0.9892	0.9058	0.9852	True
+L2/3-6 IT	VIP	cross-lineage	excitatory	inhibitory	0.0	0.011	0.011	0.0043	0.0189	6	0.0439	0.9892	0.9377	0.9866	True
+L2/3-6 IT	SNCG	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9892	0.7826	0.984	True
+L2/3-6 IT	PAX6	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9892	0.8675	0.9855	True
+L2/3-6 IT	PVALB	cross-lineage	excitatory	inhibitory	0.0	0.0282	0.0282	0.0027	0.0791	6	0.125	0.9892	0.7422	0.9813	True
+L2/3-6 IT	SST	cross-lineage	excitatory	inhibitory	0.0004	0.0217	0.0217	0.0005	0.0596	6	0.1111	0.9892	0.8841	0.9847	True
+L2/3-6 IT	Chandelier	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0001	6	0.0003	0.9892	0.9806	0.9853	True
+L2/3-6 IT	Astrocyte	cross-lineage	excitatory	glia	0.0002	0.0	0.0002	0.0	0.0006	9	0.0013	0.9892	0.9602	0.9768	True
+L2/3-6 IT	Oligodendrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0001	9	0.0001	0.9892	0.9626	0.9831	True
+L2/3-6 IT	OPC	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9892	0.9439	0.9721	True
+L2/3-6 IT	Endothelial	cross-lineage	excitatory	vascular	0.0	0.0191	0.0191	0.0026	0.0406	7	0.0882	0.9892	0.6574	0.8694	True
+L2/3-6 IT	Pericyte	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9892	0.4673	0.9868	True
+L2/3-6 IT	SMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9892	0.6065	0.9879	True
+L2/3-6 IT	VLMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9892	0.9245	0.9881	True
+L2/3-6 IT	Erythroid	cross-lineage	excitatory	vascular	0.0		0.0	0.0	0.0	6	0.0	0.9892		0.9888	True
+L2/3-6 IT	Microglia	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9892	0.7394	0.9075	True
+L2/3-6 IT	Macrophage	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	6	0.0	0.9892		0.9892	True
+L2/3-6 IT	Myeloid	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	6	0.0	0.9892		0.9892	True
+L2/3-6 IT	B Cell	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	6	0.0	0.9892		0.9892	True
+L2/3-6 IT	T Cell	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9892	0.9571	0.9892	True
+L5 ET	L5/6 NP	sibling	excitatory	excitatory	0.0	0.0005	0.0005	0.0	0.0016	4	0.0015	0.8702	0.9595	0.9607	False
+L5 ET	L6 CT	sibling	excitatory	excitatory	0.0	0.0026	0.0026	0.0	0.0085	4	0.0077	0.8702	0.8673	0.8373	False
+L5 ET	L6b	sibling	excitatory	excitatory	0.0	0.075	0.075	0.0	0.2	5	0.375	0.8702	0.6999	0.778	False
+L5 ET	LAMP5	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.9058	0.9265	True
+L5 ET	VIP	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.8702	0.9377	0.9372	True
+L5 ET	SNCG	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.7826	0.8558	True
+L5 ET	PAX6	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.8675	0.8562	True
+L5 ET	PVALB	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8702	0.7422	0.7448	True
+L5 ET	SST	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8702	0.8841	0.8595	True
+L5 ET	Chandelier	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.9806	0.9179	True
+L5 ET	Astrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8702	0.9602	0.9564	True
+L5 ET	Oligodendrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8702	0.9626	0.9602	True
+L5 ET	OPC	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.8702	0.9439	0.9355	True
+L5 ET	Endothelial	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.8702	0.6574	0.6474	True
+L5 ET	Pericyte	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.4673	0.7419	True
+L5 ET	SMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.6065	0.8336	True
+L5 ET	VLMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.9245	0.9213	True
+L5 ET	Erythroid	cross-lineage	excitatory	vascular	0.0		0.0	0.0	0.0	4	0.0	0.8702		0.8523	True
+L5 ET	Microglia	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8702	0.7394	0.7361	True
+L5 ET	Macrophage	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	4	0.0	0.8702		0.8702	True
+L5 ET	Myeloid	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	4	0.0	0.8702		0.8702	True
+L5 ET	B Cell	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	4	0.0	0.8702		0.8702	True
+L5 ET	T Cell	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8702	0.9571	0.8633	True
+L5/6 NP	L6 CT	sibling	excitatory	excitatory	0.0023	0.0007	0.0023	0.0	0.0062	3	0.0069	0.9595	0.8673	0.9064	False
+L5/6 NP	L6b	sibling	excitatory	excitatory	0.0051	0.0	0.0051	0.0	0.0175	5	0.0154	0.9595	0.6999	0.7163	False
+L5/6 NP	LAMP5	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9595	0.9058	0.9147	True
+L5/6 NP	VIP	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9595	0.9377	0.9427	True
+L5/6 NP	SNCG	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9595	0.7826	0.8355	True
+L5/6 NP	PAX6	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9595	0.8675	0.8867	True
+L5/6 NP	PVALB	cross-lineage	excitatory	inhibitory	0.0051	0.0	0.0051	0.0	0.0167	6	0.0154	0.9595	0.7422	0.7458	True
+L5/6 NP	SST	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.9595	0.8841	0.8918	True
+L5/6 NP	Chandelier	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.9595	0.9806	0.9173	True
+L5/6 NP	Astrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9595	0.9602	0.9582	True
+L5/6 NP	Oligodendrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9595	0.9626	0.9617	True
+L5/6 NP	OPC	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9595	0.9439	0.9413	True
+L5/6 NP	Endothelial	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.9595	0.6574	0.6767	True
+L5/6 NP	Pericyte	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9595	0.4673	0.8501	True
+L5/6 NP	SMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9595	0.6065	0.9415	True
+L5/6 NP	VLMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9595	0.9245	0.9237	True
+L5/6 NP	Erythroid	cross-lineage	excitatory	vascular	0.0		0.0	0.0	0.0	3	0.0	0.9595		0.9427	True
+L5/6 NP	Microglia	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9595	0.7394	0.7647	True
+L5/6 NP	Macrophage	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9595		0.9595	True
+L5/6 NP	Myeloid	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9595		0.9592	True
+L5/6 NP	B Cell	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9595		0.9592	True
+L5/6 NP	T Cell	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	4	0.0	0.9595	0.9571	0.968	True
+L6 CT	L6b	sibling	excitatory	excitatory	0.1158	0.1288	0.1288	0.1099	0.1575	5	0.4439	0.8673	0.6999	0.8249	False
+L6 CT	LAMP5	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8673	0.9058	0.8963	True
+L6 CT	VIP	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.8673	0.9377	0.888	True
+L6 CT	SNCG	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8673	0.7826	0.8129	True
+L6 CT	PAX6	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8673	0.8675	0.814	True
+L6 CT	PVALB	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8673	0.7422	0.7102	True
+L6 CT	SST	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8673	0.8841	0.8472	True
+L6 CT	Chandelier	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8673	0.9806	0.7953	True
+L6 CT	Astrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8673	0.9602	0.943	True
+L6 CT	Oligodendrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8673	0.9626	0.9544	True
+L6 CT	OPC	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.8673	0.9439	0.9098	True
+L6 CT	Endothelial	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.8673	0.6574	0.6244	True
+L6 CT	Pericyte	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8673	0.4673	0.7926	True
+L6 CT	SMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8673	0.6065	0.8516	True
+L6 CT	VLMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8673	0.9245	0.8614	True
+L6 CT	Erythroid	cross-lineage	excitatory	vascular	0.0		0.0	0.0	0.0	3	0.0	0.8673		0.8533	True
+L6 CT	Microglia	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8673	0.7394	0.7359	True
+L6 CT	Macrophage	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	3	0.0	0.8673		0.8673	True
+L6 CT	Myeloid	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	3	0.0	0.8673		0.867	True
+L6 CT	B Cell	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	3	0.0	0.8673		0.8673	True
+L6 CT	T Cell	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	4	0.0	0.8673	0.9571	0.8509	True
+L6b	LAMP5	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.9058	0.7015	True
+L6b	VIP	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.6999	0.9377	0.7701	True
+L6b	SNCG	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.7826	0.6555	True
+L6b	PAX6	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.8675	0.6659	True
+L6b	PVALB	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.6999	0.7422	0.7213	True
+L6b	SST	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	6	0.0	0.6999	0.8841	0.7828	True
+L6b	Chandelier	cross-lineage	excitatory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.9806	0.7004	True
+L6b	Astrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.6999	0.9602	0.9412	True
+L6b	Oligodendrocyte	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.6999	0.9626	0.9539	True
+L6b	OPC	cross-lineage	excitatory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.6999	0.9439	0.9108	True
+L6b	Endothelial	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.6999	0.6574	0.6315	True
+L6b	Pericyte	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.4673	0.6484	True
+L6b	SMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.6065	0.6897	True
+L6b	VLMC	cross-lineage	excitatory	vascular	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.9245	0.6942	True
+L6b	Erythroid	cross-lineage	excitatory	vascular	0.0		0.0	0.0	0.0	5	0.0	0.6999		0.6913	True
+L6b	Microglia	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.6999	0.7394	0.7332	True
+L6b	Macrophage	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	5	0.0	0.6999		0.6999	True
+L6b	Myeloid	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	5	0.0	0.6999		0.6996	True
+L6b	B Cell	cross-lineage	excitatory	immune	0.0		0.0	0.0	0.0	5	0.0	0.6999		0.6997	True
+L6b	T Cell	cross-lineage	excitatory	immune	0.0	0.0	0.0	0.0	0.0	5	0.0	0.6999	0.9571	0.7009	True
+LAMP5	VIP	sibling	inhibitory	inhibitory	0.0027	0.0069	0.0069	0.0035	0.011	5	0.0304	0.9058	0.9377	0.9287	True
+LAMP5	SNCG	sibling	inhibitory	inhibitory	0.0611	0.048	0.0611	0.0518	0.0778	3	0.1396	0.9058	0.7826	0.9282	False
+LAMP5	PAX6	sibling	inhibitory	inhibitory	0.0427	0.0409	0.0427	0.0349	0.0898	3	0.1122	0.9058	0.8675	0.9151	False
+LAMP5	PVALB	sibling	inhibitory	inhibitory	0.002	0.0	0.002	0.0004	0.0041	6	0.004	0.9058	0.7422	0.7343	False
+LAMP5	SST	sibling	inhibitory	inhibitory	0.0059	0.029	0.029	0.0167	0.0437	6	0.1608	0.9058	0.8841	0.9069	False
+LAMP5	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.9058	0.9806	0.9041	True
+LAMP5	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9058	0.9602	0.9466	True
+LAMP5	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9058	0.9626	0.9504	True
+LAMP5	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9058	0.9439	0.9223	True
+LAMP5	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.9058	0.6574	0.6677	True
+LAMP5	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9058	0.4673	0.8626	True
+LAMP5	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9058	0.6065	0.8985	True
+LAMP5	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9058	0.9245	0.8906	True
+LAMP5	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	3	0.0	0.9058		0.8971	True
+LAMP5	Microglia	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9058	0.7394	0.774	True
+LAMP5	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9058		0.9058	True
+LAMP5	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9058		0.9052	True
+LAMP5	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9058		0.9057	True
+LAMP5	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	4	0.0	0.9058	0.9571	0.931	True
+VIP	SNCG	sibling	inhibitory	inhibitory	0.044	0.0279	0.044	0.0339	0.057	5	0.1087	0.9377	0.7826	0.9384	False
+VIP	PAX6	sibling	inhibitory	inhibitory	0.0112	0.0204	0.0204	0.0049	0.0588	5	0.0392	0.9377	0.8675	0.9235	False
+VIP	PVALB	sibling	inhibitory	inhibitory	0.0028	0.0017	0.0028	0.0009	0.0065	6	0.0138	0.9377	0.7422	0.8077	False
+VIP	SST	sibling	inhibitory	inhibitory	0.0106	0.0013	0.0106	0.0046	0.018	6	0.0264	0.9377	0.8841	0.9281	False
+VIP	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9377	0.9806	0.91	True
+VIP	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9377	0.9602	0.9568	True
+VIP	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9377	0.9626	0.9602	True
+VIP	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9377	0.9439	0.936	True
+VIP	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.9377	0.6574	0.7081	True
+VIP	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9377	0.4673	0.9114	True
+VIP	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9377	0.6065	0.9321	True
+VIP	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9377	0.9245	0.9263	True
+VIP	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	5	0.0	0.9377		0.9341	True
+VIP	Microglia	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9377	0.7394	0.8313	True
+VIP	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	5	0.0	0.9377		0.9377	True
+VIP	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	5	0.0	0.9377		0.9375	True
+VIP	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	5	0.0	0.9377		0.9377	True
+VIP	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9377	0.9571	0.9373	True
+SNCG	PAX6	sibling	inhibitory	inhibitory	0.1108	0.0208	0.1108	0.0789	0.1444	3	0.1642	0.7826	0.8675	0.8125	False
+SNCG	PVALB	sibling	inhibitory	inhibitory	0.0	0.0061	0.0061	0.0	0.0191	6	0.0345	0.7826	0.7422	0.7166	False
+SNCG	SST	sibling	inhibitory	inhibitory	0.0	0.0126	0.0126	0.0057	0.0212	6	0.0511	0.7826	0.8841	0.8499	False
+SNCG	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.7826	0.9806	0.8335	False
+SNCG	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.7826	0.9602	0.9404	True
+SNCG	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.7826	0.9626	0.9461	True
+SNCG	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.7826	0.9439	0.9061	True
+SNCG	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.7826	0.6574	0.6151	True
+SNCG	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.7826	0.4673	0.5986	True
+SNCG	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.7826	0.6065	0.7432	True
+SNCG	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	2	0.0	0.7826	0.9245	0.7772	True
+SNCG	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	2	0.0	0.7826		0.7707	True
+SNCG	Microglia	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.7826	0.7394	0.7375	True
+SNCG	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	2	0.0	0.7826		0.7826	True
+SNCG	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	2	0.0	0.7826		0.7826	True
+SNCG	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	2	0.0	0.7826		0.7826	True
+SNCG	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	4	0.0	0.7826	0.9571	0.8428	True
+PAX6	PVALB	sibling	inhibitory	inhibitory	0.0	0.0005	0.0005	0.0	0.0012	6	0.0027	0.8675	0.7422	0.7156	False
+PAX6	SST	sibling	inhibitory	inhibitory	0.0136	0.0341	0.0341	0.0206	0.0517	6	0.1219	0.8675	0.8841	0.8913	False
+PAX6	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8675	0.9806	0.9393	False
+PAX6	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8675	0.9602	0.9501	True
+PAX6	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8675	0.9626	0.9504	True
+PAX6	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.8675	0.9439	0.9216	True
+PAX6	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.8675	0.6574	0.6206	True
+PAX6	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	2	0.0	0.8675	0.4673	0.6987	True
+PAX6	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	2	0.0	0.8675	0.6065	0.8411	True
+PAX6	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	2	0.0	0.8675	0.9245	0.8377	True
+PAX6	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	2	0.0	0.8675		0.8675	True
+PAX6	Microglia	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8675	0.7394	0.7303	True
+PAX6	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	2	0.0	0.8675		0.8675	True
+PAX6	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	2	0.0	0.8675		0.8675	True
+PAX6	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	2	0.0	0.8675		0.8675	True
+PAX6	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8675	0.9571	0.9127	True
+PVALB	SST	sibling	inhibitory	inhibitory	0.0328	0.0209	0.0328	0.0217	0.0476	6	0.095	0.7422	0.8841	0.8621	False
+PVALB	Chandelier	sibling	inhibitory	inhibitory	0.1017	0.0116	0.1017	0.0767	0.1268	6	0.4236	0.7422	0.9806	0.8333	False
+PVALB	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.7422	0.9602	0.9384	True
+PVALB	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.7422	0.9626	0.9473	True
+PVALB	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.7422	0.9439	0.91	True
+PVALB	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.7422	0.6574	0.6765	True
+PVALB	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.7422	0.4673	0.7245	True
+PVALB	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.7422	0.6065	0.7377	True
+PVALB	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.7422	0.9245	0.7364	True
+PVALB	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	6	0.0	0.7422		0.74	True
+PVALB	Microglia	cross-lineage	inhibitory	immune	0.0625	0.0	0.0625	0.0	0.1459	9	0.375	0.7422	0.7394	0.8064	True
+PVALB	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	6	0.0	0.7422		0.7422	True
+PVALB	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	6	0.0	0.7422		0.742	True
+PVALB	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	6	0.0	0.7422		0.7422	True
+PVALB	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	6	0.0	0.7422	0.9571	0.7438	True
+SST	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0027	0.0027	0.0	0.0071	6	0.0081	0.8841	0.9806	0.8584	False
+SST	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8841	0.9602	0.944	True
+SST	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8841	0.9626	0.9526	True
+SST	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.8841	0.9439	0.9231	True
+SST	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.8841	0.6574	0.6924	True
+SST	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8841	0.4673	0.8552	True
+SST	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8841	0.6065	0.8802	True
+SST	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8841	0.9245	0.8774	True
+SST	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	6	0.0	0.8841		0.8802	True
+SST	Microglia	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.8841	0.7394	0.8041	True
+SST	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	6	0.0	0.8841		0.8841	True
+SST	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	6	0.0	0.8841		0.8838	True
+SST	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	6	0.0	0.8841		0.884	True
+SST	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	6	0.0	0.8841	0.9571	0.8843	True
+Chandelier	Astrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9806	0.9602	0.9461	True
+Chandelier	Oligodendrocyte	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9806	0.9626	0.9486	True
+Chandelier	OPC	cross-lineage	inhibitory	glia	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9806	0.9439	0.9176	True
+Chandelier	Endothelial	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	7	0.0	0.9806	0.6574	0.622	True
+Chandelier	Pericyte	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9806	0.4673	0.871	True
+Chandelier	SMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9806	0.6065	0.9706	True
+Chandelier	VLMC	cross-lineage	inhibitory	vascular	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9806	0.9245	0.9516	True
+Chandelier	Erythroid	cross-lineage	inhibitory	vascular	0.0		0.0	0.0	0.0	3	0.0	0.9806		0.9806	True
+Chandelier	Microglia	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9806	0.7394	0.7337	True
+Chandelier	Macrophage	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9806		0.9806	True
+Chandelier	Myeloid	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9806		0.98	True
+Chandelier	B Cell	cross-lineage	inhibitory	immune	0.0		0.0	0.0	0.0	3	0.0	0.9806		0.9806	True
+Chandelier	T Cell	cross-lineage	inhibitory	immune	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9806	0.9571	0.9771	True
+Astrocyte	Oligodendrocyte	sibling	glia	glia	0.004	0.0014	0.004	0.0014	0.0077	9	0.0278	0.9602	0.9626	0.968	True
+Astrocyte	OPC	sibling	glia	glia	0.0006	0.0062	0.0062	0.0	0.0188	9	0.05	0.9602	0.9439	0.9575	True
+Astrocyte	Endothelial	cross-lineage	glia	vascular	0.0	0.0179	0.0179	0.0	0.049	9	0.0909	0.9602	0.6574	0.9445	True
+Astrocyte	Pericyte	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9602	0.4673	0.9529	True
+Astrocyte	SMC	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9602	0.6065	0.957	True
+Astrocyte	VLMC	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9602	0.9245	0.9512	True
+Astrocyte	Erythroid	cross-lineage	glia	vascular	0.0		0.0	0.0	0.0	9	0.0	0.9602		0.959	True
+Astrocyte	Microglia	cross-lineage	glia	immune	0.0024	0.0113	0.0113	0.0023	0.0258	9	0.0789	0.9602	0.7394	0.9234	True
+Astrocyte	Macrophage	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	9	0.0	0.9602		0.9598	True
+Astrocyte	Myeloid	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	9	0.0	0.9602		0.9601	True
+Astrocyte	B Cell	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	9	0.0	0.9602		0.9602	True
+Astrocyte	T Cell	cross-lineage	glia	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9602	0.9571	0.96	True
+Oligodendrocyte	OPC	sibling	glia	glia	0.0092	0.0042	0.0092	0.0032	0.0195	9	0.0729	0.9626	0.9439	0.9644	True
+Oligodendrocyte	Endothelial	cross-lineage	glia	vascular	0.0	0.1199	0.1199	0.1005	0.1371	9	0.8395	0.9626	0.6574	0.9607	True
+Oligodendrocyte	Pericyte	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9626	0.4673	0.9566	True
+Oligodendrocyte	SMC	cross-lineage	glia	vascular	0.0	0.1667	0.1667	0.0	0.5	9	0.3333	0.9626	0.6065	0.9594	True
+Oligodendrocyte	VLMC	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9626	0.9245	0.9559	True
+Oligodendrocyte	Erythroid	cross-lineage	glia	vascular	0.0		0.0	0.0	0.0	9	0.0	0.9626		0.9605	True
+Oligodendrocyte	Microglia	cross-lineage	glia	immune	0.0004	0.0077	0.0077	0.0013	0.0154	9	0.0355	0.9626	0.7394	0.9347	True
+Oligodendrocyte	Macrophage	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	9	0.0	0.9626		0.9625	True
+Oligodendrocyte	Myeloid	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	9	0.0	0.9626		0.9626	True
+Oligodendrocyte	B Cell	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	9	0.0	0.9626		0.9626	True
+Oligodendrocyte	T Cell	cross-lineage	glia	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9626	0.9571	0.9625	True
+OPC	Endothelial	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9439	0.6574	0.8485	True
+OPC	Pericyte	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9439	0.4673	0.9253	True
+OPC	SMC	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9439	0.6065	0.9389	True
+OPC	VLMC	cross-lineage	glia	vascular	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9439	0.9245	0.9367	True
+OPC	Erythroid	cross-lineage	glia	vascular	0.0		0.0	0.0	0.0	8	0.0	0.9439		0.9414	True
+OPC	Microglia	cross-lineage	glia	immune	0.0001	0.0	0.0001	0.0	0.0002	9	0.0006	0.9439	0.7394	0.8734	True
+OPC	Macrophage	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	8	0.0	0.9439		0.9438	True
+OPC	Myeloid	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	8	0.0	0.9439		0.9437	True
+OPC	B Cell	cross-lineage	glia	immune	0.0		0.0	0.0	0.0	8	0.0	0.9439		0.9438	True
+OPC	T Cell	cross-lineage	glia	immune	0.0	0.0	0.0	0.0	0.0	8	0.0	0.9439	0.9571	0.9436	True
+Endothelial	Pericyte	sibling	vascular	vascular	0.0519	0.0064	0.0519	0.0431	0.0601	7	0.3601	0.6574	0.4673	0.646	False
+Endothelial	SMC	sibling	vascular	vascular	0.0401	0.0278	0.0401	0.0233	0.0769	7	0.1096	0.6574	0.6065	0.6873	False
+Endothelial	VLMC	sibling	vascular	vascular	0.0844	0.0	0.0844	0.0575	0.112	7	0.5585	0.6574	0.9245	0.7186	False
+Endothelial	Erythroid	sibling	vascular	vascular	0.0257		0.0257	0.0097	0.0542	7	0.0964	0.6574		0.6829	False
+Endothelial	Microglia	cross-lineage	vascular	immune	0.0012	0.0	0.0012	0.0	0.0042	9	0.0087	0.6574	0.7394	0.7298	True
+Endothelial	Macrophage	cross-lineage	vascular	immune	0.0013		0.0013	0.0	0.0043	7	0.0091	0.6574		0.6598	True
+Endothelial	Myeloid	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	7	0.0	0.6574		0.6566	True
+Endothelial	B Cell	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	7	0.0	0.6574		0.6574	True
+Endothelial	T Cell	cross-lineage	vascular	immune	0.0053	0.0	0.0053	0.0	0.0184	7	0.037	0.6574	0.9571	0.6609	True
+Pericyte	SMC	sibling	vascular	vascular	0.0128	0.0208	0.0208	0.0057	0.0606	2	0.0417	0.4673	0.6065	0.5496	False
+Pericyte	VLMC	sibling	vascular	vascular	0.5333	0.0	0.5333	0.434	0.6285	2	0.5527	0.4673	0.9245	0.9786	False
+Pericyte	Erythroid	sibling	vascular	vascular	0.0		0.0	0.0	0.0	2	0.0	0.4673		0.4673	False
+Pericyte	Microglia	cross-lineage	vascular	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.4673	0.7394	0.7214	True
+Pericyte	Macrophage	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	2	0.0	0.4673		0.4673	True
+Pericyte	Myeloid	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	2	0.0	0.4673		0.4673	True
+Pericyte	B Cell	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	2	0.0	0.4673		0.4651	True
+Pericyte	T Cell	cross-lineage	vascular	immune	0.0	0.0	0.0	0.0	0.0	3	0.0	0.4673	0.9571	0.7107	True
+SMC	VLMC	sibling	vascular	vascular	0.1806	0.0	0.1806	0.0	0.5218	2	0.3333	0.6065	0.9245	0.8971	False
+SMC	Erythroid	sibling	vascular	vascular	0.0		0.0	0.0	0.0	2	0.0	0.6065		0.6065	False
+SMC	Microglia	cross-lineage	vascular	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.6065	0.7394	0.7316	True
+SMC	Macrophage	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	2	0.0	0.6065		0.6065	True
+SMC	Myeloid	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	2	0.0	0.6065		0.6065	True
+SMC	B Cell	cross-lineage	vascular	immune	0.0		0.0	0.0	0.0	2	0.0	0.6065		0.6065	True
+SMC	T Cell	cross-lineage	vascular	immune	0.0	0.0	0.0	0.0	0.0	3	0.0	0.6065	0.9571	0.7443	True
+VLMC	Microglia	cross-lineage	vascular	immune	0.0	0.0	0.0	0.0	0.0	9	0.0	0.9245	0.7394	0.7327	True
+VLMC	T Cell	cross-lineage	vascular	immune	0.0	0.0	0.0	0.0	0.0	3	0.0	0.9245	0.9571	0.9259	True
+Erythroid	Microglia	cross-lineage	vascular	immune		0.0	0.0	0.0	0.0	9	0.0		0.7394	0.7375	True
+Erythroid	T Cell	cross-lineage	vascular	immune		0.0	0.0	0.0	0.0	2	0.0		0.9571	0.9571	True
+Microglia	Macrophage	sibling	immune	immune	0.0		0.0	0.0	0.0	9	0.0	0.7394		0.7384	False
+Microglia	Myeloid	sibling	immune	immune	0.0		0.0	0.0	0.0	9	0.0	0.7394		0.7394	False
+Microglia	B Cell	sibling	immune	immune	0.0		0.0	0.0	0.0	9	0.0	0.7394		0.7394	False
+Microglia	T Cell	sibling	immune	immune	0.0	0.0102	0.0102	0.0	0.0349	9	0.0204	0.7394	0.9571	0.7399	False
+Macrophage	T Cell	sibling	immune	immune		0.0	0.0	0.0	0.0	2	0.0		0.9571	0.9571	False
+Myeloid	T Cell	sibling	immune	immune		0.0238	0.0238	0.0	0.0571	2	0.0476		0.9571	0.9796	False
+B Cell	T Cell	sibling	immune	immune		0.0102	0.0102	0.0	0.0349	2	0.0204		0.9571	0.9673	False
