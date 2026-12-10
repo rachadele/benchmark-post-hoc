@@ -22,7 +22,7 @@ SR_M = SR_H.replace("homo_sapiens_three_classifier_cmc_only", "mus_musculus_spli
 LR_M = SR_M.replace("sample_results", "label_results")
 EMM = f"{B}/evaluation_summary.nf/2024-07-01/*/100/dataset_id/SCT/gap_false/aggregated_models/*/files/*_emmeans_summary.tsv"
 DE = f"{B}/psychENCODE-reanalysis/results_v2.1.2_limma/comparison/subclass/average_corr/combined/combined_filtered_corr.tsv"
-UNL = f"{B}/unlabeled-cells/cutoff_eval/results"
+UNL = f"{B}/benchmark-post-hoc/unlabeled_cells/cutoff_eval/results"
 HP = f"{B}/benchmark-post-hoc/hippocampal_leakage_probs"
 
 
@@ -87,11 +87,11 @@ ROWS = [
   f"{100 * max(V.loc[i].study_level_mean for i in ['unknown_t0.5_Human_scvi_knn', 'unknown_t0.5_Human_seurat', 'unknown_t0.5_Mouse_scvi_knn', 'unknown_t0.5_Mouse_seurat']):.0f}%", "unknown_t0.5_*_scvi_knn/seurat", "yes", "Maximum is mouse kNN."),
  ("supplement.md", "(Spearman ρ = −0.09 and 0.04 in human", "ρ = −0.09, 0.04, 0.25, 0.31", "correlation, n/a", f"{B}/benchmark-post-hoc/f1_vs_support", "", "", "", ""),
  ("supplement.md", "(pooled AUC 0.68 to 0.81", "0.68 to 0.81", "pooled cells", f"{UNL}/*/s4_restricted/auc.tsv", rng("unlabeled_auc_range", fmt="{:.2f}"), "unlabeled_auc_range", "yes", "Mean of per-study AUCs; Figure S4A labels pooled AUCs."),
- ("supplement.md", "flagged a median of 5% to 6% of unlabeled cells", "5% to 6%, <1%", "samples->studies", f"{B}/unlabeled-cells/qc_mask_overlap/results/*/mad_sweep/mad_sweep.tsv", "", "", "no", "Median over studies (Figure S4B); not recomputed."),
+ ("supplement.md", "flagged a median of 5% to 6% of unlabeled cells", "5% to 6%, <1%", "samples->studies", f"{B}/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/results/*/mad_sweep/mad_sweep.tsv", "", "", "no", "Median over studies (Figure S4B); not recomputed."),
  ("supplement.md", "varied among classifiers and studies, from 0.32 to 1.00", "0.32 to 1.00", "other: per study x classifier", f"{UNL}/manuscript_figure/optimal_threshold.tsv", rng("unlabeled_opt_threshold_range", fmt="{:.2f}"), "unlabeled_opt_threshold_range", "no", "Already per study."),
  ("supplement.md", "a median of 78% of unlabeled and 27% of labeled cells", "78%, 27%", "samples->studies", f"{UNL}/manuscript_figure/optimal_threshold.tsv",
   f"{pct('unlabeled_opt_median_unlabeled')}, {pct('unlabeled_opt_median_labeled')}", "unlabeled_opt_median_*", "no", "Median over study x classifier (cells pooled within study)."),
- ("supplement.md", "flagged 58% to 70% of unlabeled cells", "58% to 70%", "samples->studies", f"{B}/unlabeled-cells/qc_mask_overlap/results/*/mad_sweep/mad_sweep.tsv", "", "", "no", "Median over studies; not recomputed."),
+ ("supplement.md", "flagged 58% to 70% of unlabeled cells", "58% to 70%", "samples->studies", f"{B}/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/results/*/mad_sweep/mad_sweep.tsv", "", "", "no", "Median over studies; not recomputed."),
  ("supplement.md", "neural stem cells and pericytes (11% of query cells)", "11%", "pooled cells", f"{B}/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/coverage.tsv", pct("mouse_missing_type_cells_pct"), "mouse_missing_type_cells_pct", "yes", "Per-study 0% to 19%."),
  ("supplement.md", "made up 45% to 59% of human VLMC calls", "45% to 59%", "pooled cells", f"{B}/benchmark-post-hoc/reference_coverage/contamination_by_predicted_label.tsv", rng("human_vlmc_share_missing"), "human_vlmc_share_missing", "yes", "Per-study share pooled within study, mean over studies with >=10 VLMC calls (four studies); range over classifier x the seven references."),
  ("supplement.md", "OPCs made up 19% to 40% of mouse oligodendrocyte calls", "19% to 40%", "pooled cells", f"{B}/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/contamination_by_predicted_label.tsv", rng("mouse_oligo_share_opc"), "mouse_oligo_share_opc", "yes", "Six studies."),

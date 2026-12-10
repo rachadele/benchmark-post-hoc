@@ -38,9 +38,9 @@ LABEL_CONTRASTS = ["Age_death", "Biological_Sex_male_vs_female", "Disorder_ASD_v
                    "Disorder_Bipolar.Disorder_vs_Control", "Disorder_MDD_vs_Control", "Disorder_PTSD_vs_Control",
                    "Disorder_Schizophrenia_vs_Control", "Disorder_Williams.Syndrome_vs_Control"]
 CHECK = {  # (test, arm) -> source table, column, used to assert the reproduced matched rho
-    ("published", "author_labels"): f"{ROOT}/psychENCODE-author-de-comparison/results_v2.1.2_limma/limma_voom_author_labels/de_comparison_summary.tsv",
-    ("published", "pipeline_subclass"): f"{ROOT}/psychENCODE-author-de-comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_subclass/de_comparison_summary.tsv",
-    ("published", "pipeline_class"): f"{ROOT}/psychENCODE-author-de-comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_class/de_comparison_summary.tsv",
+    ("published", "author_labels"): f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_author_labels/de_comparison_summary.tsv",
+    ("published", "pipeline_subclass"): f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_subclass/de_comparison_summary.tsv",
+    ("published", "pipeline_class"): f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_class/de_comparison_summary.tsv",
     ("labels", "subclass"): f"{R}/comparison/subclass/average_corr/combined/combined_filtered_corr.tsv",
 }
 INPUTS = set()
@@ -78,8 +78,8 @@ def pearson(x, y):
 def published_tables(arm):
     """{contrast: ({pub_ct: wald Series}, {target_path: wald Series}, {pub_ct: target_path})}."""
     our_dir = {"author_labels": f"{R}/author_submitted_true/subclass/limma_voom/gemma",
-               "pipeline_subclass": f"{ROOT}/psychENCODE-author-de-comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_subclass/our_results_linked",
-               "pipeline_class": f"{ROOT}/psychENCODE-author-de-comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_class/our_results_linked"}[arm]
+               "pipeline_subclass": f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_subclass/our_results_linked",
+               "pipeline_class": f"{ROOT}/psychENCODE-reanalysis/author_de_comparison/results_v2.1.2_limma/limma_voom_pipeline_v2.1.2_class/our_results_linked"}[arm]
     idx = {norm_ct(d): d for d in os.listdir(our_dir) if os.path.isdir(os.path.join(our_dir, d))}
     out = {}
     for pc, oc in PUB_CONTRASTS.items():
