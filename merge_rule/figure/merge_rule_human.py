@@ -2,6 +2,10 @@
 """Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
 git keeps the history).
 
+2026-12-11 (Rachel: "i dont want those columns ... anymore, its getting too messy"): the Studies, Samples and Cells
+columns are no longer drawn or captioned; figure narrowed so no gap remains on the right (right=0.95, width 2.2 -> 1.85 FULL_W). The support
+values are still written to merge_rule_human_support.tsv.
+
 2026-12-11 (Rachel: "we don't need all the stuff about greater or less than two studies ... just write the support
 across queries and total cell count on the side"): one circle marker for every pair in A (no diamonds, no 2-study
 legend entries); three text columns at the far right give each pair's support under the deployed whole_cortex
@@ -127,9 +131,9 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     def rowlabel(r):
         return f"{short(r.A)} – {short(r.B)}"
 
-    W = fs.FULL_W * 2.2
+    W = fs.FULL_W * 1.85
     fig = plt.figure(figsize=(W, fs.FULL_W * (0.62 + 0.04 * len(show))))
-    gsp = fig.add_gridspec(1, 5, width_ratios=[1.35, 1, 1.3, 1, 1.3], left=0.15, right=0.80, bottom=0.25, top=0.96,
+    gsp = fig.add_gridspec(1, 5, width_ratios=[1.35, 1, 1.3, 1, 1.3], left=0.18, right=0.95, bottom=0.25, top=0.96,
                            wspace=0.45)
     ax, bx, fx, cx, dx = (fig.add_subplot(gsp[i]) for i in range(5))
     fx.axis("off")  # text columns: F1 of panel B
@@ -247,13 +251,6 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         a.set_yticks([])
         a.spines["left"].set_visible(False)
 
-    # support columns at the far right (figure x, data y), right-aligned numbers under each header
-    sup_x = {"Studies": 0.885, "Samples": 0.935, "Cells": 0.99}
-    for col, x in sup_x.items():
-        fig.text(x, len(show) - 0.3, col, transform=tr, ha="right", va="bottom", color="#333333")
-        for k, r in enumerate(sp.itertuples()):
-            fig.text(x, k, f"{getattr(r, col.lower()):,}", transform=tr, ha="right", va="center", color="#333333")
-
     h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
          Line2D([], [], color="#555555", marker="o", ls="", ms=5),
          Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
@@ -283,6 +280,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         assert b.x1 <= fig.bbox.x1, f"support text {stexts[i].get_text()!r} clipped"
         assert not any(b.overlaps(o) for j, o in enumerate(sboxes) if j != i), f"{stexts[i].get_text()!r} overlaps {[stexts[j].get_text() for j, o in enumerate(sboxes) if j != i and b.overlaps(o)]}"
         assert not any(b.overlaps(o) for o in dright), f"{stexts[i].get_text()!r} overlaps panel D numbers"
+    assert all(b.x1 <= fig.bbox.x1 for b in dright), "panel D numbers clipped"
     bxr, cxr = bx.get_window_extent(rr), cx.get_window_extent(rr)
     fb = [t.get_window_extent(rr) for t in fig.texts if t.get_transform() is ftr]
     assert all(b.x0 > bxr.x1 and b.x1 < cxr.x0 for b in fb), "F1 column overlaps panel B or C"
@@ -305,13 +303,13 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
 
 ![](merge_rule_human.png)
 
-**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only; the three columns right of B give these values (first and second type of the row label, then merged; – where the type has no author cells). Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism. The columns at the far right give each pair's support under the deployed whole-cortex reference: studies and samples with author cells of either type, and the author cells of both types summed.
+**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only; the three columns right of B give these values (first and second type of the row label, then merged; – where the type has no author cells). Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
 
 **How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). The x axis of A is linear below 1% and logarithmic above. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
 
 **What it shows.** {words[npass].capitalize() if npass <= 10 else npass} candidate pairs met the merge rule; pooling them would give {nde} DE types (today 18): {"; ".join(" + ".join(short(t) for t in g) for g in groups) or "none"}. In C, DE reproducibility was low for every type of the pairs (ρ {cr[['a', 'b']].min().min():.2f} to {cr[['a', 'b']].max().max():.2f}); the merged type differed from the more reproducible of its two types by {gain.min():+.2f} to {gain.max():+.2f}. {' and '.join(nodata)} have no value in C (fewer than ten donors with ten or more cells in two cohorts). In D, {words[len(both)] if len(both) <= 10 else len(both)} pairs had published tables for both types; the merged DE differed from the better type by {dgain.min():+.2f} to {dgain.max():+.2f} ({"higher for " + ", ".join(better) if better else "never higher"}). {", ".join(one)} have a published table for one type only and no bar; {", ".join(none)} have none and are blank.
 
-Source: `merge_rule_human.py`; tables in `../noise_floor_family` (written by `noise_floor_family.py`; row values in `f1_by_pair_ordered.tsv`), `../f1_groups.tsv`, `../de_reproducibility/merge_vs_members.tsv` and `reproducibility_by_type.tsv` (written by `summarize_reproducibility.py`), `../merged_de/published_agreement.tsv` (written by `published_agreement.py` from the pooled DE of `merged_de.py`). Panel values: `merge_rule_human_panel_c.tsv`, `merge_rule_human_panel_d.tsv`; support columns: `merge_rule_human_support.tsv` (from `../counts_scvi_rf_500.tsv.gz`, reference whole_cortex). Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level in A; class level in B to D, with fallback colours listed in the script for {", ".join(short(t) for t in types if tcol[t][1] == "fallback")}).
+Source: `merge_rule_human.py`; tables in `../noise_floor_family` (written by `noise_floor_family.py`; row values in `f1_by_pair_ordered.tsv`), `../f1_groups.tsv`, `../de_reproducibility/merge_vs_members.tsv` and `reproducibility_by_type.tsv` (written by `summarize_reproducibility.py`), `../merged_de/published_agreement.tsv` (written by `published_agreement.py` from the pooled DE of `merged_de.py`). Panel values: `merge_rule_human_panel_c.tsv`, `merge_rule_human_panel_d.tsv`; per-pair support (not drawn): `merge_rule_human_support.tsv` (from `../counts_scvi_rf_500.tsv.gz`, reference whole_cortex). Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level in A; class level in B to D, with fallback colours listed in the script for {", ".join(short(t) for t in types if tcol[t][1] == "fallback")}).
 """
     open(capf, "w").write(cap)
     return out, capf, crow, drow, sp

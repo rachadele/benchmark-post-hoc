@@ -2,6 +2,10 @@
 """Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
 git keeps the history).
 
+2026-12-11 (Rachel: "i dont want those columns ... anymore, its getting too messy"): the Studies, Samples and Cells
+columns are no longer drawn or captioned; figure narrowed so no gap remains on the right (right=0.97, width 1.7 -> 1.4 FULL_W). The support
+values are still written to merge_rule_mouse_support.tsv.
+
 2026-12-11 (Rachel: "we don't need all the stuff about greater or less than two studies ... just write the support
 across queries and total cell count on the side"; and, via manuscript-server, "add the numbers" for F1): one circle
 marker for every pair in A (no diamonds, no 2-study legend entries); right of B, three columns give the F1 values of B
@@ -163,9 +167,9 @@ def main():
         cs = [tcol[t][0] for t in types if t in set(show[show.family_A == l][["A", "B"]].values.ravel())]
         assert len(cs) == len(set(cs)), f"repeated colour within {l}"
 
-    W = fs.FULL_W * 1.7
+    W = fs.FULL_W * 1.4
     fig = plt.figure(figsize=(W, fs.FULL_W * 1.05))
-    gsp = fig.add_gridspec(1, 3, width_ratios=[1.35, 1, 1.0], left=0.19, right=0.76, bottom=0.31, top=0.92, wspace=0.12)
+    gsp = fig.add_gridspec(1, 3, width_ratios=[1.35, 1, 1.0], left=0.23, right=0.97, bottom=0.31, top=0.92, wspace=0.12)
     ax, bx, fx = (fig.add_subplot(gsp[i]) for i in range(3))
     fx.axis("off")  # text columns: F1 values of panel B
     rng = np.random.default_rng(0)
@@ -224,13 +228,6 @@ def main():
             val = getattr(r, attr)
             coltexts.append(fig.text(x, k, "–" if pd.isna(val) else f"{val:.2f}", transform=ftr, ha="right", va="center",
                      color="#333333"))
-    sup_x = {"Studies": 0.84, "Samples": 0.92, "Cells": 0.985}
-    for col, x in sup_x.items():
-        coltexts.append(fig.text(x, len(show) - 0.6, col, transform=tr, ha="right", va="bottom", color="#333333"))
-        for k, r in enumerate(sp.itertuples()):
-            coltexts.append(fig.text(x, k, f"{getattr(r, col.lower()):,}", transform=tr, ha="right", va="center",
-                                     color="#333333"))
-
     h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
           Line2D([], [], color="#555555", marker="o", ls="", ms=5),
           Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
@@ -264,13 +261,13 @@ def main():
 
 ![](merge_rule_mouse.png)
 
-**What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); the three columns right of B give these values (first and second type of the row label, then merged), and the columns at the far right give each pair's support under the deployed reference: studies and samples with author cells of either type, and the author cells of both types summed.
+**What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); the three columns right of B give these values (first and second type of the row label, then merged).
 
 **How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; the x axis of A is linear below 1% and logarithmic above.
 
 **What it shows.** {words[len(up)].capitalize()} {"pair" if len(up) == 1 else "pairs"} met the merge rule: {desc}; neuronal pairs (IT layers, Lamp5, Sst, Pvalb), PC–VLMC and SMC–VLMC could not be tested because no mouse study gives author labels for them in two or more studies, and Endo–VLMC and Endo–SMC depend on the Endo direction only.
 
-Source: `merge_rule_mouse.py`; data in `../../merge_rule_mouse`: `candidates.tsv`, `pairs_all.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `threshold.tsv` (row values in `f1_by_pair_ordered.tsv`); support columns: `merge_rule_mouse_support.tsv` (from `counts_mouse_scvi_rf_500.tsv.gz`, reference whole_cortex). Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
+Source: `merge_rule_mouse.py`; data in `../../merge_rule_mouse`: `candidates.tsv`, `pairs_all.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `threshold.tsv` (row values in `f1_by_pair_ordered.tsv`); per-pair support (not drawn): `merge_rule_mouse_support.tsv` (from `counts_mouse_scvi_rf_500.tsv.gz`, reference whole_cortex). Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
 """
     open(CAP, "w").write(cap)
     json.dump({"script": os.path.abspath(__file__), "script_sha256": sha(os.path.abspath(__file__)),

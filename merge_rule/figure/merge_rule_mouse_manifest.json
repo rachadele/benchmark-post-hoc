@@ -1,6 +1,6 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.py",
- "script_sha256": "8c8200ba0663873faaec6ebee0a6bfa78d858a8ec1eac2e652e69b3eb33083cb",
+ "script_sha256": "2a7d5d36934b550140bfc24fdda27f845077684dc7c045dcd9b35693be39c117",
  "data_version": "census 2024-07-01; mouse; scvi_rf; ref_500; cutoff 0; deployed whole_cortex (aggregated); annotation-benchmark-mm-probs-2026-10-28 (tables from ../manifest.json)",
  "palette_sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
  "inputs_sha256": {
@@ -12,11 +12,11 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94"
  },
  "outputs_sha256": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.png": "347553ab19a7a88e910e9d948f08a645ba87a586292eecf5c1eba3cb041a938d",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.md": "ef13e3ae72cc6421c19415b8304c8d18221ef637952e5e28e73cc8004c034fd2",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.png": "5adea88526fec3eb03ad8571dce3e24598a888482620e7b55c23b8d6d3066410",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.md": "5de709f468e61880603cbedfb48197bfb0c04a1c435019be5628153b1310b122",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_support.tsv": "59db8bd78f58946cfeeb7380ea6a12e9e038f07a24dd0a2f04570a642d9f5bfc",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_qa.json": "aa67fd89e8a9341e92b3b034c3ced4fda1bc52ff29876a2570af99baa8633480"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_qa.json": "e8b7bfe9a952f275ed980eb9bd0522e068fff9295a961b2006107bac55afd039"
  },
- "started": "2026-12-11T13:29:14-07:00",
- "finished": "2026-12-11T13:29:17-07:00"
+ "started": "2026-12-11T13:34:36-07:00",
+ "finished": "2026-12-11T13:34:38-07:00"
 }

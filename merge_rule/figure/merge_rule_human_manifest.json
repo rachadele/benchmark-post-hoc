@@ -1,6 +1,6 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human.py",
- "script_sha256": "f19d9aaaff2a6107888bca84d737f8dec287c8963e6b30f2a275e7e5f2f6eee2",
+ "script_sha256": "35e16f05053e21cf53ac7d65c17a148de5d7e0d9064a13c81b3338e26790b3f0",
  "reused_code": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/noise_floor_family.py": "3eccbf8fb000f54f8dd0f83471216583006a404697900eec6a4ee91e3a59aae0"
  },
@@ -31,13 +31,13 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "2026-12-10T11:14:54.404505-07:00"
  },
  "outputs_sha256": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human.png": "0d0e98e980d84f66156691025afc13bef5633b7f732b0dc2df898b03768bb48b",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human.md": "829b9a02243a479055d76a77a8aa7521ce8c8467ee5c0d0873e10b601b3d6c96",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human.png": "bffa513b12ca00e71d1fe8ba90dd89e736323b3406e60aaeffeab44b33be7990",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human.md": "57f50cd5c39b502cc01019676190a2a752d44081cea3c841a2a9bdb52d17fb8e",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human_panel_c.tsv": "bfc668dfb526584698e24d19722d3db3cee61cbedcdd8f29c343e3583ad5f488",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human_panel_d.tsv": "796cd1e68dd3572bc89c52a38e724155442635d4fa04e921a71a91e7f980485e",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human_qa.json": "f502ddb04c2c8535d4c1cbf3dabd38868dfb68bfedba8de1bcf9e9eb01c5c0ca",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human_qa.json": "0b72c2278438bb6472a6bcfce6fbd5031feb624e1877da4b54c416736b3ab853",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_human_support.tsv": "c5acff9fa557f034a85030c34c03afebcb7184a8ea35db7b8b12c9bc2b116609"
  },
- "started": "2026-12-11T13:27:52-07:00",
- "finished": "2026-12-11T13:28:00-07:00"
+ "started": "2026-12-11T13:34:28-07:00",
+ "finished": "2026-12-11T13:34:35-07:00"
 }
