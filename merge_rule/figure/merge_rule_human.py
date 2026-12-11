@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""v8 (Rachel, 2026-12-11: "remake the figure and order by F1"): copied from ../v7. Inside each family block the
+"""Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
+git keeps the history). Copied from ../noise_floor_family/v8/merge_rule_human.py.
+
+v8 (Rachel, 2026-12-11: "remake the figure and order by F1"): copied from ../v7. Inside each family block the
 rows are sorted by the lower of the two types' deployed F1, ascending from the top (worst-classified pair on top),
 ties broken by the merged-label F1; family blocks, sidebar, legend and panel D unchanged.
 
@@ -15,7 +18,7 @@ The four-way vascular row of v6 is removed (its numbers stay in the tables). Pan
 pairs); panel_c_values.tsv adds the all-pairs values from ../../de_reproducibility/reproducibility_by_type.tsv.
 
 v5: panel C, DE reproducibility between cohort pairs. v4: family names beside the sidebar. v3: sidebar by family.
-Reads cached tables only. Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I fig_noise_floor_family_v8.py
+Reads cached tables only. Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I merge_rule_human.py
 """
 import datetime as dt
 import hashlib
@@ -28,9 +31,9 @@ import numpy as np
 from matplotlib.patches import Rectangle
 import pandas as pd
 
-V8 = os.path.dirname(os.path.abspath(__file__))
-HERE = os.path.dirname(V8)  # noise_floor_family: cached tables
-MR = os.path.dirname(HERE)  # merge_rule
+V8 = os.path.dirname(os.path.abspath(__file__))  # merge_rule/figure: outputs
+MR = os.path.dirname(V8)  # merge_rule
+HERE = os.path.join(MR, "noise_floor_family")  # cached tables
 DR = os.path.join(MR, "de_reproducibility")
 PE = "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis"
 PUBT = os.path.join(MR, "merged_de", "published_agreement.tsv")
@@ -71,7 +74,7 @@ def label_blocks(fig, ax, tr, blocks, x_strip=0.012, w_strip=0.018):
 
 
 def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt):
-    out, capf = f"{V8}/fig_noise_floor_family.png", f"{V8}/fig_noise_floor_family.md"
+    out, capf = f"{V8}/merge_rule_human.png", f"{V8}/merge_rule_human.md"
     show = cand[(cand.s >= 0.5 * X99) | cand.above_floor_2plus].copy()
     famorder = [f for f in FAMSHORT if f in set(show.family_A)]
     f1d = f1g[f1g.setting == "deployed"].set_index("group").f1
@@ -231,7 +234,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt):
     fs.letter(fig, 0.05, H - 0.05, "A")
     for a, L in ((bx, "B"), (cx, "C"), (dx, "D")):
         fs.letter(fig, W * (a.get_position().x0 + 0.005), H - 0.05, L)
-    fs.save(fig, out, qa_json=f"{V8}/fig_noise_floor_family_qa.json")
+    fs.save(fig, out, qa_json=f"{V8}/merge_rule_human_qa.json")
 
     p = ptab.set_index(["floor_set", "statistic"]).value
     words = "zero one two three four five six seven eight nine ten".split()
@@ -246,17 +249,17 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt):
     one = dd[dd.m.isna() & (dd.a.notna() | dd.b.notna())].row.tolist()
     none = dd[dd.a.isna() & dd.b.isna()].row.tolist()
     better = both[dgain > 0].row.tolist()
-    cap = f"""# fig_noise_floor_family.png
+    cap = f"""# merge_rule_human.png
 
-![](fig_noise_floor_family.png)
+![](merge_rule_human.png)
 
-**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only. Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `panel_c_values.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
+**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only. Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
 
 **How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). Circles are pairs above the floor in two or more studies, diamonds in fewer. The x axis of A is linear below 1% and logarithmic above. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
 
 **What it shows.** {words[npass].capitalize() if npass <= 10 else npass} candidate pairs were above the noise floor in two or more studies; pooling them would give {nde} DE types (today 18): {"; ".join(" + ".join(short(t) for t in g) for g in groups) or "none"}. In C, DE reproducibility was low for every type of the pairs (ρ {cr[['a', 'b']].min().min():.2f} to {cr[['a', 'b']].max().max():.2f}); the merged type differed from the more reproducible of its two types by {gain.min():+.2f} to {gain.max():+.2f}. {' and '.join(nodata)} have no value in C (fewer than ten donors with ten or more cells in two cohorts). In D, {words[len(both)] if len(both) <= 10 else len(both)} pairs had published tables for both types; the merged DE differed from the better type by {dgain.min():+.2f} to {dgain.max():+.2f} ({"higher for " + ", ".join(better) if better else "never higher"}). {", ".join(one)} have a published table for one type only and no bar; {", ".join(none)} have none and are blank.
 
-Source: `fig_noise_floor_family_v8.py`; tables in `..` (written by `../noise_floor_family.py`), `../../f1_groups.tsv`, `../../de_reproducibility/merge_vs_members.tsv` and `reproducibility_by_type.tsv` (written by `summarize_reproducibility.py`), `../../merged_de/published_agreement.tsv` (written by `published_agreement.py` from the pooled DE of `merged_de.py`). Panel values: `panel_c_values.tsv`, `panel_d_values.tsv`. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level in A; class level in B to D, with fallback colours listed in the script for {", ".join(short(t) for t in types if tcol[t][1] == "fallback")}).
+Source: `merge_rule_human.py`; tables in `../noise_floor_family` (written by `noise_floor_family.py`; row values in `f1_by_pair_ordered.tsv`), `../f1_groups.tsv`, `../de_reproducibility/merge_vs_members.tsv` and `reproducibility_by_type.tsv` (written by `summarize_reproducibility.py`), `../merged_de/published_agreement.tsv` (written by `published_agreement.py` from the pooled DE of `merged_de.py`). Panel values: `merge_rule_human_panel_c.tsv`, `merge_rule_human_panel_d.tsv`. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level in A; class level in B to D, with fallback colours listed in the script for {", ".join(short(t) for t in types if tcol[t][1] == "fallback")}).
 """
     open(capf, "w").write(cap)
     return out, capf, crow, drow
@@ -290,11 +293,11 @@ def main():
     cv["rho_all_pairs_2"] = [allp.reproducibility.get(m[1]) for m in mem]
     cv["rho_all_pairs_merged"] = [allp.reproducibility.get(k) for k in cv.merge_vs_members_row]
     cv["n_cohort_pairs_merged_all"] = [allp.n_cohort_pairs.get(k) for k in cv.merge_vs_members_row]
-    cv.to_csv(f"{V8}/panel_c_values.tsv", sep="\t", index=False, float_format="%.4f")
+    cv.to_csv(f"{V8}/merge_rule_human_panel_c.tsv", sep="\t", index=False, float_format="%.4f")
     pd.DataFrame(drow, columns=["row", "published_1", "published_2", "merged_vs_combined_published", "n_contrasts",
-                                "contrasts"]).to_csv(f"{V8}/panel_d_values.tsv", sep="\t", index=False,
+                                "contrasts"]).to_csv(f"{V8}/merge_rule_human_panel_d.tsv", sep="\t", index=False,
                                                      float_format="%.4f")
-    outs = (png, cap, f"{V8}/panel_c_values.tsv", f"{V8}/panel_d_values.tsv", f"{V8}/fig_noise_floor_family_qa.json")
+    outs = (png, cap, f"{V8}/merge_rule_human_panel_c.tsv", f"{V8}/merge_rule_human_panel_d.tsv", f"{V8}/merge_rule_human_qa.json")
     json.dump({"script": os.path.abspath(__file__), "script_sha256": sha(os.path.abspath(__file__)),
                "reused_code": {nff.__file__: sha(nff.__file__)},
                "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; "
@@ -307,7 +310,7 @@ def main():
                                 for p in ins.values()},
                "outputs_sha256": {p: sha(p) for p in outs},
                "started": started, "finished": dt.datetime.now().astimezone().isoformat(timespec="seconds")},
-              open(f"{V8}/manifest.json", "w"), indent=1)
+              open(f"{V8}/merge_rule_human_manifest.json", "w"), indent=1)
     print(open(cap).read())
 
 

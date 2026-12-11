@@ -12,7 +12,7 @@ We tested one rule for pooling sibling subclasses: pool two types when classifie
 
 Over all references the rule pooled Pericyte, SMC and VLMC (Pericyte to VLMC 70%, SMC to VLMC 51%) and Microglia with T cells (56%, because nine references lack T cells) at every threshold, plus L6 CT with L6b at 15% (16%) (`merge_pairs.tsv`, `versions.tsv`). Restricted to references that contain the type, only Pericyte with VLMC (18%) and L6 CT with L6b passed, and only at 15%. Endothelial cells never passed (at most 9%). IT, Lamp5 and Sst pooling have no split in any benchmark reference, so the data cannot test them. Across the 17 types that match one author type, deployed F1 correlated with DE agreement (Spearman 0.61, p = 0.009). Maximum sibling confusion over all references correlated negatively (-0.51, p = 0.037) (`de_vs_benchmark_correlation.tsv`).
 
-![](fig_confusion.png)
+![](figure/merge_rule_human.png)
 
 Figure. Percentage of each author subclass's cells (rows; number of studies in brackets) assigned to each predicted subclass within its lineage (red boxes), averaged per sample, then per study, then across studies. Panel A shows the deployed whole cortex reference. Panel B averages over 11 references. Grey cells were not computed. Bold values are at least 15% off the diagonal. Pericyte and SMC cells went mostly to VLMC once references without them were included; T cells went to microglia.
 

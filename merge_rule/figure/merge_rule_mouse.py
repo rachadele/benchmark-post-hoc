@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""v5 (Rachel, 2026-12-11: "remake the figure and order by F1"): copied from ../v4. Inside each family block the
+"""Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
+git keeps the history). Copied from ../../merge_rule_mouse/fig/v5/merge_rule_mouse.py.
+
+v5 (Rachel, 2026-12-11: "remake the figure and order by F1"): copied from ../v4. Inside each family block the
 rows are sorted by the lower of the two types' deployed F1, ascending from the top, ties broken by the merged F1.
 
 v4 (Rachel, 2026-12-10: "instead of a legend for the families just write the name next to the left sidebar"):
@@ -19,7 +22,7 @@ Reads only the cached tables in .. (candidates.tsv, pairs_all.tsv, percentiles.t
 threshold.tsv). Panel A: confusion of testable same-family pairs (family colours) above the cross-family
 assumed-distinct pairs, one "Noise floor" line. Panel B: deployed F1 per type (cell-type colours) and if merged
 (black bar). All rows use the same plain styling.
-Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I fig_merge_rule_mouse_v5.py
+Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I merge_rule_mouse.py
 """
 import datetime as dt
 import hashlib
@@ -33,15 +36,15 @@ from matplotlib.patches import Rectangle
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-SRC = os.path.dirname(os.path.dirname(HERE))  # merge_rule_mouse
-ROOT = os.path.dirname(SRC)  # benchmark-post-hoc
+ROOT = os.path.dirname(os.path.dirname(HERE))  # benchmark-post-hoc
+SRC = os.path.join(ROOT, "merge_rule_mouse")  # cached tables
 sys.path.insert(0, ROOT)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
-OUT = f"{HERE}/fig_merge_rule_mouse.png"
-CAP = f"{HERE}/fig_merge_rule_mouse.md"
+OUT = f"{HERE}/merge_rule_mouse.png"
+CAP = f"{HERE}/merge_rule_mouse.md"
 SHORT = {"Endothelial": "Endo", "Pericyte": "PC", "Oligodendrocyte": "Oligo", "Astrocyte": "Astro",
          "Microglia": "Micro", "Macrophage": "Macro", "Neural stem cell": "NSC", "Cajal-Retzius cell": "CR",
          "L2/3-6 IT": "IT"}
@@ -198,16 +201,16 @@ def main():
                                 show.index[show.family_A == l].max()) for l in fams])
     fs.letter(fig, 0.05, H - 0.05, "A")
     fs.letter(fig, fs.FULL_W * (0.25 + 0.73 * 1.35 / 2.35 + 0.01), H - 0.05, "B")
-    fs.save(fig, OUT, qa_json=f"{HERE}/fig_merge_rule_mouse_qa.json")
+    fs.save(fig, OUT, qa_json=f"{HERE}/merge_rule_mouse_qa.json")
 
     words = "zero one two three four five six seven eight nine ten".split()
     up = show[show.above_floor].sort_values("s", ascending=False)
     t3n = " and ".join(f"{short(r.A)}–{short(r.B)} ({100 * r.s:.0f}%)" for r in t3.head(2).itertuples())
     desc = "; ".join(f"{short(r.A)} + {short(r.B)} ({int(r.studies_above_floor)} studies, F1 gain {r.f1_gain:+.3f})"
                      for r in up.itertuples())
-    cap = f"""# fig_merge_rule_mouse.png
+    cap = f"""# merge_rule_mouse.png
 
-![](fig_merge_rule_mouse.png)
+![](merge_rule_mouse.png)
 
 **What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar).
 
@@ -215,7 +218,7 @@ def main():
 
 **What it shows.** {words[len(up)].capitalize()} {"pair was" if len(up) == 1 else "pairs were"} above the noise floor in two or more studies ({desc}); neuronal pairs (IT layers, Lamp5, Sst, Pvalb), PC–VLMC and SMC–VLMC could not be tested because no mouse study gives author labels for them in two or more studies, and Endo–VLMC and Endo–SMC depend on the Endo direction only.
 
-Source: `fig_merge_rule_mouse_v5.py`; data `../../candidates.tsv`, `../../pairs_all.tsv`, `../../percentiles.tsv`, `../../top10_assumed_distinct.tsv`, `../../threshold.tsv`. Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
+Source: `merge_rule_mouse.py`; data in `../../merge_rule_mouse`: `candidates.tsv`, `pairs_all.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `threshold.tsv` (row values in `f1_by_pair_ordered.tsv`). Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
 """
     open(CAP, "w").write(cap)
     json.dump({"script": os.path.abspath(__file__), "script_sha256": sha(os.path.abspath(__file__)),
@@ -225,7 +228,7 @@ Source: `fig_merge_rule_mouse_v5.py`; data `../../candidates.tsv`, `../../pairs_
                "inputs_sha256": {p: sha(p) for p in ins.values()},
                "outputs_sha256": {p: sha(p) for p in (OUT, CAP)},
                "started": started, "finished": dt.datetime.now().astimezone().isoformat(timespec="seconds")},
-              open(f"{HERE}/manifest.json", "w"), indent=1)
+              open(f"{HERE}/merge_rule_mouse_manifest.json", "w"), indent=1)
     print(cap)
 
 

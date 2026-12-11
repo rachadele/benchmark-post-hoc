@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """F1 by pair, in the row order of the merge-rule figures (Rachel, 2026-12-11: "remake the figure and order by F1").
 
-Rows are the pairs drawn in v8/fig_noise_floor_family.png (human) and ../../merge_rule_mouse/fig/v5 (mouse), top to
+Rows are the pairs drawn in ../figure/merge_rule_human.png and ../figure/merge_rule_mouse.png, top to
 bottom: family blocks as in the figures, then the lower member F1 ascending, ties by the merged F1. F1 values are the
 deployed F1 of candidates.tsv (per sample, then per study, then across studies); paired gain intervals (merged minus
 each member) and the rule outcome come from ../f1_gain_ci/f1_gain_ci.tsv. Cached tables only.

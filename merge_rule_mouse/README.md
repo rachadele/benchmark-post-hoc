@@ -12,6 +12,6 @@ We applied the human merge rule (`../merge_rule/noise_floor_cross_only/`) to mou
 
 The floor was 9.6% (95% CI 6.2 to 14.8%), or 7.2% without pairs confused in one study only (`threshold.tsv`, `percentiles.tsv`). Oligodendrocyte and OPC (20%) and OPC and neural stem cell (11%) set it. Only microglia and macrophage passed (85%, five studies). Merging increased F1 from 0.68 to 0.99 (`candidates.tsv`). Mouse author labels lacked subclass-level neurons, VLMC and SMC, so 16 of 26 types had no testable pair (`author_cells_by_study.tsv`). The aggregated reference contained all 26 types; the motor cortex atlas held 8,408 macrophages and 55 microglia (`coverage.tsv`).
 
-![](fig/fig_merge_rule_mouse.png)
+![](../merge_rule/figure/merge_rule_mouse.png)
 
 Caption: `fig/fig_merge_rule_mouse.md`. Provenance: `manifest.json`, `counts_manifest.json`, `fig/manifest.json`, `MANIFEST.sha256`.

@@ -1,6 +1,6 @@
-# fig_merge_rule_mouse.png
+# merge_rule_mouse.png
 
-![](fig_merge_rule_mouse.png)
+![](merge_rule_mouse.png)
 
 **What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the 154 cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar).
 
@@ -8,4 +8,4 @@
 
 **What it shows.** One pair was above the noise floor in two or more studies (Micro + Macro (5 studies, F1 gain +0.311)); neuronal pairs (IT layers, Lamp5, Sst, Pvalb), PC–VLMC and SMC–VLMC could not be tested because no mouse study gives author labels for them in two or more studies, and Endo–VLMC and Endo–SMC depend on the Endo direction only.
 
-Source: `fig_merge_rule_mouse_v5.py`; data `../../candidates.tsv`, `../../pairs_all.tsv`, `../../percentiles.tsv`, `../../top10_assumed_distinct.tsv`, `../../threshold.tsv`. Colours: `benchmark-post-hoc/manuscript_palette.tsv`; Endothelial, Pericyte use the fig_v4 fallback colours.
+Source: `merge_rule_mouse.py`; data in `../../merge_rule_mouse`: `candidates.tsv`, `pairs_all.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `threshold.tsv` (row values in `f1_by_pair_ordered.tsv`). Colours: `benchmark-post-hoc/manuscript_palette.tsv`; Endothelial, Pericyte use the fig_v4 fallback colours.

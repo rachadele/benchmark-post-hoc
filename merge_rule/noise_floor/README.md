@@ -16,4 +16,4 @@ Only Ma et al. 2022 (dlPFC, also pooled into whole_cortex) splits IT cells (L2/3
 
 ## Files
 
-`noise_floor.py`, `threshold.tsv`, `noise_levels.tsv`, `pairs_all.tsv`, `candidates.tsv`, `groups.tsv`, `reference_splits.tsv`, `fig_noise_floor.png`, `fig_noise_floor.md`, `manifest.json`, `MANIFEST.sha256`.
+`noise_floor.py`, `threshold.tsv`, `noise_levels.tsv`, `pairs_all.tsv`, `candidates.tsv`, `groups.tsv`, `reference_splits.tsv`, `manifest.json`, `MANIFEST.sha256`. Figure: `../figure/merge_rule_human.png`.

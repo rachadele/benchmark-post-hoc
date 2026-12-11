@@ -14,4 +14,4 @@ The 99th percentile was 4.9% (bootstrap 1.5 to 9.1%), the 95th 0.15% and the 90t
 
 ## Files
 
-`noise_floor_cross_only.py`, `threshold.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `pairs_all.tsv`, `candidates.tsv`, `sensitivity.tsv`, `fig_noise_floor_cross_only.png` (caption `fig_noise_floor_cross_only.md`), `manifest.json`, `MANIFEST.sha256`.
+`noise_floor_cross_only.py`, `threshold.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `pairs_all.tsv`, `candidates.tsv`, `sensitivity.tsv`, `manifest.json`, `MANIFEST.sha256`. Figure: `../figure/merge_rule_human.png`.
