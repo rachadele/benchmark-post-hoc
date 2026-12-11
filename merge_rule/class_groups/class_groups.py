@@ -21,6 +21,7 @@ Group merge supported only if every member is noisy and no member is hurt. For c
 sub-group of 2 or more members is tested the same way and the largest supported sub-groups are listed.
 
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I class_groups.py
+     (--figure-only redraws the figure and caption from the cached TSVs without rewriting them)
 """
 import datetime as dt
 import hashlib
@@ -244,6 +245,14 @@ def figure(mem, ver, floors):
                     edgecolor=col, lw=1.4)
         axB.scatter(r.f1_own, r_y, s=42, zorder=4, color=col if noisy else "white", edgecolor=col, lw=1.4)
         axB.scatter(r.f1_merged, r_y, s=120, marker="|", color="black", lw=2.2, zorder=5)
+        left_of = r.f1_own < r.f1_merged
+        axB.annotate(f"{r.f1_own:.2f}", (r.f1_own, r_y), xytext=(-8 if left_of else 8, 0), textcoords="offset points",
+                     ha="right" if left_of else "left", va="center", color="#333333")
+    for o, k, v, lo, hi in blocks:  # merged F1 once per class, right of the bar on a row whose own F1 is lower
+        b = [(r_y, r) for r_y, r in rows if lo <= r_y <= hi]
+        r_y, r = min(b, key=lambda t: t[1].f1_own)
+        axB.annotate(f"{r.f1_merged:.2f}", (r.f1_merged, r_y), xytext=(8, 0), textcoords="offset points",
+                     ha="left", va="center", color="black", fontweight="bold")
     for o, k, v, lo, hi in blocks:
         axA.plot([100 * floors[o]] * 2, [lo - 0.45, hi + 0.45], ls="--", color="#555555", lw=1, zorder=3)
     axA.set_yticks([r_y for r_y, _ in rows])
@@ -252,7 +261,8 @@ def figure(mem, ver, floors):
     axA.set_xlim(-2, 102)
     axA.set_xlabel("Cells called another\nclass member (%)")
     axB.set_xlabel("F1")
-    axB.set_xlim(0, 1.02)
+    axB.set_xlim(0, 1.2)
+    axB.set_xticks([0, 0.5, 1.0])
     plt.setp(axB.get_yticklabels(), visible=False)
     for a in (axA, axB):
         a.grid(axis="x", color="#eeeeee", lw=0.6, zorder=0)
@@ -267,7 +277,7 @@ def figure(mem, ver, floors):
     for o, k, v, lo, hi in blocks:
         fig.patches.append(plt.Rectangle((sx, lo - 0.42), 0.008, hi - lo + 0.84, transform=btr,
                                          color=CLASS_COL[k], clip_on=False))
-        lab = f"{o.capitalize()} {short(k)}\n{'supported' if v == 'class merge supported' else v}"
+        lab = f"{o.capitalize()}\n{short(k)}"
         fig.text(sx - 0.008, (lo + hi) / 2, lab, transform=btr, ha="right", va="center", color="#333333")
     fs.letter(fig, 0.05, H - 0.05, "A")
     fs.letter(fig, (left + wA + gap - 0.04) * fs.FULL_W, H - 0.05, "B")
@@ -282,24 +292,50 @@ def figure(mem, ver, floors):
     return qa
 
 
-def caption(ver, floors, nsamp):
-    sup = ver[ver.verdict == "class merge supported"]
-    lines = [f"- {o.capitalize()} {short(k)}: {v}. {why}" for o, k, v, why in
-             ver[ver.verdict != "not tested"][["organism", "class_cell_type", "verdict", "reason"]].itertuples(index=False)]
+def caption(mem, ver, floors):
+    tested = ver[ver.verdict != "not tested"][["organism", "class_cell_type"]].itertuples(index=False)
+    parts = []
+    for o, k in tested:
+        d = mem[(mem.organism == o) & (mem.class_cell_type == k)].sort_values("f1_own", ascending=False)
+        ms = ", ".join(f"{r.member} {100 * r.confusion_into_rest:.0f}% (F1 {r.f1_own:.2f}; above the floor in "
+                       f"{r.studies_above_floor} of {r.n_studies} studies)" for r in d.itertuples())
+        parts.append(f"{o} {short(k)}, {ms}, merged F1 {d.f1_merged.iloc[0]:.2f}")
     txt = f"""# merge_rule_classes.png
 
 ![](merge_rule_classes.png)
 
-**What it is.** One row per cell type, grouped by its class in the pipeline rename table (class_cell_type; name and verdict in the sidebar). Panel A shows the proportion of each type's author cells that the deployed classifier (whole cortex reference, scVI RF, 500 cells per type, cutoff 0) called any other member of its class, per sample, then per study (grey dots), then across studies (coloured dot). Panel B shows each type's own F1 (coloured dot) and the F1 of one merged label for the whole class (black bar), per sample, then per study, then across studies.
+**What it is.** One row per cell type with author cells, grouped by its class in the pipeline rename table (class_cell_type, named beside the sidebar), showing in panel A the proportion of the type's author cells that the deployed classifier (whole cortex reference, scVI RF, 500 cells per type, cutoff 0) called another member of its class (grey dots per study, coloured dot across studies) and in panel B the type's own F1 (coloured dot) and the F1 of one merged label for the class (black bar), each computed per sample, then per study, then across studies.
 
-**How to read it.** The dashed line is the noise floor (human {100 * floors['human']:.1f}%, mouse {100 * floors['mouse']:.1f}%). A filled dot is a type confused with the rest of its class above the floor in two or more studies; an open dot is not. A class merge was supported only when every member was filled and no member's F1 decreased with the merged label (mean paired change below 0 or 95% interval below 0; studies, then samples, resampled 2000 times).
+**How to read it.** The dashed line is the noise floor (human {100 * floors['human']:.1f}%, mouse {100 * floors['mouse']:.1f}%), a filled dot marks a type whose per-study confusion lies above the floor in two or more studies and an open dot one that does not, and the numbers in panel B are the own F1 (plain text) and the merged F1 (bold, once per class).
 
-**What it shows.** {"No class" if sup.empty else ", ".join(sup.class_cell_type)} met the rule as a whole.
-{chr(10).join(lines)}
+**What it shows.** Across studies, the proportion called another class member and own F1 were: {"; ".join(parts)}.
 
-Source: `benchmark-post-hoc/merge_rule/class_groups/class_groups.py`; values in `class_members.tsv`, `class_verdicts.tsv`, `subgroups.tsv` in that folder.
+Source: `benchmark-post-hoc/merge_rule/class_groups/class_groups.py`; values in `class_members.tsv` in that folder.
 """
     open(CAP, "w").write(txt)
+
+
+def figure_only():
+    """redraw the figure and caption from the cached tables without rewriting them; refresh their manifest entries."""
+    mem = pd.read_csv(f"{HERE}/class_members.tsv", sep="\t")
+    ver = pd.read_csv(f"{HERE}/class_verdicts.tsv", sep="\t")
+    mem["per_study_confusion"] = mem.per_study_confusion.fillna("")
+    floors = mem.groupby("organism").floor.first().to_dict()
+    qa = figure(mem, ver, floors)
+    caption(mem, ver, floors)
+    man = json.load(open(f"{HERE}/manifest.json"))
+    man.update(script_sha256=sha(__file__), figure_qa=qa,
+               figure_redrawn=dt.datetime.now().astimezone().isoformat(timespec="seconds"))
+    for p in (FIG, CAP, FIG_QA):
+        man["outputs"][p] = sha(p)
+    json.dump(man, open(f"{HERE}/manifest.json", "w"), indent=1)
+    lines = open(f"{HERE}/MANIFEST.sha256").read().splitlines()
+    new = {os.path.relpath(p, HERE): sha(p) for p in (FIG, CAP, FIG_QA, __file__)}
+    with open(f"{HERE}/MANIFEST.sha256", "w") as f:
+        for ln in lines:
+            h, n = ln.split("  ", 1)
+            f.write(f"{new.get(n, h)}  {n}\n")
+    print(json.dumps(qa, indent=1))
 
 
 def main():
@@ -319,7 +355,7 @@ def main():
     for f, t in out.items():
         t.to_csv(f"{HERE}/{f}", sep="\t", index=False, float_format="%.4f")
     qa = figure(mem, ver, floors)
-    caption(ver, floors, meta)
+    caption(mem, ver, floors)
     outs = [f"{HERE}/{f}" for f in out] + [FIG, CAP, FIG_QA]
     inputs = [p for cfg in SETS.values() for p in (cfg["counts"], cfg["rename"], cfg["typemap"], cfg["floor_tsv"])]
     man = dict(script=__file__, script_sha256=sha(__file__), started=started,
@@ -340,4 +376,4 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    figure_only() if "--figure-only" in sys.argv else main()
