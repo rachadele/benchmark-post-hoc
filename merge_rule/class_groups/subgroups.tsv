@@ -1,0 +1,24 @@
+organism	class_cell_type	subgroup	size	supported	f1_merged	members_noisy	members_clean	members_hurt	min_diff
+human	deep layer non-IT	L5 ET + L5/6 NP + L6 CT	3	False	0.8666		L5 ET, L5/6 NP, L6 CT	L5 ET, L5/6 NP	-0.0236
+human	deep layer non-IT	L5 ET + L5/6 NP + L6b	3	False	0.7956		L5 ET, L5/6 NP, L6b	L5/6 NP	-0.0235
+human	deep layer non-IT	L5 ET + L6 CT + L6b	3	False	0.8903	L6b	L5 ET, L6 CT		0.0987
+human	deep layer non-IT	L5/6 NP + L6 CT + L6b	3	False	0.8229	L6b	L5/6 NP, L6 CT		0.0268
+human	deep layer non-IT	L5 ET + L5/6 NP	2	False	0.9607		L5 ET, L5/6 NP	L5/6 NP	-0.0007
+human	deep layer non-IT	L5 ET + L6 CT	2	False	0.8373		L5 ET, L6 CT	L5 ET	-0.0359
+human	deep layer non-IT	L5 ET + L6b	2	False	0.7780		L5 ET, L6b		0.0043
+human	deep layer non-IT	L5/6 NP + L6 CT	2	False	0.9064		L5/6 NP, L6 CT	L5/6 NP	-0.0250
+human	deep layer non-IT	L5/6 NP + L6b	2	False	0.7163		L5/6 NP, L6b	L5/6 NP	-0.0238
+human	deep layer non-IT	L6 CT + L6b	2	False	0.8249	L6b	L6 CT		0.1181
+human	brain vascular cell	Endothelial + Pericyte + SMC	3	False	0.6868	Endothelial	Pericyte, SMC		0.0700
+human	brain vascular cell	Endothelial + Pericyte + VLMC	3	False	0.7839	Endothelial, Pericyte	VLMC		0.0755
+human	brain vascular cell	Endothelial + SMC + VLMC	3	False	0.7566	Endothelial, SMC	VLMC	VLMC	-0.0063
+human	brain vascular cell	Pericyte + SMC + VLMC	3	False	0.9829	Pericyte, SMC	VLMC		0.0621
+human	brain vascular cell	Endothelial + Pericyte	2	False	0.6460		Endothelial, Pericyte		0.0314
+human	brain vascular cell	Endothelial + SMC	2	False	0.6873	Endothelial	SMC		0.0370
+human	brain vascular cell	Endothelial + VLMC	2	False	0.7186		Endothelial, VLMC		0.0070
+human	brain vascular cell	Pericyte + SMC	2	False	0.5496		Pericyte, SMC		0.0224
+human	brain vascular cell	Pericyte + VLMC	2	False	0.9786	Pericyte	VLMC		0.0755
+human	brain vascular cell	SMC + VLMC	2	False	0.8971		SMC, VLMC	VLMC	-0.0133
+mouse	hippocampal neuron	DG + CA3	2	False	0.8735		DG, CA3	DG	-0.0520
+mouse	hippocampal neuron	DG + CA1-ProS	2	False	0.8487		DG, CA1-ProS	DG	-0.0768
+mouse	hippocampal neuron	CA3 + CA1-ProS	2	False	0.8763		CA3, CA1-ProS		0.1813

@@ -1,0 +1,51 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/class_groups.py",
+ "script_sha256": "d75b4e46e13fc0539a0ce81d434b7089f5d6ba3aa3f36b120ec6ccf060c47f4d",
+ "started": "2026-12-11T13:03:57-07:00",
+ "finished": "2026-12-11T13:04:13-07:00",
+ "data_version": "census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
+ "n_boot": 2000,
+ "seed": 1,
+ "summary": {
+  "human": {
+   "floor": 0.0467,
+   "n_samples_deployed": 911,
+   "n_studies_deployed": 9
+  },
+  "mouse": {
+   "floor": 0.0964,
+   "n_samples_deployed": 68,
+   "n_studies_deployed": 7
+  }
+ },
+ "pair_check": {
+  "max_abs_diff_vs_f1_gain_ci": 4.966299796194118e-05,
+  "n_pairs": 16
+ },
+ "figure_qa": {
+  "n_text": 34,
+  "width_mm": 183.0,
+  "height_mm": 133.1,
+  "failures": []
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_homo_sapiens.tsv": "ec27173886d2d3fc3bc95e6f5d26cc95b3e54fc91015047dee424bc6ed67a154",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/type_family.tsv": "06f36d8914ac10980a90a32acaa472e6114d968afd30aa8c4794b5656d725521",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/floor.tsv": "b7035fd41dd1004d631484bbf5fba63056f42a01df5ebd5a28d1a5721dd59452",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_mus_musculus.tsv": "ed17d8738290f43b1d71287d6e82621724b6235a44e315e28a89fd41e61719f6",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/threshold.tsv": "b177facac73d9ff3a3336881407d87ec2c77fed29e2601900dfb50eb2facaf9f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_gain_ci/f1_gain_ci.tsv": "5b36af3e5348354fbf24cc3505c61f0de9ed56f7ad97915c0b4a91de08b5b437",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_gain_ci/f1_gain_ci.py": "1fe370d3de45c54ff0ee5ae4f118d04b7c71273910571acc3a63e23d479c44c0"
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/class_members.tsv": "5288cc91d00e3aca8ca96a7d2ee19de6705ccfdf02f20fb9daccfb14264fd68c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/class_verdicts.tsv": "5ffb3a58426a51b03b118b42f54a3be9eec3d943702018d4163a06e719c0a31c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/subgroups.tsv": "2e1e3219bde473b6cf954fb13198f3b96079f2a01437eb481e25c394811fad81",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_classes.png": "3f770264de0ecaefa39548bf024a6fb0a0d22b43616ae128b10a82383c0c712b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_classes.md": "7f136c04a96a122a9a0c5a2bcb268d7f5184ea99ed1c134d36407d687cea5042",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/figure_qa.json": "0f6abdd9545d72e312df1998ed0c2e2edf64084161dbb4dffa4af1e1b5fcbfff"
+ }
+}
