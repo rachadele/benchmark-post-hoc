@@ -2,6 +2,9 @@
 """Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
 git keeps the history).
 
+2026-12-11 (Rachel: "also f1 first, second, merged"): the F1 first, F1 second and F1 merged text columns right of
+B are no longer drawn or captioned; gridspec 3 -> 2 columns, width 1.4 -> 1.1 FULL_W.
+
 2026-12-11 (Rachel: "i dont want those columns ... anymore, its getting too messy"): the Studies, Samples and Cells
 columns are no longer drawn or captioned; figure narrowed so no gap remains on the right (right=0.97, width 1.7 -> 1.4 FULL_W). The support
 values are still written to merge_rule_mouse_support.tsv.
@@ -167,11 +170,10 @@ def main():
         cs = [tcol[t][0] for t in types if t in set(show[show.family_A == l][["A", "B"]].values.ravel())]
         assert len(cs) == len(set(cs)), f"repeated colour within {l}"
 
-    W = fs.FULL_W * 1.4
+    W = fs.FULL_W * 1.1
     fig = plt.figure(figsize=(W, fs.FULL_W * 1.05))
-    gsp = fig.add_gridspec(1, 3, width_ratios=[1.35, 1, 1.0], left=0.23, right=0.97, bottom=0.31, top=0.92, wspace=0.12)
-    ax, bx, fx = (fig.add_subplot(gsp[i]) for i in range(3))
-    fx.axis("off")  # text columns: F1 values of panel B
+    gsp = fig.add_gridspec(1, 2, width_ratios=[1.35, 1], left=0.23, right=0.97, bottom=0.31, top=0.92, wspace=0.12)
+    ax, bx = (fig.add_subplot(gsp[i]) for i in range(2))
     rng = np.random.default_rng(0)
     y0 = -1.8
     v = 100 * ad.s.values
@@ -218,16 +220,6 @@ def main():
     bx.set_xlim(-0.02, 1.02)
     bx.set_xticks([0, 0.25, 0.5, 0.75, 1.0], ["0", "0.25", "0.5", "0.75", "1"])
     bx.set_xlabel("Deployed F1")
-    fx.set_ylim(ax.get_ylim())
-    ftr = mtransforms.blended_transform_factory(fx.transAxes, ax.transData)
-    coltexts = []
-    fcols = {"F1\nfirst": (0.3, "f1_A"), "F1\nsecond": (0.65, "f1_B"), "F1\nmerged": (1.0, "f1_merged")}
-    for col, (x, attr) in fcols.items():
-        coltexts.append(fig.text(x, len(show) - 0.6, col, transform=ftr, ha="right", va="bottom", color="#333333"))
-        for k, r in enumerate(show.itertuples()):
-            val = getattr(r, attr)
-            coltexts.append(fig.text(x, k, "–" if pd.isna(val) else f"{val:.2f}", transform=ftr, ha="right", va="center",
-                     color="#333333"))
     h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
           Line2D([], [], color="#555555", marker="o", ls="", ms=5),
           Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
@@ -242,14 +234,6 @@ def main():
                                 show.index[show.family_A == l].max()) for l in fams])
     fs.letter(fig, 0.05, H - 0.05, "A")
     fs.letter(fig, W * (bx.get_position().x0 + 0.005), H - 0.05, "B")
-    fig.canvas.draw()
-    rr = fig.canvas.get_renderer()
-    tb = [(t.get_text(), t.get_window_extent(rr)) for t in coltexts]
-    bxr = bx.get_window_extent(rr)
-    for i, (txt, b) in enumerate(tb):
-        assert b.x1 <= fig.bbox.x1 and b.y1 <= fig.bbox.y1, f"{txt!r} clipped"
-        assert b.x0 > bxr.x1, f"{txt!r} overlaps panel B"
-        assert not any(b.overlaps(o) for j, (_, o) in enumerate(tb) if j != i), f"{txt!r} overlaps"
     fs.save(fig, OUT, qa_json=f"{HERE}/merge_rule_mouse_qa.json")
 
     words = "zero one two three four five six seven eight nine ten".split()
@@ -261,7 +245,7 @@ def main():
 
 ![](merge_rule_mouse.png)
 
-**What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); the three columns right of B give these values (first and second type of the row label, then merged).
+**What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar).
 
 **How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; the x axis of A is linear below 1% and logarithmic above.
 

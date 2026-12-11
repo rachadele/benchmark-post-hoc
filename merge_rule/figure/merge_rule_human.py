@@ -2,6 +2,9 @@
 """Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
 git keeps the history).
 
+2026-12-11 (Rachel: "also f1 first, second, merged"): the F1 first, F1 second and F1 merged text columns right of
+B are no longer drawn or captioned; gridspec 5 -> 4 columns, width 1.85 -> 1.55 FULL_W.
+
 2026-12-11 (Rachel: "i dont want those columns ... anymore, its getting too messy"): the Studies, Samples and Cells
 columns are no longer drawn or captioned; figure narrowed so no gap remains on the right (right=0.95, width 2.2 -> 1.85 FULL_W). The support
 values are still written to merge_rule_human_support.tsv.
@@ -131,12 +134,11 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     def rowlabel(r):
         return f"{short(r.A)} – {short(r.B)}"
 
-    W = fs.FULL_W * 1.85
+    W = fs.FULL_W * 1.55
     fig = plt.figure(figsize=(W, fs.FULL_W * (0.62 + 0.04 * len(show))))
-    gsp = fig.add_gridspec(1, 5, width_ratios=[1.35, 1, 1.3, 1, 1.3], left=0.18, right=0.95, bottom=0.25, top=0.96,
+    gsp = fig.add_gridspec(1, 4, width_ratios=[1.35, 1, 1, 1.3], left=0.18, right=0.95, bottom=0.25, top=0.96,
                            wspace=0.45)
-    ax, bx, fx, cx, dx = (fig.add_subplot(gsp[i]) for i in range(5))
-    fx.axis("off")  # text columns: F1 of panel B
+    ax, bx, cx, dx = (fig.add_subplot(gsp[i]) for i in range(4))
     rng = np.random.default_rng(0)
     y0 = -1.8
     v = 100 * ad.s.values
@@ -191,14 +193,6 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     lo = min(0.4, np.floor(10 * np.nanmin(pairs[["f1_A", "f1_B", "f1_merged"]].values)) / 10)
     bx.set_xlim(lo - 0.05, 1.02)
     bx.set_xlabel("Deployed F1")
-    ftr = mtransforms.blended_transform_factory(fx.transAxes, ax.transData)
-    fcols = {"F1\nfirst": (0.3, "f1_A"), "F1\nsecond": (0.68, "f1_B"), "F1\nmerged": (1.05, "f1_merged")}
-    for col, (x, attr) in fcols.items():
-        fig.text(x, len(show) - 0.3, col, transform=ftr, ha="right", va="bottom", color="#333333")
-        for k, r in enumerate(show.itertuples()):
-            val = getattr(r, attr)
-            fig.text(x, k, "–" if pd.isna(val) else f"{val:.2f}", transform=ftr, ha="right", va="center",
-                     color="#333333")
 
     # C: DE reproducibility (mean Spearman rho of moderated t between cohort pairs), matched cohort pairs
     mvi = mvm.set_index("merge")
@@ -272,7 +266,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         fs.letter(fig, W * (a.get_position().x0 + 0.005), H - 0.05, L)
     fig.canvas.draw()
     rr = fig.canvas.get_renderer()
-    stexts = [t for t in fig.texts if t.get_transform() in (tr, ftr) and t.get_rotation() == 0
+    stexts = [t for t in fig.texts if t.get_transform() is tr and t.get_rotation() == 0
               and t.get_position()[1] >= 0]
     sboxes = [t.get_window_extent(rr) for t in stexts]
     dright = [t.get_window_extent(rr) for t in dx.texts]
@@ -281,9 +275,6 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         assert not any(b.overlaps(o) for j, o in enumerate(sboxes) if j != i), f"{stexts[i].get_text()!r} overlaps {[stexts[j].get_text() for j, o in enumerate(sboxes) if j != i and b.overlaps(o)]}"
         assert not any(b.overlaps(o) for o in dright), f"{stexts[i].get_text()!r} overlaps panel D numbers"
     assert all(b.x1 <= fig.bbox.x1 for b in dright), "panel D numbers clipped"
-    bxr, cxr = bx.get_window_extent(rr), cx.get_window_extent(rr)
-    fb = [t.get_window_extent(rr) for t in fig.texts if t.get_transform() is ftr]
-    assert all(b.x0 > bxr.x1 and b.x1 < cxr.x0 for b in fb), "F1 column overlaps panel B or C"
     fs.save(fig, out, qa_json=f"{V8}/merge_rule_human_qa.json")
 
     p = ptab.set_index(["floor_set", "statistic"]).value
@@ -303,7 +294,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
 
 ![](merge_rule_human.png)
 
-**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only; the three columns right of B give these values (first and second type of the row label, then merged; – where the type has no author cells). Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
+**What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only. Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
 
 **How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). The x axis of A is linear below 1% and logarithmic above. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
 
