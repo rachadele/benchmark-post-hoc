@@ -1,26 +1,40 @@
 #!/usr/bin/env python3
-"""MetaNeighborUS one-vs-best per cell type, human (A) and mouse (B) (Rachel, 2026-12-11: "can u make a figure").
-Reads ../metaneighbor_ovb/ovb_types.tsv and ovb_events.tsv (written by summarize_ovb.py); does not rerun MetaNeighbor.
-One row per harmonized type ("unknown" left out; coarse labels marked *), grouped by family_cell_type (column `family`,
-taken by summarize_ovb.py from the pipeline rename tables), family colours from manuscript_palette.tsv.
-x: mean_auroc_vs_top_runnerup (mean one-vs-best AUROC of the type against its usual runner-up).
-Grey dots: the single study-pair AUROCs behind the filled marker (queries plus references), oriented as in
-summarize_ovb.py (AUROC of the type over the runner-up).
+"""MetaNeighbor one-vs-best AUROC, classifier confusion with the runner-up type, and classifier F1 per cell type;
+human (top row, A-C) and mouse (bottom row, D-F).
+Rachel, 2026-12-11: "can u make a figure"; then "incorporate the f1 into these figures, and confusion as the other
+type"; then (via manuscript-server) larger text and markers.
+
+Panel 1: ../metaneighbor_ovb/ovb_types.tsv (written by summarize_ovb.py; MetaNeighbor is not rerun), column
+  mean_auroc_vs_top_runnerup; open = queries only, filled = queries plus references. Study-pair dots dropped.
+Panel 2: deployed classifier (scVI RF, whole_cortex reference, 500 cells per type, cutoff 0) confusion with the
+  runner-up (with-reference runner-up, queries-only one where there is none): share of the type's author cells
+  called the runner-up (circle, family colour) and of the runner-up's author cells called the type (triangle).
+  Rate per sample, mean per study, mean across studies (never pooled). Line: 95% t interval across study means
+  (types in >= 3 studies). Human: merge_rule.confusion + merge_rule.study_avg; mouse: merge_rule_mouse.rate_arrays
+  + summarise.
+Panel 3: deployed F1 of the type, merge_rule.f1_table + summarize_f1 (human) and merge_rule_mouse.f1_per_group
+  (mouse). Rows without author cells in the benchmark (coarse * labels, types absent from the queries) are blank.
+Counts: ../counts_scvi_rf_500.tsv.gz and ../../merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz, reference ==
+  whole_cortex. No prediction files are read.
 Writes merge_rule_metaneighbor.png, .md and _manifest.json beside this script (overwritten on each run).
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I merge_rule_metaneighbor.py
 """
 import datetime as dt
 import hashlib
+import importlib.util
 import json
 import os
 import sys
+import warnings
 
 import numpy as np
 import pandas as pd
+from scipy import stats
 
 FIG = os.path.dirname(os.path.abspath(__file__))
 MR = os.path.dirname(FIG)
 ROOT = os.path.dirname(MR)
+MRM = os.path.join(ROOT, "merge_rule_mouse")
 sys.path.insert(0, ROOT)
 import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
@@ -28,19 +42,44 @@ import matplotlib.transforms as mtransforms  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Rectangle  # noqa: E402
 
+
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, path)
+    m = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(m)
+    return m
+
+
+mr = load("merge_rule", os.path.join(MR, "merge_rule.py"))
+mrm = load("merge_rule_mouse", os.path.join(MRM, "merge_rule_mouse.py"))
+
 OVB = os.path.join(MR, "metaneighbor_ovb")
 TYPES, EVENTS = f"{OVB}/ovb_types.tsv", f"{OVB}/ovb_events.tsv"
+COUNTS = {"human": mr.COUNTS, "mouse": mrm.COUNTS}
+DEP = "whole_cortex"
 OUT, CAP, MAN = (f"{FIG}/merge_rule_metaneighbor{s}" for s in (".png", ".md", "_manifest.json"))
 XLO, XHI = 0.3, 1.0
-# family_cell_type -> family label in manuscript_palette.tsv (same colours as merge_rule_human.png)
 FAMPAL = {"glutamatergic neuron": "Glutamatergic", "GABAergic interneuron": "GABAergic",
           "brain vascular cell": "Vascular", "immune": "Immune", "central nervous system macrophage": "CNS macrophage",
           "microglial cell": "Microglia", "astrocyte": "Astrocyte", "oligodendrocyte": "Oligodendrocyte",
           "oligodendrocyte precursor cell": "OPC", "neural stem cell": "Neural stem cell", "neuron": "Neuron"}
 FAMFALLBACK = {"Neuron": "#DDDDDD"}  # mouse coarse "Neuron": no family colour in the palette
-FAMNAME = {"CNS macrophage": "CNS\nmacrophage", "Oligodendrocyte": "Oligo-\ndendrocyte",
-           "Neural stem cell": "Neural\nprogenitor"}
-OPEN, FILLED, DOT, LINE = "#333333", "#333333", "#B0B0B0", "#9E9E9E"
+DARK, LINE = "#333333", "#9E9E9E"
+MS = 90  # marker area (pt^2)
+T, A, L = 12, 14, 16  # text, axis titles and family names, panel letters (pt at the saved size, Rachel 2026-12-11)
+plt.rcParams.update({"font.size": T, "xtick.labelsize": T, "ytick.labelsize": T, "axes.labelsize": A,
+                     "legend.fontsize": T})
+# layout in inches at the saved size
+SC = 1.3
+W = 7.25 * SC
+PITCH = 0.27
+X1, W1 = 1.62 * SC, 1.22 * SC          # panel 1
+X2, W2 = 4.27 * SC, 1.35 * SC          # panel 2
+X3, W3 = 5.95 * SC, 1.05 * SC          # panel 3
+
+
+def fcol(f):
+    return FAMFALLBACK.get(f) or fs.color(f, "family")
 
 
 def sha(p):
@@ -68,126 +107,211 @@ def rows_for(types, org):
     d["rs"] = d.r.fillna(d.q).fillna(9)  # untested rows last in their family
     d = d.sort_values(["fo", "rs", "type"]).reset_index(drop=True)
     d["y"] = np.arange(len(d))[::-1].astype(float)  # first row on top
+    d["ru"] = d.ru_r.fillna(d.ru_q)  # runner-up used in panels 1-2
     return d, famorder
 
 
-def study_pairs(ev, d, org):
-    """Single study-pair AUROCs of each type against its with-reference runner-up, oriented to the type."""
-    e = ev[(ev.variant == f"{org}_with_ref") & ev.test_has_a]
-    pts = []
-    for r in d.dropna(subset=["ru_r"]).itertuples():
-        m = e[(e.type_a == r.type) & (((e.best == r.type) & (e.second == r.ru_r)) |
-                                      ((e.best == r.ru_r) & (e.second == r.type)))]
-        v = np.where(m.best == r.type, m.auroc, 1 - m.auroc)
-        assert abs(v.mean() - r.r) < 1e-3, (r.type, v.mean(), r.r)
-        pts.append(pd.DataFrame(dict(type=r.type, y=r.y, auroc=v)))
-    return pd.concat(pts, ignore_index=True)
+def ci(v):
+    v = np.asarray([x for x in v if np.isfinite(x)])
+    if len(v) < 3:
+        return np.nan, np.nan
+    h = stats.t.ppf(0.975, len(v) - 1) * v.std(ddof=1) / np.sqrt(len(v))
+    return max(0.0, v.mean() - h), min(1.0, v.mean() + h)
 
 
-def ru_label(r):
-    if pd.isna(r.ru_r):
-        return f"vs {r.ru_q}" if pd.notna(r.ru_q) else ""
-    if pd.notna(r.ru_q) and r.ru_q != r.ru_r:
-        return f"vs {r.ru_r} ({r.ru_q})"
-    return f"vs {r.ru_r}"
+def classifier_human(d):
+    c = pd.read_csv(COUNTS["human"], sep="\t", dtype={"n": int})
+    c = c[c.reference == DEP]
+    mr.LINEAGE = {"all": list(mr.TYPES)}  # every ordered pair, not only siblings (runner-ups cross lineages)
+    r = mr.confusion(c, set(), None)
+    s, st = mr.study_avg(r, "rate", ["A", "B"])
+    rate = s.set_index(["A", "B"]).rate
+    per = st.groupby(["A", "B"]).rate.apply(list)
+    f1 = mr.summarize_f1(mr.f1_table(c, set(), [(t,) for t in mr.TYPES]))
+    f1 = f1[f1.setting == "deployed"].set_index("group").f1
+    # match the cached tables of the other merge_rule figures
+    cp = pd.read_csv(f"{MR}/confusion_pairs.tsv", sep="\t").query("setting == 'deployed'").set_index(["A", "B"]).rate
+    common = cp.index.intersection(rate.index)
+    assert np.allclose(cp[common], rate[common].round(4), atol=1e-4), "confusion differs from confusion_pairs.tsv"
+    fg = pd.read_csv(f"{MR}/f1_groups.tsv", sep="\t").query("setting == 'deployed'").set_index("group").f1
+    assert np.allclose(fg[f1.index.intersection(fg.index)], f1[f1.index.intersection(fg.index)].round(4), atol=1e-4)
+    assert round(f1["Pericyte"], 2) == 0.47 and round(f1["VLMC"], 2) == 0.92
+    assert abs(rate[("Pericyte", "VLMC")] - 0.533) < 0.005
+    return {k: v for k, v in rate.items()}, {k: list(v) for k, v in per.items()}, f1.to_dict(), set(mr.TYPES)
 
 
-def panel(fig, ax, d, famorder, pts, rng):
-    ax.set_xlim(XLO, XHI)
-    ax.set_ylim(-0.7, len(d) - 0.3)
-    inside = pts[pts.auroc >= XLO]
-    ax.scatter(inside.auroc, inside.y + rng.uniform(-0.22, 0.22, len(inside)), s=4, color=DOT, alpha=0.5,
-               lw=0, zorder=1)
-    ax.axvline(0.5, color="#333333", ls="--", lw=1, zorder=0)
+def classifier_mouse(d):
+    c = pd.read_csv(COUNTS["mouse"], sep="\t", dtype={"n": int})
+    c = c[c.reference == DEP]
+    arrs = mrm.rate_arrays(c)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        sm, M = mrm.summarise(arrs)
+    T = mrm.TYPES
+    rate = {(a, b): M[i, j] for i, a in enumerate(T) for j, b in enumerate(T) if np.isfinite(M[i, j])}
+    per = {(a, b): list(sm[:, i, j][np.isfinite(sm[:, i, j])]) for (a, b) in rate
+           for i, j in [(T.index(a), T.index(b))]}
+    f1 = {k: v for k, v in mrm.f1_per_group(c, [(t,) for t in T]).items() if np.isfinite(v)}
+    return rate, per, f1, set(T)
+
+
+def add_classifier(d, rate, per, f1, known):
+    fw, rv, lo, hi, ns, fv = [], [], [], [], [], []
     for r in d.itertuples():
-        if pd.isna(r.q) and pd.isna(r.r):
-            ax.text(0.65, r.y, "one study", color=LINE, va="center", ha="center", fontsize=fs.TXT)
-            continue
-        xs = [x for x in (r.q, r.r) if pd.notna(x)]
-        ax.plot([min(xs), max(xs)], [r.y, r.y], color=LINE, lw=0.8, zorder=2)
-        if pd.notna(r.q):
-            ax.scatter(r.q, r.y, s=34, facecolor="white", edgecolor=OPEN, lw=1.1, zorder=3)
-        if pd.notna(r.r):
-            ax.scatter(r.r, r.y, s=34, color=FILLED, zorder=4)
-        ax.text(1.05, r.y, ru_label(r), transform=mtransforms.blended_transform_factory(ax.transAxes, ax.transData),
-                va="center", ha="left", color="#555555", fontsize=fs.TXT)
-    ax.set_yticks(d.y)
-    ax.set_yticklabels([fs.display(t) + ("*" if c else "") for t, c in zip(d.type, d.coarse)])
-    ax.tick_params(axis="y", length=0)
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.set_xticks([0.3, 0.5, 0.7, 0.9, 1.0])
-    ax.set_xlabel("Mean AUROC against runner-up type")
-    ax.text(0.5, len(d) - 0.3, "chance", ha="center", va="bottom", color="#333333", fontsize=fs.TXT)
-    # family sidebar left of the tick labels, family names left of the sidebar
+        ok = not r.coarse and r.type in known
+        k, kr = (r.type, r.ru), (r.ru, r.type)
+        x = rate.get(k, np.nan) if ok and r.ru in known else np.nan
+        fw.append(x)
+        rv.append(rate.get(kr, np.nan) if ok and r.ru in known else np.nan)
+        a, b = ci(per.get(k, [])) if np.isfinite(x) else (np.nan, np.nan)
+        lo.append(a), hi.append(b), ns.append(len(per.get(k, [])) if np.isfinite(x) else 0)
+        fv.append(f1.get(r.type, np.nan) if ok else np.nan)
+    return d.assign(conf=fw, conf_rev=rv, conf_lo=lo, conf_hi=hi, conf_studies=ns, f1=fv)
+
+
+def sidebar(fig, ax, d, famorder):
     fig.canvas.draw()
     rend = fig.canvas.get_renderer()
     x_tick = min(t.get_window_extent(rend).x0 for t in ax.get_yticklabels())
     inv = ax.transAxes.inverted()
-    xs1 = inv.transform((x_tick - 6, 0))[0]
-    xs0 = inv.transform((x_tick - 6 - 0.012 * fig.bbox.width, 0))[0]
+    xs1 = inv.transform((x_tick - 0.04 * fig.dpi, 0))[0]
+    xs0 = inv.transform((x_tick - 0.12 * fig.dpi, 0))[0]
     tr = mtransforms.blended_transform_factory(ax.transAxes, ax.transData)
     for f in famorder:
         ys = d.y[d.pal == f]
         ax.add_patch(Rectangle((xs0, ys.min() - 0.42), xs1 - xs0, ys.max() - ys.min() + 0.84, transform=tr,
-                               color=FAMFALLBACK.get(f) or fs.color(f, "family"), lw=0, clip_on=False))
-        ax.text(xs0 - 0.01, (ys.min() + ys.max()) / 2, FAMNAME.get(f, f), transform=tr, ha="right",
-                va="center", color="#333333", fontsize=fs.TXT, linespacing=0.95)
+                               color=fcol(f), lw=0, clip_on=False))
+        if len(ys) >= 4:  # smaller families are not named (caption)
+            ax.text(xs0 - 0.012, (ys.min() + ys.max()) / 2, f, transform=tr, ha="right", va="center",
+                    rotation=90, color=DARK, fontsize=A)
+
+
+def draw_row(fig, axs, d, famorder):
+    a1, a2, a3 = axs
+    ylim = (-0.7, len(d) - 0.3)
+    tr1 = mtransforms.blended_transform_factory(a1.transAxes, a1.transData)
+    # panel 1: MetaNeighbor
+    a1.set_xlim(XLO, XHI)
+    a1.axvline(0.5, color=DARK, ls="--", lw=0.8, zorder=0)
+    for r in d.itertuples():
+        if pd.isna(r.q) and pd.isna(r.r):
+            a1.text(0.78, r.y, "one study", color=LINE, va="center", ha="center", fontsize=T)
+            continue
+        xs = [x for x in (r.q, r.r) if pd.notna(x)]
+        a1.plot([min(xs), max(xs)], [r.y, r.y], color=LINE, lw=0.8, zorder=2)
+        if pd.notna(r.q):
+            a1.scatter(r.q, r.y, s=MS, facecolor="white", edgecolor=DARK, lw=1.0, zorder=3)
+        if pd.notna(r.r):
+            a1.scatter(r.r, r.y, s=MS, color=DARK, zorder=4)
+        a1.text(1.04, r.y, f"vs {fs.display(r.ru)}", transform=tr1, va="center", ha="left", color="#555555",
+                fontsize=T)
+    a1.set_xticks([0.3, 0.5, 0.7, 1.0], ["0.3", "0.5", "0.7", "1.0"])
+    a1.set_xlabel("MetaNeighbor AUROC\nvs runner-up")
+    a1.set_yticks(d.y)
+    a1.set_yticklabels([fs.display(t) + ("*" if c else "") for t, c in zip(d.type, d.coarse)])
+    a1.tick_params(axis="y", length=0)
+    # panel 2: confusion with the runner-up
+    a2.set_xscale("symlog", linthresh=1)
+    a2.set_xlim(0, 100)
+    for r in d.itertuples():
+        if pd.isna(r.conf):
+            continue
+        c = fcol(r.pal)
+        if pd.notna(r.conf_lo):
+            a2.plot([100 * r.conf_lo, 100 * r.conf_hi], [r.y, r.y], color=c, lw=1.6, zorder=2,
+                    solid_capstyle="butt")
+        a2.scatter(100 * r.conf, r.y, s=MS, color=c, edgecolor=DARK, lw=0.5, zorder=3, clip_on=False)
+        if pd.notna(r.conf_rev):
+            a2.scatter(100 * r.conf_rev, r.y, s=MS, marker="^", facecolor="none", edgecolor=DARK, lw=1.0, zorder=4, clip_on=False)
+    a2.set_xticks([0, 1, 10, 100], ["0", "1", "10", "100"])
+    a2.xaxis.set_minor_locator(plt.NullLocator())
+    a2.set_xlabel("Called the other\ntype (% of cells)")
+    # panel 3: F1
+    a3.set_xlim(0, 1.02)
+    for r in d.itertuples():
+        if pd.notna(r.f1):
+            a3.scatter(r.f1, r.y, s=MS, color=fcol(r.pal), edgecolor=DARK, lw=0.5, zorder=3, clip_on=False)
+    a3.set_xticks([0, 0.5, 1.0], ["0", "0.5", "1"])
+    a3.set_xlabel("Deployed F1")
+    for a in (a2, a3):
+        a.set_yticks(d.y)
+        a.set_yticklabels([])
+        a.tick_params(axis="y", length=0)
+        a.grid(axis="y", color="#EEEEEE", lw=0.6, zorder=0)
+        a.set_axisbelow(True)
+    for a in axs:
+        a.set_ylim(*ylim)
+    sidebar(fig, a1, d, famorder)
 
 
 def main():
+    started = dt.datetime.now().astimezone().isoformat(timespec="seconds")
     types = pd.read_csv(TYPES, sep="\t")
-    ev = pd.read_csv(EVENTS, sep="\t")
-    rng = np.random.default_rng(0)
     data = {o: rows_for(types, o) for o in ("human", "mouse")}
-    pts = {o: study_pairs(ev, data[o][0], o) for o in data}
-    for o, (d, _) in data.items():
-        assert d[["q", "r"]].stack().between(XLO, XHI).all(), f"{o}: mean outside x range"
-    n = max(len(d) for d, _ in data.values())
-    W = 17.0
-    fig = plt.figure(figsize=(W, 0.3 * n + 2.2))
-    axes = [fig.add_axes([2.8 / W, 0.14, 3.4 / W, 0.8]), fig.add_axes([11.3 / W, 0.14, 3.4 / W, 0.8])]
-    for ax, o in zip(axes, data):
+    cls = {"human": classifier_human, "mouse": classifier_mouse}
+    for o in data:
         d, fo = data[o]
-        h = 0.8 * (len(d) + 0.4) / (n + 0.4)  # same row spacing in both panels
-        ax.set_position([ax.get_position().x0, 0.94 - h, 3.4 / W, h])
-        panel(fig, ax, d, fo, pts[o], rng)
-    fig.text(0.008, 0.985, "A", fontsize=fs.LET, fontweight="bold", va="top")
-    fig.text(0.5, 0.985, "B", fontsize=fs.LET, fontweight="bold", va="top")
-    fig.text(0.03, 0.985, "Human", fontsize=fs.AX, va="top")
-    fig.text(0.522, 0.985, "Mouse", fontsize=fs.AX, va="top")
-    hd = [Line2D([], [], marker="o", ls="", ms=6.5, mfc="white", mec=OPEN, mew=1.1),
-          Line2D([], [], marker="o", ls="", ms=6.5, color=FILLED),
-          Line2D([], [], marker="o", ls="", ms=3, color=DOT)]
-    fig.legend(hd, ["Queries only", "Queries and references", "One study pair"], loc="lower center",
-               ncol=3, frameon=False, bbox_to_anchor=(0.5, 0.005))
+        data[o] = (add_classifier(d, *cls[o](d)), fo)
+        assert d[["q", "r"]].stack().between(XLO, XHI).all(), f"{o}: mean outside x range"
+
+    top, gap, bottom_axis, legend_h = 0.6, 0.7, 0.95, 0.85
+    hts = {o: PITCH * (len(d) + 0.4) for o, (d, _) in data.items()}
+    H = top + hts["human"] + bottom_axis + gap + hts["mouse"] + bottom_axis + legend_h
+    fig = plt.figure(figsize=(W, H))
+    y_top = H - top
+    letters = iter("ABCDEF")
+    for o in ("human", "mouse"):
+        d, fo = data[o]
+        h = hts[o]
+        y0 = y_top - h
+        axs = [fig.add_axes([x / W, y0 / H, w / W, h / H]) for x, w in ((X1, W1), (X2, W2), (X3, W3))]
+        draw_row(fig, axs, d, fo)
+        yl = (y_top + 0.5) / H
+        fig.text(0.02 / W, yl, o.capitalize(), fontsize=A, va="top", fontweight="bold")
+        for x in (X1, X2, X3):
+            fig.text((x - 0.3) / W, yl, next(letters), fontsize=L, fontweight="bold", va="top")
+        axs[0].text(0.5, len(d) - 0.3, "chance", ha="center", va="bottom", color=DARK, fontsize=T,
+                    transform=mtransforms.blended_transform_factory(axs[0].transData, axs[0].transData))
+        y_top = y0 - bottom_axis - gap
+    hd = [Line2D([], [], marker="o", ls="", ms=9.5, mfc="white", mec=DARK, mew=1.0),
+          Line2D([], [], marker="o", ls="", ms=9.5, color=DARK),
+          Line2D([], [], marker="o", ls="-", lw=1.6, ms=9.5, color="#8A8A8A", mec=DARK, mew=0.5),
+          Line2D([], [], marker="^", ls="", ms=9.5, mfc="none", mec=DARK, mew=1.0)]
+    fig.legend(hd, ["AUROC, queries only (A, D)", "AUROC, queries and references (A, D)",
+                    "Type's cells called runner-up, 95% CI (B, E)", "Runner-up's cells called type (B, E)"],
+               loc="lower center", ncol=2, frameon=False, fontsize=T, bbox_to_anchor=(0.5, 0.0), handletextpad=0.4,
+               columnspacing=1.0)
     qa = fs.save(fig, OUT, dpi=300)
 
     # caption numbers
-    def stats(o):
-        d = data[o][0]
-        t = d.dropna(subset=["r"])
-        lo, hi = t.loc[t.r.idxmin()], t.loc[t.r.idxmax()]
-        both = d.dropna(subset=["q", "r"])
-        return dict(n=len(d), n_r=len(t), lo=lo, hi=hi, below=t[t.r < 0.5], n_both=len(both),
-                    n_up=int((both.r > both.q).sum()), one=list(d[d.q.isna() & d.r.isna()].type),
-                    hidden=int((pts[o].auroc < XLO).sum()), npts=len(pts[o]))
-    s = {o: stats(o) for o in data}
-    hs, mm = s["human"], s["mouse"]
-    fmt = lambda b: ", ".join(f"{r.type} ({r.r:.2f} vs {r.ru_r})" for r in b.itertuples())  # noqa: E731
-    cap = f"""# MetaNeighbor one-vs-best AUROC per cell type
+    hs, mm = data["human"][0], data["mouse"][0]
+    big = lambda d: d.dropna(subset=["conf"]).sort_values("conf", ascending=False)  # noqa: E731
+    hb, mb = big(hs), big(mm)
+    p = lambda r: f"{fs.display(r.type)} called {fs.display(r.ru)} {100 * r.conf:.0f}%"  # noqa: E731
+    ff = lambda d: d.dropna(subset=["f1"])  # noqa: E731
+    lo = lambda d: ff(d).loc[ff(d).f1.idxmin()]  # noqa: E731
+    one = list(hs[hs.q.isna() & hs.r.isna()].type) + list(mm[mm.q.isna() & mm.r.isna()].type)
+    cap = f"""# MetaNeighbor AUROC, classifier confusion and F1 per cell type
 
 ![](merge_rule_metaneighbor.png)
 
-The figure shows, for each harmonized cell type in human (A, {hs['n']} types) and mouse (B, {mm['n']} types), the mean MetaNeighborUS one-vs-best AUROC of the type against the type it was most often confused with (runner-up), from queries only (open circle) and from queries plus Census references (filled circle), with rows grouped by family_cell_type (sidebar) and sorted by the filled value within each family. Each AUROC compares the best and second-best match of a type trained in one study and tested in another, 0.5 (dashed line) means the two could not be told apart, grey dots are single study pairs with references ({hs['hidden']} of {hs['npts']} human and {mm['hidden']} of {mm['npts']} mouse values below 0.3 are not drawn), the text at right names the runner-up with references (queries-only runner-up in brackets where it differs), and "one study" marks types found in a single study ({', '.join(hs['one'] + mm['one']) or 'none'}), which cannot be tested. With references, the mean ranged from {hs['lo'].r:.2f} ({hs['lo'].type} vs {hs['lo'].ru_r}) to {hs['hi'].r:.2f} ({hs['hi'].type} vs {hs['hi'].ru_r}) in human and from {mm['lo'].r:.2f} ({mm['lo'].type} vs {mm['lo'].ru_r}) to {mm['hi'].r:.2f} ({mm['hi'].type} vs {mm['hi'].ru_r}) in mouse, fell below 0.5 for {fmt(pd.concat([hs['below'], mm['below']]))}, and rose after adding references for {hs['n_up']} of {hs['n_both']} human and {mm['n_up']} of {mm['n_both']} mouse types tested both ways.
+The figure shows, for each harmonized cell type in human (A-C, {len(hs)} types) and mouse (D-F, {len(mm)} types), the mean MetaNeighborUS one-vs-best AUROC against the type it was most often confused with (runner-up, named at right of A and D; with references, or queries only where no with-reference runner-up exists), the share of the type's author cells that the deployed classifier (scVI RF, whole-cortex reference, 500 cells per type, cutoff 0) called that runner-up, and the type's deployed F1, with rows grouped by family_cell_type (sidebar; families of fewer than four rows are not named) and sorted by the AUROC with references within each family. In A and D, open circles use queries only, filled circles add Census references and 0.5 (dashed) means the two types could not be told apart ("one study": {', '.join(one)}, untestable); in B and E, circles (family colour) give the type's cells called the runner-up and triangles the runner-up's cells called the type (each rate per sample, then mean per study, then mean across studies; line: 95% t interval across study means for types in at least three studies; symmetric log axis); rows with coarse labels (*) or no author cells in the benchmark are blank in B, C, E and F. The largest confusion with the runner-up was {p(hb.iloc[0])}, {p(hb.iloc[1])} and {p(hb.iloc[2])} in human ({len(hb)} types with a value) and {p(mb.iloc[0])} and {p(mb.iloc[1])} in mouse ({len(mb)} types), and the lowest F1 was {lo(hs).f1:.2f} ({fs.display(lo(hs).type)}) in human and {lo(mm).f1:.2f} ({fs.display(lo(mm).type)}) in mouse.
 
-Source: `merge_rule_metaneighbor.py` from `../metaneighbor_ovb/ovb_types.tsv` (column `mean_auroc_vs_top_runnerup`) and `ovb_events.tsv`; label "unknown" left out; * marks coarse labels from studies without subclass labels. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level; mouse Neuron grey, not in the palette). Hashes: `merge_rule_metaneighbor_manifest.json`.
+Source: `merge_rule_metaneighbor.py`; AUROC from `../metaneighbor_ovb/ovb_types.tsv` (column `mean_auroc_vs_top_runnerup`); confusion and F1 from `../counts_scvi_rf_500.tsv.gz` and `../../merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz` (reference whole_cortex) with the functions of `../merge_rule.py` and `../../merge_rule_mouse/merge_rule_mouse.py`; human values match `../confusion_pairs.tsv` and `../f1_groups.tsv` (deployed). Values per row: `merge_rule_metaneighbor_manifest.json`. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level; mouse Neuron grey).
 """
     open(CAP, "w").write(cap)
-    json.dump(dict(created=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
-                   data_version="metaneighbor_ovb @ benchmark-post-hoc 839ed54; metaneighbor-analysis a7b9e3e",
-                   inputs={p: sha(p) for p in (TYPES, EVENTS, os.path.join(ROOT, "manuscript_palette.tsv"))},
-                   outputs={OUT: sha(OUT)}, script_sha256=sha(os.path.abspath(__file__)), qa=qa),
-              open(MAN, "w"), indent=2)
+    ins = [TYPES, COUNTS["human"], COUNTS["mouse"], f"{MR}/confusion_pairs.tsv", f"{MR}/f1_groups.tsv",
+           os.path.join(MR, "merge_rule.py"), os.path.join(MRM, "merge_rule_mouse.py"), fs.PALETTE_TSV]
+    cols = ["type", "coarse", "pal", "ru", "q", "r", "conf", "conf_lo", "conf_hi", "conf_studies", "conf_rev", "f1"]
+    json.dump(dict(started=started, created=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
+                   data_version="metaneighbor_ovb @ benchmark-post-hoc 839ed54; metaneighbor-analysis a7b9e3e; "
+                                "census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
+                   inputs={p: sha(p) for p in ins},
+                   inputs_mtime={p: dt.datetime.fromtimestamp(os.path.getmtime(p)).astimezone().isoformat()
+                                 for p in ins},
+                   outputs={OUT: sha(OUT), CAP: sha(CAP)}, script_sha256=sha(os.path.abspath(__file__)), qa=qa,
+                   values={o: json.loads(data[o][0][cols].round(4).to_json(orient="records")) for o in data}),
+              open(MAN, "w"), indent=1)
     print(cap)
 
 
