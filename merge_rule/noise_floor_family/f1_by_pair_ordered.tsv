@@ -1,0 +1,21 @@
+organism	family	A	B	f1_A	f1_B	f1_merged	f1_lower	gain_vs_A	gain_vs_A_lo	gain_vs_A_hi	gain_vs_B	gain_vs_B_lo	gain_vs_B_hi	studies_above_floor	confusion_pass	merge_by_rule	outcome
+human	glutamatergic neuron	L5 ET	L6b	0.8702	0.6999	0.7780	0.6999	0.0043	-0.1285	0.1475	0.0760	-0.0039	0.2425	1	False	False	no
+human	glutamatergic neuron	L6 CT	L6b	0.8673	0.6999	0.8249	0.6999	0.1181	0.0064	0.2950	0.1269	0.0109	0.2643	2	True	True	merge
+human	glutamatergic neuron	L2/3-6 IT	L6b	0.9892	0.6999	0.9796	0.6999	-0.0089	-0.0237	0.0008	0.2755	0.0655	0.5516	1	False	False	no
+human	glutamatergic neuron	L2/3-6 IT	L5 ET	0.9892	0.8702	0.9872	0.8702	-0.0020	-0.0084	0.0002	0.1265	0.0069	0.3337	2	True	False	no
+human	glutamatergic neuron	L2/3-6 IT	L5/6 NP	0.9892	0.9595	0.9894	0.9595	0.0002	0.0000	0.0005	0.0372	0.0088	0.0800	1	False	False	no
+human	GABAergic interneuron	PVALB	Chandelier	0.7422	0.9806	0.8333	0.7422	0.0904	0.0059	0.2205	-0.0082	-0.0502	0.0366	2	True	False	no
+human	GABAergic interneuron	PVALB	SST	0.7422	0.8841	0.8621	0.7422	0.1107	0.0318	0.2342	0.0056	-0.0721	0.0584	3	False	False	no
+human	GABAergic interneuron	SNCG	PAX6	0.7826	0.8675	0.8125	0.7826	0.0595	0.0286	0.0953	-0.0618	-0.1115	-0.0078	2	True	False	no
+human	GABAergic interneuron	LAMP5	SNCG	0.9058	0.7826	0.9282	0.7826	0.0263	-0.0149	0.0804	0.1263	0.0872	0.1722	2	True	False	no
+human	GABAergic interneuron	VIP	SNCG	0.9377	0.7826	0.9384	0.7826	0.0010	-0.0342	0.0357	0.1630	0.1169	0.2066	2	False	False	no
+human	GABAergic interneuron	PAX6	SST	0.8675	0.8841	0.8913	0.8675	0.0532	0.0060	0.0958	0.0072	-0.0327	0.0481	2	False	False	no
+human	GABAergic interneuron	LAMP5	PAX6	0.9058	0.8675	0.9151	0.8675	0.0087	-0.0114	0.0370	0.0507	-0.0055	0.1285	2	False	False	no
+human	GABAergic interneuron	LAMP5	SST	0.9058	0.8841	0.9069	0.8841	0.0167	-0.0042	0.0378	0.0267	-0.0050	0.0802	1	False	False	no
+human	brain vascular cell	Endothelial	Pericyte	0.6574	0.4673	0.6460	0.4673	0.0314	-0.0376	0.1407	0.1366	0.0807	0.2043	1	False	False	no
+human	brain vascular cell	Pericyte	VLMC	0.4673	0.9245	0.9786	0.4673	0.5103	0.4158	0.6070	0.0755	0.0248	0.1390	2	True	True	merge
+human	brain vascular cell	Endothelial	SMC	0.6574	0.6065	0.6873	0.6065	0.0398	0.0088	0.0772	0.0370	0.0000	0.1111	3	False	False	no
+human	brain vascular cell	SMC	VLMC	0.6065	0.9245	0.8971	0.6065	0.2778	-0.0278	0.7778	-0.0133	-0.0400	0.0000	1	False	False	no
+human	brain vascular cell	Endothelial	Erythroid	0.6574		0.6829	0.6574	0.0255	0.0000	0.0714				2	False	False	no
+human	brain vascular cell	Endothelial	VLMC	0.6574	0.9245	0.7186	0.6574	0.0599	-0.0348	0.2362	0.0070	0.0000	0.0194	1	False	False	no
+human	immune	Myeloid	T Cell		0.9571	0.9796	0.9571				0.0224	0.0000	0.0694	1	False	False	no

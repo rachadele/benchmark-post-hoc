@@ -1,0 +1,40 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v8/fig_noise_floor_family_v8.py",
+ "script_sha256": "1ed34789de419c95a4b98fd65aa1bfbfd9346e59dd421229fe6f3e2de303a6bf",
+ "reused_code": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/noise_floor_family.py": "3eccbf8fb000f54f8dd0f83471216583006a404697900eec6a4ee91e3a59aae0"
+ },
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; relabel_2026-11-20 scoring; tables from ../manifest.json; panel D: Emani et al. published DEGs vs PsychENCODE 10-cohort limma-voom on sc-annotation-pipeline v2.2.0 subclass pseudobulks (results_v2.2.0_limma_10cohort_2026-12), merges by summed pseudobulks",
+ "palette_sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/assumed_distinct_pairs.tsv": "69f0f1c57db7d5a9f57f9e2a25e70b9a5cc4dcbcb0cba8b39d67f73e594eda95",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/top5_assumed_distinct.tsv": "31b6d980b894d035d3a4310f3af2a5d8a975572b72c883048f65b37955ae67d6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/candidates.tsv": "0c099d99df9a7bb43f486ca26b870359bac385237c483b50751de7d3a47a61db",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/floor.tsv": "b7035fd41dd1004d631484bbf5fba63056f42a01df5ebd5a28d1a5721dd59452",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/de_types.tsv": "ea003c4409fc91525cba59f5de45b3aa761a1848902eda27f52cace464fa5a64",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_reproducibility/merge_vs_members.tsv": "158d926ba49125baee053aacbc46b9fcbd3d53adf872a1644c5138dfc3083481",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_reproducibility/reproducibility_by_type.tsv": "5f50cfb3642ba20163f21e68fce0c9ec353dbe4e8280112554bff411bfff5c1b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "156b1739edc93bcaa99654bf4c981169d7581e5d7a69888345ccc01e62fc4022",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_agreement.tsv": "1b88a16c455852db6a7aedd72be2bacf6046802eede92738d0d621d46229a746"
+ },
+ "inputs_mtime": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/assumed_distinct_pairs.tsv": "2026-12-10T15:14:26.949898-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/top5_assumed_distinct.tsv": "2026-12-10T15:14:26.953899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/candidates.tsv": "2026-12-10T15:14:26.956899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/floor.tsv": "2026-12-10T15:14:26.951899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/de_types.tsv": "2026-12-10T15:14:26.960899-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_reproducibility/merge_vs_members.tsv": "2026-12-10T16:17:24.917581-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/de_reproducibility/reproducibility_by_type.tsv": "2026-12-10T16:17:24.535557-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_groups.tsv": "2026-12-10T11:23:49.381306-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merged_de/published_agreement.tsv": "2026-12-10T16:53:24.829182-07:00"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v8/fig_noise_floor_family.png": "11178a86352c3118def44281597ed022346e0b08a3285ead8cd32a34f9123d9a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v8/fig_noise_floor_family.md": "66bc935905b004540351708c268a6baaeb33b0d2ba61895e3ca2c9fde3a0ec3b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v8/panel_c_values.tsv": "bfc668dfb526584698e24d19722d3db3cee61cbedcdd8f29c343e3583ad5f488",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v8/panel_d_values.tsv": "796cd1e68dd3572bc89c52a38e724155442635d4fa04e921a71a91e7f980485e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/v8/fig_noise_floor_family_qa.json": "5bf5724c68a5fd159da9d975f68b425c2393ca70148f1abff0ff6508d5df2f9a"
+ },
+ "started": "2026-12-11T12:56:32-07:00",
+ "finished": "2026-12-11T12:56:38-07:00"
+}
