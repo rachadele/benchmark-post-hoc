@@ -1,0 +1,23 @@
+{
+ "created": "2026-12-11T14:56:55.708922-07:00",
+ "script": {
+  "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/summarize_ovb.py",
+  "sha256": "ae4854f6b3ce0dee772c6b9956b5083f2dd587c3c24079165aed94f005fa2600"
+ },
+ "data_version": "metaneighbor inputs built 2026-09-16 (mouse), 2026-09-21 (mouse with_ref), 2026-09-23 (human); one-vs-best run 2026-12-11",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "bbfd2cbb2d52234edae5dc9855f84968c7c2253543596aa36f07b3711236fa78",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "c41d4de4d057e07d6949e27fb6e7bc1c53a8f6ba9e8e8b77448005568dd39dad",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/mouse/results/harmonized_cell_type_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "83ff5e459a99cd58780be4ac6ba2a8f5c423d3f3fe311bcea95ddcfd40861ed4",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/mouse/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "69ffdfb761f023e9515b745667099c07f5a57f0aee2c87773df900e712961ded",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_homo_sapiens.tsv": "ec27173886d2d3fc3bc95e6f5d26cc95b3e54fc91015047dee424bc6ed67a154",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_mus_musculus.tsv": "ed17d8738290f43b1d71287d6e82621724b6235a44e315e28a89fd41e61719f6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/type_family.tsv": "06f36d8914ac10980a90a32acaa472e6114d968afd30aa8c4794b5656d725521",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0"
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_events.tsv": "5cd34fc408f990ac465266dc2ffbdd920eeb42753c690d8ceb44226686d42553",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_pairs.tsv": "b04808bae32e341feeffa32bc17d299f7b7ab40d2783d57e3827cd68acb57bba",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "4d2622f817ba361319765190cda0f23e1ce6465e1561a7f457b454edf8f0ff62"
+ }
+}
