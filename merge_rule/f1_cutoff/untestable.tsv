@@ -1,0 +1,19 @@
+organism	type	family_cell_type	note
+human	Erythroid	brain vascular cell	no author cells, whole_cortex
+human	Macrophage	immune	no author cells, whole_cortex
+human	Myeloid	immune	no author cells, whole_cortex
+human	B Cell	immune	no author cells, whole_cortex
+mouse	VIP	GABAergic interneuron	no author cells, whole_cortex
+mouse	PVALB	GABAergic interneuron	no author cells, whole_cortex
+mouse	SST	GABAergic interneuron	no author cells, whole_cortex
+mouse	LAMP5	GABAergic interneuron	no author cells, whole_cortex
+mouse	SNCG	GABAergic interneuron	no author cells, whole_cortex
+mouse	L2/3-6 IT	glutamatergic neuron	no author cells, whole_cortex
+mouse	CT	glutamatergic neuron	no author cells, whole_cortex
+mouse	NP	glutamatergic neuron	no author cells, whole_cortex
+mouse	L5 ET	glutamatergic neuron	no author cells, whole_cortex
+mouse	L6b	glutamatergic neuron	no author cells, whole_cortex
+mouse	VLMC	brain vascular cell	no author cells, whole_cortex
+mouse	SMC	brain vascular cell	no author cells, whole_cortex
+mouse	SUB-ProS	glutamatergic neuron	no author cells, whole_cortex
+mouse	CA2-IG-FC	glutamatergic neuron	no author cells, whole_cortex

@@ -1,0 +1,82 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/f1_cutoff_merge.py",
+ "script_sha256": "376913adca6975eb335265f1765c4c0ec2582669bbe9d64fa9e053c7d199b3ea",
+ "data_version": "census 2024-07-01; whole_cortex reference; scvi_rf; ref_500; cutoff 0; relabel_2026-11-20 scoring; Cell Ontology via OLS4 (cached responses)",
+ "started": "2026-12-11T16:05:17-07:00",
+ "finished": "2026-12-11T16:05:22-07:00",
+ "ols_requests_this_run": 0,
+ "checks": [
+  {
+   "organism": "human",
+   "type": "Pericyte",
+   "f1_now": 0.4673,
+   "f1_family_members_tsv": 0.4673,
+   "task_value": 0.47,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SMC",
+   "f1_now": 0.6065,
+   "f1_family_members_tsv": 0.6065,
+   "task_value": 0.61,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Endothelial",
+   "f1_now": 0.6574,
+   "f1_family_members_tsv": 0.6574,
+   "task_value": 0.66,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "L6b",
+   "f1_now": 0.6999,
+   "f1_family_members_tsv": 0.6999,
+   "task_value": 0.7,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "VLMC",
+   "f1_now": 0.9245,
+   "f1_family_members_tsv": 0.9245,
+   "task_value": 0.92,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Macrophage",
+   "f1_now": 0.0491,
+   "f1_family_members_tsv": 0.0491,
+   "task_value": 0.05,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Microglia",
+   "f1_now": 0.676,
+   "f1_family_members_tsv": 0.676,
+   "task_value": 0.68,
+   "match": true
+  }
+ ],
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_homo_sapiens.tsv": "ec27173886d2d3fc3bc95e6f5d26cc95b3e54fc91015047dee424bc6ed67a154",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/type_family.tsv": "06f36d8914ac10980a90a32acaa472e6114d968afd30aa8c4794b5656d725521",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_mus_musculus.tsv": "ed17d8738290f43b1d71287d6e82621724b6235a44e315e28a89fd41e61719f6",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/family_groups/family_members.tsv": "2278b7a15d3207ecb11c911d8eccfa9da756127846c19dfb84b4ae6dd909b970",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merge_rule.py": "d8518773a72cfb66949d4f58f901aa8b884d46ab5c0c3ceb4d7336e225257e20"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/f1_cutoff_steps.tsv": "0bad4c15cc75ddb337d531c992a17051b965a19a99ecf7b0a3da2de8344378b5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/f1_cutoff_summary.tsv": "e2a0b1d0eab5bded8b8cf51a956f5585788b77b5b325e9e13e7ce0719e55ad24",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/untestable.tsv": "d46cc83e828c57c9e134baed75ce649890d2aef09b3c95de8908503e6886d898",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/ols_cache.json": "1b0a3839bab43d569755de8a9721e2f0553d4278ebe6c13022999198dbd9ce5a"
+ }
+}
