@@ -1,0 +1,17 @@
+organism	family_cell_type	n_types	n_members	members	no_author_cells	tested	note	f1_merged	f1_merged_all_types	members_above_floor_2plus_studies
+human	glutamatergic neuron	5	5	L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b		True		0.9916	0.9916	L5 ET, L6 CT, L6b
+human	GABAergic interneuron	7	7	LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier		True		0.9383	0.9383	LAMP5, VIP, SNCG, PAX6, PVALB, SST
+human	astrocyte	1	1	Astrocyte		False	one type in the family			
+human	oligodendrocyte	1	1	Oligodendrocyte		False	one type in the family			
+human	oligodendrocyte precursor cell	1	1	OPC		False	one type in the family			
+human	brain vascular cell	5	4	Endothelial + Pericyte + SMC + VLMC	Erythroid	True		0.8208	0.8433	Endothelial, Pericyte, SMC
+human	microglial cell	1	1	Microglia		False	one type in the family			
+human	immune	4	1	T Cell	Macrophage + Myeloid + B Cell	False	1 type(s) with author cells			
+mouse	central nervous system macrophage	2	2	Macrophage + Microglia		True		0.9871	0.9871	Macrophage, Microglia
+mouse	GABAergic interneuron	5	0		VIP + PVALB + SST + LAMP5 + SNCG	False	0 type(s) with author cells			
+mouse	glutamatergic neuron	11	4	Cajal-Retzius cell + DG + CA3 + CA1-ProS	L2/3-6 IT + CT + NP + L5 ET + L6b + SUB-ProS + CA2-IG-FC	True		0.5546	0.5947	none
+mouse	astrocyte	1	1	Astrocyte		False	one type in the family			
+mouse	brain vascular cell	4	2	Endothelial + Pericyte	VLMC + SMC	True		0.9720	0.9911	none
+mouse	oligodendrocyte	1	1	Oligodendrocyte		False	one type in the family			
+mouse	neural stem cell	1	1	Neural stem cell		False	one type in the family			
+mouse	oligodendrocyte precursor cell	1	1	OPC		False	one type in the family			
