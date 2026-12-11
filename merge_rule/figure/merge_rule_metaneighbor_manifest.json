@@ -1,9 +1,10 @@
 {
- "started": "2026-12-11T15:35:19-07:00",
- "created": "2026-12-11T15:35:30-07:00",
+ "started": "2026-12-11T15:39:23-07:00",
+ "created": "2026-12-11T15:39:33-07:00",
  "data_version": "metaneighbor_ovb @ benchmark-post-hoc 839ed54; metaneighbor-analysis a7b9e3e; census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
  "inputs": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "4d2622f817ba361319765190cda0f23e1ce6465e1561a7f457b454edf8f0ff62",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "c41d4de4d057e07d6949e27fb6e7bc1c53a8f6ba9e8e8b77448005568dd39dad",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs.tsv": "9722aeaff85a521a1775d1b01eb89d0431cdea5530495b76514db188655837c5",
@@ -14,6 +15,7 @@
  },
  "inputs_mtime": {
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "2026-12-11T14:56:55.706784-07:00",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "2026-12-11T14:56:20.004520-07:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "2026-12-10T11:14:54.404505-07:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "2026-12-10T15:08:02.678520-07:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs.tsv": "2026-12-10T11:23:44.308985-07:00",
@@ -23,12 +25,12 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "2026-10-29T12:19:17.529655-07:00"
  },
  "outputs": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.png": "18bf50db8a1f6f79825b7bb20e522b9b1518688e93b3ad9677ea9809d0d69bba",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.md": "5e0c7dbc8fbf9f0ce77504a0ab55f18bcb92695b9ad293b9abcf964db515c306"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.png": "c15ee657df73675b964249f2fd643d1d6ee058a33e73243e341e215d7f8a5e80",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.md": "a2ab66ec748b7a375f863e5d63f24ed3647b60232da4f754609429fd701b7f67"
  },
- "script_sha256": "8d2d825d89003011cca282197dfdd959469d708294760e52f8a5ca0548e8a69c",
+ "script_sha256": "a90e30529cdd99628f9e692384d02fb9e527972a1b1b2b5b3d46e78a08d4f11c",
  "qa": {
-  "n_text": 169,
+  "n_text": 168,
   "width_mm": 239.4,
   "height_mm": 519.8,
   "failures": []

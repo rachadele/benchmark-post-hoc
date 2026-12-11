@@ -8,7 +8,7 @@ Panel 1: ../metaneighbor_ovb/ovb_types.tsv (written by summarize_ovb.py; MetaNei
   mean_auroc_vs_top_runnerup; open = queries only, filled = queries plus references. Study-pair dots dropped.
 Panel 2: deployed classifier (scVI RF, whole_cortex reference, 500 cells per type, cutoff 0) confusion with the
   runner-up (with-reference runner-up, queries-only one where there is none): share of the type's author cells
-  called the runner-up (circle, family colour) and of the runner-up's author cells called the type (triangle).
+  called the runner-up (circle, family colour; the reverse direction was dropped 2026-12-11).
   Rate per sample, mean per study, mean across studies (never pooled). Line: 95% t interval across study means
   (types in >= 3 studies). Human: merge_rule.confusion + merge_rule.study_avg; mouse: merge_rule_mouse.rate_arrays
   + summarise.
@@ -17,6 +17,8 @@ Panel 3: deployed F1 of the type, merge_rule.f1_table + summarize_f1 (human) and
 Counts: ../counts_scvi_rf_500.tsv.gz and ../../merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz, reference ==
   whole_cortex. No prediction files are read.
 Writes merge_rule_metaneighbor.png, .md and _manifest.json beside this script (overwritten on each run).
+Rachel, 2026-12-11 tidy: padded x axes so no marker sits on a spine, triangles removed, "one study" names the
+  study holding the label (read from the header of the with-reference one-vs-best AUROC csv).
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I merge_rule_metaneighbor.py
 """
 import datetime as dt
@@ -58,7 +60,11 @@ TYPES, EVENTS = f"{OVB}/ovb_types.tsv", f"{OVB}/ovb_events.tsv"
 COUNTS = {"human": mr.COUNTS, "mouse": mrm.COUNTS}
 DEP = "whole_cortex"
 OUT, CAP, MAN = (f"{FIG}/merge_rule_metaneighbor{s}" for s in (".png", ".md", "_manifest.json"))
-XLO, XHI = 0.3, 1.0
+XLO, XHI = 0.3, 1.0  # data range (asserted)
+AX1, AX2, AX3 = (0.25, 1.05), (-0.4, 150), (-0.05, 1.05)  # padded x limits so markers at 0 or 1 clear the spines
+AUROC_CSV = ("/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/"
+             "harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv")
+STUDY_SHORT = {"REF_Single-nucleus_transcriptome_data_from_the_dlPFC": "dlPFC reference"}
 FAMPAL = {"glutamatergic neuron": "Glutamatergic", "GABAergic interneuron": "GABAergic",
           "brain vascular cell": "Vascular", "immune": "Immune", "central nervous system macrophage": "CNS macrophage",
           "microglial cell": "Microglia", "astrocyte": "Astrocyte", "oligodendrocyte": "Oligodendrocyte",
@@ -109,6 +115,21 @@ def rows_for(types, org):
     d["y"] = np.arange(len(d))[::-1].astype(float)  # first row on top
     d["ru"] = d.ru_r.fillna(d.ru_q)  # runner-up used in panels 1-2
     return d, famorder
+
+
+def single_study(types):
+    """type -> study for the untestable one-study types, read from the AUROC csv header only."""
+    one = set(types[types.note.fillna("").str.startswith("one study")].type)
+    with open(AUROC_CSV) as f:
+        cols = [c.strip().strip('"') for c in f.readline().rstrip("\n").split(",")]
+    out = {}
+    for c in cols:
+        if "|" in c:
+            st, t = c.rsplit("|", 1)
+            if t in one:
+                out.setdefault(t, set()).add(st)
+    assert all(len(v) == 1 for v in out.values()), out
+    return {t: v.pop() for t, v in out.items()}
 
 
 def ci(v):
@@ -186,16 +207,18 @@ def sidebar(fig, ax, d, famorder):
                     rotation=90, color=DARK, fontsize=A)
 
 
-def draw_row(fig, axs, d, famorder):
+def draw_row(fig, axs, d, famorder, src):
     a1, a2, a3 = axs
     ylim = (-0.7, len(d) - 0.3)
     tr1 = mtransforms.blended_transform_factory(a1.transAxes, a1.transData)
     # panel 1: MetaNeighbor
-    a1.set_xlim(XLO, XHI)
+    a1.set_xlim(*AX1)
     a1.axvline(0.5, color=DARK, ls="--", lw=0.8, zorder=0)
     for r in d.itertuples():
         if pd.isna(r.q) and pd.isna(r.r):
-            a1.text(0.78, r.y, "one study", color=LINE, va="center", ha="center", fontsize=T)
+            lab = f"one study ({STUDY_SHORT[src[r.type]]})" if r.type in src else "one study"
+            a1.text(0.28, r.y, lab, color=LINE, va="center", ha="left", fontsize=T, zorder=5,
+                    bbox=dict(facecolor="white", edgecolor="none", pad=1))
             continue
         xs = [x for x in (r.q, r.r) if pd.notna(x)]
         a1.plot([min(xs), max(xs)], [r.y, r.y], color=LINE, lw=0.8, zorder=2)
@@ -212,7 +235,7 @@ def draw_row(fig, axs, d, famorder):
     a1.tick_params(axis="y", length=0)
     # panel 2: confusion with the runner-up
     a2.set_xscale("symlog", linthresh=1)
-    a2.set_xlim(0, 100)
+    a2.set_xlim(*AX2)
     for r in d.itertuples():
         if pd.isna(r.conf):
             continue
@@ -221,13 +244,11 @@ def draw_row(fig, axs, d, famorder):
             a2.plot([100 * r.conf_lo, 100 * r.conf_hi], [r.y, r.y], color=c, lw=1.6, zorder=2,
                     solid_capstyle="butt")
         a2.scatter(100 * r.conf, r.y, s=MS, color=c, edgecolor=DARK, lw=0.5, zorder=3, clip_on=False)
-        if pd.notna(r.conf_rev):
-            a2.scatter(100 * r.conf_rev, r.y, s=MS, marker="^", facecolor="none", edgecolor=DARK, lw=1.0, zorder=4, clip_on=False)
     a2.set_xticks([0, 1, 10, 100], ["0", "1", "10", "100"])
     a2.xaxis.set_minor_locator(plt.NullLocator())
     a2.set_xlabel("Called the other\ntype (% of cells)")
     # panel 3: F1
-    a3.set_xlim(0, 1.02)
+    a3.set_xlim(*AX3)
     for r in d.itertuples():
         if pd.notna(r.f1):
             a3.scatter(r.f1, r.y, s=MS, color=fcol(r.pal), edgecolor=DARK, lw=0.5, zorder=3, clip_on=False)
@@ -247,6 +268,7 @@ def draw_row(fig, axs, d, famorder):
 def main():
     started = dt.datetime.now().astimezone().isoformat(timespec="seconds")
     types = pd.read_csv(TYPES, sep="\t")
+    src = single_study(types[types.organism == "human"])
     data = {o: rows_for(types, o) for o in ("human", "mouse")}
     cls = {"human": classifier_human, "mouse": classifier_mouse}
     for o in data:
@@ -265,7 +287,7 @@ def main():
         h = hts[o]
         y0 = y_top - h
         axs = [fig.add_axes([x / W, y0 / H, w / W, h / H]) for x, w in ((X1, W1), (X2, W2), (X3, W3))]
-        draw_row(fig, axs, d, fo)
+        draw_row(fig, axs, d, fo, src if o == "human" else {})
         yl = (y_top + 0.5) / H
         fig.text(0.02 / W, yl, o.capitalize(), fontsize=A, va="top", fontweight="bold")
         for x in (X1, X2, X3):
@@ -275,10 +297,9 @@ def main():
         y_top = y0 - bottom_axis - gap
     hd = [Line2D([], [], marker="o", ls="", ms=9.5, mfc="white", mec=DARK, mew=1.0),
           Line2D([], [], marker="o", ls="", ms=9.5, color=DARK),
-          Line2D([], [], marker="o", ls="-", lw=1.6, ms=9.5, color="#8A8A8A", mec=DARK, mew=0.5),
-          Line2D([], [], marker="^", ls="", ms=9.5, mfc="none", mec=DARK, mew=1.0)]
+          Line2D([], [], marker="o", ls="-", lw=1.6, ms=9.5, color="#8A8A8A", mec=DARK, mew=0.5)]
     fig.legend(hd, ["AUROC, queries only (A, D)", "AUROC, queries and references (A, D)",
-                    "Type's cells called runner-up, 95% CI (B, E)", "Runner-up's cells called type (B, E)"],
+                    "Type's cells called runner-up, 95% CI (B, E)"],
                loc="lower center", ncol=2, frameon=False, fontsize=T, bbox_to_anchor=(0.5, 0.0), handletextpad=0.4,
                columnspacing=1.0)
     qa = fs.save(fig, OUT, dpi=300)
@@ -291,16 +312,20 @@ def main():
     ff = lambda d: d.dropna(subset=["f1"])  # noqa: E731
     lo = lambda d: ff(d).loc[ff(d).f1.idxmin()]  # noqa: E731
     one = list(hs[hs.q.isna() & hs.r.isna()].type) + list(mm[mm.q.isna() & mm.r.isna()].type)
+    assert set(one) == set(src), (one, src)
+    stud = sorted(set(src.values()))
+    assert len(stud) == 1, stud
+    stud_name = stud[0].removeprefix("REF_").replace("_", " ")
     cap = f"""# MetaNeighbor AUROC, classifier confusion and F1 per cell type
 
 ![](merge_rule_metaneighbor.png)
 
-The figure shows, for each harmonized cell type in human (A-C, {len(hs)} types) and mouse (D-F, {len(mm)} types), the mean MetaNeighborUS one-vs-best AUROC against the type it was most often confused with (runner-up, named at right of A and D; with references, or queries only where no with-reference runner-up exists), the share of the type's author cells that the deployed classifier (scVI RF, whole-cortex reference, 500 cells per type, cutoff 0) called that runner-up, and the type's deployed F1, with rows grouped by family_cell_type (sidebar; families of fewer than four rows are not named) and sorted by the AUROC with references within each family. In A and D, open circles use queries only, filled circles add Census references and 0.5 (dashed) means the two types could not be told apart ("one study": {', '.join(one)}, untestable); in B and E, circles (family colour) give the type's cells called the runner-up and triangles the runner-up's cells called the type (each rate per sample, then mean per study, then mean across studies; line: 95% t interval across study means for types in at least three studies; symmetric log axis); rows with coarse labels (*) or no author cells in the benchmark are blank in B, C, E and F. The largest confusion with the runner-up was {p(hb.iloc[0])}, {p(hb.iloc[1])} and {p(hb.iloc[2])} in human ({len(hb)} types with a value) and {p(mb.iloc[0])} and {p(mb.iloc[1])} in mouse ({len(mb)} types), and the lowest F1 was {lo(hs).f1:.2f} ({fs.display(lo(hs).type)}) in human and {lo(mm).f1:.2f} ({fs.display(lo(mm).type)}) in mouse.
+The figure shows, for each harmonized cell type in human (A-C, {len(hs)} types) and mouse (D-F, {len(mm)} types), the mean MetaNeighborUS one-vs-best AUROC against the type it was most often confused with (runner-up, named at right of A and D; with references, or queries only where no with-reference runner-up exists), the share of the type's author cells that the deployed classifier (scVI RF, whole-cortex reference, 500 cells per type, cutoff 0) called that runner-up, and the type's deployed F1, with rows grouped by family_cell_type (sidebar; families of fewer than four rows are not named) and sorted by the AUROC with references within each family. In A and D, open circles use queries only, filled circles add Census references and 0.5 (dashed) means the two types could not be told apart ("one study ({STUDY_SHORT[stud[0]]})": {', '.join(one[:-1])} and {one[-1]} occur only in the reference "{stud_name}", so they are untestable); in B and E, circles (family colour) give the share of the type's cells called the runner-up (each rate per sample, then mean per study, then mean across studies; line: 95% t interval across study means for types in at least three studies; symmetric log axis); rows with coarse labels (*) or no author cells in the benchmark are blank in B, C, E and F. The largest confusion with the runner-up was {p(hb.iloc[0])}, {p(hb.iloc[1])} and {p(hb.iloc[2])} in human ({len(hb)} types with a value) and {p(mb.iloc[0])} and {p(mb.iloc[1])} in mouse ({len(mb)} types), and the lowest F1 was {lo(hs).f1:.2f} ({fs.display(lo(hs).type)}) in human and {lo(mm).f1:.2f} ({fs.display(lo(mm).type)}) in mouse.
 
 Source: `merge_rule_metaneighbor.py`; AUROC from `../metaneighbor_ovb/ovb_types.tsv` (column `mean_auroc_vs_top_runnerup`); confusion and F1 from `../counts_scvi_rf_500.tsv.gz` and `../../merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz` (reference whole_cortex) with the functions of `../merge_rule.py` and `../../merge_rule_mouse/merge_rule_mouse.py`; human values match `../confusion_pairs.tsv` and `../f1_groups.tsv` (deployed). Values per row: `merge_rule_metaneighbor_manifest.json`. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level; mouse Neuron grey).
 """
     open(CAP, "w").write(cap)
-    ins = [TYPES, COUNTS["human"], COUNTS["mouse"], f"{MR}/confusion_pairs.tsv", f"{MR}/f1_groups.tsv",
+    ins = [TYPES, AUROC_CSV, COUNTS["human"], COUNTS["mouse"], f"{MR}/confusion_pairs.tsv", f"{MR}/f1_groups.tsv",
            os.path.join(MR, "merge_rule.py"), os.path.join(MRM, "merge_rule_mouse.py"), fs.PALETTE_TSV]
     cols = ["type", "coarse", "pal", "ru", "q", "r", "conf", "conf_lo", "conf_hi", "conf_studies", "conf_rev", "f1"]
     json.dump(dict(started=started, created=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
