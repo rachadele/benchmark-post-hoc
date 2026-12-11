@@ -1,0 +1,19 @@
+{
+  "created": "2026-12-11T15:25:31-07:00",
+  "data_version": "metaneighbor_ovb @ benchmark-post-hoc 839ed54; metaneighbor-analysis a7b9e3e",
+  "inputs": {
+    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "4d2622f817ba361319765190cda0f23e1ce6465e1561a7f457b454edf8f0ff62",
+    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_events.tsv": "5cd34fc408f990ac465266dc2ffbdd920eeb42753c690d8ceb44226686d42553",
+    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
+  },
+  "outputs": {
+    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.png": "a9e7c8c14f172502870a740c348add7adabfaa471bdb64054f8d4f565d668a86"
+  },
+  "script_sha256": "cf8a2d199f03a53e0729605c72f6eb38ecdc25e403a84f775c14f8ac864467e3",
+  "qa": {
+    "n_text": 158,
+    "width_mm": 431.8,
+    "height_mm": 292.1,
+    "failures": []
+  }
+}
