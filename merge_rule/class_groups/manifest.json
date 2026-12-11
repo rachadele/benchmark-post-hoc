@@ -1,6 +1,6 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/class_groups.py",
- "script_sha256": "91e573ef11138008fdc62d7f79de7cebcf59ddc3254169610797415d6bc1b8c4",
+ "script_sha256": "3409067e4cfa34b43b310cfe2ed40719e8de7a345deb086d82e8676547c67404",
  "started": "2026-12-11T13:03:57-07:00",
  "finished": "2026-12-11T13:04:13-07:00",
  "data_version": "census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
@@ -23,7 +23,7 @@
   "n_pairs": 16
  },
  "figure_qa": {
-  "n_text": 51,
+  "n_text": 76,
   "width_mm": 183.0,
   "height_mm": 133.1,
   "failures": []
@@ -44,9 +44,9 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/class_members.tsv": "5288cc91d00e3aca8ca96a7d2ee19de6705ccfdf02f20fb9daccfb14264fd68c",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/class_verdicts.tsv": "5ffb3a58426a51b03b118b42f54a3be9eec3d943702018d4163a06e719c0a31c",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/subgroups.tsv": "2e1e3219bde473b6cf954fb13198f3b96079f2a01437eb481e25c394811fad81",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_classes.png": "feff8a453d307a4e4c8ac401ba6db68a74e647fd1394096c1f98fb7621f5829f",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_classes.md": "7b2b666181bdf4a81b321fd9bc0e7b151dafcf395ef92da48b59b02ead1e16d5",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/figure_qa.json": "4265f4ea7cde2ca85d73e1f1fb4622868303b153e7ec9727713cafc954444189"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_classes.png": "5adca42f669ae7c182717ec002568f8eb34f4bb78e3f35f0664090cdb5dab6ae",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_classes.md": "e6eb94d5043be3d817d55ed0c57d14b1d7c669b2729a3420377387ac29ee446d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/class_groups/figure_qa.json": "a4f109a15a5445a1b836e9f1212bd6bcddcd60c6d460076c73ba85bb9441452b"
  },
- "figure_redrawn": "2026-12-11T13:30:33-07:00"
+ "figure_redrawn": "2026-12-11T13:33:11-07:00"
 }

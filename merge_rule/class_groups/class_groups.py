@@ -51,6 +51,7 @@ CMAP_MM = "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_m
 FIG_DIR = f"{MR}/figure"
 FIG, CAP, FIG_QA = f"{FIG_DIR}/merge_rule_classes.png", f"{FIG_DIR}/merge_rule_classes.md", f"{HERE}/figure_qa.json"
 DEPLOYED, MIN_STUDIES = "whole_cortex", 2
+COL_X = (1.45, 1.82)  # right edges of the Studies and Cells columns, in panel B axes fractions
 SETS = {
     "human": dict(counts=f"{MR}/counts_scvi_rf_500.tsv.gz", rename=f"{ASSETS}/rename_cells_homo_sapiens.tsv",
                   typemap=f"{MR}/noise_floor_family/type_family.tsv", floor_tsv=f"{MR}/noise_floor_family/floor.tsv"),
@@ -216,7 +217,16 @@ def check_pairs(subs, members):
     return dev, n
 
 
+def support(org):
+    """studies and total author cells per member, deployed whole_cortex reference only (one count per cell)."""
+    c = pd.read_csv(SETS[org]["counts"], sep="\t", dtype={"n": int})
+    c = c[(c.reference == DEPLOYED) & (c.n > 0)]
+    return c.groupby("author_subclass").agg(n_cells=("n", "sum"), n_studies_cells=("study", "nunique"))
+
+
 def figure(mem, ver, floors):
+    sup = pd.concat([support(o).assign(organism=o) for o in SETS]).reset_index().rename(columns={"author_subclass": "member"})
+    mem = mem.merge(sup, on=["organism", "member"], how="left")
     m = mem.merge(ver[["organism", "class_cell_type", "verdict"]], on=["organism", "class_cell_type"])
     blocks, rows = [], []
     order = [(o, k) for o, k in ver[ver.verdict != "not tested"][["organism", "class_cell_type"]].itertuples(index=False)]
@@ -232,7 +242,7 @@ def figure(mem, ver, floors):
         y += 0.6
     H = 0.62 + 0.30 * y
     fig = plt.figure(figsize=(fs.FULL_W, H))
-    left, gap, wA, wB = 0.33, 0.06, 0.29, 0.27
+    left, gap, wA, wB = 0.28, 0.05, 0.27, 0.20
     axA = fig.add_axes([left, 1.15 / H, wA, 1 - 1.55 / H])
     axB = fig.add_axes([left + wA + gap, 1.15 / H, wB, 1 - 1.55 / H], sharey=axA)
     ylim = (-0.7, y - 0.6 + 0.1)
@@ -240,10 +250,12 @@ def figure(mem, ver, floors):
         col = CLASS_COL[r.class_cell_type]
         per = [float(v.split("=")[1]) for v in r.per_study_confusion.split("; ") if v]
         axA.scatter([100 * p for p in per], [r_y] * len(per), s=10, color="#9a9a9a", zorder=2, lw=0)
-        noisy = r.status == "noisy"
-        axA.scatter(100 * r.confusion_into_rest, r_y, s=42, zorder=4, color=col if noisy else "white",
-                    edgecolor=col, lw=1.4)
-        axB.scatter(r.f1_own, r_y, s=42, zorder=4, color=col if noisy else "white", edgecolor=col, lw=1.4)
+        axA.scatter(100 * r.confusion_into_rest, r_y, s=42, zorder=4, color=col, edgecolor=col, lw=1.4)
+        axB.scatter(r.f1_own, r_y, s=42, zorder=4, color=col, edgecolor=col, lw=1.4)
+        axB.text(COL_X[0], r_y, f"{r.n_studies_cells}", transform=axB.get_yaxis_transform(), ha="right",
+                 va="center", color="#333333")
+        axB.text(COL_X[1], r_y, f"{r.n_cells:,}", transform=axB.get_yaxis_transform(), ha="right", va="center",
+                 color="#333333")
         axB.scatter(r.f1_merged, r_y, s=120, marker="|", color="black", lw=2.2, zorder=5)
         left_of = r.f1_own < r.f1_merged
         axB.annotate(f"{r.f1_own:.2f}", (r.f1_own, r_y), xytext=(-8 if left_of else 8, 0), textcoords="offset points",
@@ -281,12 +293,14 @@ def figure(mem, ver, floors):
         fig.text(sx - 0.008, (lo + hi) / 2, lab, transform=btr, ha="right", va="center", color="#333333")
     fs.letter(fig, 0.05, H - 0.05, "A")
     fs.letter(fig, (left + wA + gap - 0.04) * fs.FULL_W, H - 0.05, "B")
-    hA = [Line2D([], [], marker="o", ls="", color="#555555", ms=7, label="Above the floor in 2 or more studies"),
-          Line2D([], [], marker="o", ls="", mfc="white", mec="#555555", ms=7, label="Above the floor in fewer than 2"),
+    for x, lab in zip(COL_X, ("Studies", "Cells")):
+        axB.text(x, ylim[1] + 0.15, lab, transform=axB.get_yaxis_transform(), ha="right", va="bottom",
+                 fontweight="bold", color="#333333")
+    hA = [Line2D([], [], marker="o", ls="", color="#555555", ms=7, label="Mean across studies"),
           Line2D([], [], marker="o", ls="", color="#9a9a9a", ms=4, label="One study's value"),
           Line2D([], [], ls="--", color="#555555", label="Noise floor"),
           Line2D([], [], marker="|", ls="", color="black", ms=11, mew=2.2, label="F1 of one label for the class")]
-    fig.legend(handles=hA, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3,
+    fig.legend(handles=hA, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3,
                columnspacing=1.0)
     qa = fs.save(fig, FIG, qa_json=FIG_QA)
     return qa
@@ -297,16 +311,15 @@ def caption(mem, ver, floors):
     parts = []
     for o, k in tested:
         d = mem[(mem.organism == o) & (mem.class_cell_type == k)].sort_values("f1_own", ascending=False)
-        ms = ", ".join(f"{r.member} {100 * r.confusion_into_rest:.0f}% (F1 {r.f1_own:.2f}; above the floor in "
-                       f"{r.studies_above_floor} of {r.n_studies} studies)" for r in d.itertuples())
+        ms = ", ".join(f"{r.member} {100 * r.confusion_into_rest:.0f}% (F1 {r.f1_own:.2f})" for r in d.itertuples())
         parts.append(f"{o} {short(k)}, {ms}, merged F1 {d.f1_merged.iloc[0]:.2f}")
     txt = f"""# merge_rule_classes.png
 
 ![](merge_rule_classes.png)
 
-**What it is.** One row per cell type with author cells, grouped by its class in the pipeline rename table (class_cell_type, named beside the sidebar), showing in panel A the proportion of the type's author cells that the deployed classifier (whole cortex reference, scVI RF, 500 cells per type, cutoff 0) called another member of its class (grey dots per study, coloured dot across studies) and in panel B the type's own F1 (coloured dot) and the F1 of one merged label for the class (black bar), each computed per sample, then per study, then across studies.
+**What it is.** One row per cell type with author cells, grouped by its class in the pipeline rename table (class_cell_type, named beside the sidebar), showing in panel A the proportion of the type's author cells that the deployed classifier (whole cortex reference, scVI RF, 500 cells per type, cutoff 0) called another member of its class (grey dots per study, coloured dot the mean across studies) and in panel B the type's own F1 (coloured dot) and the F1 of one merged label for the class (black bar), each computed per sample, then per study, then across studies.
 
-**How to read it.** The dashed line is the noise floor (human {100 * floors['human']:.1f}%, mouse {100 * floors['mouse']:.1f}%), a filled dot marks a type whose per-study confusion lies above the floor in two or more studies and an open dot one that does not, and the numbers in panel B are the own F1 (plain text) and the merged F1 (bold, once per class).
+**How to read it.** The dashed line is the noise floor (human {100 * floors['human']:.1f}%, mouse {100 * floors['mouse']:.1f}%), the numbers in panel B are the own F1 (plain text) and the merged F1 (bold, once per class), and the Studies and Cells columns give the number of studies with author cells of the type and their total author cells under the whole cortex reference.
 
 **What it shows.** Across studies, the proportion called another class member and own F1 were: {"; ".join(parts)}.
 
