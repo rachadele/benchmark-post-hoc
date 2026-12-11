@@ -1,0 +1,52 @@
+organism	type	author_cells	author_samples	author_studies	predicted_cells	f1_possible	reason
+human	Astrocyte	8179	878	9	8120	True	has F1
+human	B Cell	0	0	0	1	False	no author cells at this label; query authors used only Immune (37 cells)
+human	Chandelier	343	252	3	520	True	has F1
+human	Endothelial	668	343	7	420	True	has F1
+human	Erythroid	0	0	0	32	False	no author cells at this label; query authors used only Vascular (175 cells)
+human	L2/3-6 IT	29628	822	6	29547	True	has F1
+human	L5 ET	119	103	4	115	True	has F1
+human	L5/6 NP	530	353	3	509	True	has F1
+human	L6 CT	806	435	3	839	True	has F1
+human	L6b	971	479	5	904	True	has F1
+human	LAMP5	2011	642	3	1781	True	has F1
+human	Macrophage	0	0	0	1	False	no author cells at this label; query authors used only Immune (37 cells)
+human	Microglia	3114	767	9	2389	True	has F1
+human	Myeloid	0	0	0	3	False	no author cells at this label; query authors used only Immune (37 cells)
+human	OPC	3868	842	8	3823	True	has F1
+human	Oligodendrocyte	22614	898	9	22572	True	has F1
+human	PAX6	161	136	2	352	True	has F1
+human	PVALB	2886	740	6	2667	True	has F1
+human	Pericyte	144	109	2	182	True	has F1
+human	SMC	42	39	2	78	True	has F1
+human	SNCG	406	203	2	629	True	has F1
+human	SST	1895	644	6	1854	True	has F1
+human	T Cell	63	55	2	59	True	has F1
+human	VIP	2552	696	5	2424	True	has F1
+human	VLMC	44	25	1	151	True	has F1
+mouse	Astrocyte	589	61	6	540	True	has F1
+mouse	CA1-ProS	78	4	1	41	True	has F1
+mouse	CA2-IG-FC	0	0	0	30	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	CA3	46	4	1	68	True	has F1
+mouse	CT	0	0	0	0	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	Cajal-Retzius cell	27	13	1	103	True	has F1
+mouse	DG	138	4	1	118	True	has F1
+mouse	Endothelial	1419	63	6	1377	True	has F1
+mouse	L2/3-6 IT	0	0	0	8	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	L5 ET	0	0	0	4	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	L6b	0	0	0	1	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	LAMP5	0	0	0	0	False	no author cells at this label; query authors used only GABAergic / Neuron (414 cells)
+mouse	Macrophage	67	33	2	115	True	has F1
+mouse	Microglia	634	59	6	581	True	has F1
+mouse	NP	0	0	0	3	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	Neural stem cell	96	28	2	213	True	has F1
+mouse	OPC	556	57	6	204	True	has F1
+mouse	Oligodendrocyte	1118	62	6	1270	True	has F1
+mouse	PVALB	0	0	0	6	False	no author cells at this label; query authors used only GABAergic / Neuron (414 cells)
+mouse	Pericyte	6	3	1	8	True	has F1
+mouse	SMC	0	0	0	9	False	no author cells at this label; query authors used only Vascular (445 cells)
+mouse	SNCG	0	0	0	0	False	no author cells at this label; query authors used only GABAergic / Neuron (414 cells)
+mouse	SST	0	0	0	0	False	no author cells at this label; query authors used only GABAergic / Neuron (414 cells)
+mouse	SUB-ProS	0	0	0	4	False	no author cells at this label; query authors used only Cortical glutamatergic / Hippocampal glutamatergic / Neuron (1397 cells)
+mouse	VIP	0	0	0	0	False	no author cells at this label; query authors used only GABAergic / Neuron (414 cells)
+mouse	VLMC	0	0	0	4	False	no author cells at this label; query authors used only Vascular (445 cells)

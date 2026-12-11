@@ -25,35 +25,35 @@ human	human	VIP	GABAergic interneuron	False	12	12	0	132	132	132.0000	1.0000	0.76
 human	human	VLMC	brain vascular cell	False	8	8	0	56	56	56.0000	0.9643	0.7246	0.4331	Pericyte	56.0000	0.7246	Pericyte:56	Pericyte:2	
 human	human	Vascular	brain vascular cell	True	4	4	0	12	12	7.0000	0.2500	0.4184	0.0027	Astrocyte	4.0000	0.4680	Astrocyte:4;Endothelial:2;Pericyte:1	Astrocyte:5;Endothelial:2;Pericyte:1;Microglia:1	
 human	human	unknown	unknown	True	2	2	0	2	2	0.0000	0.0000				0.0000			Microglia:1;L5/6 NP:1	
-human_with_ref	human	Astrocyte	astrocyte	False	26	16	10	650	240	650.0000	1.0000	0.9872	0.7540	OPC	190.0000	0.9840	OPC:190;VLMC:170;Endothelial:93;Vascular:58;Pericyte:54;SMC:45;Microglia:39;Immune:1		
+human_with_ref	human	Astrocyte	astrocyte	False	26	16	10	650	240	650.0000	1.0000	0.9872	0.7535	OPC	190.0000	0.9838	OPC:190;VLMC:171;Endothelial:94;Vascular:58;Pericyte:52;SMC:45;Microglia:39;Immune:1		
 human_with_ref	human	B Cell	immune	False	1	0	1	0	0										one study only: no test possible
-human_with_ref	human	Chandelier	GABAergic interneuron	False	19	10	9	342	90	342.0000	1.0000	0.9954	0.9535	PVALB	337.0000	0.9953	PVALB:337;LAMP5:4;VIP:1		
-human_with_ref	human	Endothelial	brain vascular cell	False	24	14	10	552	182	512.0000	0.8062	0.8206	0.0000	Pericyte	190.0000	0.7049	Pericyte:190;VLMC:178;Microglia:61;SMC:27;Vascular:22;Erythroid:16;Oligodendrocyte:9;L5 ET:8;unknown:1	Pericyte:39;Microglia:23;Oligodendrocyte:23;Erythroid:22	
+human_with_ref	human	Chandelier	GABAergic interneuron	False	19	10	9	342	90	342.0000	1.0000	0.9954	0.9528	PVALB	336.0000	0.9953	PVALB:336;LAMP5:5;VIP:1		
+human_with_ref	human	Endothelial	brain vascular cell	False	24	14	10	552	182	513.0000	0.8062	0.8191	0.0000	Pericyte	192.0000	0.7076	Pericyte:192;VLMC:179;Microglia:60;SMC:25;Vascular:22;Erythroid:16;Oligodendrocyte:10;L5 ET:8;unknown:1	Pericyte:39;Microglia:23;Oligodendrocyte:23;Erythroid:22	
 human_with_ref	human	Erythroid	brain vascular cell	False	1	0	1	0	0										one study only: no test possible
-human_with_ref	human	GABAergic	GABAergic interneuron	True	8	8	0	56	56	34.0000	0.5000	0.7618	0.0840	Glutamatergic	14.0000	0.9577	Glutamatergic:14;OPC:6;PVALB:5;SST:4;VIP:3;Endothelial:1;Vascular:1	PVALB:10;SST:5;LAMP5:5;VIP:5;PAX6:2;OPC:1	
-human_with_ref	human	Glutamatergic	glutamatergic neuron	True	5	5	0	20	20	12.0000	0.6000	0.9170	0.7603	GABAergic	10.0000	0.9204	GABAergic:10;Endothelial:1;Vascular:1	L2/3-6 IT:8	
-human_with_ref	human	Immune	immune	True	8	8	0	56	56	56.0000	0.2321	0.4339	0.1468	Microglia	56.0000	0.4339	Microglia:56	Microglia:43	
-human_with_ref	human	L2/3-6 IT	glutamatergic neuron	False	23	13	10	506	156	503.0000	0.9427	0.7685	0.2984	L5 ET	432.0000	0.7800	L5 ET:432;L6b:40;L6 CT:25;L5/6 NP:5;Glutamatergic:1	L5 ET:27;L5/6 NP:2	
-human_with_ref	human	L5 ET	glutamatergic neuron	False	23	13	10	506	156	423.0000	0.7332	0.8546	0.2163	L2/3-6 IT	352.0000	0.8439	L2/3-6 IT:352;L6b:40;L6 CT:30;Endothelial:1	L2/3-6 IT:74;L6b:32;Endothelial:11;L6 CT:9;SMC:4;L5/6 NP:2;Microglia:1;VLMC:1;Erythroid:1	
-human_with_ref	human	L5/6 NP	glutamatergic neuron	False	22	12	10	462	132	400.0000	0.8658	0.9827	0.7780	L6 CT	298.0000	0.9940	L6 CT:298;L5 ET:50;L6b:32;L2/3-6 IT:20	L6b:36;L2/3-6 IT:21;L6 CT:3;L5 ET:2	
-human_with_ref	human	L6 CT	glutamatergic neuron	False	21	11	10	420	110	386.0000	0.8714	0.7806	0.2755	L6b	381.0000	0.7864	L6b:381;L5/6 NP:3;L2/3-6 IT:2	L5/6 NP:20;L6b:18;L2/3-6 IT:16	
-human_with_ref	human	L6b	glutamatergic neuron	False	21	11	10	420	110	420.0000	1.0000	0.8857	0.5298	L6 CT	400.0000	0.8812	L6 CT:400;L2/3-6 IT:17;L5 ET:3		
-human_with_ref	human	LAMP5	GABAergic interneuron	False	20	10	10	380	90	380.0000	1.0000	0.9642	0.7602	PAX6	328.0000	0.9614	PAX6:328;SNCG:51;GABAergic:1		
+human_with_ref	human	GABAergic	GABAergic interneuron	True	8	8	0	56	56	34.0000	0.5000	0.7607	0.0859	Glutamatergic	14.0000	0.9577	Glutamatergic:14;OPC:6;PVALB:5;SST:4;VIP:3;Endothelial:1;Vascular:1	PVALB:10;SST:5;LAMP5:5;VIP:5;PAX6:2;OPC:1	
+human_with_ref	human	Glutamatergic	glutamatergic neuron	True	5	5	0	20	20	12.0000	0.6000	0.9187	0.7628	GABAergic	10.0000	0.9218	GABAergic:10;Endothelial:1;Vascular:1	L2/3-6 IT:7;L5 ET:1	
+human_with_ref	human	Immune	immune	True	8	8	0	56	56	56.0000	0.2321	0.4337	0.1483	Microglia	56.0000	0.4337	Microglia:56	Microglia:43	
+human_with_ref	human	L2/3-6 IT	glutamatergic neuron	False	23	13	10	506	156	502.0000	0.9130	0.7541	0.2948	L5 ET	432.0000	0.7657	L5 ET:432;L6b:36;L6 CT:27;L5/6 NP:6;Glutamatergic:1	L5 ET:40;L5/6 NP:3;L6 CT:1	
+human_with_ref	human	L5 ET	glutamatergic neuron	False	23	13	10	506	156	424.0000	0.7391	0.8559	0.2173	L2/3-6 IT	348.0000	0.8429	L2/3-6 IT:348;L6 CT:39;L6b:35;L5/6 NP:1;Endothelial:1	L2/3-6 IT:73;L6b:31;Endothelial:10;L6 CT:9;SMC:4;L5/6 NP:2;Microglia:1;VLMC:1;Erythroid:1	
+human_with_ref	human	L5/6 NP	glutamatergic neuron	False	22	12	10	462	132	400.0000	0.8658	0.9822	0.7737	L6 CT	296.0000	0.9938	L6 CT:296;L5 ET:56;L6b:28;L2/3-6 IT:20	L6b:34;L2/3-6 IT:21;L5 ET:4;L6 CT:3	
+human_with_ref	human	L6 CT	glutamatergic neuron	False	21	11	10	420	110	386.0000	0.8738	0.7829	0.2830	L6b	382.0000	0.7877	L6b:382;L5/6 NP:3;L2/3-6 IT:1	L5/6 NP:20;L6b:18;L2/3-6 IT:15	
+human_with_ref	human	L6b	glutamatergic neuron	False	21	11	10	420	110	420.0000	1.0000	0.8833	0.5233	L6 CT	400.0000	0.8787	L6 CT:400;L2/3-6 IT:18;L5 ET:2		
+human_with_ref	human	LAMP5	GABAergic interneuron	False	20	10	10	380	90	380.0000	1.0000	0.9641	0.7600	PAX6	310.0000	0.9595	PAX6:310;SNCG:69;GABAergic:1		
 human_with_ref	human	Macrophage	immune	False	1	0	1	0	0										one study only: no test possible
-human_with_ref	human	Microglia	microglial cell	False	26	16	10	650	240	650.0000	1.0000	0.9269	0.5274	Endothelial	232.0000	0.9833	Endothelial:232;Immune:200;T Cell:50;VLMC:46;Vascular:40;Astrocyte:38;Macrophage:25;Oligodendrocyte:14;PVALB:3;L6b:1;GABAergic:1		
+human_with_ref	human	Microglia	microglial cell	False	26	16	10	650	240	650.0000	1.0000	0.9272	0.5293	Endothelial	232.0000	0.9832	Endothelial:232;Immune:200;T Cell:50;VLMC:46;Vascular:40;Astrocyte:37;Macrophage:25;Oligodendrocyte:15;PVALB:3;L6b:1;GABAergic:1		
 human_with_ref	human	Myeloid	immune	False	1	0	1	0	0										one study only: no test possible
-human_with_ref	human	OPC	oligodendrocyte precursor cell	False	26	16	10	650	240	625.0000	0.9292	0.9648	0.3653	Astrocyte	412.0000	0.9847	Astrocyte:412;VLMC:56;Oligodendrocyte:54;Pericyte:27;PAX6:22;GABAergic:13;Endothelial:9;LAMP5:8;SMC:6;Immune:5;Vascular:3;Microglia:3;Chandelier:3;SNCG:2;unknown:1;Erythroid:1	Oligodendrocyte:21;Endothelial:13;SMC:6;Microglia:2;Vascular:1;Pericyte:1;L6b:1;Erythroid:1	
-human_with_ref	human	Oligodendrocyte	oligodendrocyte	False	27	17	10	702	272	702.0000	1.0000	0.9678	0.5906	OPC	170.0000	0.9393	OPC:170;VLMC:136;Microglia:95;Endothelial:95;Immune:52;Astrocyte:42;Vascular:30;SMC:25;T Cell:22;Pericyte:15;GABAergic:8;L5 ET:6;PVALB:2;PAX6:2;L6b:1;unknown:1		
-human_with_ref	human	PAX6	GABAergic interneuron	False	19	9	10	342	72	342.0000	0.9561	0.8952	0.1491	SNCG	282.0000	0.9032	SNCG:282;LAMP5:45;VIP:14;SST:1	SNCG:15	
-human_with_ref	human	PVALB	GABAergic interneuron	False	23	13	10	506	156	506.0000	0.9684	0.8624	0.2633	Chandelier	392.0000	0.8586	Chandelier:392;SST:92;GABAergic:22	Chandelier:16	
-human_with_ref	human	Pericyte	brain vascular cell	False	11	9	2	110	72	110.0000	0.9727	0.8335	0.4665	SMC	63.0000	0.8776	SMC:63;Endothelial:31;Erythroid:10;VLMC:6	Erythroid:3	
-human_with_ref	human	SMC	brain vascular cell	False	10	9	1	90	72	89.0000	0.9222	0.6575	0.3674	Pericyte	84.0000	0.6661	Pericyte:84;Erythroid:5	Pericyte:4;Erythroid:3	
-human_with_ref	human	SNCG	GABAergic interneuron	False	17	9	8	272	72	272.0000	1.0000	0.9247	0.5851	PAX6	224.0000	0.9182	PAX6:224;LAMP5:26;VIP:22		
-human_with_ref	human	SST	GABAergic interneuron	False	23	13	10	506	156	506.0000	1.0000	0.9462	0.7194	PVALB	439.0000	0.9646	PVALB:439;GABAergic:43;LAMP5:16;PAX6:5;SNCG:3		
-human_with_ref	human	T Cell	immune	False	3	2	1	6	2	6.0000	1.0000	0.8824	0.6798	Microglia	4.0000	0.9367	Microglia:4;Myeloid:2		
-human_with_ref	human	VIP	GABAergic interneuron	False	22	12	10	462	132	462.0000	0.9719	0.8304	0.3661	SNCG	357.0000	0.8108	SNCG:357;PAX6:43;GABAergic:41;SST:20;OPC:1	SNCG:13	
-human_with_ref	human	VLMC	brain vascular cell	False	18	8	10	306	56	243.0000	0.7353	0.7819	0.0369	Endothelial	136.0000	0.8399	Endothelial:136;Pericyte:103;SMC:2;Erythroid:2	Pericyte:80;Endothelial:1	
-human_with_ref	human	Vascular	brain vascular cell	True	4	4	0	12	12	9.0000	0.2500	0.3911	0.0019	Astrocyte	6.0000	0.4062	Astrocyte:6;Endothelial:2;Pericyte:1	Astrocyte:5;Endothelial:2;Pericyte:1;Microglia:1	
+human_with_ref	human	OPC	oligodendrocyte precursor cell	False	26	16	10	650	240	625.0000	0.9308	0.9648	0.3656	Astrocyte	409.0000	0.9838	Astrocyte:409;VLMC:56;Oligodendrocyte:54;Pericyte:30;PAX6:19;GABAergic:14;LAMP5:9;Endothelial:8;Immune:6;SMC:6;SNCG:4;Vascular:3;Microglia:3;Chandelier:2;unknown:1;Erythroid:1	Oligodendrocyte:20;Endothelial:13;SMC:6;Microglia:2;Vascular:1;Pericyte:1;L6b:1;Erythroid:1	
+human_with_ref	human	Oligodendrocyte	oligodendrocyte	False	27	17	10	702	272	702.0000	1.0000	0.9678	0.5916	OPC	157.0000	0.9367	OPC:157;VLMC:134;Endothelial:101;Microglia:97;Immune:56;Astrocyte:43;Vascular:31;SMC:26;T Cell:23;Pericyte:15;GABAergic:7;L5 ET:6;PVALB:2;PAX6:2;L6b:1;unknown:1		
+human_with_ref	human	PAX6	GABAergic interneuron	False	18	9	9	306	72	306.0000	1.0000	0.9431	0.8349	SNCG	266.0000	0.9403	SNCG:266;LAMP5:26;VIP:13;SST:1		
+human_with_ref	human	PVALB	GABAergic interneuron	False	23	13	10	506	156	506.0000	0.9684	0.8625	0.2660	Chandelier	392.0000	0.8588	Chandelier:392;SST:92;GABAergic:22	Chandelier:16	
+human_with_ref	human	Pericyte	brain vascular cell	False	11	9	2	110	72	110.0000	0.9727	0.8335	0.4664	SMC	63.0000	0.8782	SMC:63;Endothelial:31;Erythroid:10;VLMC:6	Erythroid:3	
+human_with_ref	human	SMC	brain vascular cell	False	10	9	1	90	72	87.0000	0.9000	0.6521	0.3597	Pericyte	84.0000	0.6558	Pericyte:84;Erythroid:3	Pericyte:5;Erythroid:4	
+human_with_ref	human	SNCG	GABAergic interneuron	False	18	9	9	306	72	306.0000	0.9967	0.9090	0.4047	PAX6	241.0000	0.9039	PAX6:241;LAMP5:34;VIP:31	PAX6:1	
+human_with_ref	human	SST	GABAergic interneuron	False	23	13	10	506	156	506.0000	1.0000	0.9458	0.7190	PVALB	439.0000	0.9643	PVALB:439;GABAergic:43;LAMP5:17;PAX6:5;SNCG:2		
+human_with_ref	human	T Cell	immune	False	3	2	1	6	2	6.0000	1.0000	0.8852	0.6864	Microglia	4.0000	0.9386	Microglia:4;Myeloid:2		
+human_with_ref	human	VIP	GABAergic interneuron	False	22	12	10	462	132	462.0000	0.9719	0.8300	0.3737	SNCG	378.0000	0.8146	SNCG:378;GABAergic:41;PAX6:22;SST:20;OPC:1	SNCG:13	
+human_with_ref	human	VLMC	brain vascular cell	False	18	8	10	306	56	243.0000	0.7353	0.7809	0.0369	Endothelial	136.0000	0.8389	Endothelial:136;Pericyte:103;SMC:2;Erythroid:2	Pericyte:80;Endothelial:1	
+human_with_ref	human	Vascular	brain vascular cell	True	4	4	0	12	12	9.0000	0.2500	0.3900	0.0020	Astrocyte	6.0000	0.4051	Astrocyte:6;Endothelial:2;Pericyte:1	Astrocyte:5;Endothelial:2;Pericyte:1;Microglia:1	
 human_with_ref	human	unknown	unknown	True	2	2	0	2	2	0.0000	0.0000				0.0000			Microglia:1;L5/6 NP:1	
 mouse	mouse	Astrocyte	astrocyte	False	6	6	0	30	30	30.0000	1.0000	0.9784	0.9348	OPC	12.0000	0.9822	OPC:12;unknown:10;VLMC:5;Microglia:3		
 mouse	mouse	CA1-ProS	glutamatergic neuron	False	1	1	0	0	0										one study only: no test possible
@@ -73,35 +73,34 @@ mouse	mouse	Pericyte	brain vascular cell	False	1	1	0	0	0										one study only
 mouse	mouse	VLMC	brain vascular cell	False	1	1	0	0	0										one study only: no test possible
 mouse	mouse	Vascular	brain vascular cell	True	2	2	0	2	2	2.0000	1.0000	0.6990	0.6047	Endothelial	2.0000	0.6990	Endothelial:2		
 mouse	mouse	unknown	unknown	True	2	2	0	2	2	2.0000	1.0000	0.9406	0.9360	Astrocyte	2.0000	0.9406	Astrocyte:2		
-mouse_with_ref	mouse	Astrocyte	astrocyte	False	9	6	3	72	30	72.0000	1.0000	0.9882	0.9397	OPC	24.0000	0.9893	OPC:24;unknown:16;VLMC:15;Neural stem cell:6;Oligodendrocyte:5;SNCG:3;Microglia:3		
-mouse_with_ref	mouse	CA1-ProS	glutamatergic neuron	False	3	1	2	6	0	6.0000	1.0000	0.8594	0.7823	CA3	4.0000	0.8762	CA3:4;SUB-ProS:2		
-mouse_with_ref	mouse	CA2-IG-FC	glutamatergic neuron	False	2	0	2	2	0	2.0000	1.0000	0.9861	0.9724	CA3	2.0000	0.9861	CA3:2		
-mouse_with_ref	mouse	CA3	glutamatergic neuron	False	3	1	2	6	0	6.0000	1.0000	0.9334	0.9039	CA1-ProS	5.0000	0.9301	CA1-ProS:5;CA2-IG-FC:1		
-mouse_with_ref	mouse	CT	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.8719	0.8165	L6b	6.0000	0.8719	L6b:6		
-mouse_with_ref	mouse	Cajal-Retzius cell	glutamatergic neuron	False	5	2	3	20	2	20.0000	1.0000	0.8844	0.6258	L5 ET	4.0000	0.9391	L5 ET:4;Neural stem cell:4;Endothelial:4;Neuron:2;LAMP5:2;VLMC:2;SMC:2		
-mouse_with_ref	mouse	DG	glutamatergic neuron	False	3	1	2	6	0	6.0000	1.0000	0.9933	0.9796	CA2-IG-FC	3.0000	0.9989	CA2-IG-FC:3;CA3:2;Meis2:1		
-mouse_with_ref	mouse	Endothelial	brain vascular cell	False	8	5	3	56	20	56.0000	1.0000	0.9520	0.7550	SMC	21.0000	0.9971	SMC:21;Microglia:14;Vascular:14;Pericyte:7		
-mouse_with_ref	mouse	GABAergic	GABAergic interneuron	True	4	4	0	12	12	12.0000	1.0000	0.9637	0.9186	Glutamatergic	11.0000	0.9626	Glutamatergic:11;CA3:1		
-mouse_with_ref	mouse	Glutamatergic	glutamatergic neuron	True	4	4	0	12	12	12.0000	1.0000	0.8718	0.5249	GABAergic	9.0000	0.9776	GABAergic:9;CA3:3		
-mouse_with_ref	mouse	L2/3-6 IT	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.8346	0.7860	CT	6.0000	0.8346	CT:6		
-mouse_with_ref	mouse	L5 ET	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.8207	0.7324	SUB-ProS	4.0000	0.7875	SUB-ProS:4;CT:2		
-mouse_with_ref	mouse	L6b	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.6762	0.5250	CT	6.0000	0.6762	CT:6		
-mouse_with_ref	mouse	LAMP5	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9487	0.9124	SNCG	6.0000	0.9487	SNCG:6		
-mouse_with_ref	mouse	Macrophage	central nervous system macrophage	False	3	2	1	6	2	6.0000	0.3333	0.3803	0.0684	Microglia	6.0000	0.3803	Microglia:6	Microglia:4	
-mouse_with_ref	mouse	Meis2	GABAergic interneuron	False	2	0	2	2	0	2.0000	1.0000	0.9841	0.9685	SNCG	1.0000	0.9997	SNCG:1;Endothelial:1		
-mouse_with_ref	mouse	Microglia	central nervous system macrophage	False	9	6	3	72	30	72.0000	0.9444	0.9097	0.0493	Macrophage	24.0000	0.7323	Macrophage:24;Endothelial:17;VLMC:15;Oligodendrocyte:6;GABAergic:6;Astrocyte:3;CA1-ProS:1	Macrophage:4	
-mouse_with_ref	mouse	NP	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.9709	0.9430	CT	6.0000	0.9709	CT:6		
-mouse_with_ref	mouse	Neural stem cell	neural stem cell	False	3	2	1	6	2	6.0000	1.0000	0.7672	0.6026	Neuron	2.0000	0.8814	Neuron:2;SNCG:2;unknown:1;Astrocyte:1		
-mouse_with_ref	mouse	Neuron	neuron	True	2	2	0	2	2	2.0000	1.0000	0.8646	0.8522	Cajal-Retzius cell	2.0000	0.8646	Cajal-Retzius cell:2		
-mouse_with_ref	mouse	OPC	oligodendrocyte precursor cell	False	7	6	1	42	30	42.0000	1.0000	0.9695	0.8740	Astrocyte	25.0000	0.9634	Astrocyte:25;Oligodendrocyte:11;VLMC:4;unknown:2		
-mouse_with_ref	mouse	Oligodendrocyte	oligodendrocyte	False	9	6	3	72	30	72.0000	1.0000	0.9538	0.6297	OPC	31.0000	0.9822	OPC:31;VLMC:8;Astrocyte:6;Endothelial:6;unknown:5;Neural stem cell:4;PVALB:3;GABAergic:2;CA3:2;Microglia:2;Meis2:1;Cajal-Retzius cell:1;DG:1		
-mouse_with_ref	mouse	PVALB	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9622	0.9497	SST	6.0000	0.9622	SST:6		
-mouse_with_ref	mouse	Pericyte	brain vascular cell	False	2	1	1	2	0	2.0000	1.0000	0.8419	0.8182	SMC	1.0000	0.8182	SMC:1;Endothelial:1		
-mouse_with_ref	mouse	SMC	brain vascular cell	False	3	0	3	6	0	6.0000	1.0000	0.8905	0.6785	Endothelial	4.0000	0.9914	Endothelial:4;Pericyte:2		
-mouse_with_ref	mouse	SNCG	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9321	0.9191	VIP	6.0000	0.9321	VIP:6		
-mouse_with_ref	mouse	SST	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9697	0.9493	PVALB	6.0000	0.9697	PVALB:6		
-mouse_with_ref	mouse	SUB-ProS	glutamatergic neuron	False	2	0	2	2	0	2.0000	1.0000	0.8913	0.7928	L5 ET	2.0000	0.8913	L5 ET:2		
-mouse_with_ref	mouse	VIP	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9091	0.8991	SNCG	6.0000	0.9091	SNCG:6		
-mouse_with_ref	mouse	VLMC	brain vascular cell	False	4	1	3	12	0	12.0000	1.0000	0.9036	0.6286	Endothelial	5.0000	0.9382	Endothelial:5;SMC:3;Microglia:3;Pericyte:1		
-mouse_with_ref	mouse	Vascular	brain vascular cell	True	2	2	0	2	2	2.0000	1.0000	0.6819	0.5717	Endothelial	2.0000	0.6819	Endothelial:2		
-mouse_with_ref	mouse	unknown	unknown	True	2	2	0	2	2	2.0000	1.0000	0.9677	0.9629	Astrocyte	2.0000	0.9677	Astrocyte:2		
+mouse_with_ref	mouse	Astrocyte	astrocyte	False	9	6	3	72	30	72.0000	1.0000	0.9883	0.9391	OPC	23.0000	0.9889	OPC:23;VLMC:16;unknown:16;Neural stem cell:6;Oligodendrocyte:5;SNCG:3;Microglia:3		
+mouse_with_ref	mouse	CA1-ProS	glutamatergic neuron	False	3	1	2	6	0	6.0000	1.0000	0.8564	0.7775	CA3	4.0000	0.8711	CA3:4;SUB-ProS:2		
+mouse_with_ref	mouse	CA2-IG-FC	glutamatergic neuron	False	2	0	2	2	0	2.0000	1.0000	0.9843	0.9686	CA3	2.0000	0.9843	CA3:2		
+mouse_with_ref	mouse	CA3	glutamatergic neuron	False	3	1	2	6	0	6.0000	1.0000	0.9345	0.9071	CA1-ProS	4.0000	0.9368	CA1-ProS:4;CA2-IG-FC:2		
+mouse_with_ref	mouse	CT	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.8679	0.8036	L6b	6.0000	0.8679	L6b:6		
+mouse_with_ref	mouse	Cajal-Retzius cell	glutamatergic neuron	False	5	2	3	20	2	20.0000	1.0000	0.8666	0.5971	L5 ET	4.0000	0.9261	L5 ET:4;Neural stem cell:4;Endothelial:4;Neuron:2;VLMC:2;SMC:2;SNCG:1;LAMP5:1		
+mouse_with_ref	mouse	DG	glutamatergic neuron	False	3	1	2	6	0	6.0000	1.0000	0.9943	0.9841	CA2-IG-FC	3.0000	0.9984	CA2-IG-FC:3;CA3:3		
+mouse_with_ref	mouse	Endothelial	brain vascular cell	False	8	5	3	56	20	56.0000	1.0000	0.9482	0.7539	SMC	21.0000	0.9970	SMC:21;Microglia:14;Vascular:14;Pericyte:7		
+mouse_with_ref	mouse	GABAergic	GABAergic interneuron	True	4	4	0	12	12	12.0000	1.0000	0.9618	0.9127	Glutamatergic	11.0000	0.9603	Glutamatergic:11;CA3:1		
+mouse_with_ref	mouse	Glutamatergic	glutamatergic neuron	True	4	4	0	12	12	12.0000	1.0000	0.8679	0.5085	GABAergic	9.0000	0.9752	GABAergic:9;CA3:3		
+mouse_with_ref	mouse	L2/3-6 IT	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.8445	0.7919	CT	6.0000	0.8445	CT:6		
+mouse_with_ref	mouse	L5 ET	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.8096	0.7070	SUB-ProS	4.0000	0.7743	SUB-ProS:4;CT:2		
+mouse_with_ref	mouse	L6b	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.6557	0.5063	CT	6.0000	0.6557	CT:6		
+mouse_with_ref	mouse	LAMP5	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9456	0.9133	SNCG	6.0000	0.9456	SNCG:6		
+mouse_with_ref	mouse	Macrophage	central nervous system macrophage	False	3	2	1	6	2	6.0000	0.3333	0.3717	0.0666	Microglia	6.0000	0.3717	Microglia:6	Microglia:4	
+mouse_with_ref	mouse	Microglia	central nervous system macrophage	False	9	6	3	72	30	72.0000	0.9444	0.9083	0.0522	Macrophage	24.0000	0.7286	Macrophage:24;Endothelial:17;VLMC:14;Oligodendrocyte:6;GABAergic:6;Astrocyte:3;SMC:1;CA1-ProS:1	Macrophage:4	
+mouse_with_ref	mouse	NP	glutamatergic neuron	False	3	0	3	6	0	6.0000	1.0000	0.9670	0.9381	CT	6.0000	0.9670	CT:6		
+mouse_with_ref	mouse	Neural stem cell	neural stem cell	False	3	2	1	6	2	6.0000	1.0000	0.7727	0.6074	Neuron	2.0000	0.9060	Neuron:2;SNCG:2;Astrocyte:2		
+mouse_with_ref	mouse	Neuron	neuron	True	2	2	0	2	2	2.0000	1.0000	0.8786	0.8610	Cajal-Retzius cell	2.0000	0.8786	Cajal-Retzius cell:2		
+mouse_with_ref	mouse	OPC	oligodendrocyte precursor cell	False	7	6	1	42	30	42.0000	1.0000	0.9717	0.8729	Astrocyte	25.0000	0.9669	Astrocyte:25;Oligodendrocyte:11;VLMC:4;unknown:2		
+mouse_with_ref	mouse	Oligodendrocyte	oligodendrocyte	False	9	6	3	72	30	72.0000	1.0000	0.9576	0.6661	OPC	37.0000	0.9871	OPC:37;VLMC:8;Astrocyte:6;Endothelial:5;Neural stem cell:3;PVALB:3;DG:2;Cajal-Retzius cell:2;CA3:2;Microglia:2;Vascular:1;unknown:1		
+mouse_with_ref	mouse	PVALB	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9626	0.9506	SST	6.0000	0.9626	SST:6		
+mouse_with_ref	mouse	Pericyte	brain vascular cell	False	2	1	1	2	0	2.0000	1.0000	0.8651	0.8490	SMC	1.0000	0.8490	SMC:1;Endothelial:1		
+mouse_with_ref	mouse	SMC	brain vascular cell	False	3	0	3	6	0	6.0000	1.0000	0.8852	0.6514	Endothelial	3.0000	0.9943	Endothelial:3;Pericyte:2;VLMC:1		
+mouse_with_ref	mouse	SNCG	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9307	0.9143	VIP	6.0000	0.9307	VIP:6		
+mouse_with_ref	mouse	SST	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.9699	0.9536	PVALB	6.0000	0.9699	PVALB:6		
+mouse_with_ref	mouse	SUB-ProS	glutamatergic neuron	False	2	0	2	2	0	2.0000	1.0000	0.8855	0.7822	L5 ET	2.0000	0.8855	L5 ET:2		
+mouse_with_ref	mouse	VIP	GABAergic interneuron	False	3	0	3	6	0	6.0000	1.0000	0.8976	0.8835	SNCG	6.0000	0.8976	SNCG:6		
+mouse_with_ref	mouse	VLMC	brain vascular cell	False	4	1	3	12	0	12.0000	1.0000	0.9005	0.6062	SMC	4.0000	0.8071	SMC:4;Endothelial:4;Microglia:3;Pericyte:1		
+mouse_with_ref	mouse	Vascular	brain vascular cell	True	2	2	0	2	2	2.0000	1.0000	0.6986	0.5920	Endothelial	2.0000	0.6986	Endothelial:2		
+mouse_with_ref	mouse	unknown	unknown	True	2	2	0	2	2	2.0000	1.0000	0.9674	0.9624	Astrocyte	2.0000	0.9674	Astrocyte:2		

@@ -19,6 +19,12 @@ Counts: ../counts_scvi_rf_500.tsv.gz and ../../merge_rule_mouse/counts_mouse_scv
 Writes merge_rule_metaneighbor.png, .md and _manifest.json beside this script (overwritten on each run).
 Rachel, 2026-12-11 tidy: padded x axes so no marker sits on a spine, triangles removed, "one study" names the
   study holding the label (read from the header of the with-reference one-vs-best AUROC csv).
+Rachel, 2026-12-11 (mn_harmonize_refs): with-reference AUROCs now use reference cells mapped to our taxonomy;
+  rows are restricted to taxonomy labels (label column of metaneighbor-analysis ref_label_map_<organism>.tsv, one
+  per rename-table subclass_cell_type), so coarse author labels and unmapped reference labels (Meis2) are gone;
+  mouse CT and NP are shown under the human names L6 CT and L5/6 NP (same subclass_cell_type). Panel 3 adds a
+  black tick at the F1 of the type merged with its runner-up (merge_rule.f1_table + summarize_f1, deployed;
+  mouse merge_rule_mouse.f1_per_group), blank when either type has no author cells.
 Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I merge_rule_metaneighbor.py
 """
 import datetime as dt
@@ -65,6 +71,14 @@ AX1, AX2, AX3 = (0.25, 1.05), (-0.4, 150), (-0.05, 1.05)  # padded x limits so m
 AUROC_CSV = ("/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/"
              "harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv")
 STUDY_SHORT = {"REF_Single-nucleus_transcriptome_data_from_the_dlPFC": "dlPFC reference"}
+MNA = "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis"
+TAXMAP = {"human": f"{MNA}/human/main/meta/ref_label_map_human.tsv", "mouse": f"{MNA}/mouse/meta/ref_label_map_mouse.tsv"}
+TAXA = {o: set(pd.read_csv(p, sep="\t").label) for o, p in TAXMAP.items()}
+SAME_AS_HUMAN = {"CT": "L6 CT", "NP": "L5/6 NP"}  # mouse benchmark names of the same subclass_cell_type
+
+
+def disp(label):
+    return fs.display(SAME_AS_HUMAN.get(label, label))
 FAMPAL = {"glutamatergic neuron": "Glutamatergic", "GABAergic interneuron": "GABAergic",
           "brain vascular cell": "Vascular", "immune": "Immune", "central nervous system macrophage": "CNS macrophage",
           "microglial cell": "Microglia", "astrocyte": "Astrocyte", "oligodendrocyte": "Oligodendrocyte",
@@ -97,7 +111,7 @@ def sha(p):
 
 
 def rows_for(types, org):
-    t = types[(types.organism == org) & (types.type != "unknown")]
+    t = types[(types.organism == org) & types.type.isin(TAXA[org])]  # taxonomy labels only
     q = t[t.variant == org].set_index("type")
     r = t[t.variant == f"{org}_with_ref"].set_index("type")
     out = []
@@ -158,7 +172,15 @@ def classifier_human(d):
     assert np.allclose(fg[f1.index.intersection(fg.index)], f1[f1.index.intersection(fg.index)].round(4), atol=1e-4)
     assert round(f1["Pericyte"], 2) == 0.47 and round(f1["VLMC"], 2) == 0.92
     assert abs(rate[("Pericyte", "VLMC")] - 0.533) < 0.005
-    return {k: v for k, v in rate.items()}, {k: list(v) for k, v in per.items()}, f1.to_dict(), set(mr.TYPES)
+    authors = set(c.loc[c.n > 0, "author_subclass"])
+
+    def merged(a, b):
+        if not {a, b} <= authors:
+            return np.nan
+        m = mr.summarize_f1(mr.f1_table(c, set(), [(a, b)]))
+        return float(m.loc[m.setting == "deployed", "f1"].iloc[0])
+    assert round(merged("Pericyte", "VLMC"), 2) == 0.98, merged("Pericyte", "VLMC")
+    return {k: v for k, v in rate.items()}, {k: list(v) for k, v in per.items()}, f1.to_dict(), set(mr.TYPES), merged
 
 
 def classifier_mouse(d):
@@ -173,11 +195,15 @@ def classifier_mouse(d):
     per = {(a, b): list(sm[:, i, j][np.isfinite(sm[:, i, j])]) for (a, b) in rate
            for i, j in [(T.index(a), T.index(b))]}
     f1 = {k: v for k, v in mrm.f1_per_group(c, [(t,) for t in T]).items() if np.isfinite(v)}
-    return rate, per, f1, set(T)
+    authors = set(c.loc[c.n > 0, "author_subclass"])
+
+    def merged(a, b):
+        return mrm.f1_per_group(c, [(a, b)])[f"{a} + {b}"] if {a, b} <= authors else np.nan
+    return rate, per, f1, set(T), merged
 
 
-def add_classifier(d, rate, per, f1, known):
-    fw, rv, lo, hi, ns, fv = [], [], [], [], [], []
+def add_classifier(d, rate, per, f1, known, merged):
+    fw, rv, lo, hi, ns, fv, mv = [], [], [], [], [], [], []
     for r in d.itertuples():
         ok = not r.coarse and r.type in known
         k, kr = (r.type, r.ru), (r.ru, r.type)
@@ -187,7 +213,8 @@ def add_classifier(d, rate, per, f1, known):
         a, b = ci(per.get(k, [])) if np.isfinite(x) else (np.nan, np.nan)
         lo.append(a), hi.append(b), ns.append(len(per.get(k, [])) if np.isfinite(x) else 0)
         fv.append(f1.get(r.type, np.nan) if ok else np.nan)
-    return d.assign(conf=fw, conf_rev=rv, conf_lo=lo, conf_hi=hi, conf_studies=ns, f1=fv)
+        mv.append(merged(r.type, r.ru) if ok and r.ru in known else np.nan)
+    return d.assign(conf=fw, conf_rev=rv, conf_lo=lo, conf_hi=hi, conf_studies=ns, f1=fv, f1_merged=mv)
 
 
 def sidebar(fig, ax, d, famorder):
@@ -226,12 +253,12 @@ def draw_row(fig, axs, d, famorder, src):
             a1.scatter(r.q, r.y, s=MS, facecolor="white", edgecolor=DARK, lw=1.0, zorder=3)
         if pd.notna(r.r):
             a1.scatter(r.r, r.y, s=MS, color=DARK, zorder=4)
-        a1.text(1.04, r.y, f"vs {fs.display(r.ru)}", transform=tr1, va="center", ha="left", color="#555555",
+        a1.text(1.04, r.y, f"vs {disp(r.ru)}", transform=tr1, va="center", ha="left", color="#555555",
                 fontsize=T)
     a1.set_xticks([0.3, 0.5, 0.7, 1.0], ["0.3", "0.5", "0.7", "1.0"])
     a1.set_xlabel("MetaNeighbor AUROC\nvs runner-up")
     a1.set_yticks(d.y)
-    a1.set_yticklabels([fs.display(t) + ("*" if c else "") for t, c in zip(d.type, d.coarse)])
+    a1.set_yticklabels([disp(t) for t in d.type])
     a1.tick_params(axis="y", length=0)
     # panel 2: confusion with the runner-up
     a2.set_xscale("symlog", linthresh=1)
@@ -252,6 +279,8 @@ def draw_row(fig, axs, d, famorder, src):
     for r in d.itertuples():
         if pd.notna(r.f1):
             a3.scatter(r.f1, r.y, s=MS, color=fcol(r.pal), edgecolor=DARK, lw=0.5, zorder=3, clip_on=False)
+        if pd.notna(r.f1_merged):
+            a3.scatter(r.f1_merged, r.y, s=MS * 1.6, marker="|", color="black", lw=2.2, zorder=4, clip_on=False)
     a3.set_xticks([0, 0.5, 1.0], ["0", "0.5", "1"])
     a3.set_xlabel("Deployed F1")
     for a in (a2, a3):
@@ -271,9 +300,12 @@ def main():
     src = single_study(types[types.organism == "human"])
     data = {o: rows_for(types, o) for o in ("human", "mouse")}
     cls = {"human": classifier_human, "mouse": classifier_mouse}
+    cls_merged = {}
     for o in data:
         d, fo = data[o]
-        data[o] = (add_classifier(d, *cls[o](d)), fo)
+        res = cls[o](d)
+        cls_merged[o] = res[-1]
+        data[o] = (add_classifier(d, *res), fo)
         assert d[["q", "r"]].stack().between(XLO, XHI).all(), f"{o}: mean outside x range"
 
     top, gap, bottom_axis, legend_h = 0.6, 0.7, 0.95, 0.85
@@ -297,9 +329,10 @@ def main():
         y_top = y0 - bottom_axis - gap
     hd = [Line2D([], [], marker="o", ls="", ms=9.5, mfc="white", mec=DARK, mew=1.0),
           Line2D([], [], marker="o", ls="", ms=9.5, color=DARK),
-          Line2D([], [], marker="o", ls="-", lw=1.6, ms=9.5, color="#8A8A8A", mec=DARK, mew=0.5)]
+          Line2D([], [], marker="o", ls="-", lw=1.6, ms=9.5, color="#8A8A8A", mec=DARK, mew=0.5),
+          Line2D([], [], marker="|", ls="", ms=12, mew=2.2, color="black")]
     fig.legend(hd, ["AUROC, queries only (A, D)", "AUROC, queries and references (A, D)",
-                    "Type's cells called runner-up, 95% CI (B, E)"],
+                    "Type's cells called runner-up, 95% CI (B, E)", "F1 if merged with runner-up (C, F)"],
                loc="lower center", ncol=2, frameon=False, fontsize=T, bbox_to_anchor=(0.5, 0.0), handletextpad=0.4,
                columnspacing=1.0)
     qa = fs.save(fig, OUT, dpi=300)
@@ -308,7 +341,7 @@ def main():
     hs, mm = data["human"][0], data["mouse"][0]
     big = lambda d: d.dropna(subset=["conf"]).sort_values("conf", ascending=False)  # noqa: E731
     hb, mb = big(hs), big(mm)
-    p = lambda r: f"{fs.display(r.type)} called {fs.display(r.ru)} {100 * r.conf:.0f}%"  # noqa: E731
+    p = lambda r: f"{disp(r.type)} called {disp(r.ru)} {100 * r.conf:.0f}%"  # noqa: E731
     ff = lambda d: d.dropna(subset=["f1"])  # noqa: E731
     lo = lambda d: ff(d).loc[ff(d).f1.idxmin()]  # noqa: E731
     one = list(hs[hs.q.isna() & hs.r.isna()].type) + list(mm[mm.q.isna() & mm.r.isna()].type)
@@ -316,20 +349,22 @@ def main():
     stud = sorted(set(src.values()))
     assert len(stud) == 1, stud
     stud_name = stud[0].removeprefix("REF_").replace("_", " ")
+    mpv = cls_merged["human"]("Pericyte", "VLMC")
     cap = f"""# MetaNeighbor AUROC, classifier confusion and F1 per cell type
 
 ![](merge_rule_metaneighbor.png)
 
-The figure shows, for each harmonized cell type in human (A-C, {len(hs)} types) and mouse (D-F, {len(mm)} types), the mean MetaNeighborUS one-vs-best AUROC against the type it was most often confused with (runner-up, named at right of A and D; with references, or queries only where no with-reference runner-up exists), the share of the type's author cells that the deployed classifier (scVI RF, whole-cortex reference, 500 cells per type, cutoff 0) called that runner-up, and the type's deployed F1, with rows grouped by family_cell_type (sidebar; families of fewer than four rows are not named) and sorted by the AUROC with references within each family. In A and D, open circles use queries only, filled circles add Census references and 0.5 (dashed) means the two types could not be told apart ("one study ({STUDY_SHORT[stud[0]]})": {', '.join(one[:-1])} and {one[-1]} occur only in the reference "{stud_name}", so they are untestable); in B and E, circles (family colour) give the share of the type's cells called the runner-up (each rate per sample, then mean per study, then mean across studies; line: 95% t interval across study means for types in at least three studies; symmetric log axis); rows with coarse labels (*) or no author cells in the benchmark are blank in B, C, E and F. The largest confusion with the runner-up was {p(hb.iloc[0])}, {p(hb.iloc[1])} and {p(hb.iloc[2])} in human ({len(hb)} types with a value) and {p(mb.iloc[0])} and {p(mb.iloc[1])} in mouse ({len(mb)} types), and the lowest F1 was {lo(hs).f1:.2f} ({fs.display(lo(hs).type)}) in human and {lo(mm).f1:.2f} ({fs.display(lo(mm).type)}) in mouse.
+The figure shows, for each harmonized cell type in human (A-C, {len(hs)} types) and mouse (D-F, {len(mm)} types), the mean MetaNeighborUS one-vs-best AUROC against the type it was most often confused with (runner-up, named at right of A and D; with references, or queries only where no with-reference runner-up exists), the share of the type's author cells that the deployed classifier (scVI RF, whole-cortex reference, 500 cells per type, cutoff 0) called that runner-up, and the type's deployed F1, with rows grouped by family_cell_type (sidebar; families of fewer than four rows are not named) and sorted by the AUROC with references within each family. In A and D, open circles use queries only, filled circles add Census references and 0.5 (dashed) means the two types could not be told apart ("one study ({STUDY_SHORT[stud[0]]})": {', '.join(one[:-1])} and {one[-1]} occur only in the reference "{stud_name}", so they are untestable); in B and E, circles (family colour) give the share of the type's cells called the runner-up (each rate per sample, then mean per study, then mean across studies; line: 95% t interval across study means for types in at least three studies; symmetric log axis); in C and F, the black tick gives the F1 of the type merged with its runner-up into one label (same per-sample, per-study averaging; samples with author cells of either type), blank when either type has no author cells; rows with no author cells in the benchmark, or whose runner-up is a coarse author label (mouse Neural progenitor vs Neuron), are blank in B, C, E and F (reasons per type: `../metaneighbor_ovb/f1_gaps.tsv`). Rows are taxonomy labels only (one per rename-table subclass_cell_type); reference cells were mapped to that taxonomy before MetaNeighbor and unmapped reference cells (mouse Meis2 and L4 RSP-ACA, human SMART-seq "glutamatergic neuron") were dropped; mouse CT and NP appear as L6 CT and L5/6 NP. The largest confusion with the runner-up was {p(hb.iloc[0])}, {p(hb.iloc[1])} and {p(hb.iloc[2])} in human ({len(hb)} types with a value) and {p(mb.iloc[0])} and {p(mb.iloc[1])} in mouse ({len(mb)} types), and the lowest F1 was {lo(hs).f1:.2f} ({disp(lo(hs).type)}) in human and {lo(mm).f1:.2f} ({disp(lo(mm).type)}) in mouse. Merged with VLMC, human Pericyte F1 would be {mpv:.2f}.
 
 Source: `merge_rule_metaneighbor.py`; AUROC from `../metaneighbor_ovb/ovb_types.tsv` (column `mean_auroc_vs_top_runnerup`); confusion and F1 from `../counts_scvi_rf_500.tsv.gz` and `../../merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz` (reference whole_cortex) with the functions of `../merge_rule.py` and `../../merge_rule_mouse/merge_rule_mouse.py`; human values match `../confusion_pairs.tsv` and `../f1_groups.tsv` (deployed). Values per row: `merge_rule_metaneighbor_manifest.json`. Colours: `benchmark-post-hoc/manuscript_palette.tsv` (family level; mouse Neuron grey).
 """
     open(CAP, "w").write(cap)
-    ins = [TYPES, AUROC_CSV, COUNTS["human"], COUNTS["mouse"], f"{MR}/confusion_pairs.tsv", f"{MR}/f1_groups.tsv",
+    ins = [TYPES, AUROC_CSV, TAXMAP["human"], TAXMAP["mouse"], COUNTS["human"], COUNTS["mouse"], f"{MR}/confusion_pairs.tsv", f"{MR}/f1_groups.tsv",
            os.path.join(MR, "merge_rule.py"), os.path.join(MRM, "merge_rule_mouse.py"), fs.PALETTE_TSV]
-    cols = ["type", "coarse", "pal", "ru", "q", "r", "conf", "conf_lo", "conf_hi", "conf_studies", "conf_rev", "f1"]
+    cols = ["type", "coarse", "pal", "ru", "q", "r", "conf", "conf_lo", "conf_hi", "conf_studies", "conf_rev", "f1",
+            "f1_merged"]
     json.dump(dict(started=started, created=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
-                   data_version="metaneighbor_ovb @ benchmark-post-hoc 839ed54; metaneighbor-analysis a7b9e3e; "
+                   data_version="metaneighbor_ovb rebuilt 2026-12-11 with taxonomy-mapped references (mn_harmonize_refs); "
                                 "census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
                    inputs={p: sha(p) for p in ins},
                    inputs_mtime={p: dt.datetime.fromtimestamp(os.path.getmtime(p)).astimezone().isoformat()

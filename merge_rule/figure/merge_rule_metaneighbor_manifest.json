@@ -1,10 +1,12 @@
 {
- "started": "2026-12-11T15:39:23-07:00",
- "created": "2026-12-11T15:39:33-07:00",
- "data_version": "metaneighbor_ovb @ benchmark-post-hoc 839ed54; metaneighbor-analysis a7b9e3e; census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
+ "started": "2026-12-11T16:02:38-07:00",
+ "created": "2026-12-11T16:02:48-07:00",
+ "data_version": "metaneighbor_ovb rebuilt 2026-12-11 with taxonomy-mapped references (mn_harmonize_refs); census 2024-07-01; scvi_rf; ref_500; cutoff 0; deployed whole_cortex",
  "inputs": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "4d2622f817ba361319765190cda0f23e1ce6465e1561a7f457b454edf8f0ff62",
-  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "c41d4de4d057e07d6949e27fb6e7bc1c53a8f6ba9e8e8b77448005568dd39dad",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "f8ed52bb0da9143690e00ad620aaf8373de78b51ee6c255f071be90c338fab16",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "e7322365e6f4a9437c99d855b4582f951c5018fac6af166929a65d919813ddf8",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/meta/ref_label_map_human.tsv": "0825a68aa1da6c8786165af188c56006daa58b346ba3206840964f9e8e16616b",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/mouse/meta/ref_label_map_mouse.tsv": "fe5970a8efd28a75d6b6e7906a1275f8d80b0be16466ac5e18692cc40582d8dd",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs.tsv": "9722aeaff85a521a1775d1b01eb89d0431cdea5530495b76514db188655837c5",
@@ -14,8 +16,10 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
  },
  "inputs_mtime": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "2026-12-11T14:56:55.706784-07:00",
-  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "2026-12-11T14:56:20.004520-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/metaneighbor_ovb/ovb_types.tsv": "2026-12-11T16:01:31.518558-07:00",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv": "2026-12-11T16:00:47.403768-07:00",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/human/main/meta/ref_label_map_human.tsv": "2026-12-11T15:41:31.500553-07:00",
+  "/space/grp/rschwartz/rschwartz/cell-type-heterogeneity/metaneighbor-analysis/mouse/meta/ref_label_map_mouse.tsv": "2026-12-11T15:41:30.848512-07:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "2026-12-10T11:14:54.404505-07:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "2026-12-10T15:08:02.678520-07:00",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/confusion_pairs.tsv": "2026-12-10T11:23:44.308985-07:00",
@@ -25,14 +29,14 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "2026-10-29T12:19:17.529655-07:00"
  },
  "outputs": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.png": "c15ee657df73675b964249f2fd643d1d6ee058a33e73243e341e215d7f8a5e80",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.md": "a2ab66ec748b7a375f863e5d63f24ed3647b60232da4f754609429fd701b7f67"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.png": "f337f785f14fd8d8948f802498b30db490efb9de772e7ff0e70499622e0e8bb2",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_metaneighbor.md": "bfb14a91c80c744d55a565eb1a3dc11b2d52f82bc63812cb8130b88565094c40"
  },
- "script_sha256": "a90e30529cdd99628f9e692384d02fb9e527972a1b1b2b5b3d46e78a08d4f11c",
+ "script_sha256": "f9499ab36efd916169b8a1b5b8f6cba58946e0eb32cac035e44161504b756603",
  "qa": {
-  "n_text": 168,
+  "n_text": 151,
   "width_mm": 239.4,
-  "height_mm": 519.8,
+  "height_mm": 458.1,
   "failures": []
  },
  "values": {
@@ -43,13 +47,14 @@
     "pal": "Glutamatergic",
     "ru": "L5 ET",
     "q": 0.5876,
-    "r": 0.78,
+    "r": 0.7657,
     "conf": 0.0,
     "conf_lo": 0.0,
     "conf_hi": 0.0,
     "conf_studies": 6,
     "conf_rev": 0.1351,
-    "f1": 0.9892
+    "f1": 0.9892,
+    "f1_merged": 0.9872
    },
    {
     "type": "L6 CT",
@@ -57,13 +62,14 @@
     "pal": "Glutamatergic",
     "ru": "L6b",
     "q": 0.5451,
-    "r": 0.7864,
+    "r": 0.7877,
     "conf": 0.1158,
     "conf_lo": 0.0,
     "conf_hi": 0.5308,
     "conf_studies": 3,
     "conf_rev": 0.1288,
-    "f1": 0.8673
+    "f1": 0.8673,
+    "f1_merged": 0.8249
    },
    {
     "type": "L5 ET",
@@ -71,13 +77,14 @@
     "pal": "Glutamatergic",
     "ru": "L2/3-6 IT",
     "q": 0.7298,
-    "r": 0.8439,
+    "r": 0.8429,
     "conf": 0.1351,
     "conf_lo": 0.0,
     "conf_hi": 0.4549,
     "conf_studies": 4,
     "conf_rev": 0.0,
-    "f1": 0.8702
+    "f1": 0.8702,
+    "f1_merged": 0.9872
    },
    {
     "type": "L6b",
@@ -85,27 +92,14 @@
     "pal": "Glutamatergic",
     "ru": "L6 CT",
     "q": 0.8225,
-    "r": 0.8812,
+    "r": 0.8787,
     "conf": 0.1288,
     "conf_lo": 0.0,
     "conf_hi": 0.3617,
     "conf_studies": 5,
     "conf_rev": 0.1158,
-    "f1": 0.6999
-   },
-   {
-    "type": "Glutamatergic",
-    "coarse": true,
-    "pal": "Glutamatergic",
-    "ru": "GABAergic",
-    "q": 0.8838,
-    "r": 0.9204,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
+    "f1": 0.6999,
+    "f1_merged": 0.8249
    },
    {
     "type": "L5/6 NP",
@@ -113,13 +107,14 @@
     "pal": "Glutamatergic",
     "ru": "L6 CT",
     "q": 0.9028,
-    "r": 0.994,
+    "r": 0.9938,
     "conf": 0.0023,
     "conf_lo": 0.0,
     "conf_hi": 0.0123,
     "conf_studies": 3,
     "conf_rev": 0.0007,
-    "f1": 0.9595
+    "f1": 0.9595,
+    "f1_merged": 0.9064
    },
    {
     "type": "VIP",
@@ -127,13 +122,14 @@
     "pal": "GABAergic",
     "ru": "SNCG",
     "q": 0.7264,
-    "r": 0.8108,
+    "r": 0.8146,
     "conf": 0.044,
     "conf_lo": 0.0,
     "conf_hi": 0.0945,
     "conf_studies": 5,
     "conf_rev": 0.0279,
-    "f1": 0.9377
+    "f1": 0.9377,
+    "f1_merged": 0.9384
    },
    {
     "type": "PVALB",
@@ -141,27 +137,14 @@
     "pal": "GABAergic",
     "ru": "Chandelier",
     "q": 0.7574,
-    "r": 0.8586,
+    "r": 0.8588,
     "conf": 0.1017,
     "conf_lo": 0.0,
     "conf_hi": 0.2824,
     "conf_studies": 6,
     "conf_rev": 0.0116,
-    "f1": 0.7422
-   },
-   {
-    "type": "PAX6",
-    "coarse": false,
-    "pal": "GABAergic",
-    "ru": "SNCG",
-    "q": 0.9089,
-    "r": 0.9032,
-    "conf": 0.0208,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 2,
-    "conf_rev": 0.1108,
-    "f1": 0.8675
+    "f1": 0.7422,
+    "f1_merged": 0.8333
    },
    {
     "type": "SNCG",
@@ -169,27 +152,29 @@
     "pal": "GABAergic",
     "ru": "PAX6",
     "q": 0.8123,
-    "r": 0.9182,
+    "r": 0.9039,
     "conf": 0.1108,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 2,
     "conf_rev": 0.0208,
-    "f1": 0.7826
+    "f1": 0.7826,
+    "f1_merged": 0.8125
    },
    {
-    "type": "GABAergic",
-    "coarse": true,
+    "type": "PAX6",
+    "coarse": false,
     "pal": "GABAergic",
-    "ru": "Glutamatergic",
-    "q": 0.8827,
-    "r": 0.9577,
-    "conf": null,
+    "ru": "SNCG",
+    "q": 0.9089,
+    "r": 0.9403,
+    "conf": 0.0208,
     "conf_lo": null,
     "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
+    "conf_studies": 2,
+    "conf_rev": 0.1108,
+    "f1": 0.8675,
+    "f1_merged": 0.8125
    },
    {
     "type": "LAMP5",
@@ -197,13 +182,14 @@
     "pal": "GABAergic",
     "ru": "PAX6",
     "q": 0.8918,
-    "r": 0.9614,
+    "r": 0.9595,
     "conf": 0.0427,
     "conf_lo": 0.0,
     "conf_hi": 0.1923,
     "conf_studies": 3,
     "conf_rev": 0.0409,
-    "f1": 0.9058
+    "f1": 0.9058,
+    "f1_merged": 0.9151
    },
    {
     "type": "SST",
@@ -211,13 +197,14 @@
     "pal": "GABAergic",
     "ru": "PVALB",
     "q": 0.9005,
-    "r": 0.9646,
+    "r": 0.9643,
     "conf": 0.0209,
     "conf_lo": 0.002,
     "conf_hi": 0.0399,
     "conf_studies": 6,
     "conf_rev": 0.0328,
-    "f1": 0.8841
+    "f1": 0.8841,
+    "f1_merged": 0.8621
    },
    {
     "type": "Chandelier",
@@ -231,21 +218,8 @@
     "conf_hi": 0.0618,
     "conf_studies": 3,
     "conf_rev": 0.1017,
-    "f1": 0.9806
-   },
-   {
-    "type": "Vascular",
-    "coarse": true,
-    "pal": "Vascular",
-    "ru": "Astrocyte",
-    "q": 0.468,
-    "r": 0.4062,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
+    "f1": 0.9806,
+    "f1_merged": 0.8333
    },
    {
     "type": "SMC",
@@ -253,13 +227,14 @@
     "pal": "Vascular",
     "ru": "Pericyte",
     "q": 0.6075,
-    "r": 0.6661,
+    "r": 0.6558,
     "conf": 0.0208,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 2,
     "conf_rev": 0.0128,
-    "f1": 0.6065
+    "f1": 0.6065,
+    "f1_merged": 0.5496
    },
    {
     "type": "Endothelial",
@@ -267,13 +242,14 @@
     "pal": "Vascular",
     "ru": "Pericyte",
     "q": 0.6181,
-    "r": 0.7049,
+    "r": 0.7076,
     "conf": 0.0519,
     "conf_lo": 0.0,
     "conf_hi": 0.1776,
     "conf_studies": 7,
     "conf_rev": 0.0064,
-    "f1": 0.6574
+    "f1": 0.6574,
+    "f1_merged": 0.646
    },
    {
     "type": "VLMC",
@@ -281,13 +257,14 @@
     "pal": "Vascular",
     "ru": "Endothelial",
     "q": 0.7246,
-    "r": 0.8399,
+    "r": 0.8389,
     "conf": 0.0,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 1,
     "conf_rev": 0.0844,
-    "f1": 0.9245
+    "f1": 0.9245,
+    "f1_merged": 0.7186
    },
    {
     "type": "Pericyte",
@@ -295,13 +272,14 @@
     "pal": "Vascular",
     "ru": "SMC",
     "q": 0.8447,
-    "r": 0.8776,
+    "r": 0.8782,
     "conf": 0.0128,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 2,
     "conf_rev": 0.0208,
-    "f1": 0.4673
+    "f1": 0.4673,
+    "f1_merged": 0.5496
    },
    {
     "type": "Erythroid",
@@ -315,21 +293,8 @@
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
-   },
-   {
-    "type": "Immune",
-    "coarse": true,
-    "pal": "Immune",
-    "ru": "Microglia",
-    "q": 0.4475,
-    "r": 0.4339,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "T Cell",
@@ -337,13 +302,14 @@
     "pal": "Immune",
     "ru": "Microglia",
     "q": 0.8605,
-    "r": 0.9367,
+    "r": 0.9386,
     "conf": 0.0102,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 2,
     "conf_rev": 0.0,
-    "f1": 0.9571
+    "f1": 0.9571,
+    "f1_merged": 0.7399
    },
    {
     "type": "B Cell",
@@ -357,7 +323,8 @@
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "Macrophage",
@@ -371,7 +338,8 @@
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "Myeloid",
@@ -385,7 +353,8 @@
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "Microglia",
@@ -393,13 +362,14 @@
     "pal": "Microglia",
     "ru": "Endothelial",
     "q": 0.7862,
-    "r": 0.9833,
+    "r": 0.9832,
     "conf": 0.0,
     "conf_lo": 0.0,
     "conf_hi": 0.0,
     "conf_studies": 9,
     "conf_rev": 0.0012,
-    "f1": 0.7394
+    "f1": 0.7394,
+    "f1_merged": 0.7298
    },
    {
     "type": "Astrocyte",
@@ -407,13 +377,14 @@
     "pal": "Astrocyte",
     "ru": "OPC",
     "q": 0.9771,
-    "r": 0.984,
+    "r": 0.9838,
     "conf": 0.0006,
     "conf_lo": 0.0,
     "conf_hi": 0.0019,
     "conf_studies": 9,
     "conf_rev": 0.0062,
-    "f1": 0.9602
+    "f1": 0.9602,
+    "f1_merged": 0.9575
    },
    {
     "type": "Oligodendrocyte",
@@ -421,13 +392,14 @@
     "pal": "Oligodendrocyte",
     "ru": "OPC",
     "q": 0.993,
-    "r": 0.9393,
+    "r": 0.9367,
     "conf": 0.0092,
     "conf_lo": 0.0,
     "conf_hi": 0.0277,
     "conf_studies": 9,
     "conf_rev": 0.0042,
-    "f1": 0.9626
+    "f1": 0.9626,
+    "f1_merged": 0.9644
    },
    {
     "type": "OPC",
@@ -435,13 +407,14 @@
     "pal": "OPC",
     "ru": "Astrocyte",
     "q": 0.981,
-    "r": 0.9847,
+    "r": 0.9838,
     "conf": 0.0062,
     "conf_lo": 0.0,
     "conf_hi": 0.021,
     "conf_studies": 8,
     "conf_rev": 0.0006,
-    "f1": 0.9439
+    "f1": 0.9439,
+    "f1_merged": 0.9575
    }
   ],
   "mouse": [
@@ -451,13 +424,14 @@
     "pal": "Glutamatergic",
     "ru": "CT",
     "q": null,
-    "r": 0.6762,
+    "r": 0.6557,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "L5 ET",
@@ -465,13 +439,14 @@
     "pal": "Glutamatergic",
     "ru": "SUB-ProS",
     "q": null,
-    "r": 0.7875,
+    "r": 0.7743,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "L2/3-6 IT",
@@ -479,13 +454,14 @@
     "pal": "Glutamatergic",
     "ru": "CT",
     "q": null,
-    "r": 0.8346,
+    "r": 0.8445,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "CT",
@@ -493,13 +469,14 @@
     "pal": "Glutamatergic",
     "ru": "L6b",
     "q": null,
-    "r": 0.8719,
+    "r": 0.8679,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "CA1-ProS",
@@ -507,13 +484,14 @@
     "pal": "Glutamatergic",
     "ru": "CA3",
     "q": null,
-    "r": 0.8762,
+    "r": 0.8711,
     "conf": 0.2656,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 1,
     "conf_rev": 0.0,
-    "f1": 0.6789
+    "f1": 0.6789,
+    "f1_merged": 0.8763
    },
    {
     "type": "SUB-ProS",
@@ -521,27 +499,14 @@
     "pal": "Glutamatergic",
     "ru": "L5 ET",
     "q": null,
-    "r": 0.8913,
+    "r": 0.8855,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
-   },
-   {
-    "type": "CA3",
-    "coarse": false,
-    "pal": "Glutamatergic",
-    "ru": "CA1-ProS",
-    "q": null,
-    "r": 0.9301,
-    "conf": 0.0,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 1,
-    "conf_rev": 0.2656,
-    "f1": 0.695
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "Cajal-Retzius cell",
@@ -549,13 +514,29 @@
     "pal": "Glutamatergic",
     "ru": "L5 ET",
     "q": 0.8118,
-    "r": 0.9391,
+    "r": 0.9261,
     "conf": 0.0,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 1,
     "conf_rev": null,
-    "f1": 0.1936
+    "f1": 0.1936,
+    "f1_merged": null
+   },
+   {
+    "type": "CA3",
+    "coarse": false,
+    "pal": "Glutamatergic",
+    "ru": "CA1-ProS",
+    "q": null,
+    "r": 0.9368,
+    "conf": 0.0,
+    "conf_lo": null,
+    "conf_hi": null,
+    "conf_studies": 1,
+    "conf_rev": 0.2656,
+    "f1": 0.695,
+    "f1_merged": 0.8763
    },
    {
     "type": "NP",
@@ -563,27 +544,14 @@
     "pal": "Glutamatergic",
     "ru": "CT",
     "q": null,
-    "r": 0.9709,
+    "r": 0.967,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
-   },
-   {
-    "type": "Glutamatergic",
-    "coarse": true,
-    "pal": "Glutamatergic",
-    "ru": "GABAergic",
-    "q": 0.8998,
-    "r": 0.9776,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "CA2-IG-FC",
@@ -591,13 +559,14 @@
     "pal": "Glutamatergic",
     "ru": "CA3",
     "q": null,
-    "r": 0.9861,
+    "r": 0.9843,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": 0.1725,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "DG",
@@ -605,13 +574,14 @@
     "pal": "Glutamatergic",
     "ru": "CA2-IG-FC",
     "q": null,
-    "r": 0.9989,
+    "r": 0.9984,
     "conf": 0.0826,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 1,
     "conf_rev": null,
-    "f1": 0.9255
+    "f1": 0.9255,
+    "f1_merged": null
    },
    {
     "type": "VIP",
@@ -619,13 +589,14 @@
     "pal": "GABAergic",
     "ru": "SNCG",
     "q": null,
-    "r": 0.9091,
+    "r": 0.8976,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "SNCG",
@@ -633,13 +604,14 @@
     "pal": "GABAergic",
     "ru": "VIP",
     "q": null,
-    "r": 0.9321,
+    "r": 0.9307,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "LAMP5",
@@ -647,13 +619,14 @@
     "pal": "GABAergic",
     "ru": "SNCG",
     "q": null,
-    "r": 0.9487,
+    "r": 0.9456,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "PVALB",
@@ -661,27 +634,14 @@
     "pal": "GABAergic",
     "ru": "SST",
     "q": null,
-    "r": 0.9622,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
-   },
-   {
-    "type": "GABAergic",
-    "coarse": true,
-    "pal": "GABAergic",
-    "ru": "Glutamatergic",
-    "q": 0.8097,
     "r": 0.9626,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "SST",
@@ -689,41 +649,29 @@
     "pal": "GABAergic",
     "ru": "PVALB",
     "q": null,
-    "r": 0.9697,
+    "r": 0.9699,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
-    "type": "Meis2",
+    "type": "VLMC",
     "coarse": false,
-    "pal": "GABAergic",
-    "ru": "SNCG",
-    "q": null,
-    "r": 0.9997,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
-   },
-   {
-    "type": "Vascular",
-    "coarse": true,
     "pal": "Vascular",
-    "ru": "Endothelial",
-    "q": 0.699,
-    "r": 0.6819,
+    "ru": "SMC",
+    "q": null,
+    "r": 0.8071,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "Pericyte",
@@ -731,27 +679,14 @@
     "pal": "Vascular",
     "ru": "SMC",
     "q": null,
-    "r": 0.8182,
+    "r": 0.849,
     "conf": 0.2222,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 1,
     "conf_rev": null,
-    "f1": 0.5
-   },
-   {
-    "type": "VLMC",
-    "coarse": false,
-    "pal": "Vascular",
-    "ru": "Endothelial",
-    "q": null,
-    "r": 0.9382,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": 0.0081,
-    "f1": null
+    "f1": 0.5,
+    "f1_merged": null
    },
    {
     "type": "SMC",
@@ -759,13 +694,14 @@
     "pal": "Vascular",
     "ru": "Endothelial",
     "q": null,
-    "r": 0.9914,
+    "r": 0.9943,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": 0.0071,
-    "f1": null
+    "f1": null,
+    "f1_merged": null
    },
    {
     "type": "Endothelial",
@@ -773,13 +709,14 @@
     "pal": "Vascular",
     "ru": "SMC",
     "q": 0.9958,
-    "r": 0.9971,
+    "r": 0.997,
     "conf": 0.0071,
     "conf_lo": 0.0,
     "conf_hi": 0.0201,
     "conf_studies": 6,
     "conf_rev": null,
-    "f1": 0.9806
+    "f1": 0.9806,
+    "f1_merged": null
    },
    {
     "type": "Macrophage",
@@ -787,13 +724,14 @@
     "pal": "CNS macrophage",
     "ru": "Microglia",
     "q": 0.4014,
-    "r": 0.3803,
+    "r": 0.3717,
     "conf": 0.8453,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 2,
     "conf_rev": 0.3654,
-    "f1": 0.0491
+    "f1": 0.0491,
+    "f1_merged": 0.9871
    },
    {
     "type": "Microglia",
@@ -801,13 +739,14 @@
     "pal": "CNS macrophage",
     "ru": "Macrophage",
     "q": 0.993,
-    "r": 0.7323,
+    "r": 0.7286,
     "conf": 0.3654,
     "conf_lo": 0.0157,
     "conf_hi": 0.7151,
     "conf_studies": 6,
     "conf_rev": 0.8453,
-    "f1": 0.676
+    "f1": 0.676,
+    "f1_merged": 0.9871
    },
    {
     "type": "Astrocyte",
@@ -815,13 +754,14 @@
     "pal": "Astrocyte",
     "ru": "OPC",
     "q": 0.9822,
-    "r": 0.9893,
+    "r": 0.9889,
     "conf": 0.0,
     "conf_lo": 0.0,
     "conf_hi": 0.0,
     "conf_studies": 6,
     "conf_rev": 0.0017,
-    "f1": 0.9296
+    "f1": 0.9296,
+    "f1_merged": 0.8218
    },
    {
     "type": "Oligodendrocyte",
@@ -829,13 +769,14 @@
     "pal": "Oligodendrocyte",
     "ru": "OPC",
     "q": 0.9919,
-    "r": 0.9822,
+    "r": 0.9871,
     "conf": 0.0,
     "conf_lo": 0.0,
     "conf_hi": 0.0,
     "conf_studies": 6,
     "conf_rev": 0.1959,
-    "f1": 0.945
+    "f1": 0.945,
+    "f1_merged": 0.945
    },
    {
     "type": "OPC",
@@ -843,13 +784,14 @@
     "pal": "OPC",
     "ru": "Astrocyte",
     "q": 0.9406,
-    "r": 0.9634,
+    "r": 0.9669,
     "conf": 0.0017,
     "conf_lo": 0.0,
     "conf_hi": 0.0049,
     "conf_studies": 6,
     "conf_rev": 0.0,
-    "f1": 0.6031
+    "f1": 0.6031,
+    "f1_merged": 0.8218
    },
    {
     "type": "Neural stem cell",
@@ -857,27 +799,14 @@
     "pal": "Neural stem cell",
     "ru": "Neuron",
     "q": 0.8993,
-    "r": 0.8814,
+    "r": 0.906,
     "conf": null,
     "conf_lo": null,
     "conf_hi": null,
     "conf_studies": 0,
     "conf_rev": null,
-    "f1": 0.5299
-   },
-   {
-    "type": "Neuron",
-    "coarse": true,
-    "pal": "Neuron",
-    "ru": "Cajal-Retzius cell",
-    "q": 0.8399,
-    "r": 0.8646,
-    "conf": null,
-    "conf_lo": null,
-    "conf_hi": null,
-    "conf_studies": 0,
-    "conf_rev": null,
-    "f1": null
+    "f1": 0.5299,
+    "f1_merged": null
    }
   ]
  }

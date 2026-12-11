@@ -28,8 +28,12 @@ RUNS = {  # variant -> (organism, one-vs-best csv)
     "human": ("human", f"{MN}/human/main/results/harmonized_cell_type_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv"),
     "human_with_ref": ("human", f"{MN}/human/main/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv"),
     "mouse": ("mouse", f"{MN}/mouse/results/harmonized_cell_type_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv"),
-    "mouse_with_ref": ("mouse", f"{MN}/mouse/results/harmonized_cell_type_with_ref_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv"),
+    "mouse_with_ref": ("mouse", f"{MN}/mouse/results/harmonized_cell_type_with_ref_mapped_one_vs_best/output/metaneighbor_aurocs_one_vs_best.csv"),
 }
+# Rachel, 2026-12-11: with-reference runs now use reference cells mapped to our taxonomy (metaneighbor-analysis
+# bin/make_ref_label_map.py, build_input.py --ref_label_map); unmapped reference cells (mouse Meis2, L4 RSP-ACA;
+# human "glutamatergic neuron" IT) are dropped. Human rebuilt in place (input first built 2026-12-11); mouse in a
+# new *_with_ref_mapped folder (the Sept 2026 with_ref input backs a published supplement).
 # author labels the harmonization left coarse or unresolved; family assigned by name, flagged coarse
 COARSE = {"GABAergic": "GABAergic interneuron", "Glutamatergic": "glutamatergic neuron", "Neuron": "neuron",
           "Vascular": "brain vascular cell", "Immune": "immune", "unknown": "unknown"}
@@ -162,8 +166,8 @@ def main():
     for p in (f"{ASSETS}/rename_cells_homo_sapiens.tsv", f"{ASSETS}/rename_cells_mus_musculus.tsv", TYPEMAP_HS, CMAP_MM):
         inputs[p] = sha(p)
     man = dict(created=dt.datetime.now().astimezone().isoformat(), script=dict(path=os.path.abspath(__file__),
-               sha256=sha(os.path.abspath(__file__))), data_version="metaneighbor inputs built 2026-09-16 (mouse), "
-               "2026-09-21 (mouse with_ref), 2026-09-23 (human); one-vs-best run 2026-12-11",
+               sha256=sha(os.path.abspath(__file__))), data_version="metaneighbor inputs built 2026-09-16 (mouse), 2026-09-23 (human); "
+               "with_ref inputs rebuilt 2026-12-11 with taxonomy-mapped references; one-vs-best run 2026-12-11",
                inputs=inputs, outputs={f"{HERE}/{k}": sha(f"{HERE}/{k}") for k in out})
     json.dump(man, open(f"{HERE}/manifest.json", "w"), indent=1)
     print(types.to_string())
