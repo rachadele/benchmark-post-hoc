@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
+"""2026-12-13 (Rachel: "you can relax the study rule", task fig_relax_studies): the highlight no longer needs the
+pair above the floor in 2 or more studies. A row is highlighted when its mean confusion s is above the floor and merging
+lowers no member's F1 (a member without F1, i.e. without author labels, cannot be checked and counts as not lowered).
+
+Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
 git keeps the history).
 
 2026-12-11 (Rachel: "also f1 first, second, merged"): the F1 first, F1 second and F1 merged text columns right of
@@ -68,10 +72,10 @@ FAMPAL, FAMSHORT, FALLBACK, FLOOR, LINE, short = nff.FAMPAL, nff.FAMSHORT, nff.F
 # Now 10 in wide (3000 px at 300 dpi), ~0.4 in per row, text 14/16/18 pt, larger markers (task fig_confusion_bigger2).
 T, A, L = 14, 16, 18  # text; axis titles, family names, legend; panel letters (pt at the saved size, dpi 300)
 S_DOT, S_BAR, LW_BAR, S_FLOOR, LW_CI = 160, 350, 3.5, 50, 2.5  # scatter sizes (pt^2) and line widths
-# Same day (manuscript-server for Rachel): rows the rule merges (pooled confusion above the floor in >= 2 studies,
-# above_floor_2plus, and merged F1 >= every member's F1) get a light grey band across all panels and a bold label.
+# Rows the rule merges (pooled confusion s above the floor, no study minimum since 2026-12-13, and merged F1 >=
+# every member's F1) get a light grey band across all panels and a bold label.
 HL = "#E4E4E4"
-HL_LAB = "Merged by the rule (above the floor in 2 or more studies, no F1 lost)"
+HL_LAB = "Merged by the rule (above the noise floor, no F1 lost)"
 fs.TXT, fs.AX, fs.LET = T, A, L  # check_layout floors and panel letter size
 plt.rcParams.update({"font.size": T, "xtick.labelsize": T, "ytick.labelsize": T, "axes.labelsize": A,
                      "legend.fontsize": A, "legend.title_fontsize": A, "axes.linewidth": 1.0})
@@ -127,7 +131,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     show = pd.concat([show[show.family_A == f].sort_values(["f1_lower", "f1_merged"], ascending=False)
                       for f in famorder[::-1]]).reset_index(drop=True)
     show["four"] = False
-    show["merged_by_rule"] = show.above_floor_2plus & (show.f1_merged >= show[["f1_A", "f1_B"]].max(axis=1))
+    show["merged_by_rule"] = (show.s > X99) & (show.f1_merged >= show[["f1_A", "f1_B"]].max(axis=1))
     sp = support(counts, show)
     pairs = show[~show.four]
     types = []
@@ -321,7 +325,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
 
 **What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only. Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
 
-**How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). The x axis of A is linear below 1% and logarithmic above. A grey band and bold label mark the rows the rule merges (pooled confusion above the floor, above it in two or more studies, and no member's F1 lower if merged): {', '.join(rowlabel(r) for r in show[show.merged_by_rule].itertuples())}. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
+**How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). The x axis of A is linear below 1% and logarithmic above. A grey band and bold label mark the rows the rule merges (confusion above the floor and no member's F1 lower if merged; a type without F1, having no author labels, cannot be checked and counts as not lowered): {', '.join(rowlabel(r) for r in show[show.merged_by_rule].itertuples())}. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
 
 **What it shows.** {words[npass].capitalize() if npass <= 10 else npass} candidate pairs met the merge rule; pooling them would give {nde} DE types (today 18): {"; ".join(" + ".join(short(t) for t in g) for g in groups) or "none"}. In C, DE reproducibility was low for every type of the pairs (ρ {cr[['a', 'b']].min().min():.2f} to {cr[['a', 'b']].max().max():.2f}); the merged type differed from the more reproducible of its two types by {gain.min():+.2f} to {gain.max():+.2f}. {' and '.join(nodata)} have no value in C (fewer than ten donors with ten or more cells in two cohorts). In D, {words[len(both)] if len(both) <= 10 else len(both)} pairs had published tables for both types; the merged DE differed from the better type by {dgain.min():+.2f} to {dgain.max():+.2f} ({"higher for " + ", ".join(better) if better else "never higher"}). {", ".join(one)} have a published table for one type only and no bar; {", ".join(none)} have none and are blank.
 

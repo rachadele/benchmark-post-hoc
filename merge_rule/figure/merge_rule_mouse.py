@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""2026-12-13 (Rachel: "it's not in the figure", task fig_mouse_allpairs): the filter
+"""2026-12-13 (Rachel: "you can relax the study rule", task fig_relax_studies): the highlight no longer needs the
+pair above the floor in 2 or more studies. A row is highlighted when its mean confusion s is above the floor and merging
+lowers no member's F1 (a member without F1, i.e. without author labels, cannot be checked and counts as not lowered).
+
+2026-12-13 (Rachel: "it's not in the figure", task fig_mouse_allpairs): the filter
 `cand.testable & (cand.human_match | (cand.s >= 0.5 * X))` is gone. `testable` required author cells in 2 or more
 studies, so it kept only Endo-PC, Endo-SMC, Endo-VLMC and Micro-Macro. Panel A now shows every same-family pair whose
 confusion is defined (author cells of at least one of the two types in at least one study; 40 pairs). Pairs at 0% in
@@ -70,10 +74,10 @@ from matplotlib.lines import Line2D  # noqa: E402
 # Now 7.5 in wide (2250 px at 300 dpi), 0.5 in per row, text 14/16/18 pt, larger markers (task fig_confusion_bigger2).
 T, A, L = 14, 16, 18  # text; axis titles, family names, legend; panel letters (pt at the saved size, dpi 300)
 S_DOT, S_BAR, LW_BAR, S_FLOOR, LW_CI = 160, 350, 3.5, 50, 2.5  # scatter sizes (pt^2) and line widths
-# Same day (manuscript-server for Rachel): rows the rule merges (above the floor, in >= 2 studies, and merged F1 >= every
-# member's F1) get a light grey band across both panels and a bold label.
+# Rows the rule merges (s above the floor, no study minimum since 2026-12-13, and merged F1 >= every
+# member's F1 that exists) get a light grey band across both panels and a bold label.
 HL = "#E4E4E4"
-HL_LAB = "Merged by the rule (above the floor in\n2 or more studies, no F1 lost)"
+HL_LAB = "Merged by the rule (above the\nnoise floor, no F1 lost)"
 fs.TXT, fs.AX, fs.LET = T, A, L  # check_layout floors and panel letter size
 plt.rcParams.update({"font.size": T, "xtick.labelsize": T, "ytick.labelsize": T, "axes.labelsize": A,
                      "legend.fontsize": A, "legend.title_fontsize": A, "axes.linewidth": 1.0})
@@ -178,7 +182,7 @@ def main():
     allp = cand[(cand.kind == "same family") & cand.s.notna()]
     assert (allp.family_A == allp.family_B).all() and (allp.studies_with_data >= 1).all()
     allp = allp.assign(f1_lower=allp[["f1_A", "f1_B"]].min(axis=1))  # NaN F1 skipped
-    allp["merged_by_rule"] = (allp.above_floor & (allp.studies_above_floor >= 2)
+    allp["merged_by_rule"] = ((allp.s > X)
                               & (allp.f1_merged >= allp[["f1_A", "f1_B"]].max(axis=1)))
     sp = support(counts, allp)
     sp.to_csv(SUP, sep="\t", index=False)
@@ -307,7 +311,7 @@ def main():
 
     words = "zero one two three four five six seven eight nine ten".split()
     up = show[show.merged_by_rule].sort_values("s", ascending=False)
-    one = show[(show.s > X) & (show.studies_above_floor < 2)].sort_values("s", ascending=False)
+    one = show[(show.s > X) & ~show.merged_by_rule].sort_values("s", ascending=False)
     one_txt = ", ".join(f"{short(r.A)} – {short(r.B)} ({100 * r.s:.0f}%, {r.studies_with_data} "
                         f"{'study' if r.studies_with_data == 1 else 'studies'})" for r in one.itertuples())
     hip = show[show.family_A == "glutamatergic neuron"]
@@ -322,9 +326,9 @@ def main():
 
 **What it is.** Panel A shows, for every pair of mouse subclasses in the same pipeline family whose confusion is defined (author cells of at least one of the two types in at least one study; {len(allp)} pairs), the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type; no dot where the type has no F1) and if merged (black bar). The {len(zero)} pairs at 0% confusion in every study are not drawn as rows; each family has one grey italic line for them ({zl}). GABAergic interneuron pairs are absent because no mouse study gives subclass-level author labels for GABAergic types.
 
-**How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; the x axis of A is linear below 1% and logarithmic above; the grey number right of A (Studies) is the number of studies with author cells for the pair; a grey band and bold label mark the rows the rule merges (above the floor in two or more studies, no member's F1 lower if merged): {', '.join(f'{short(r.A)} – {short(r.B)}' for r in show[show.merged_by_rule].itertuples())}.
+**How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; the x axis of A is linear below 1% and logarithmic above; the grey number right of A (Studies) is the number of studies with author cells for the pair; a grey band and bold label mark the rows the rule merges (above the floor and no member's F1 lower if merged; a type without F1, having no author labels, cannot be checked and counts as not lowered): {', '.join(f'{short(r.A)} – {short(r.B)}' for r in show[show.merged_by_rule].itertuples())}.
 
-**What it shows.** {words[len(up)].capitalize()} {"pair" if len(up) == 1 else "pairs"} met the merge rule: {desc}. Other pairs above the floor on average are above it in only one study (shown: confusion, studies with author cells) and so cannot meet the rule: {one_txt}. All glutamatergic pairs above 0% come from {", ".join(hip_st)}. SMC – VLMC has no author cells of either type and is not shown; Endo – VLMC and Endo – SMC depend on the Endo direction only.
+**What it shows.** {words[len(up)].capitalize()} {"pair" if len(up) == 1 else "pairs"} met the merge rule: {desc}. Other pairs above the floor lose a member's F1 if merged (shown: confusion, studies with author cells): {one_txt}. All glutamatergic pairs above 0% come from {", ".join(hip_st)}. SMC – VLMC has no author cells of either type and is not shown; Endo – VLMC and Endo – SMC depend on the Endo direction only.
 
 Source: `merge_rule_mouse.py`; data in `../../merge_rule_mouse`: `candidates.tsv`, `pairs_all.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `threshold.tsv` (row values in `f1_by_pair_ordered.tsv`); per-pair support (not drawn): `merge_rule_mouse_support.tsv` (from `counts_mouse_scvi_rf_500.tsv.gz`, reference whole_cortex). Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
 """
