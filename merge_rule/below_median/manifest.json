@@ -1,0 +1,341 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/below_median/below_median_merge.py",
+ "script_sha256": "74b12046c0ee2141a686763dba2b9da91fb70739d693b0dca832c1712f5fd8bb",
+ "data_version": "census 2024-07-01; whole_cortex reference; scvi_rf; ref_500; cutoff 0; relabel_2026-11-20 scoring; Cell Ontology via OLS4 (cached responses)",
+ "started": "2026-12-13T10:08:42-07:00",
+ "finished": "2026-12-13T10:09:12-07:00",
+ "n_boot": 2000,
+ "seed": 1,
+ "ols_requests_this_run": 0,
+ "checks": [
+  {
+   "organism": "human",
+   "type": "Pericyte",
+   "metric": "f1",
+   "now": 0.4673,
+   "f1_cutoff": 0.4673,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Pericyte",
+   "metric": "precision",
+   "now": 1.0,
+   "f1_cutoff": 1.0,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Pericyte",
+   "metric": "recall",
+   "now": 0.4475,
+   "f1_cutoff": 0.4475,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SMC",
+   "metric": "f1",
+   "now": 0.6065,
+   "f1_cutoff": 0.6065,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SMC",
+   "metric": "precision",
+   "now": 1.0,
+   "f1_cutoff": 1.0,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SMC",
+   "metric": "recall",
+   "now": 0.6042,
+   "f1_cutoff": 0.6042,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Endothelial",
+   "metric": "f1",
+   "now": 0.6574,
+   "f1_cutoff": 0.6574,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Endothelial",
+   "metric": "precision",
+   "now": 0.9985,
+   "f1_cutoff": 0.9985,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Endothelial",
+   "metric": "recall",
+   "now": 0.6332,
+   "f1_cutoff": 0.6332,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "L6b",
+   "metric": "f1",
+   "now": 0.6999,
+   "f1_cutoff": 0.6999,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "L6b",
+   "metric": "precision",
+   "now": 0.9615,
+   "f1_cutoff": 0.9615,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "L6b",
+   "metric": "recall",
+   "now": 0.6887,
+   "f1_cutoff": 0.6887,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Microglia",
+   "metric": "f1",
+   "now": 0.7394,
+   "f1_cutoff": 0.7394,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Microglia",
+   "metric": "precision",
+   "now": 0.9654,
+   "f1_cutoff": 0.9654,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "Microglia",
+   "metric": "recall",
+   "now": 0.6891,
+   "f1_cutoff": 0.6891,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "PVALB",
+   "metric": "f1",
+   "now": 0.7422,
+   "f1_cutoff": 0.7422,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "PVALB",
+   "metric": "precision",
+   "now": 0.9725,
+   "f1_cutoff": 0.9725,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "PVALB",
+   "metric": "recall",
+   "now": 0.7227,
+   "f1_cutoff": 0.7227,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SNCG",
+   "metric": "f1",
+   "now": 0.7826,
+   "f1_cutoff": 0.7826,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SNCG",
+   "metric": "precision",
+   "now": 0.8707,
+   "f1_cutoff": 0.8707,
+   "match": true
+  },
+  {
+   "organism": "human",
+   "type": "SNCG",
+   "metric": "recall",
+   "now": 0.8133,
+   "f1_cutoff": 0.8133,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Macrophage",
+   "metric": "f1",
+   "now": 0.0491,
+   "f1_cutoff": 0.0491,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Macrophage",
+   "metric": "precision",
+   "now": 0.0512,
+   "f1_cutoff": 0.0512,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Macrophage",
+   "metric": "recall",
+   "now": 0.072,
+   "f1_cutoff": 0.072,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Cajal-Retzius cell",
+   "metric": "f1",
+   "now": 0.1936,
+   "f1_cutoff": 0.1936,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Cajal-Retzius cell",
+   "metric": "precision",
+   "now": 0.1538,
+   "f1_cutoff": 0.1538,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Cajal-Retzius cell",
+   "metric": "recall",
+   "now": 0.2692,
+   "f1_cutoff": 0.2692,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Pericyte",
+   "metric": "f1",
+   "now": 0.5,
+   "f1_cutoff": 0.5,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Pericyte",
+   "metric": "precision",
+   "now": 1.0,
+   "f1_cutoff": 1.0,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Pericyte",
+   "metric": "recall",
+   "now": 0.4444,
+   "f1_cutoff": 0.4444,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Neural stem cell",
+   "metric": "f1",
+   "now": 0.5299,
+   "f1_cutoff": 0.5299,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Neural stem cell",
+   "metric": "precision",
+   "now": 0.4757,
+   "f1_cutoff": 0.4757,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "Neural stem cell",
+   "metric": "recall",
+   "now": 0.7354,
+   "f1_cutoff": 0.7354,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "OPC",
+   "metric": "f1",
+   "now": 0.6031,
+   "f1_cutoff": 0.6031,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "OPC",
+   "metric": "precision",
+   "now": 1.0,
+   "f1_cutoff": 1.0,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "OPC",
+   "metric": "recall",
+   "now": 0.5311,
+   "f1_cutoff": 0.5311,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "CA1-ProS",
+   "metric": "f1",
+   "now": 0.6789,
+   "f1_cutoff": 0.6789,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "CA1-ProS",
+   "metric": "precision",
+   "now": 1.0,
+   "f1_cutoff": 1.0,
+   "match": true
+  },
+  {
+   "organism": "mouse",
+   "type": "CA1-ProS",
+   "metric": "recall",
+   "now": 0.5179,
+   "f1_cutoff": 0.5179,
+   "match": true
+  }
+ ],
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/counts_scvi_rf_500.tsv.gz": "1359ca8ca63528a4d7fabc9506772d84541542609416ebe5ec52f6d3f1136f4c",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_homo_sapiens.tsv": "ec27173886d2d3fc3bc95e6f5d26cc95b3e54fc91015047dee424bc6ed67a154",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_family/type_family.tsv": "06f36d8914ac10980a90a32acaa472e6114d968afd30aa8c4794b5656d725521",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/rename_cells_mus_musculus.tsv": "ed17d8738290f43b1d71287d6e82621724b6235a44e315e28a89fd41e61719f6",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/f1_cutoff_steps.tsv": "0bad4c15cc75ddb337d531c992a17051b965a19a99ecf7b0a3da2de8344378b5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/merge_rule.py": "d8518773a72cfb66949d4f58f901aa8b884d46ab5c0c3ceb4d7336e225257e20",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_cutoff/f1_cutoff_merge.py": "376913adca6975eb335265f1765c4c0ec2582669bbe9d64fa9e053c7d199b3ea"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/below_median/below_median_types.tsv": "d9e700be55aacb7316813178909c835d54a4a4c5a52ae87846bc63c9c52cdee5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/below_median/below_median_steps.tsv": "ac7cac2de5431284aa2705a216781c0f0cfb5b4a01fe079c6fef761b423e7670",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/below_median/medians.tsv": "ec78813abac1e0336778d184b240596bb57d0abf27add74f9ff5341bec74ff72",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/below_median/ols_cache.json": "1b0a3839bab43d569755de8a9721e2f0553d4278ebe6c13022999198dbd9ce5a"
+ }
+}

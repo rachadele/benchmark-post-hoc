@@ -1,0 +1,7 @@
+organism	metric	median	p25	n_types
+human	f1	0.8841	0.7422	21
+human	precision	0.9752	0.9654	21
+human	recall	0.8848	0.7227	21
+mouse	f1	0.6775	0.5224	12
+mouse	precision	0.9755	0.5748	12
+mouse	recall	0.6775	0.4995	12
