@@ -59,6 +59,12 @@ import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
+# 2026-12-13 (Rachel: "make the fonts and dots bigger, they are really hard to see"): sizes as merge_rule_metaneighbor
+T, A, L = 12, 14, 16  # text; axis titles, family names, legend; panel letters (pt at the saved size, dpi 300)
+fs.TXT, fs.AX, fs.LET = T, A, L  # check_layout floors and panel letter size
+plt.rcParams.update({"font.size": T, "xtick.labelsize": T, "ytick.labelsize": T, "axes.labelsize": A,
+                     "legend.fontsize": A, "legend.title_fontsize": A, "axes.linewidth": 1.0})
+
 OUT = f"{HERE}/merge_rule_mouse.png"
 CAP = f"{HERE}/merge_rule_mouse.md"
 SUP = f"{HERE}/merge_rule_mouse_support.tsv"
@@ -119,11 +125,11 @@ def label_blocks(fig, ax, tr, blocks, x_strip=0.012, w_strip=0.018):
     for name, lo, hi in blocks:
         ylo, yhi = tr.transform((0, lo - 0.42))[1], tr.transform((0, hi + 0.42))[1]
         t = fig.text(x_strip + w_strip + 0.006, (lo + hi) / 2, name, transform=tr, rotation=90, ha="left",
-                     va="center", color="#333333")
+                     va="center", color="#333333", fontsize=A)
         bb = t.get_window_extent(r)
         if bb.height > (yhi - ylo) or any(bb.overlaps(k) for k in ticks):
             t.remove()
-            t = fig.text(x_strip, lo - 0.5, name, transform=tr, ha="left", va="top", color="#333333")
+            t = fig.text(x_strip, lo - 0.5, name, transform=tr, ha="left", va="top", color="#333333", fontsize=A)
             bb = t.get_window_extent(r)
         assert not any(bb.overlaps(k) for k in ticks), f"family label {name} overlaps a tick label"
         assert not any(bb.overlaps(p) for p in placed), f"family label {name} overlaps another family label"
@@ -170,9 +176,9 @@ def main():
         cs = [tcol[t][0] for t in types if t in set(show[show.family_A == l][["A", "B"]].values.ravel())]
         assert len(cs) == len(set(cs)), f"repeated colour within {l}"
 
-    W = fs.FULL_W * 1.1
-    fig = plt.figure(figsize=(W, fs.FULL_W * 1.05))
-    gsp = fig.add_gridspec(1, 2, width_ratios=[1.35, 1], left=0.23, right=0.97, bottom=0.31, top=0.92, wspace=0.12)
+    W = fs.FULL_W * 1.35
+    fig = plt.figure(figsize=(W, fs.FULL_W * 1.3))
+    gsp = fig.add_gridspec(1, 2, width_ratios=[1.35, 1], left=0.23, right=0.97, bottom=0.27, top=0.92, wspace=0.12)
     ax, bx = (fig.add_subplot(gsp[i]) for i in range(2))
     rng = np.random.default_rng(0)
     y0 = -1.8
@@ -180,28 +186,28 @@ def main():
     ax.boxplot([v], positions=[y0], vert=False, widths=0.9, showfliers=False, medianprops=dict(color="black"),
                boxprops=dict(color="#555555"), whiskerprops=dict(color="#555555"), capprops=dict(color="#555555"))
     jit = rng.uniform(-0.35, 0.35, len(v))
-    ax.scatter(v, y0 + jit, s=9, c=FLOOR, alpha=0.7, lw=0, zorder=3)
+    ax.scatter(v, y0 + jit, s=30, c=FLOOR, alpha=0.55, lw=0, zorder=3)
     # label the two highest floor pairs on their dots
     for (va, dy), r in zip((("top", -4), ("bottom", 4)), t3.head(2).itertuples()):
         i = ad.index[(ad.A == r.A) & (ad.B == r.B)].item()
-        ax.scatter(100 * r.s, y0 + jit[i], s=14, c="black", lw=0, zorder=4)
+        ax.scatter(100 * r.s, y0 + jit[i], s=45, c="black", lw=0, zorder=4)
         ax.annotate(f"{short(r.A)}–{short(r.B)}", (100 * r.s, y0 + jit[i]), xytext=(4, dy), textcoords="offset points",
                     ha="left", va=va, zorder=5, bbox=dict(facecolor="white", edgecolor="none", pad=0.5))
 
     for k, r in enumerate(show.itertuples()):
         col = lin_color(r.family_A)
-        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=1.6)
-        ax.scatter(100 * r.s, k, s=30, color=col, zorder=4, marker="o", edgecolor="white", lw=0.4)
+        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=2.2)
+        ax.scatter(100 * r.s, k, s=90, color=col, zorder=4, marker="o", edgecolor="white", lw=0.8)
     tr = mtransforms.blended_transform_factory(fig.transFigure, ax.transData)
     for l in fams:
         ks = show.index[show.family_A == l]
         fig.add_artist(Rectangle((0.012, ks.min() - 0.42), 0.018, ks.max() - ks.min() + 0.84, transform=tr,
                                  color=lin_color(l), lw=0, clip_on=False))
-    ax.axvline(100 * X, color=LINE, lw=1.2, ls="--", zorder=1)
-    ax.annotate(f"Noise floor {100 * X:.1f}%", (100 * X, len(show) - 0.6), xytext=(-3, 0),
+    ax.axvline(100 * X, color=LINE, lw=1.5, ls="--", zorder=1)
+    ax.annotate(f"Noise floor {100 * X:.1f}%", (100 * X, len(show) - 0.6), xytext=(-6, 0),
                 textcoords="offset points", color=LINE, va="bottom", ha="right")
     ax.set_xscale("symlog", linthresh=1)
-    ax.set_xlim(-0.2, 100)
+    ax.set_xlim(-0.35, 130)
     ax.set_xticks([0, 1, 3, 10, 30, 100], ["0", "1", "3", "10", "30", "100"])
     ax.set_yticks(list(range(len(show))) + [y0], [f"{short(r.A)} – {short(r.B)}" for r in show.itertuples()]
                   + [f"Pairs that should\nbe distinct ({len(ad)})"])
@@ -210,23 +216,23 @@ def main():
 
     for k, r in enumerate(show.itertuples()):
         fs_ = [(t, f) for t, f in ((r.A, r.f1_A), (r.B, r.f1_B)) if pd.notna(f)]
-        bx.plot([f for _, f in fs_] + [r.f1_merged], [k] * (len(fs_) + 1), color="#BDBDBD", lw=1, zorder=1)
+        bx.plot([f for _, f in fs_] + [r.f1_merged], [k] * (len(fs_) + 1), color="#BDBDBD", lw=1.5, zorder=1)
         for t, f in fs_:
-            bx.scatter(f, k, s=26, facecolor=tcol[t][0], edgecolor="#333333", lw=0.6, zorder=2)
-        bx.scatter(r.f1_merged, k, s=40, color="black", marker="|", zorder=3, lw=2)
+            bx.scatter(f, k, s=90, facecolor=tcol[t][0], edgecolor="#333333", lw=0.8, zorder=2)
+        bx.scatter(r.f1_merged, k, s=220, color="black", marker="|", zorder=3, lw=3.2)
     bx.set_ylim(ax.get_ylim())
     bx.set_yticks([])
     bx.spines["left"].set_visible(False)
     bx.set_xlim(-0.02, 1.02)
     bx.set_xticks([0, 0.25, 0.5, 0.75, 1.0], ["0", "0.25", "0.5", "0.75", "1"])
     bx.set_xlabel("Deployed F1")
-    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
-          Line2D([], [], color="#555555", marker="o", ls="", ms=5),
-          Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
+    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=6),
+          Line2D([], [], color="#555555", marker="o", ls="", ms=9.5),
+          Line2D([], [], color="black", marker="|", ls="", ms=15, mew=3.2)]
     labs = ["Pair that should be distinct", "Candidate pair (colour: family)", "F1 if merged"]
     fig.legend(h, labs, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.11), handletextpad=0.4,
                columnspacing=1.0)
-    ht = [Line2D([], [], marker="o", ls="", ms=5.5, mfc=tcol[t][0], mec="#333333", mew=0.6) for t in types]
+    ht = [Line2D([], [], marker="o", ls="", ms=9.5, mfc=tcol[t][0], mec="#333333", mew=0.8) for t in types]
     fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=6, bbox_to_anchor=(0.5, 0.0),
                handletextpad=0.2, columnspacing=0.8, title="F1 of each type (B), coloured by cell type")
     H = fig.get_size_inches()[1]
@@ -234,7 +240,7 @@ def main():
                                 show.index[show.family_A == l].max()) for l in fams])
     fs.letter(fig, 0.05, H - 0.05, "A")
     fs.letter(fig, W * (bx.get_position().x0 + 0.005), H - 0.05, "B")
-    fs.save(fig, OUT, qa_json=f"{HERE}/merge_rule_mouse_qa.json")
+    fs.save(fig, OUT, qa_json=f"{HERE}/merge_rule_mouse_qa.json", dpi=300)
 
     words = "zero one two three four five six seven eight nine ten".split()
     up = show[show.above_floor].sort_values("s", ascending=False)

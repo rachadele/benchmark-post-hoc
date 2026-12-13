@@ -64,6 +64,12 @@ _spec.loader.exec_module(nff)
 fs, plt, Line2D = nff.fs, nff.plt, nff.Line2D
 FAMPAL, FAMSHORT, FALLBACK, FLOOR, LINE, short = nff.FAMPAL, nff.FAMSHORT, nff.FALLBACK, nff.FLOOR, nff.LINE, nff.short
 
+# 2026-12-13 (Rachel: "make the fonts and dots bigger, they are really hard to see"): sizes as merge_rule_metaneighbor
+T, A, L = 12, 14, 16  # text; axis titles, family names, legend; panel letters (pt at the saved size, dpi 300)
+fs.TXT, fs.AX, fs.LET = T, A, L  # check_layout floors and panel letter size
+plt.rcParams.update({"font.size": T, "xtick.labelsize": T, "ytick.labelsize": T, "axes.labelsize": A,
+                     "legend.fontsize": A, "legend.title_fontsize": A, "axes.linewidth": 1.0})
+
 
 def sha(p):
     return hashlib.sha256(open(p, "rb").read()).hexdigest()
@@ -92,11 +98,11 @@ def label_blocks(fig, ax, tr, blocks, x_strip=0.012, w_strip=0.018):
     for name, lo, hi in blocks:
         ylo, yhi = tr.transform((0, lo - 0.42))[1], tr.transform((0, hi + 0.42))[1]
         t = fig.text(x_strip + w_strip + 0.006, (lo + hi) / 2, name, transform=tr, rotation=90, ha="left",
-                     va="center", color="#333333")
+                     va="center", color="#333333", fontsize=A)
         bb = t.get_window_extent(r)
         if bb.height > (yhi - ylo) or any(bb.overlaps(k) for k in ticks):
             t.remove()
-            t = fig.text(x_strip, lo - 0.5, name, transform=tr, ha="left", va="top", color="#333333")
+            t = fig.text(x_strip, lo - 0.5, name, transform=tr, ha="left", va="top", color="#333333", fontsize=A)
             bb = t.get_window_extent(r)
         assert not any(bb.overlaps(k) for k in ticks), f"family label {name} overlaps a tick label"
         assert not any(bb.overlaps(p) for p in placed), f"family label {name} overlaps another family label"
@@ -134,9 +140,9 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     def rowlabel(r):
         return f"{short(r.A)} – {short(r.B)}"
 
-    W = fs.FULL_W * 1.55
-    fig = plt.figure(figsize=(W, fs.FULL_W * (0.62 + 0.04 * len(show))))
-    gsp = fig.add_gridspec(1, 4, width_ratios=[1.35, 1, 1, 1.3], left=0.18, right=0.95, bottom=0.25, top=0.96,
+    W = fs.FULL_W * 1.95
+    fig = plt.figure(figsize=(W, fs.FULL_W * (0.85 + 0.055 * len(show))))
+    gsp = fig.add_gridspec(1, 4, width_ratios=[1.35, 1, 1, 1.3], left=0.18, right=0.95, bottom=0.2, top=0.96,
                            wspace=0.45)
     ax, bx, cx, dx = (fig.add_subplot(gsp[i]) for i in range(4))
     rng = np.random.default_rng(0)
@@ -145,30 +151,30 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     ax.boxplot([v], positions=[y0], vert=False, widths=0.9, showfliers=False, medianprops=dict(color="black"),
                boxprops=dict(color="#555555"), whiskerprops=dict(color="#555555"), capprops=dict(color="#555555"))
     jit = pd.Series(rng.uniform(-0.35, 0.35, len(v)), index=ad.index)
-    ax.scatter(v, y0 + jit.values, s=9, c=FLOOR, alpha=0.7, lw=0, zorder=3)
+    ax.scatter(v, y0 + jit.values, s=30, c=FLOOR, alpha=0.55, lw=0, zorder=3)
     out_pairs = top5[top5.s >= X99].head(3)
     place = [("left", "top", -0.55, None), ("left", "bottom", 0.5, None), ("right", "top", -0.55, 100 * X99)]
     for (ha, va, dy, xl), r in zip(place, out_pairs.itertuples()):
         i = ad.index[(ad.A == r.A) & (ad.B == r.B)].item()
-        ax.scatter(100 * r.s, y0 + jit[i], s=14, c="black", lw=0, zorder=4)
+        ax.scatter(100 * r.s, y0 + jit[i], s=45, c="black", lw=0, zorder=4)
         ax.annotate(f"{short(r.A)}–{short(r.B)}", (100 * r.s if xl is None else xl, y0 + dy),
                     xytext=(-4 if xl is not None else -2, 0), textcoords="offset points", ha=ha, va=va, zorder=5)
     for k, r in enumerate(show.itertuples()):
         if r.four:  # no confusion value for the four-way row
             continue
         col = fs.color(FAMPAL[r.family_A], "family")
-        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=1.6)
-        ax.scatter(100 * r.s, k, s=30, color=col, zorder=4, marker="o", edgecolor="white", lw=0.4)
+        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=2.2)
+        ax.scatter(100 * r.s, k, s=90, color=col, zorder=4, marker="o", edgecolor="white", lw=0.8)
     tr = mtransforms.blended_transform_factory(fig.transFigure, ax.transData)
     for f in famorder:
         ks = show.index[show.family_A == f]
         fig.add_artist(Rectangle((0.012, ks.min() - 0.42), 0.014, ks.max() - ks.min() + 0.84, transform=tr,
                                  color=fs.color(FAMPAL[f], "family"), lw=0, clip_on=False))
-    ax.axvline(100 * X99, color=LINE, lw=1.2, ls="--", zorder=1)
-    ax.annotate(f"Noise floor {100 * X99:.1f}%", (100 * X99, len(show) - 0.3), xytext=(3, 0),
+    ax.axvline(100 * X99, color=LINE, lw=1.5, ls="--", zorder=1)
+    ax.annotate(f"Noise floor {100 * X99:.1f}%", (100 * X99, len(show) - 0.3), xytext=(5, 0),
                 textcoords="offset points", color=LINE, va="bottom", ha="left")
     ax.set_xscale("symlog", linthresh=1)
-    ax.set_xlim(-0.2, 100)
+    ax.set_xlim(-0.35, 130)
     ax.set_xticks([0, 1, 3, 10, 30, 100], ["0", "1", "3", "10", "30", "100"])
     ax.set_yticks(list(range(len(show))) + [y0], [rowlabel(r) for r in show.itertuples()]
                   + [f"Pairs that should\nbe distinct ({len(ad)})"])
@@ -180,12 +186,12 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         xs = [x for _, x in vals if pd.notna(x)] + ([merged] if pd.notna(merged) else [])
         if not xs:
             return
-        axis.plot([min(xs), max(xs)], [k, k], color="#BDBDBD", lw=1, zorder=1)
+        axis.plot([min(xs), max(xs)], [k, k], color="#BDBDBD", lw=1.5, zorder=1)
         for t, x in vals:
             if pd.notna(x):
-                axis.scatter(x, k, s=26, facecolor=tcol[t][0], edgecolor="#333333", lw=0.6, zorder=2)
+                axis.scatter(x, k, s=90, facecolor=tcol[t][0], edgecolor="#333333", lw=0.8, zorder=2)
         if pd.notna(merged):
-            axis.scatter(merged, k, s=40, color="black", marker="|", zorder=3, lw=2)
+            axis.scatter(merged, k, s=220, color="black", marker="|", zorder=3, lw=3.2)
 
     for k, r in enumerate(show.itertuples()):
         vals = [(r.A, r.f1_A), (r.B, r.f1_B)]
@@ -245,14 +251,14 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         a.set_yticks([])
         a.spines["left"].set_visible(False)
 
-    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
-         Line2D([], [], color="#555555", marker="o", ls="", ms=5),
-         Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
+    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=6),
+         Line2D([], [], color="#555555", marker="o", ls="", ms=9.5),
+         Line2D([], [], color="black", marker="|", ls="", ms=15, mew=3.2)]
     labs = ["Pair that should be distinct", "Candidate pair (colour: family)", "If merged (B, C, D)"]
     H = fig.get_size_inches()[1]
     fig.legend(h, labs, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.95 / H + 0.01), handletextpad=0.4,
                columnspacing=1.0)
-    ht = [Line2D([], [], marker="o", ls="", ms=5.5, mfc=tcol[t][0], mec="#333333", mew=0.6) for t in types]
+    ht = [Line2D([], [], marker="o", ls="", ms=9.5, mfc=tcol[t][0], mec="#333333", mew=0.8) for t in types]
     fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=9, bbox_to_anchor=(0.5, 0.0),
                handletextpad=0.2, columnspacing=0.8, title="Each type (B, C, D), coloured by cell type")
     label_blocks(fig, ax, tr, [(FAMSHORT[f], show.index[show.family_A == f].min(),
@@ -275,7 +281,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         assert not any(b.overlaps(o) for j, o in enumerate(sboxes) if j != i), f"{stexts[i].get_text()!r} overlaps {[stexts[j].get_text() for j, o in enumerate(sboxes) if j != i and b.overlaps(o)]}"
         assert not any(b.overlaps(o) for o in dright), f"{stexts[i].get_text()!r} overlaps panel D numbers"
     assert all(b.x1 <= fig.bbox.x1 for b in dright), "panel D numbers clipped"
-    fs.save(fig, out, qa_json=f"{V8}/merge_rule_human_qa.json")
+    fs.save(fig, out, qa_json=f"{V8}/merge_rule_human_qa.json", dpi=300)
 
     p = ptab.set_index(["floor_set", "statistic"]).value
     words = "zero one two three four five six seven eight nine ten".split()
