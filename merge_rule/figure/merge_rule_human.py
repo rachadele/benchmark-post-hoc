@@ -45,7 +45,7 @@ import os
 
 import matplotlib.transforms as mtransforms
 import numpy as np
-from matplotlib.patches import Rectangle
+from matplotlib.patches import Patch, Rectangle
 import pandas as pd
 
 V8 = os.path.dirname(os.path.abspath(__file__))  # merge_rule/figure: outputs
@@ -64,8 +64,14 @@ _spec.loader.exec_module(nff)
 fs, plt, Line2D = nff.fs, nff.plt, nff.Line2D
 FAMPAL, FAMSHORT, FALLBACK, FLOOR, LINE, short = nff.FAMPAL, nff.FAMSHORT, nff.FALLBACK, nff.FLOOR, nff.LINE, nff.short
 
-# 2026-12-13 (Rachel: "make the fonts and dots bigger, they are really hard to see"): sizes as merge_rule_metaneighbor
-T, A, L = 12, 14, 16  # text; axis titles, family names, legend; panel letters (pt at the saved size, dpi 300)
+# 2026-12-13 (Rachel: "doesn't look any bigger?"): the figure was 14 in wide, so 12 pt text was small on screen.
+# Now 10 in wide (3000 px at 300 dpi), ~0.4 in per row, text 14/16/18 pt, larger markers (task fig_confusion_bigger2).
+T, A, L = 14, 16, 18  # text; axis titles, family names, legend; panel letters (pt at the saved size, dpi 300)
+S_DOT, S_BAR, LW_BAR, S_FLOOR, LW_CI = 160, 350, 3.5, 50, 2.5  # scatter sizes (pt^2) and line widths
+# Same day (manuscript-server for Rachel): rows the rule merges (pooled confusion above the floor in >= 2 studies,
+# above_floor_2plus, and merged F1 >= every member's F1) get a light grey band across all panels and a bold label.
+HL = "#E4E4E4"
+HL_LAB = "Merged by the rule (above the floor in 2 or more studies, no F1 lost)"
 fs.TXT, fs.AX, fs.LET = T, A, L  # check_layout floors and panel letter size
 plt.rcParams.update({"font.size": T, "xtick.labelsize": T, "ytick.labelsize": T, "axes.labelsize": A,
                      "legend.fontsize": A, "legend.title_fontsize": A, "axes.linewidth": 1.0})
@@ -121,6 +127,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     show = pd.concat([show[show.family_A == f].sort_values(["f1_lower", "f1_merged"], ascending=False)
                       for f in famorder[::-1]]).reset_index(drop=True)
     show["four"] = False
+    show["merged_by_rule"] = show.above_floor_2plus & (show.f1_merged >= show[["f1_A", "f1_B"]].max(axis=1))
     sp = support(counts, show)
     pairs = show[~show.four]
     types = []
@@ -140,31 +147,33 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     def rowlabel(r):
         return f"{short(r.A)} – {short(r.B)}"
 
-    W = fs.FULL_W * 1.95
-    fig = plt.figure(figsize=(W, fs.FULL_W * (0.85 + 0.055 * len(show))))
-    gsp = fig.add_gridspec(1, 4, width_ratios=[1.35, 1, 1, 1.3], left=0.18, right=0.95, bottom=0.2, top=0.96,
-                           wspace=0.45)
+    W, ROW, BOT, TOP, LEFT, RIGHT = 10.0, 0.4, 3.5, 0.4, 2.3, 0.62  # inches
+    y0 = -1.8
+    units = (len(show) + 1.0) - (y0 - 2.1)
+    H = BOT + TOP + ROW * units
+    fig = plt.figure(figsize=(W, H))
+    gsp = fig.add_gridspec(1, 4, width_ratios=[1.3, 1, 1.05, 1.05], left=LEFT / W, right=1 - RIGHT / W, bottom=BOT / H,
+                           top=1 - TOP / H, wspace=0.42)
     ax, bx, cx, dx = (fig.add_subplot(gsp[i]) for i in range(4))
     rng = np.random.default_rng(0)
-    y0 = -1.8
     v = 100 * ad.s.values
     ax.boxplot([v], positions=[y0], vert=False, widths=0.9, showfliers=False, medianprops=dict(color="black"),
                boxprops=dict(color="#555555"), whiskerprops=dict(color="#555555"), capprops=dict(color="#555555"))
     jit = pd.Series(rng.uniform(-0.35, 0.35, len(v)), index=ad.index)
-    ax.scatter(v, y0 + jit.values, s=30, c=FLOOR, alpha=0.55, lw=0, zorder=3)
+    ax.scatter(v, y0 + jit.values, s=S_FLOOR, c=FLOOR, alpha=0.55, lw=0, zorder=3)
     out_pairs = top5[top5.s >= X99].head(3)
-    place = [("left", "top", -0.55, None), ("left", "bottom", 0.5, None), ("right", "top", -0.55, 100 * X99)]
+    place = [("left", "top", -0.55, None), ("left", "bottom", 0.5, None), ("left", "top", -1.3, 100 * X99)]  # third label below the second, right of the line
     for (ha, va, dy, xl), r in zip(place, out_pairs.itertuples()):
         i = ad.index[(ad.A == r.A) & (ad.B == r.B)].item()
-        ax.scatter(100 * r.s, y0 + jit[i], s=45, c="black", lw=0, zorder=4)
+        ax.scatter(100 * r.s, y0 + jit[i], s=80, c="black", lw=0, zorder=4)
         ax.annotate(f"{short(r.A)}–{short(r.B)}", (100 * r.s if xl is None else xl, y0 + dy),
-                    xytext=(-4 if xl is not None else -2, 0), textcoords="offset points", ha=ha, va=va, zorder=5)
+                    xytext=(4 if xl is not None else -2, 0), textcoords="offset points", ha=ha, va=va, zorder=5)
     for k, r in enumerate(show.itertuples()):
         if r.four:  # no confusion value for the four-way row
             continue
         col = fs.color(FAMPAL[r.family_A], "family")
-        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=2.2)
-        ax.scatter(100 * r.s, k, s=90, color=col, zorder=4, marker="o", edgecolor="white", lw=0.8)
+        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=LW_CI)
+        ax.scatter(100 * r.s, k, s=S_DOT, color=col, zorder=4, marker="o", edgecolor="white", lw=1.0)
     tr = mtransforms.blended_transform_factory(fig.transFigure, ax.transData)
     for f in famorder:
         ks = show.index[show.family_A == f]
@@ -173,13 +182,17 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     ax.axvline(100 * X99, color=LINE, lw=1.5, ls="--", zorder=1)
     ax.annotate(f"Noise floor {100 * X99:.1f}%", (100 * X99, len(show) - 0.3), xytext=(5, 0),
                 textcoords="offset points", color=LINE, va="bottom", ha="left")
+    for k in show.index[show.merged_by_rule]:  # band behind the whole row, from the labels to the right edge
+        fig.add_artist(Rectangle((0.068, k - 0.5), 0.927, 1.0, transform=tr, color=HL, lw=0, zorder=-1))
     ax.set_xscale("symlog", linthresh=1)
-    ax.set_xlim(-0.35, 130)
-    ax.set_xticks([0, 1, 3, 10, 30, 100], ["0", "1", "3", "10", "30", "100"])
+    ax.set_xlim(-0.8, 150)
+    ax.set_xticks([0, 1, 10, 100], ["0", "1", "10", "100"])
     ax.set_yticks(list(range(len(show))) + [y0], [rowlabel(r) for r in show.itertuples()]
                   + [f"Pairs that should\nbe distinct ({len(ad)})"])
-    ax.set_ylim(y0 - 1.6, len(show) + 1.2)
-    ax.set_xlabel("Confusion, larger direction (%)")
+    ax.set_ylim(y0 - 2.1, len(show) + 1.0)
+    for t, hl in zip(ax.get_yticklabels(), list(show.merged_by_rule) + [False]):
+        t.set_fontweight("bold" if hl else "normal")
+    ax.set_xlabel("Confusion, larger\ndirection (%)")
 
     def dots(axis, k, vals, merged):
         """grey line through the dots and the merged value; one dot per type; black bar if merged is not NaN"""
@@ -189,15 +202,15 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
         axis.plot([min(xs), max(xs)], [k, k], color="#BDBDBD", lw=1.5, zorder=1)
         for t, x in vals:
             if pd.notna(x):
-                axis.scatter(x, k, s=90, facecolor=tcol[t][0], edgecolor="#333333", lw=0.8, zorder=2)
+                axis.scatter(x, k, s=S_DOT, facecolor=tcol[t][0], edgecolor="#333333", lw=1.0, zorder=2)
         if pd.notna(merged):
-            axis.scatter(merged, k, s=220, color="black", marker="|", zorder=3, lw=3.2)
+            axis.scatter(merged, k, s=S_BAR, color="black", marker="|", zorder=3, lw=LW_BAR)
 
     for k, r in enumerate(show.itertuples()):
         vals = [(r.A, r.f1_A), (r.B, r.f1_B)]
         dots(bx, k, vals, r.f1_merged)
     lo = min(0.4, np.floor(10 * np.nanmin(pairs[["f1_A", "f1_B", "f1_merged"]].values)) / 10)
-    bx.set_xlim(lo - 0.05, 1.02)
+    bx.set_xlim(lo - 0.05, 1.04)
     bx.set_xlabel("Deployed F1")
 
     # C: DE reproducibility (mean Spearman rho of moderated t between cohort pairs), matched cohort pairs
@@ -220,7 +233,8 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
                     textcoords="offset points", va="center", ha="left", color="#555555")
     cv = np.array([x for c in crow for x in c[3:]], dtype=float)
     cx.set_xlim(max(0, np.floor(20 * np.nanmin(cv)) / 20 - 0.03), np.ceil(20 * np.nanmax(cv)) / 20 + 0.02)
-    cx.set_xlabel("DE reproducibility (ρ)")
+    cx.set_xlabel("Reproducibility\nof DE (ρ)")
+    cx.xaxis.label.set_x(0.38)  # nudged left of centre so it clears the D axis title
     cx.annotate("Cohort\npairs", (1.0, len(show) - 0.3), xycoords=("axes fraction", "data"), xytext=(2, 0),
                 textcoords="offset points", va="bottom", ha="left", color="#555555")
 
@@ -243,24 +257,29 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
     dv = np.array([x for c in drow for x in c[1:4]], dtype=float)
     dx.set_xlim(max(0, np.floor(10 * np.nanmin(dv)) / 10 - 0.03), np.ceil(10 * np.nanmax(dv)) / 10 + 0.02)
     dx.set_xlabel("Agreement with\npublished DE (pooled)")
+    dx.xaxis.label.set_x(0.53)
     dx.annotate("Con-\ntrasts", (1.0, len(show) - 0.3), xycoords=("axes fraction", "data"), xytext=(2, 0),
                 textcoords="offset points", va="bottom", ha="left", color="#555555")
 
+    for a in (ax, bx, cx, dx):
+        a.patch.set_visible(False)  # so the row bands and right-hand labels are not covered
     for a in (bx, cx, dx):
         a.set_ylim(ax.get_ylim())
         a.set_yticks([])
         a.spines["left"].set_visible(False)
 
-    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=6),
-         Line2D([], [], color="#555555", marker="o", ls="", ms=9.5),
-         Line2D([], [], color="black", marker="|", ls="", ms=15, mew=3.2)]
+    h = [Line2D([], [], color=FLOOR, marker="o", ls="", ms=S_FLOOR ** 0.5),
+         Line2D([], [], color="#555555", marker="o", ls="", ms=S_DOT ** 0.5),
+         Line2D([], [], color="black", marker="|", ls="", ms=S_BAR ** 0.5, mew=LW_BAR)]
     labs = ["Pair that should be distinct", "Candidate pair (colour: family)", "If merged (B, C, D)"]
-    H = fig.get_size_inches()[1]
-    fig.legend(h, labs, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.95 / H + 0.01), handletextpad=0.4,
-               columnspacing=1.0)
-    ht = [Line2D([], [], marker="o", ls="", ms=9.5, mfc=tcol[t][0], mec="#333333", mew=0.8) for t in types]
-    fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=9, bbox_to_anchor=(0.5, 0.0),
-               handletextpad=0.2, columnspacing=0.8, title="Each type (B, C, D), coloured by cell type")
+    fig.legend([Patch(facecolor=HL, edgecolor="none")], [HL_LAB], loc="lower center", bbox_to_anchor=(0.5, 2.1 / H),
+               borderaxespad=0, frameon=False, handletextpad=0.4)
+    fig.legend(h, labs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 1.4 / H), handletextpad=0.3,
+               columnspacing=1.0, borderaxespad=0, frameon=False)
+    ht = [Line2D([], [], marker="o", ls="", ms=S_DOT ** 0.5, mfc=tcol[t][0], mec="#333333", mew=1.0) for t in types]
+    fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=6, bbox_to_anchor=(0.5, 0.03 / H),
+               handletextpad=0.1, columnspacing=0.6, borderaxespad=0, frameon=False,
+               title="Each type (B, C, D), coloured by cell type")
     label_blocks(fig, ax, tr, [(FAMSHORT[f], show.index[show.family_A == f].min(),
                                 show.index[show.family_A == f].max()) for f in famorder], w_strip=0.014)
     rr = fig.canvas.get_renderer()
@@ -302,7 +321,7 @@ def figure(ad, top5, cand, X99, ptab, groups, nde, mvm, f1g, pubt, counts):
 
 **What it is.** Panel A shows the confusion between the two types of each candidate pair (types that share a family_cell_type in the pipeline rename table; larger of the two directions, averaged per sample, then per study, then across studies; line: 95% bootstrap interval over samples; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} pairs of types from different families, which should be distinct (grey). Panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar); deployed whole-cortex reference only. Panel C shows how reproducible PsychENCODE DE is between cohort pairs for each type and the merged type (Spearman ρ of per-cohort limma moderated t between two cohorts, averaged per contrast and then over age, sex and disorder contrasts), on the matched cohort pairs only, where both types and the merged type were fitted (number at right); the values over all cohort pairs of each type are in `merge_rule_human_panel_c.tsv`. Panel D shows how well the DE of each type, with all ten cohorts pooled into one limma-voom fit, agrees with the published PsychENCODE DE tables (Emani et al.) of the matching author types: Spearman ρ of the signed Wald statistic (log2 fold change / standard error; for our limma fits this is the moderated t), on the genes in both tables, averaged over the author types of the type and over the published contrasts (schizophrenia, bipolar disorder, autism and aging) where both types of the pair have a table (number at right). The black bar is the merged type: its pooled DE (members' pseudobulks summed per donor) against a combined published statistic, the sum of the members' published Wald z over all their author types divided by the square root of their number (an equal-weight Stouffer combination, derived by us, on genes in every table). The published tables have no PC, SMC, VLMC, L5 ET, PAX6, Erythroid, Myeloid or T Cell, and Endo only for autism.
 
-**How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). The x axis of A is linear below 1% and logarithmic above. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
+**How to read it.** The dashed line is the noise floor ({100 * X99:.1f}%), the 99th percentile of confusion among pairs that should be distinct ({100 * p[('without one-study pairs', 'p99')]:.1f}% without pairs whose confusion comes from one study; p95 {100 * p[('all assumed distinct', 'p95')]:.2f}%). Black named dots are the floor pairs at or above the line ({outs or 'none'}). The x axis of A is linear below 1% and logarithmic above. A grey band and bold label mark the rows the rule merges (pooled confusion above the floor, above it in two or more studies, and no member's F1 lower if merged): {', '.join(rowlabel(r) for r in show[show.merged_by_rule].itertuples())}. In D, a bar right of both dots means the merged DE matches the combined published DE better than either type matches its own published DE.
 
 **What it shows.** {words[npass].capitalize() if npass <= 10 else npass} candidate pairs met the merge rule; pooling them would give {nde} DE types (today 18): {"; ".join(" + ".join(short(t) for t in g) for g in groups) or "none"}. In C, DE reproducibility was low for every type of the pairs (ρ {cr[['a', 'b']].min().min():.2f} to {cr[['a', 'b']].max().max():.2f}); the merged type differed from the more reproducible of its two types by {gain.min():+.2f} to {gain.max():+.2f}. {' and '.join(nodata)} have no value in C (fewer than ten donors with ten or more cells in two cohorts). In D, {words[len(both)] if len(both) <= 10 else len(both)} pairs had published tables for both types; the merged DE differed from the better type by {dgain.min():+.2f} to {dgain.max():+.2f} ({"higher for " + ", ".join(better) if better else "never higher"}). {", ".join(one)} have a published table for one type only and no bar; {", ".join(none)} have none and are blank.
 
