@@ -1,5 +1,41 @@
 A	B	studies	samples	cells
 Microglia	Macrophage	6	59	701
+Endothelial	Pericyte	6	64	1425
 Endothelial	VLMC	6	63	1419
 Endothelial	SMC	6	63	1419
-Endothelial	Pericyte	6	64	1425
+CA1-ProS	Cajal-Retzius cell	2	17	105
+CA3	Cajal-Retzius cell	2	17	73
+DG	Cajal-Retzius cell	2	17	165
+CA1-ProS	CA3	1	4	124
+Pericyte	SMC	1	3	6
+CA2-IG-FC	CA3	1	4	46
+CA1-ProS	CA2-IG-FC	1	4	78
+CA2-IG-FC	DG	1	4	138
+L5 ET	CA1-ProS	1	4	78
+CA1-ProS	SUB-ProS	1	4	78
+L2/3-6 IT	DG	1	4	138
+CA3	DG	1	4	184
+L2/3-6 IT	CA1-ProS	1	4	78
+L2/3-6 IT	CA3	1	4	46
+L2/3-6 IT	Cajal-Retzius cell	1	13	27
+L5 ET	CA3	1	4	46
+L5 ET	DG	1	4	138
+L5 ET	Cajal-Retzius cell	1	13	27
+NP	CA1-ProS	1	4	78
+NP	CA3	1	4	46
+NP	DG	1	4	138
+NP	Cajal-Retzius cell	1	13	27
+CT	CA1-ProS	1	4	78
+CT	CA3	1	4	46
+CT	DG	1	4	138
+CT	Cajal-Retzius cell	1	13	27
+L6b	CA1-ProS	1	4	78
+L6b	CA3	1	4	46
+L6b	DG	1	4	138
+L6b	Cajal-Retzius cell	1	13	27
+CA1-ProS	DG	1	4	216
+CA2-IG-FC	Cajal-Retzius cell	1	13	27
+CA3	SUB-ProS	1	4	46
+DG	SUB-ProS	1	4	138
+SUB-ProS	Cajal-Retzius cell	1	13	27
+Pericyte	VLMC	1	3	6

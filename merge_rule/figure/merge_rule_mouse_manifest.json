@@ -1,6 +1,6 @@
 {
  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.py",
- "script_sha256": "babe40f0ebca1936b2d8ca8a9a76e2966abd01dc6bf32747437f0a08afcb263e",
+ "script_sha256": "e0a3046efc27db394ac642e924dc916874548e5a1f54ceee3127cac977aa36f0",
  "data_version": "census 2024-07-01; mouse; scvi_rf; ref_500; cutoff 0; deployed whole_cortex (aggregated); annotation-benchmark-mm-probs-2026-10-28 (tables from ../manifest.json)",
  "palette_sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
  "inputs_sha256": {
@@ -12,11 +12,11 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule_mouse/counts_mouse_scvi_rf_500.tsv.gz": "659b173fd108fe7ac5c2daebe080dc57748cd4cb096799723f12379ff0df7a94"
  },
  "outputs_sha256": {
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.png": "9de2fb4e6e6cf48e819be73fd90c984f3ac891a06b8dbfdd54bdfd8f3d012499",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.md": "cedba782d301e697866b4c83d0ee50930be2880396f0d6d968288596e7fa2837",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_support.tsv": "59db8bd78f58946cfeeb7380ea6a12e9e038f07a24dd0a2f04570a642d9f5bfc",
-  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_qa.json": "a3ad816bec426dd1b9fc2287ad8c8e85605c21b524dbac9d3936843310dbbaee"
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.png": "61583420b3b766f7451903fbd7231e9bc87115efc6da57e6c2d650b1c5f702d1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse.md": "6f2b22bd1e2ab24b8ac8f732ac0367c0fb8e5769b63b377410de1736815fc562",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_support.tsv": "ace0f881808ad367cfbffa17884f3b1e736611218f153377e0152b5af6a346c7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_mouse_qa.json": "7caf8e138e9345d373e9fb18ab586336a8eaff9fed371e6a29f937af0337aeb1"
  },
- "started": "2026-12-13T10:57:28-07:00",
- "finished": "2026-12-13T10:57:29-07:00"
+ "started": "2026-12-13T11:03:18-07:00",
+ "finished": "2026-12-13T11:03:20-07:00"
 }

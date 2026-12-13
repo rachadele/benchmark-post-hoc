@@ -1,5 +1,12 @@
 #!/usr/bin/env python3
-"""Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
+"""2026-12-13 (Rachel: "it's not in the figure", task fig_mouse_allpairs): the filter
+`cand.testable & (cand.human_match | (cand.s >= 0.5 * X))` is gone. `testable` required author cells in 2 or more
+studies, so it kept only Endo-PC, Endo-SMC, Endo-VLMC and Micro-Macro. Panel A now shows every same-family pair whose
+confusion is defined (author cells of at least one of the two types in at least one study; 40 pairs). Pairs at 0% in
+every study are collapsed into one grey line per family; a grey Studies column right of A gives studies_with_data.
+The highlight rule is unchanged.
+
+Fixed path (manuscript-server for Rachel, 2026-12-11: one figure path per figure, overwritten on every redraw;
 git keeps the history).
 
 2026-12-11 (Rachel: "also f1 first, second, merged"): the F1 first, F1 second and F1 merged text columns right of
@@ -103,7 +110,13 @@ def lin_color(l):
 
 
 def type_color(t):
-    return (FALLBACK[t], "fallback") if t in FALLBACK else (fs.color(t, "class"), "palette")
+    """Fallback colour, else the palette's class level, else its subclass level (hippocampal types)."""
+    if t in FALLBACK:
+        return FALLBACK[t], "fallback"
+    try:
+        return fs.color(t, "class"), "palette"
+    except KeyError:
+        return fs.color(t, "subclass"), "palette"
 
 
 def support(counts, show):
@@ -161,17 +174,35 @@ def main():
     assert abs(P["p99"] - X) < 1e-4
     X1 = pct.query("floor_set == 'without one-study pairs' and statistic == 'p99'").value.item()
     t3 = top.head(3)
-    show = cand[cand.testable & (cand.human_match | (cand.s >= 0.5 * X))]
-    fams = [l for l in LIN_ORDER if l in set(show.family_A)]
-    assert set(show.family_A) <= set(fams)
-    # row 0 is at the bottom: first family on top; inside a family, lowest member F1 on top (merged F1 breaks ties)
-    show = show.assign(f1_lower=show[["f1_A", "f1_B"]].min(axis=1))
-    show = pd.concat([show[show.family_A == l].sort_values(["f1_lower", "f1_merged"], ascending=False)
-                      for l in fams[::-1]]).reset_index(drop=True)
-    show["merged_by_rule"] = (show.above_floor & (show.studies_above_floor >= 2)
-                              & (show.f1_merged >= show[["f1_A", "f1_B"]].max(axis=1)))
-    sp = support(counts, show)
+    # every same-family pair with confusion defined (author cells of at least one type in at least one study)
+    allp = cand[(cand.kind == "same family") & cand.s.notna()]
+    assert (allp.family_A == allp.family_B).all() and (allp.studies_with_data >= 1).all()
+    allp = allp.assign(f1_lower=allp[["f1_A", "f1_B"]].min(axis=1))  # NaN F1 skipped
+    allp["merged_by_rule"] = (allp.above_floor & (allp.studies_above_floor >= 2)
+                              & (allp.f1_merged >= allp[["f1_A", "f1_B"]].max(axis=1)))
+    sp = support(counts, allp)
     sp.to_csv(SUP, sep="\t", index=False)
+    zero = allp[allp.s == 0]  # s is a mean of non-negative per-study values, so 0 means 0% in every study
+    assert not zero.merged_by_rule.any()
+    show = allp[allp.s > 0]
+    fams = [l for l in LIN_ORDER if l in set(allp.family_A)]
+    # row 0 is at the bottom: first family on top; inside a family, lowest member F1 on top (merged F1 breaks ties),
+    # then one grey line for the family's 0% pairs
+    blocks, zlines, parts, y = [], [], [], 0
+    for l in fams[::-1]:
+        z = zero[zero.family_A == l]
+        lo = y
+        if len(z):
+            zn = (f"{short(z.A.iloc[0])} – {short(z.B.iloc[0])} at 0%" if len(z) == 1
+                  else f"plus {len(z)} pairs at 0%")
+            zlines.append((y, zn, l))
+            y += 1
+        f = show[show.family_A == l].sort_values(["f1_lower", "f1_merged"], ascending=False)
+        parts.append(f.assign(y=np.arange(y, y + len(f))))
+        y += len(f)
+        blocks.append((l, lo, y - 1))
+    show = pd.concat(parts).reset_index(drop=True)
+    NROW = y
 
     types = []
     for l in LIN_ORDER:
@@ -184,13 +215,13 @@ def main():
         cs = [tcol[t][0] for t in types if t in set(show[show.family_A == l][["A", "B"]].values.ravel())]
         assert len(cs) == len(set(cs)), f"repeated colour within {l}"
 
-    W, ROW, BOT, TOP, LEFT, RIGHT = 7.5, 0.55, 3.15, 0.45, 2.4, 0.25  # inches
+    W, ROW, BOT, TOP, LEFT, RIGHT = 7.5, 0.55, 3.55, 0.45, 2.65, 0.25  # inches
     y0 = -2.2
-    units = (len(show) + 0.5) - (y0 - 1.0)
+    units = (NROW + 0.5) - (y0 - 1.0)
     H = BOT + TOP + ROW * units
     fig = plt.figure(figsize=(W, H))
-    gsp = fig.add_gridspec(1, 2, width_ratios=[1.35, 1], left=LEFT / W, right=1 - RIGHT / W, bottom=BOT / H,
-                           top=1 - TOP / H, wspace=0.1)
+    gsp = fig.add_gridspec(1, 2, width_ratios=[1.35, 0.9], left=LEFT / W, right=1 - RIGHT / W, bottom=BOT / H,
+                           top=1 - TOP / H, wspace=0.3)
     ax, bx = (fig.add_subplot(gsp[i]) for i in range(2))
     rng = np.random.default_rng(0)
     v = 100 * ad.s.values
@@ -205,31 +236,44 @@ def main():
         ax.annotate(f"{short(r.A)}–{short(r.B)}", (100 * r.s, y0 + jit[i]), xytext=(4, dy), textcoords="offset points",
                     ha="left", va=va, zorder=5, bbox=dict(facecolor="white", edgecolor="none", pad=0.5))
 
-    for k, r in enumerate(show.itertuples()):
+    for r in show.itertuples():
+        k = r.y
         col = lin_color(r.family_A)
         ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=LW_CI)
         ax.scatter(100 * r.s, k, s=S_DOT, color=col, zorder=4, marker="o", edgecolor="white", lw=1.0)
     tr = mtransforms.blended_transform_factory(fig.transFigure, ax.transData)
-    for l in fams:
-        ks = show.index[show.family_A == l]
-        fig.add_artist(Rectangle((0.012, ks.min() - 0.42), 0.018, ks.max() - ks.min() + 0.84, transform=tr,
+    for l, lo, hi in blocks:
+        fig.add_artist(Rectangle((0.012, lo - 0.42), 0.018, hi - lo + 0.84, transform=tr,
                                  color=lin_color(l), lw=0, clip_on=False))
-    for k in show.index[show.merged_by_rule]:  # band behind the whole row, from the labels to the right edge
+    # Studies: studies with author cells for the pair (candidates.tsv studies_with_data), grey, right of A
+    for r in show.itertuples():
+        ax.text(1.04, r.y, str(r.studies_with_data), transform=ax.get_yaxis_transform(), ha="center",
+                va="center", color="#757575", clip_on=False)
+    ax.text(1.04, NROW - 0.4, "Studies", transform=ax.get_yaxis_transform(), ha="center", va="bottom",
+            color="#757575", clip_on=False)
+    for k in show.y[show.merged_by_rule]:  # band behind the whole row, from the labels to the right edge
         fig.add_artist(Rectangle((0.09, k - 0.5), 0.905, 1.0, transform=tr, color=HL, lw=0, zorder=-1))
     ax.axvline(100 * X, color=LINE, lw=1.5, ls="--", zorder=1)
-    ax.annotate(f"Noise floor {100 * X:.1f}%", (100 * X, len(show) - 0.6), xytext=(-6, 0),
+    ax.annotate(f"Noise floor {100 * X:.1f}%", (100 * X, NROW - 0.6), xytext=(-6, 0),
                 textcoords="offset points", color=LINE, va="bottom", ha="right")
     ax.set_xscale("symlog", linthresh=1)
     ax.set_xlim(-0.8, 150)
     ax.set_xticks([0, 1, 10, 100], ["0", "1", "10", "100"])
-    ax.set_yticks(list(range(len(show))) + [y0], [f"{short(r.A)} – {short(r.B)}" for r in show.itertuples()]
+    ax.set_yticks(list(show.y) + [z[0] for z in zlines] + [y0],
+                  [f"{short(r.A)} – {short(r.B)}" for r in show.itertuples()] + [z[1] for z in zlines]
                   + [f"Pairs that should\nbe distinct ({len(ad)})"])
-    ax.set_ylim(y0 - 1.0, len(show) + 0.5)
-    for t, hl in zip(ax.get_yticklabels(), list(show.merged_by_rule) + [False]):
+    ax.set_ylim(y0 - 1.0, NROW + 0.5)
+    nz = len(zlines)
+    for i, t in enumerate(ax.get_yticklabels()):
+        hl = i < len(show) and show.merged_by_rule.iloc[i]
         t.set_fontweight("bold" if hl else "normal")
+        if len(show) <= i < len(show) + nz:
+            t.set_color("#757575")
+            t.set_fontstyle("italic")
     ax.set_xlabel("Confusion, larger\ndirection (%)")
 
-    for k, r in enumerate(show.itertuples()):
+    for r in show.itertuples():
+        k = r.y
         fs_ = [(t, f) for t, f in ((r.A, r.f1_A), (r.B, r.f1_B)) if pd.notna(f)]
         bx.plot([f for _, f in fs_] + [r.f1_merged], [k] * (len(fs_) + 1), color="#BDBDBD", lw=1.5, zorder=1)
         for t, f in fs_:
@@ -247,22 +291,28 @@ def main():
          Line2D([], [], color="#555555", marker="o", ls="", ms=S_DOT ** 0.5),
          Line2D([], [], color="black", marker="|", ls="", ms=S_BAR ** 0.5, mew=LW_BAR)]
     labs = ["Pair that should be distinct", "Candidate pair (colour: family)", "F1 if merged"]
-    fig.legend([Patch(facecolor=HL, edgecolor="none")], [HL_LAB], loc="lower center", bbox_to_anchor=(0.5, 1.62 / H),
+    fig.legend([Patch(facecolor=HL, edgecolor="none")], [HL_LAB], loc="lower center", bbox_to_anchor=(0.5, 2.02 / H),
                borderaxespad=0, frameon=False, handletextpad=0.4)
-    fig.legend(h, labs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.9 / H), handletextpad=0.3,
+    fig.legend(h, labs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 1.3 / H), handletextpad=0.3,
                columnspacing=1.0, borderaxespad=0, frameon=False)
     ht = [Line2D([], [], marker="o", ls="", ms=S_DOT ** 0.5, mfc=tcol[t][0], mec="#333333", mew=1.0) for t in types]
-    fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=6, bbox_to_anchor=(0.5, 0.03 / H),
+    fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=4, bbox_to_anchor=(0.5, 0.03 / H),
                handletextpad=0.1, columnspacing=0.8, borderaxespad=0, frameon=False,
                title="F1 of each type (B), coloured by cell type")
-    label_blocks(fig, ax, tr, [(FAMCOL[l][0].replace("Brain vascular cell", "Brain\nvascular\ncell"), show.index[show.family_A == l].min(),
-                                show.index[show.family_A == l].max()) for l in fams])
+    label_blocks(fig, ax, tr, [(FAMCOL[l][0].replace("Brain vascular cell", "Brain\nvascular\ncell")
+                                .replace("Glutamatergic neuron", "Glutamatergic"), lo, hi) for l, lo, hi in blocks])
     fs.letter(fig, 0.05, H - 0.05, "A")
     fs.letter(fig, W * (bx.get_position().x0 + 0.005), H - 0.05, "B")
     fs.save(fig, OUT, qa_json=f"{HERE}/merge_rule_mouse_qa.json", dpi=300)
 
     words = "zero one two three four five six seven eight nine ten".split()
-    up = show[show.above_floor].sort_values("s", ascending=False)
+    up = show[show.merged_by_rule].sort_values("s", ascending=False)
+    one = show[(show.s > X) & (show.studies_above_floor < 2)].sort_values("s", ascending=False)
+    one_txt = ", ".join(f"{short(r.A)} – {short(r.B)} ({100 * r.s:.0f}%, {r.studies_with_data} "
+                        f"{'study' if r.studies_with_data == 1 else 'studies'})" for r in one.itertuples())
+    hip = show[show.family_A == "glutamatergic neuron"]
+    hip_st = sorted({k.split("=")[0] for v in hip.per_study_s for k in v.split("; ")})
+    zl = "; ".join(f"{FAMCOL[l][0].lower()}: {n}" for _, n, l in zlines)
     t3n = " and ".join(f"{short(r.A)}–{short(r.B)} ({100 * r.s:.0f}%)" for r in t3.head(2).itertuples())
     desc = "; ".join(f"{short(r.A)} + {short(r.B)} (F1 gain {r.f1_gain:+.3f})"
                      for r in up.itertuples())
@@ -270,11 +320,11 @@ def main():
 
 ![](merge_rule_mouse.png)
 
-**What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar).
+**What it is.** Panel A shows, for every pair of mouse subclasses in the same pipeline family whose confusion is defined (author cells of at least one of the two types in at least one study; {len(allp)} pairs), the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family, also shown as the sidebar left of the labels, where rows of one family form a block named beside it; inside each block, rows run from the lowest to the highest deployed F1 of the weaker type, ties broken by the F1 if merged) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type; no dot where the type has no F1) and if merged (black bar). The {len(zero)} pairs at 0% confusion in every study are not drawn as rows; each family has one grey italic line for them ({zl}). GABAergic interneuron pairs are absent because no mouse study gives subclass-level author labels for GABAergic types.
 
-**How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; the x axis of A is linear below 1% and logarithmic above; a grey band and bold label mark the rows the rule merges (above the floor in two or more studies, no member's F1 lower if merged): {', '.join(f'{short(r.A)} – {short(r.B)}' for r in show[show.merged_by_rule].itertuples())}.
+**How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; the x axis of A is linear below 1% and logarithmic above; the grey number right of A (Studies) is the number of studies with author cells for the pair; a grey band and bold label mark the rows the rule merges (above the floor in two or more studies, no member's F1 lower if merged): {', '.join(f'{short(r.A)} – {short(r.B)}' for r in show[show.merged_by_rule].itertuples())}.
 
-**What it shows.** {words[len(up)].capitalize()} {"pair" if len(up) == 1 else "pairs"} met the merge rule: {desc}; neuronal pairs (IT layers, Lamp5, Sst, Pvalb), PC–VLMC and SMC–VLMC could not be tested because no mouse study gives author labels for them in two or more studies, and Endo–VLMC and Endo–SMC depend on the Endo direction only.
+**What it shows.** {words[len(up)].capitalize()} {"pair" if len(up) == 1 else "pairs"} met the merge rule: {desc}. Other pairs above the floor on average are above it in only one study (shown: confusion, studies with author cells) and so cannot meet the rule: {one_txt}. All glutamatergic pairs above 0% come from {", ".join(hip_st)}. SMC – VLMC has no author cells of either type and is not shown; Endo – VLMC and Endo – SMC depend on the Endo direction only.
 
 Source: `merge_rule_mouse.py`; data in `../../merge_rule_mouse`: `candidates.tsv`, `pairs_all.tsv`, `percentiles.tsv`, `top10_assumed_distinct.tsv`, `threshold.tsv` (row values in `f1_by_pair_ordered.tsv`); per-pair support (not drawn): `merge_rule_mouse_support.tsv` (from `counts_mouse_scvi_rf_500.tsv.gz`, reference whole_cortex). Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
 """
