@@ -16,8 +16,7 @@
  "note": "candidates_per_sample written as plain TSV by the run, gzipped afterwards (gzip -n); script now writes .tsv.gz directly",
  "psychencode_check": {
   "scripts_sha256": {
-   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/psychencode_check.py": "7dcad654a0575edfcc81e23c7c223f65a65b30cc6f25692ff32dec15c5fb71b3",
-   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap.py": "2bd6f89fca9564ade92ad3821a52dfc6235019778e06cfed7250a7dbd65a1fb7"
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/psychencode_check.py": "7dcad654a0575edfcc81e23c7c223f65a65b30cc6f25692ff32dec15c5fb71b3"
   },
   "data_version": "MultiomeBrain Gemma h5ad (psychencode.txt_author_false_process_samples_false, 2026-08-17); leukocyte-merge labels results_subclassvascleuk_2026-12-13; markers sc-annotation-pipeline-rachel-dev assets/cell_type_markers.tsv (subclass rows, class brain vascular cell)",
   "timestamp": "2026-12-14T11:22:13-07:00",
@@ -31,11 +30,26 @@
    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/MultiomeBrain_summary.tsv": "02f29e996963b10342ffb247b51359d8dfb075c2c124cdbe6f76e47f82c9355b",
    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/MultiomeBrain_by_label.tsv": "9457dba84bcaed70f59c63329b0c571b2ddbdbb3233e0a5ea21d5f4d0ffff577",
    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/MultiomeBrain_per_sample.tsv": "03d51deec577126d414a822dfe8b4cd24a0e81ca1a18ffcad7248270537b0c38",
-   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.tsv": "2ac5af41c9d46a0d5d22ffbc9c64954334e77945ab940eed46c34fe8056dd34c",
-   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.png": "74355b33025e82b0b75c6d0e82cf7a661d90099506086d79f5c7107b382e62f1",
-   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.md": "7cdba0f16b53c75919f042f8bc13cedb6c70956ebf4f2e45f14d8221a718e717",
    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/psychencode_check.log": "af2879d5383973e1fe4a38932177335ea2d53217712984e8e208b0f58211f586",
    "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap.log": "a5b3e5ea82fec8b654e63debaf9ff3ea844081676e197230bac914b290d3b914"
+  }
+ },
+ "marker_heatmaps": {
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap.py",
+  "script_sha256": "606563d8696c3379c44b9e374c1f4039fc7fbbcad6f155cfef550267a9f5d341",
+  "timestamp": "2026-12-14T11:46:21-07:00",
+  "inputs_sha256": {
+   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/psychencode.txt_author_false_process_samples_false/h5ad/MultiomeBrain/MultiomeBrain.h5ad": "555ce574d2208a46d0f18446d24c8aa31cf59d3a85c337ba5148b3aaffdaeec9",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/current_markers_table.tsv": "adf2bc328cd49710aea584df4b80cdca591675de2e098bf3c47e2256dd5ef851",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/proposed_markers_table.tsv": "dc780df85444029ce0d3fcfd5ad82a5b6122da60ad39bb6e4fb5ef708217e91a"
+  },
+  "outputs_sha256": {
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.png": "bedcd28b22f6906e71ba6b9ab89527ae7993a0368c0844b939cf7eca0925261b",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.tsv": "a1565992ac60fd505991a5f4484712af6d47121c6acfa4b2175fc601b399d3ed",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.md": "4b332b5245af335a8260af4cf92b33b49e6f21de38c8d838db8aeb0d5cb4e9e2",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain_proposed.png": "c0fd966faed8c264f1c285c24c7cae3473667410d902e3c6d6d537268de45bd0",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain_proposed.tsv": "81ee72aaca54bfe6156a0faed4fac4d0d76f73e59f0831e8acb56ec49c32ba56",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain_proposed.md": "2024c10bce04eda4e1cff6eab356d96004e0efeaaf5cd0568cf6afafe1b9403d"
   }
  }
 }

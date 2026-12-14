@@ -1,0 +1,19 @@
+cell_type	markers	shortname	family	organism	level
+L2/3-6 intratelencephalic projecting glutamatergic neuron	LINC00507, SCHLAP1	L2/3-6 IT	Glutamatergic	homo_sapiens	subclassmerged
+L5 extratelencephalic projecting glutamatergic cortical neuron	TXK, POU3F1, VAT1L	L5 ET	Glutamatergic	homo_sapiens	subclassmerged
+L6b glutamatergic cortical neuron	DPP4, NPFFR2, ARSJ	L6b	Glutamatergic	homo_sapiens	subclassmerged
+VIP GABAergic interneuron	VIP	VIP	GABAergic	homo_sapiens	subclassmerged
+astrocyte	GFAP, AQP4	Astrocyte	Non-neuron	homo_sapiens	subclassmerged
+brain vascular cell	EBF1, ITIH5, CLDN5	Vascular	Non-neuron	homo_sapiens	subclassmerged
+chandelier pvalb GABAergic cortical interneuron	CA8, COL15A1, LINC01837	Chandelier	GABAergic	homo_sapiens	subclassmerged
+lamp5 GABAergic cortical interneuron	LAMP5	LAMP5	GABAergic	homo_sapiens	subclassmerged
+leukocyte	SKAP1, ITK, CD163	Leukocyte	Immune	homo_sapiens	subclassmerged
+microglial cell	P2RY12, CX3CR1	Microglia	Non-neuron	homo_sapiens	subclassmerged
+near-projecting glutamatergic cortical neuron	TLL1, HTR2C, NPSR1-AS1	L5/6 NP	Glutamatergic	homo_sapiens	subclassmerged
+oligodendrocyte	MOG	Oligodendrocyte	Non-neuron	homo_sapiens	subclassmerged
+oligodendrocyte precursor cell	VCAN, PDGFRA	OPC	Non-neuron	homo_sapiens	subclassmerged
+pvalb GABAergic cortical interneuron	MYO5B, TAC1	PVALB	GABAergic	homo_sapiens	subclassmerged
+sncg GABAergic cortical interneuron	RXRG	SNCG	GABAergic	homo_sapiens	subclassmerged
+sst GABAergic cortical interneuron	SST	SST	GABAergic	homo_sapiens	subclassmerged
+corticothalamic-projecting glutamatergic cortical neuron	LINC01821, SGCG	L6 CT	Glutamatergic	homo_sapiens	subclassmerged
+PAX6 GABAergic cortical interneuron	SP8, LINC01416	PAX6	GABAergic	homo_sapiens	subclassmerged

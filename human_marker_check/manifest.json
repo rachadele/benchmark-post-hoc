@@ -1,0 +1,37 @@
+{
+ "scripts_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/label_stats.py": "b4cf26ccb92dc4a40aebd2d2f1e8e573f8ec9bdfe7fa894c9b9e510aaf750e41",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/evaluate.py": "17c1bb1a16b69a239c664174d8e36c8ac59b204f56571a2d1297f3045e0938a6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/run.sh": "20ae67791f8ca885bfc54df19867cae94013fa87df399da2aba17808fe94f2a4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap.py": "606563d8696c3379c44b9e374c1f4039fc7fbbcad6f155cfef550267a9f5d341"
+ },
+ "data_version": "Gemma PsychENCODE h5ads (psychencode.txt_author_false_process_samples_false; MultiomeBrain 2026-08-17, CMC 2026-08-17); leukocyte-merge labels results_subclassvascleuk_2026-12-13; marker table sc-annotation-pipeline-rachel-dev origin/subclassmerged-default dccc34e",
+ "timestamp": "2026-12-14T11:46:21-07:00",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/psychencode.txt_author_false_process_samples_false/h5ad/MultiomeBrain/MultiomeBrain.h5ad": "555ce574d2208a46d0f18446d24c8aa31cf59d3a85c337ba5148b3aaffdaeec9",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/psychencode.txt_author_false_process_samples_false/h5ad/CMC/CMC.h5ad": "4ea0dfaea971fba335a26fc6b3867aad2b0fae222a24232201f480a54b1fb2f9",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvascleuk_2026-12-13/gemma_keyed/MultiomeBrain/MultiomeBrain_subclassvascleuk_cell_type.tsv": "560c172dda5bc22b1ba9477396900b2dce256e4daaa68ec0ed4dfe3e61ccd368",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvascleuk_2026-12-13/gemma_keyed/CMC/CMC_subclassvascleuk_cell_type.tsv": "97e54dfb846b3faa67c2d748d967d29b053a49f31fbfcd8404d8fc4717a57b18",
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvascleuk_limma_10cohort_2026-12-13/de_10cohort/cohort_paths.tsv": "864f24c0049e91f89486deec07dc4336eea925d64476363a8987721999ced94f"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/CMC_detection.tsv.gz": "0a7fa57bc2bc8d57d3bbc40abba9629c61feba0851132620d13c489257257194",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/CMC_lognorm.tsv.gz": "f57501c68ad166d4a3e7cb497eb6d998e3c958e33ecfe0e45052a673e7f107ab",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/CMC_n.tsv": "67e2bfb908a968ee7472ebe25fe2827a73715ded27ed1f39e04f3a6eda022118",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/MultiomeBrain_detection.tsv.gz": "c6656158978659d243608c19515898a76f92148656180f437b2cc6ced165c907",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/MultiomeBrain_lognorm.tsv.gz": "aa131c49574b64e97238ba2e0de2255790f52cec3460a654968e9b357140b35c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/MultiomeBrain_n.tsv": "3433c6ef9b6694716e0c5ecdacdb135d9439d152eb05b5b169ebe598408b25e1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/README.md": "c3a321b76f1f98c1b4df26cabd264825f116e98554aa6b98d50c7ccee62a276b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/candidates_CMC.tsv": "ebeecb73ce4f0064cff3f68ab7dfa3246d164c28f3db760cb86d1f9ddde22135",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/candidates_MultiomeBrain.tsv": "c4a4c55f76880b87767b20d4e834e1225df801b1421280f2d87922574f03ead1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/current_markers_CMC.tsv": "32c299d3b385a81b823daafc3f365c5f6777b4a5ab585abbf14119d8f1d6befd",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/current_markers_MultiomeBrain.tsv": "8773da16868fc40a6e6c3928f0d1c87b34932dd4c1d5040643b54d3b2fb54a1c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/current_markers_table.tsv": "adf2bc328cd49710aea584df4b80cdca591675de2e098bf3c47e2256dd5ef851",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/data_top_CMC.tsv": "1880dab97cfa8973ab2a6b10908a87f79d89a6e3411ff5f5dad477c83d911851",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/data_top_MultiomeBrain.tsv": "bea648193eabaa9f0d33d3baa7a82567281e8cf540df0352bf8dd93cbf991699",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/evaluate.log": "520cac8d71d19be5ad6753ef78ecb01b7521e179dc8b58dcec5efa12ce69aab1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/label_stats.log": "6963138fabbc3057d9217b146e56a1c9d9d9d5376a25c065c0d81a7dae9d5c1d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/proposed_markers_scored.tsv": "c7aff0f203b78e9c8879e2e65020fd63fe950219a9503e7c4eea097f842b934b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/human_marker_check/proposed_markers_table.tsv": "dc780df85444029ce0d3fcfd5ad82a5b6122da60ad39bb6e4fb5ef708217e91a"
+ }
+}

@@ -1,0 +1,38 @@
+cell_type	shortname	gene	present	det_target	det_off	det_off_label	ln_target	ln_off	ln_off_label	flag	good
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	CUX2	True	0.474	0.492	PVALB	0.825	0.78	PVALB	True	False
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	LHX2	True	0.324	0.198	Astrocyte	0.177	0.304	Astrocyte	True	False
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	RORB	True	0.535	0.549	Astrocyte	0.935	1.157	Astrocyte	True	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	FEZF2	True	0.327	0.355	L5/6 NP	0.102	0.206	L5/6 NP	True	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	POU3F1	True	0.099	0.034	Vascular	0.034	0.018	Astrocyte	False	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	BCL6	True	0.296	0.395	Astrocyte	0.128	0.707	Astrocyte	True	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	ETV1	True	0.558	0.826	L5/6 NP	0.438	1.155	L5/6 NP	True	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	BCL11B	True	0.665	0.812	L5/6 NP	0.796	1.063	LAMP5	True	False
+L6b glutamatergic cortical neuron	L6b	CPLX3	True	0.045	0.122	PAX6	0.015	0.082	PAX6	True	False
+L6b glutamatergic cortical neuron	L6b	CCN2	True	0.196	0.202	Vascular	0.087	0.173	Vascular	True	False
+L6b glutamatergic cortical neuron	L6b	NXPH4	True	0.079	0.03	L5 ET	0.026	0.013	VIP	False	False
+VIP GABAergic interneuron	VIP	VIP	True	0.46	0.088	PAX6	0.558	0.08	PAX6	False	True
+astrocyte	Astrocyte	GFAP	True	0.401	0.137	Vascular	0.862	0.124	Vascular	False	True
+astrocyte	Astrocyte	AQP4	True	0.542	0.068	Vascular	1.089	0.055	Leukocyte	False	True
+brain vascular cell	Vascular	CLDN5	True	0.542	0.036	Leukocyte	0.948	0.068	Leukocyte	False	True
+brain vascular cell	Vascular	PDGFRB	True	0.503	0.242	L5 ET	0.898	0.375	Astrocyte	False	True
+chandelier pvalb GABAergic cortical interneuron	Chandelier	PVALB	True	0.336	0.173	PVALB	0.26	0.094	PVALB	True	False
+chandelier pvalb GABAergic cortical interneuron	Chandelier	VIPR2	True	0.041	0.194	PAX6	0.026	0.242	OPC	True	False
+chandelier pvalb GABAergic cortical interneuron	Chandelier	UNC5B	True	0.711	0.398	PAX6	0.848	0.296	PAX6	True	False
+lamp5 GABAergic cortical interneuron	LAMP5	LAMP5	True	0.447	0.063	L2/3-6 IT	0.372	0.037	OPC	False	True
+leukocyte	Leukocyte	SKAP1	True	0.069	0.054	L5 ET	0.212	0.035	Vascular	True	False
+leukocyte	Leukocyte	ITK	True	0.035	0.032	SNCG	0.086	0.026	SNCG	True	False
+leukocyte	Leukocyte	CD163	True	0.099	0.051	Microglia	0.297	0.12	Microglia	True	False
+microglial cell	Microglia	TMEM119	True	0.03	0.01	Leukocyte	0.058	0.025	Leukocyte	False	False
+microglial cell	Microglia	P2RY12	True	0.653	0.328	Leukocyte	1.895	0.998	Leukocyte	True	False
+near-projecting glutamatergic cortical neuron	L5/6 NP	FOXP2	True	0.905	0.845	L6 CT	1.771	2.005	L6 CT	True	False
+near-projecting glutamatergic cortical neuron	L5/6 NP	TLE4	True	0.914	0.911	L6b	1.827	1.859	L6b	True	False
+near-projecting glutamatergic cortical neuron	L5/6 NP	SLC17A8	True	0.049	0.21	PAX6	0.024	0.18	PAX6	True	False
+oligodendrocyte	Oligodendrocyte	MOG	True	0.607	0.104	L5 ET	1.352	0.073	Leukocyte	False	True
+oligodendrocyte precursor cell	OPC	PDGFRA	True	0.795	0.474	LAMP5	1.754	0.446	LAMP5	True	False
+pvalb GABAergic cortical interneuron	PVALB	PVALB	True	0.173	0.336	Chandelier	0.094	0.26	Chandelier	True	False
+sncg GABAergic cortical interneuron	SNCG	SNCG	True	0.008	0.178	L5 ET	0.007	0.068	Vascular	True	False
+sst GABAergic cortical interneuron	SST	SST	True	0.338	0.068	SNCG	0.444	0.067	SNCG	False	True
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	FOXP2	True	0.845	0.905	L5/6 NP	2.005	1.771	L5/6 NP	True	False
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	TLE4	True	0.819	0.914	L5/6 NP	1.6	1.859	L6b	True	False
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	SEMA3E	True	0.844	0.858	L5/6 NP	1.832	1.349	L5/6 NP	True	False
+PAX6 GABAergic cortical interneuron	PAX6	PAX6	True	0.288	0.244	Astrocyte	0.206	0.377	Astrocyte	True	False

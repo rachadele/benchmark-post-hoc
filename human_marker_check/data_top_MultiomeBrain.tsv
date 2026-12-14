@@ -1,0 +1,61 @@
+cell_type	shortname	gene	present	det_target	det_off	det_off_label	ln_target	ln_off	ln_off_label	flag	good
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	LINC00507	True	0.393	0.121	L5 ET	0.422	0.064	L5 ET	False	True
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	SCHLAP1	True	0.381	0.183	L5 ET	0.494	0.109	L5 ET	False	True
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	ADAMTS3	True	0.454	0.262	L6 CT	0.489	0.267	L6 CT	True	False
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	LINC01331	True	0.376	0.222	L5 ET	0.404	0.127	L5 ET	True	False
+L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	PTH2R	True	0.42	0.272	L5 ET	0.421	0.285	VIP	True	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	LINC02072	True	0.434	0.103	Oligodendrocyte	0.356	0.204	Oligodendrocyte	False	True
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	LINC00326	True	0.505	0.197	L2/3-6 IT	0.48	0.235	L2/3-6 IT	False	True
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	ANXA4	True	0.613	0.308	L6b	0.489	0.521	Oligodendrocyte	True	False
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	TXK	True	0.48	0.176	L2/3-6 IT	0.343	0.101	L2/3-6 IT	False	True
+L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	CHST8	True	0.605	0.308	Chandelier	0.561	0.273	Chandelier	True	False
+L6b glutamatergic cortical neuron	L6b	ARSJ	True	0.752	0.252	L5 ET	0.813	0.206	Astrocyte	False	True
+L6b glutamatergic cortical neuron	L6b	NPFFR2	True	0.58	0.105	L6 CT	0.878	0.114	L6 CT	False	True
+L6b glutamatergic cortical neuron	L6b	LINC02232	True	0.906	0.445	Microglia	1.722	1.211	Microglia	False	True
+L6b glutamatergic cortical neuron	L6b	DPP4	True	0.704	0.263	L5 ET	0.604	0.129	L6 CT	False	True
+L6b glutamatergic cortical neuron	L6b	OLFML2B	True	0.501	0.084	L5 ET	0.328	0.106	Microglia	False	True
+chandelier pvalb GABAergic cortical interneuron	Chandelier	COL15A1	True	0.643	0.058	Vascular	0.713	0.073	Vascular	False	True
+chandelier pvalb GABAergic cortical interneuron	Chandelier	CA8	True	0.891	0.38	LAMP5	1.902	0.601	OPC	False	True
+chandelier pvalb GABAergic cortical interneuron	Chandelier	NPNT	True	0.718	0.299	L5 ET	1.045	0.192	L5 ET	False	True
+chandelier pvalb GABAergic cortical interneuron	Chandelier	LINC01837	True	0.62	0.208	L5 ET	0.724	0.148	L5 ET	False	True
+chandelier pvalb GABAergic cortical interneuron	Chandelier	MME	True	0.51	0.101	L6 CT	0.557	0.107	SST	False	True
+leukocyte	Leukocyte	MALAT1	True	0.993	1.0	L5 ET	5.856	6.023	Astrocyte	True	False
+leukocyte	Leukocyte	SAT1	True	0.443	0.591	PVALB	1.306	1.48	Microglia	True	False
+leukocyte	Leukocyte	IFI16	True	0.307	0.463	Microglia	0.806	1.145	Microglia	True	False
+leukocyte	Leukocyte	LYN	True	0.332	0.497	Microglia	0.927	1.24	Microglia	True	False
+leukocyte	Leukocyte	DOCK2	True	0.454	0.623	Microglia	1.285	1.668	Microglia	True	False
+microglial cell	Microglia	APBB1IP	True	0.809	0.435	Leukocyte	2.543	1.284	Leukocyte	True	False
+microglial cell	Microglia	TBXAS1	True	0.77	0.41	Leukocyte	2.26	1.228	Leukocyte	True	False
+microglial cell	Microglia	ADAM28	True	0.792	0.465	Leukocyte	2.384	1.482	Leukocyte	True	False
+microglial cell	Microglia	P2RY12	True	0.653	0.328	Leukocyte	1.895	0.998	Leukocyte	True	False
+microglial cell	Microglia	ATP8B4	True	0.758	0.463	Leukocyte	2.241	1.379	Leukocyte	True	False
+near-projecting glutamatergic cortical neuron	L5/6 NP	NPSR1-AS1	True	0.923	0.097	L5 ET	2.124	0.055	L5 ET	False	True
+near-projecting glutamatergic cortical neuron	L5/6 NP	HTR2C	True	0.922	0.321	VIP	2.769	0.657	VIP	False	True
+near-projecting glutamatergic cortical neuron	L5/6 NP	SAMD3	True	0.787	0.2	SNCG	1.091	0.291	SNCG	False	True
+near-projecting glutamatergic cortical neuron	L5/6 NP	FER1L6-AS2	True	0.861	0.283	L6b	1.183	0.248	L6b	False	True
+near-projecting glutamatergic cortical neuron	L5/6 NP	IFNG-AS1	True	0.867	0.306	L6b	1.916	0.265	L6b	False	True
+oligodendrocyte precursor cell	OPC	VCAN	True	0.936	0.28	PAX6	2.768	0.518	Astrocyte	False	True
+oligodendrocyte precursor cell	OPC	STK32A	True	0.598	0.126	SST	1.125	0.154	SST	False	True
+oligodendrocyte precursor cell	OPC	FERMT1	True	0.503	0.127	L5/6 NP	0.899	0.051	L5/6 NP	False	True
+oligodendrocyte precursor cell	OPC	KAT2B	True	0.818	0.493	L5 ET	1.907	0.918	Oligodendrocyte	True	False
+oligodendrocyte precursor cell	OPC	PDGFRA	True	0.795	0.474	LAMP5	1.754	0.446	LAMP5	True	False
+pvalb GABAergic cortical interneuron	PVALB	MYO5B	True	0.785	0.318	SST	1.213	0.468	SST	False	True
+pvalb GABAergic cortical interneuron	PVALB	HGF	True	0.434	0.116	Astrocyte	0.393	0.185	Astrocyte	False	True
+pvalb GABAergic cortical interneuron	PVALB	TAC1	True	0.381	0.103	SST	0.285	0.108	SST	False	True
+pvalb GABAergic cortical interneuron	PVALB	PRDM1	True	0.528	0.262	SST	0.501	0.283	SST	False	True
+pvalb GABAergic cortical interneuron	PVALB	POSTN	True	0.314	0.061	L5 ET	0.256	0.036	L2/3-6 IT	False	True
+sncg GABAergic cortical interneuron	SNCG	RXRG	True	0.4	0.128	VIP	0.423	0.119	VIP	False	True
+sncg GABAergic cortical interneuron	SNCG	NDST4	True	0.506	0.312	PVALB	0.834	0.3	SST	True	False
+sncg GABAergic cortical interneuron	SNCG	GNG12	True	0.415	0.295	Vascular	0.506	0.314	OPC	True	False
+sncg GABAergic cortical interneuron	SNCG	NR2F2-AS1	True	0.817	0.705	PAX6	1.684	1.152	PAX6	True	False
+sncg GABAergic cortical interneuron	SNCG	GNG12-AS1	True	0.359	0.257	PAX6	0.49	0.217	Astrocyte	True	False
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	LINC01821	True	0.654	0.264	L5/6 NP	0.935	0.296	L2/3-6 IT	False	True
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	SGCG	True	0.399	0.14	L5 ET	0.423	0.081	L2/3-6 IT	False	True
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	SLC18B1	True	0.523	0.303	L5 ET	0.433	0.431	Astrocyte	True	False
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	B4GALNT3	True	0.646	0.456	L6b	0.732	0.314	L2/3-6 IT	True	False
+corticothalamic-projecting glutamatergic cortical neuron	L6 CT	TSPAN18	True	0.381	0.201	PAX6	0.316	0.166	PAX6	True	False
+PAX6 GABAergic cortical interneuron	PAX6	RELN	True	0.722	0.442	LAMP5	2.438	1.362	LAMP5	True	False
+PAX6 GABAergic cortical interneuron	PAX6	CCK	True	0.644	0.376	LAMP5	0.929	0.488	SNCG	True	False
+PAX6 GABAergic cortical interneuron	PAX6	PLS3	True	0.744	0.507	SNCG	0.976	0.647	SNCG	True	False
+PAX6 GABAergic cortical interneuron	PAX6	LINC01416	True	0.327	0.096	SNCG	0.411	0.127	SNCG	False	True
+PAX6 GABAergic cortical interneuron	PAX6	CDH4	True	0.827	0.604	L6b	1.555	1.038	SNCG	True	False
