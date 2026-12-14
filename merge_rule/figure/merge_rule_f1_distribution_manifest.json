@@ -1,0 +1,12 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_f1_distribution.py",
+ "script_sha256": "3e50dabf78f18ebfb6cf84505307a2d7362a595713d8bc989dc3ae5132a733d9",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_distribution/f1_distribution_types.tsv": "944e34d0e21a27eb465e602c532c3a56c99876be9d936c8865c836e9e5fe0cca",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_distribution/f1_distribution_merges.tsv": "1fd430fb5548165cc3f9825ec61148972569462da16c24fb68c079571f66358c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/f1_distribution/manifest.json": "605d6dae74e10d3ba395ada6e51675f4ba14a6a3b28856854688c073aa91e799"
+ },
+ "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/figure/merge_rule_f1_distribution.png",
+ "output_sha256": "7afadc089c0f60c9d2b68b3e7a2ca6bf522a6f784f5052db4738879deb726229",
+ "data_version": "census 2024-07-01; whole_cortex reference; scvi_rf; ref_500; cutoff 0; relabel_2026-11-20 scoring"
+}

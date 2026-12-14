@@ -1,0 +1,34 @@
+organism	type	family_cell_type	f1	f1_lo	f1_hi	n_studies	median_f1_types	median_lo	median_hi	cutoff	noise_floor	below_cutoff	partner	share_called_partner	pair_confusion_max	above_floor	note	final_label	final_label_f1
+human	L2/3-6 IT	glutamatergic neuron	0.9892	0.981	0.9964	6	0.8841	0.7826	0.9439	0.7826	0.0467	False						L2/3-6 IT	0.9892
+human	L5 ET	glutamatergic neuron	0.8702	0.6611	0.9911	4	0.8841	0.7826	0.9439	0.7826	0.0467	False						L5 ET	0.8702
+human	L5/6 NP	glutamatergic neuron	0.9595	0.9132	0.9906	3	0.8841	0.7826	0.9439	0.7826	0.0467	False						L5/6 NP	0.9595
+human	L6 CT	glutamatergic neuron	0.8673	0.6771	0.9936	3	0.8841	0.7826	0.9439	0.7826	0.0467	False						L6 CT + L6b	0.8249
+human	L6b	glutamatergic neuron	0.6999	0.4195	0.9283	5	0.8841	0.7826	0.9439	0.7826	0.0467	True	L6 CT	0.1288	0.1288	True		L6 CT + L6b	0.8249
+human	LAMP5	GABAergic interneuron	0.9058	0.8791	0.9287	3	0.8841	0.7826	0.9439	0.7826	0.0467	False						LAMP5	0.9058
+human	VIP	GABAergic interneuron	0.9377	0.8834	0.9796	5	0.8841	0.7826	0.9439	0.7826	0.0467	False						VIP	0.9377
+human	SNCG	GABAergic interneuron	0.7826	0.7373	0.8263	2	0.8841	0.7826	0.9439	0.7826	0.0467	False						SNCG	0.7826
+human	PAX6	GABAergic interneuron	0.8675	0.8032	0.9229	2	0.8841	0.7826	0.9439	0.7826	0.0467	False						PAX6	0.8675
+human	PVALB	GABAergic interneuron	0.7422	0.4858	0.9351	6	0.8841	0.7826	0.9439	0.7826	0.0467	True	Chandelier	0.1017	0.1017	True		Chandelier + PVALB	0.8333
+human	SST	GABAergic interneuron	0.8841	0.785	0.9505	6	0.8841	0.7826	0.9439	0.7826	0.0467	False						SST	0.8841
+human	Chandelier	GABAergic interneuron	0.9806	0.9543	1.0	3	0.8841	0.7826	0.9439	0.7826	0.0467	False						Chandelier + PVALB	0.8333
+human	Astrocyte	astrocyte	0.9602	0.9111	0.9987	9	0.8841	0.7826	0.9439	0.7826	0.0467	False						Astrocyte	0.9602
+human	Oligodendrocyte	oligodendrocyte	0.9626	0.9133	0.9986	9	0.8841	0.7826	0.9439	0.7826	0.0467	False						Oligodendrocyte	0.9626
+human	OPC	oligodendrocyte precursor cell	0.9439	0.8554	0.9998	8	0.8841	0.7826	0.9439	0.7826	0.0467	False						OPC	0.9439
+human	Endothelial	brain vascular cell	0.6574	0.3827	0.901	7	0.8841	0.7826	0.9439	0.7826	0.0467	True	Pericyte + SMC + VLMC	0.1764	0.0844	True		Endothelial + Pericyte + SMC + VLMC	0.8208
+human	Pericyte	brain vascular cell	0.4673	0.3736	0.5636	2	0.8841	0.7826	0.9439	0.7826	0.0467	True	VLMC	0.5333	0.5333	True		Endothelial + Pericyte + SMC + VLMC	0.8208
+human	SMC	brain vascular cell	0.6065	0.1667	0.9352	2	0.8841	0.7826	0.9439	0.7826	0.0467	True	Pericyte + VLMC	0.2014	0.1806	True		Endothelial + Pericyte + SMC + VLMC	0.8208
+human	VLMC	brain vascular cell	0.9245	0.861	0.9752	1	0.8841	0.7826	0.9439	0.7826	0.0467	False						Endothelial + Pericyte + SMC + VLMC	0.8208
+human	Microglia	microglial cell	0.7394	0.6113	0.8598	9	0.8841	0.7826	0.9439	0.7826	0.0467	True	none			False	no family partner	Microglia	0.7394
+human	T Cell	immune	0.9571	0.8776	1.0	2	0.8841	0.7826	0.9439	0.7826	0.0467	False						T Cell	0.9571
+mouse	Macrophage	central nervous system macrophage	0.0491	0.0	0.1094	2	0.6774	0.515	0.9276	0.515	0.0964	True	Microglia	0.8453	0.8453	True		Macrophage + Microglia	0.9871
+mouse	Astrocyte	astrocyte	0.9296	0.8659	0.9714	6	0.6774	0.515	0.9276	0.515	0.0964	False						Astrocyte	0.9296
+mouse	Endothelial	brain vascular cell	0.9806	0.9669	0.9935	6	0.6774	0.515	0.9276	0.515	0.0964	False						Endothelial + Pericyte	0.972
+mouse	Microglia	central nervous system macrophage	0.676	0.4326	0.8729	6	0.6774	0.515	0.9276	0.515	0.0964	False						Macrophage + Microglia	0.9871
+mouse	Oligodendrocyte	oligodendrocyte	0.945	0.9117	0.9784	6	0.6774	0.515	0.9276	0.515	0.0964	False						Oligodendrocyte	0.945
+mouse	Pericyte	brain vascular cell	0.5	0.0	1.0	1	0.6774	0.515	0.9276	0.515	0.0964	True	Endothelial	0.3333	0.3333	True		Endothelial + Pericyte	0.972
+mouse	Cajal-Retzius cell	glutamatergic neuron	0.1936	0.0615	0.3577	1	0.6774	0.515	0.9276	0.515	0.0964	True	none			False	never called a family label	Cajal-Retzius cell	0.1936
+mouse	DG	glutamatergic neuron	0.9255	0.8973	0.9534	1	0.6774	0.515	0.9276	0.515	0.0964	False						DG	0.9255
+mouse	CA3	glutamatergic neuron	0.695	0.6296	0.776	1	0.6774	0.515	0.9276	0.515	0.0964	False						CA3	0.695
+mouse	CA1-ProS	glutamatergic neuron	0.6789	0.6128	0.7388	1	0.6774	0.515	0.9276	0.515	0.0964	False						CA1-ProS	0.6789
+mouse	Neural stem cell	neural stem cell	0.5299	0.3277	0.7012	2	0.6774	0.515	0.9276	0.515	0.0964	False						Neural stem cell	0.5299
+mouse	OPC	oligodendrocyte precursor cell	0.6031	0.402	0.7905	6	0.6774	0.515	0.9276	0.515	0.0964	False						OPC	0.6031

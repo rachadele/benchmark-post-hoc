@@ -1,0 +1,10 @@
+organism	step	label	family_cell_type	f1_before	cutoff	noise_floor	partner	share_called_partner	pair_confusion_max	pair_confusion_each	above_floor	merged	f1_merged	note
+human	1	Pericyte	brain vascular cell	0.4673	0.7826	0.0467	VLMC	0.5333	0.5333	Pericyte-VLMC 0.533	True	True	0.9786	
+human	2	SMC	brain vascular cell	0.6065	0.7826	0.0467	Pericyte + VLMC	0.2014	0.1806	SMC-Pericyte 0.021; SMC-VLMC 0.181	True	True	0.9829	
+human	3	Endothelial	brain vascular cell	0.6574	0.7826	0.0467	Pericyte + SMC + VLMC	0.1764	0.0844	Endothelial-Pericyte 0.052; Endothelial-SMC 0.040; Endothelial-VLMC 0.084	True	True	0.8208	
+human	4	L6b	glutamatergic neuron	0.6999	0.7826	0.0467	L6 CT	0.1288	0.1288	L6b-L6 CT 0.129	True	True	0.8249	
+human	5	Microglia	microglial cell	0.7394	0.7826	0.0467	none				False	False		no family partner
+human	6	PVALB	GABAergic interneuron	0.7422	0.7826	0.0467	Chandelier	0.1017	0.1017	PVALB-Chandelier 0.102	True	True	0.8333	
+mouse	1	Macrophage	central nervous system macrophage	0.0491	0.515	0.0964	Microglia	0.8453	0.8453	Macrophage-Microglia 0.845	True	True	0.9871	
+mouse	2	Cajal-Retzius cell	glutamatergic neuron	0.1936	0.515	0.0964	none				False	False		never called a family label
+mouse	3	Pericyte	brain vascular cell	0.5	0.515	0.0964	Endothelial	0.3333	0.3333	Pericyte-Endothelial 0.333	True	True	0.972	
