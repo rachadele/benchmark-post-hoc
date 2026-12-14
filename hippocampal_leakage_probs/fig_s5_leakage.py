@@ -54,7 +54,7 @@ SCOPE = "Note 7 as computed (no GSE214244.1)"
 WC = "whole_cortex"
 CTX = "Cortical glutamatergic"
 REFS = {
-    "whole_cortex": ("Whole cortex", "o"),
+    "whole_cortex": ("Aggregated", "o"),  # manuscript name for the aggregated reference
     "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x": ("Isocortex-HPF 10x", "s"),
     "Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4": ("Isocortex-HPF Smart-seq", "^"),
 }
