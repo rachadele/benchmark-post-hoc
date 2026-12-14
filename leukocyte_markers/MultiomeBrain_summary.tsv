@@ -1,0 +1,9 @@
+gene	metric	leukocyte	microglia	max_other	max_other_label	passes
+SKAP1	detection	0.0686	0.0021	0.0545	L5 extratelencephalic projecting glutamatergic cortical neuron	True
+SKAP1	lognorm_mean	0.2115	0.0045	0.0348	brain vascular cell	True
+ITK	detection	0.0351	0.001	0.0324	sncg GABAergic cortical interneuron	True
+ITK	lognorm_mean	0.0861	0.0022	0.0264	sncg GABAergic cortical interneuron	True
+CD163	detection	0.0994	0.0506	0.0242	brain vascular cell	True
+CD163	lognorm_mean	0.2967	0.1195	0.0114	brain vascular cell	True
+MRC1	detection	0.2084	0.2482	0.0313	brain vascular cell	False
+MRC1	lognorm_mean	0.6086	0.6187	0.0258	brain vascular cell	False

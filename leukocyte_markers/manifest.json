@@ -13,5 +13,29 @@
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/genome_scan_top.tsv": "5d4d92517839aae5a256db7aa3b2c2331744c71a86d0ca3f6bdd233847873f6d",
   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/run.log": "cf70c065507d0a2878c6315575032630793490153953aac2c3f1556cd6876584"
  },
- "note": "candidates_per_sample written as plain TSV by the run, gzipped afterwards (gzip -n); script now writes .tsv.gz directly"
+ "note": "candidates_per_sample written as plain TSV by the run, gzipped afterwards (gzip -n); script now writes .tsv.gz directly",
+ "psychencode_check": {
+  "scripts_sha256": {
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/psychencode_check.py": "7dcad654a0575edfcc81e23c7c223f65a65b30cc6f25692ff32dec15c5fb71b3",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap.py": "2bd6f89fca9564ade92ad3821a52dfc6235019778e06cfed7250a7dbd65a1fb7"
+  },
+  "data_version": "MultiomeBrain Gemma h5ad (psychencode.txt_author_false_process_samples_false, 2026-08-17); leukocyte-merge labels results_subclassvascleuk_2026-12-13; markers sc-annotation-pipeline-rachel-dev assets/cell_type_markers.tsv (subclass rows, class brain vascular cell)",
+  "timestamp": "2026-12-14T11:22:13-07:00",
+  "inputs_sha256": {
+   "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/psychencode.txt_author_false_process_samples_false/h5ad/MultiomeBrain/MultiomeBrain.h5ad": "555ce574d2208a46d0f18446d24c8aa31cf59d3a85c337ba5148b3aaffdaeec9",
+   "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvascleuk_2026-12-13/gemma_keyed/MultiomeBrain/MultiomeBrain_subclassvascleuk_cell_type.tsv": "560c172dda5bc22b1ba9477396900b2dce256e4daaa68ec0ed4dfe3e61ccd368",
+   "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results_subclassvascleuk_limma_10cohort_2026-12-13/de_10cohort/cohort_paths.tsv": "864f24c0049e91f89486deec07dc4336eea925d64476363a8987721999ced94f",
+   "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/cell_type_markers.tsv": "45e73ac937187bb6059a0b49518b685b751d29084986c4366b265a2c67c69650"
+  },
+  "outputs_sha256": {
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/MultiomeBrain_summary.tsv": "02f29e996963b10342ffb247b51359d8dfb075c2c124cdbe6f76e47f82c9355b",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/MultiomeBrain_by_label.tsv": "9457dba84bcaed70f59c63329b0c571b2ddbdbb3233e0a5ea21d5f4d0ffff577",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/MultiomeBrain_per_sample.tsv": "03d51deec577126d414a822dfe8b4cd24a0e81ca1a18ffcad7248270537b0c38",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.tsv": "2ac5af41c9d46a0d5d22ffbc9c64954334e77945ab940eed46c34fe8056dd34c",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.png": "74355b33025e82b0b75c6d0e82cf7a661d90099506086d79f5c7107b382e62f1",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap_MultiomeBrain.md": "7cdba0f16b53c75919f042f8bc13cedb6c70956ebf4f2e45f14d8221a718e717",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/psychencode_check.log": "af2879d5383973e1fe4a38932177335ea2d53217712984e8e208b0f58211f586",
+   "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/marker_heatmap.log": "a5b3e5ea82fec8b654e63debaf9ff3ea844081676e197230bac914b290d3b914"
+  }
+ }
 }

@@ -1,0 +1,1 @@
+Mean log-normalised expression of each pipeline marker gene (columns) in each MultiomeBrain pipeline label at the leukocyte-merge level (rows), z-scored per gene across labels as in the pipeline's MultiQC heatmap, with the four new leukocyte markers outlined (`marker_heatmap.py`, values in `marker_heatmap_MultiomeBrain.tsv`).
