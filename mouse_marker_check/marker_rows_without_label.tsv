@@ -1,0 +1,14 @@
+level	cell_type	shortname	markers
+subclass	L4/5 intratelencephalic projecting glutamatergic neuron	L4/5 IT	Rorb
+subclass	L2/3 intratelencephalic projecting glutamatergic neuron	L2/3 IT	Cux2, Lhx2
+subclass	L6 corticothalamic-projecting glutamatergic cortical neuron	L6 CT	Foxp2, Tle4, Sema3e
+subclass	L6 intratelencephalic projecting glutamatergic neuron	L6 IT	Cux2, Lhx2, Rorb, Sema3e
+subclass	L5/6 near-projecting glutamatergic neuron	L5/6 NP	Foxp2, Tle4, Slc17a8
+subclass	L6 intratelencephalic projecting Car3 glutamatergic neuron	L6 Car3	Car3
+subclass	ependymal cell	Ependymal	Tuba1a, Foxj1
+subclass	neuroepithelial stem cell	Neuroepithelial stem cell	Hes5, Nes, Sox2
+subclass	sst chodl GABAergic cortical interneuron	SST	Chodl
+subclass	CD8-positive, alpha-beta T cell	CD8+ T cell	Cd8a
+subclass	neuron	Neuron	Rbfox3
+class	neuron	Neuron	Rbfox3
+family	neuron	Neuron	Rbfox3

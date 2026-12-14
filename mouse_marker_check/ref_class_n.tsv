@@ -1,0 +1,17 @@
+label	n_cells	n_samples
+Cajal-Retzius cell	331	1
+L2/3-6 intratelencephalic projecting glutamatergic neuron	500	1
+VIP GABAergic interneuron	500	1
+astrocyte	500	1
+brain vascular cell	1956	1
+central nervous system macrophage	500	1
+deep layer non-IT	2000	1
+hippocampal neuron	2347	1
+lamp5 GABAergic cortical interneuron	500	1
+microglial cell	500	1
+neural progenitor cell	246	1
+oligodendrocyte	500	1
+oligodendrocyte precursor cell	500	1
+pvalb GABAergic cortical interneuron	500	1
+sncg GABAergic cortical interneuron	500	1
+sst GABAergic cortical interneuron	500	1

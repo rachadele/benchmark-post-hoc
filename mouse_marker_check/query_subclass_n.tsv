@@ -1,0 +1,27 @@
+label	n_cells	n_samples
+CA1-prosubiculum hippocampal neuron	120	2
+CA2-IG-FC hippocampal neuron	4916	3
+CA3 hippocampal neuron	2450	3
+Cajal-Retzius cell	1598	3
+L2/3-6 intratelencephalic projecting glutamatergic neuron	10909	3
+L5 extratelencephalic projecting glutamatergic cortical neuron	322	3
+L6b glutamatergic cortical neuron	3261	3
+VIP GABAergic interneuron	496	3
+astrocyte	6020	3
+central nervous system macrophage	1982	3
+corticothalamic-projecting glutamatergic cortical neuron	1035	3
+dentate gyrus neuron	349	3
+endothelial cell	839	3
+lamp5 GABAergic cortical interneuron	372	3
+microglial cell	561	3
+near-projecting glutamatergic cortical neuron	482	3
+neural progenitor cell	172	3
+oligodendrocyte	3811	3
+oligodendrocyte precursor cell	1331	3
+pericyte	218	3
+pvalb GABAergic cortical interneuron	2050	3
+smooth muscle cell	75	2
+sncg GABAergic cortical interneuron	382	3
+sst GABAergic cortical interneuron	1079	3
+subiculum-prosubiculum hippocampal neuron	288	3
+vascular leptomeningeal cell	115	2

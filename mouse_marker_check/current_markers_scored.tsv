@@ -1,0 +1,101 @@
+level	cell_type	shortname	gene	ref_det	ref_det_off	ref_det_off_label	ref_ln	ref_ln_off	ref_ln_off_label	ref_flag	ref_good	ref_status	query_det	query_det_off	query_det_off_label	query_ln	query_ln_off	query_ln_off_label	query_flag	query_good	query_status	flag_any	good_both	query_checked
+subclass	VIP GABAergic interneuron	VIP	Vip	0.906	0.478	SNCG	3.314	1.235	SNCG	True	False	ok	0.77	0.227	SNCG	2.009	0.486	SNCG	False	True	ok	True	False	True
+subclass	pvalb GABAergic cortical interneuron	PVALB	Pvalb	0.844	0.172	SST	1.819	0.14	SST	False	True	ok	0.257	0.129	CA2-IG-FC	0.312	0.289	CA2-IG-FC	False	False	ok	False	False	True
+subclass	sst GABAergic cortical interneuron	SST	Sst	0.972	0.216	Sub-ProS	3.32	0.269	PVALB	False	True	ok	0.64	0.278	PVALB	1.557	0.472	PVALB	False	True	ok	False	True	True
+subclass	lamp5 GABAergic cortical interneuron	LAMP5	Lamp5	0.876	0.912	L5 ET	1.631	1.2	L5 ET	True	False	ok	0.623	0.66	L5 ET	0.882	0.637	L5 ET	True	False	ok	True	False	True
+subclass	sncg GABAergic cortical interneuron	SNCG	Sncg	0.56	0.368	Smooth muscle cell	0.537	0.802	Smooth muscle cell	True	False	ok	0.015	0.093	Smooth muscle cell	0.013	0.164	Smooth muscle cell	True	False	ok	True	False	True
+subclass	neural progenitor cell	Neural progenitor cell	Dcx	0.65	0.632	L5/6 NP	1.181	0.662	L5/6 NP	True	False	ok	0.13	0.732	L5 ET	0.226	0.762	L5/6 NP	True	False	ok	True	False	True
+subclass	neural progenitor cell	Neural progenitor cell	Dlx2	0.476	0.464	SNCG	0.73	0.305	SNCG	True	False	ok	0.016	0.107	VIP	0.034	0.112	VIP	True	False	ok	True	False	True
+subclass	neural progenitor cell	Neural progenitor cell	Eomes	0.073	0.045	Cajal-Retzius cell	0.098	0.054	Cajal-Retzius cell	True	False	ok	0.005	0.001	DG	0.01	0.004	DG	False	False	ok	True	False	True
+subclass	neural progenitor cell	Neural progenitor cell	Neurod1	0.0	0.166	CA3	0.0	0.064	CA3	True	False	ok	0.0	0.0	CA1-ProS	0.0	0.0	CA1-ProS	True	False	ok	True	False	True
+subclass	L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	Cux2	0.588	0.698	PVALB	0.693	0.665	OPC	True	False	ok	0.577	0.463	SST	0.902	0.708	DG	True	False	ok	True	False	True
+subclass	L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	Lhx2	0.358	0.602	CA2-IG-FC	0.252	0.49	CA2-IG-FC	True	False	ok	0.219	0.335	CA1-ProS	0.208	0.353	Astrocyte	True	False	ok	True	False	True
+subclass	L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	Rorb	0.522	0.976	Astrocyte	0.931	2.528	Astrocyte	True	False	ok	0.3	0.909	Astrocyte	0.566	2.404	Astrocyte	True	False	ok	True	False	True
+subclass	L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	Slc30a3	0.65	0.59	SST	0.627	0.606	DG	True	False	ok	0.294	0.242	DG	0.288	0.286	DG	True	False	ok	True	False	True
+subclass	L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	Fezf2	0.862	0.88	Sub-ProS	0.866	0.992	Sub-ProS	True	False	ok	0.68	0.543	Sub-ProS	0.625	0.578	Sub-ProS	True	False	ok	True	False	True
+subclass	L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	Pou3f1	0.872	0.942	Sub-ProS	0.877	1.349	Sub-ProS	True	False	ok	0.539	0.39	OPC	0.447	0.625	OPC	True	False	ok	True	False	True
+subclass	L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	Bcl6	0.684	0.684	Sub-ProS	0.486	0.694	Sub-ProS	True	False	ok	0.659	0.447	Sub-ProS	0.614	0.473	Sub-ProS	True	False	ok	True	False	True
+subclass	L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	Etv1	0.906	0.946	L5/6 NP	1.221	2.071	Sub-ProS	True	False	ok	0.813	0.84	CA1-ProS	1.034	1.352	CA1-ProS	True	False	ok	True	False	True
+subclass	L5 extratelencephalic projecting glutamatergic cortical neuron	L5 ET	Bcl11b	0.978	0.984	Sub-ProS	1.49	1.756	CA2-IG-FC	True	False	ok	0.905	0.804	CT	1.404	1.164	CT	True	False	ok	True	False	True
+subclass	L6b glutamatergic cortical neuron	L6b	Cplx3	0.564	0.8	LAMP5	1.029	1.1	LAMP5	True	False	ok	0.065	0.129	LAMP5	0.059	0.133	LAMP5	True	False	ok	True	False	True
+subclass	L6b glutamatergic cortical neuron	L6b	Ccn2	0.524	0.336	VLMC	0.899	0.561	VLMC	True	False	ok	0.108	0.086	VLMC	0.134	0.177	VLMC	True	False	ok	True	False	True
+subclass	L6b glutamatergic cortical neuron	L6b	Nxph4	0.416	0.326	Cajal-Retzius cell	0.405	0.383	Cajal-Retzius cell	True	False	ok	0.019	0.008	Cajal-Retzius cell	0.014	0.015	Cajal-Retzius cell	True	False	ok	True	False	True
+subclass	subiculum-prosubiculum hippocampal neuron	Sub-ProS	Fn1	0.59	0.776	Endothelial	0.809	1.714	Endothelial	True	False	ok	0.16	0.475	Endothelial	0.275	1.076	Endothelial	True	False	ok	True	False	True
+subclass	astrocyte	Astrocyte	Gfap	0.214	0.065	Neural progenitor cell	0.428	0.077	Neural progenitor cell	False	False	ok	0.281	0.139	Cajal-Retzius cell	0.563	0.308	Cajal-Retzius cell	False	False	ok	False	False	True
+subclass	astrocyte	Astrocyte	Aqp4	0.7	0.124	OPC	1.215	0.129	OPC	False	True	ok	0.494	0.128	Cajal-Retzius cell	0.893	0.251	Cajal-Retzius cell	False	True	ok	False	True	True
+subclass	Cajal-Retzius cell	Cajal-Retzius cell	Reln	0.988	0.796	SST	3.502	1.746	LAMP5	True	False	ok	0.132	0.76	L5 ET	0.367	1.797	LAMP5	True	False	ok	True	False	True
+subclass	corticothalamic-projecting glutamatergic cortical neuron	CT	Foxp2	0.928	0.628	L5/6 NP	1.694	1.421	VLMC	True	False	ok	0.863	0.57	L6b	1.742	0.971	VLMC	True	False	ok	True	False	True
+subclass	corticothalamic-projecting glutamatergic cortical neuron	CT	Tle4	0.96	0.946	L6b	1.465	1.508	L6b	True	False	ok	0.847	0.796	L6b	1.385	1.445	L5/6 NP	True	False	ok	True	False	True
+subclass	corticothalamic-projecting glutamatergic cortical neuron	CT	Sema3e	0.596	0.8	CA3	0.621	0.969	CA1-ProS	True	False	ok	0.743	0.635	L6b	1.056	0.899	L6b	True	False	ok	True	False	True
+subclass	endothelial cell	Endothelial	Flt1	0.996	0.522	Pericyte	3.828	1.035	Pericyte	True	False	ok	0.882	0.431	Smooth muscle cell	3.102	0.917	Smooth muscle cell	False	True	ok	True	False	True
+subclass	dentate gyrus neuron	DG	C1ql2	0.602	0.142	CA3	0.781	0.079	L5 ET	False	True	ok	0.101	0.148	Sub-ProS	0.129	0.109	Sub-ProS	True	False	ok	True	False	True
+subclass	dentate gyrus neuron	DG	Dsp	0.432	0.068	CA3	0.496	0.064	Cajal-Retzius cell	False	True	ok	0.022	0.003	L5/6 NP	0.021	0.004	L5/6 NP	False	False	ok	False	False	True
+subclass	CA3 hippocampal neuron	CA3	Bok	0.87	0.486	Cajal-Retzius cell	1.227	0.642	Cajal-Retzius cell	True	False	ok	0.085	0.102	Endothelial	0.098	0.15	Endothelial	True	False	ok	True	False	True
+subclass	CA3 hippocampal neuron	CA3	Nectin3	0.87	0.574	CA2-IG-FC	1.089	0.477	CA2-IG-FC	True	False	ok	0.185	0.277	OPC	0.221	0.394	OPC	True	False	ok	True	False	True
+subclass	CA2-IG-FC hippocampal neuron	CA2-IG-FC	Amigo2	0.594	0.346	CA3	0.581	0.327	Smooth muscle cell	True	False	ok	0.003	0.072	L5/6 NP	0.005	0.066	L5/6 NP	True	False	ok	True	False	True
+subclass	CA2-IG-FC hippocampal neuron	CA2-IG-FC	Ramp3	0.591	0.578	CT	0.591	0.48	CT	True	False	ok	0.017	0.103	CT	0.031	0.083	CT	True	False	ok	True	False	True
+subclass	near-projecting glutamatergic cortical neuron	L5/6 NP	Foxp2	0.628	0.928	CT	0.671	1.694	CT	True	False	ok	0.478	0.863	CT	0.652	1.742	CT	True	False	ok	True	False	True
+subclass	near-projecting glutamatergic cortical neuron	L5/6 NP	Tle4	0.942	0.96	CT	1.489	1.508	L6b	True	False	ok	0.757	0.847	CT	1.445	1.385	CT	True	False	ok	True	False	True
+subclass	near-projecting glutamatergic cortical neuron	L5/6 NP	Slc17a8	0.334	0.144	SNCG	0.38	0.265	SNCG	False	True	ok	0.162	0.053	SNCG	0.169	0.094	SNCG	False	False	ok	False	False	True
+subclass	vascular leptomeningeal cell	VLMC	Dcn	0.558	0.286	CA1-ProS	1.235	0.426	CA1-ProS	True	False	ok	0.288	0.574	CA1-ProS	0.584	0.648	CA1-ProS	True	False	ok	True	False	True
+subclass	vascular leptomeningeal cell	VLMC	Lum	0.268	0.046	CA3	0.51	0.039	CA3	False	False	ok	0.048	0.046	Smooth muscle cell	0.091	0.075	Smooth muscle cell	True	False	ok	True	False	True
+subclass	vascular leptomeningeal cell	VLMC	Col1a1	0.408	0.04	Astrocyte	0.625	0.041	Astrocyte	False	True	ok	0.162	0.046	Smooth muscle cell	0.28	0.072	Smooth muscle cell	False	False	ok	False	False	True
+subclass	vascular leptomeningeal cell	VLMC	Col5a1	0.142	0.226	CT	0.186	0.136	CT	True	False	ok	0.143	0.52	CT	0.286	0.546	CT	True	False	ok	True	False	True
+subclass	central nervous system macrophage	Macrophage	Mrc1	0.066	0.246	Microglia	0.182	0.694	Microglia	True	False	ok	0.021	0.039	Microglia	0.043	0.128	Microglia	True	False	ok	True	False	True
+subclass	central nervous system macrophage	Macrophage	Pf4	0.02	0.194	Microglia	0.04	0.639	Microglia	True	False	ok	0.0	0.018	Smooth muscle cell	0.001	0.033	Pericyte	True	False	ok	True	False	True
+subclass	microglial cell	Microglia	Tmem119	0.73	0.566	Macrophage	2.023	1.179	Macrophage	True	False	ok	0.294	0.314	Macrophage	0.506	0.601	Macrophage	True	False	ok	True	False	True
+subclass	microglial cell	Microglia	P2ry12	0.892	0.898	Macrophage	2.763	2.472	Macrophage	True	False	ok	0.692	0.73	Macrophage	1.43	1.761	Macrophage	True	False	ok	True	False	True
+subclass	oligodendrocyte	Oligodendrocyte	Mog	0.848	0.118	Neural progenitor cell	2.284	0.145	Neural progenitor cell	False	True	ok	0.812	0.094	Neural progenitor cell	2.063	0.192	Neural progenitor cell	False	True	ok	False	True	True
+subclass	oligodendrocyte precursor cell	OPC	Pdgfra	0.97	0.44	VLMC	2.297	0.804	VLMC	False	True	ok	0.929	0.428	VLMC	2.424	0.933	VLMC	False	True	ok	False	True	True
+subclass	pericyte	Pericyte	Pdgfrb	0.944	0.781	Smooth muscle cell	2.625	1.678	Smooth muscle cell	True	False	ok	0.854	0.783	Smooth muscle cell	2.551	2.032	Smooth muscle cell	True	False	ok	True	False	True
+subclass	pericyte	Pericyte	Rgs5	0.928	0.934	Smooth muscle cell	2.658	2.994	Smooth muscle cell	True	False	ok	0.526	0.559	Smooth muscle cell	1.317	1.431	Smooth muscle cell	True	False	ok	True	False	True
+subclass	CA1-prosubiculum hippocampal neuron	CA1-ProS	Fibcd1	0.83	0.214	SST	1.037	0.172	DG	False	True	ok	0.386	0.077	CA3	0.348	0.089	CA3	False	True	ok	False	True	True
+subclass	CA1-prosubiculum hippocampal neuron	CA1-ProS	Wfs1	0.568	0.322	Sub-ProS	0.624	0.186	L2/3-6 IT	True	False	ok	0.116	0.12	CA3	0.071	0.216	CA2-IG-FC	True	False	ok	True	False	True
+subclass	smooth muscle cell	Smooth muscle cell	Acta2	0.612	0.024	PVALB	2.415	0.037	Pericyte	False	True	ok	0.221	0.06	Endothelial	0.694	0.152	Endothelial	False	False	ok	False	False	True
+family	GABAergic interneuron	GABAergic	Gad1	0.979	0.362	Neural progenitor cell	2.255	0.672	Neural progenitor cell	False	True	ok	0.583	0.27	OPC	0.954	0.54	Neural progenitor cell	False	True	ok	False	True	True
+family	GABAergic interneuron	GABAergic	Gad2	0.977	0.516	Neural progenitor cell	2.239	1.074	Neural progenitor cell	True	False	ok	0.529	0.182	Neural progenitor cell	0.816	0.405	Neural progenitor cell	False	True	ok	True	False	True
+family	glutamatergic neuron	Glutamatergic	Slc17a7	0.924	0.299	GABAergic	1.816	0.219	GABAergic	False	True	ok	0.704	0.343	GABAergic	1.194	0.725	Vascular	False	True	ok	False	True	True
+family	glutamatergic neuron	Glutamatergic	Slc17a6	0.211	0.061	Neural progenitor cell	0.224	0.109	Neural progenitor cell	False	False	ok	0.09	0.032	Vascular	0.103	0.054	Vascular	False	False	ok	False	False	True
+family	astrocyte	Astrocyte	Gfap	0.214	0.065	Neural progenitor cell	0.428	0.077	Neural progenitor cell	False	False	ok	0.281	0.093	Neural progenitor cell	0.563	0.228	Neural progenitor cell	False	False	ok	False	False	True
+family	astrocyte	Astrocyte	Aqp4	0.7	0.124	OPC	1.215	0.129	OPC	False	True	ok	0.494	0.114	Neural progenitor cell	0.893	0.231	Neural progenitor cell	False	True	ok	False	True	True
+family	oligodendrocyte	Oligodendrocyte	Mbp	0.896	0.429	Glutamatergic	3.5	0.458	Neural progenitor cell	False	True	ok	0.979	0.479	Glutamatergic	3.563	1.079	Neural progenitor cell	False	True	ok	False	True	True
+family	oligodendrocyte	Oligodendrocyte	Mog	0.848	0.118	Neural progenitor cell	2.284	0.145	Neural progenitor cell	False	True	ok	0.812	0.094	Neural progenitor cell	2.063	0.192	Neural progenitor cell	False	True	ok	False	True	True
+family	oligodendrocyte	Oligodendrocyte	Plp1	0.916	0.5	Neural progenitor cell	4.228	0.772	Neural progenitor cell	True	False	ok	0.984	0.531	Neural progenitor cell	3.675	1.457	Neural progenitor cell	True	False	ok	True	False	True
+family	oligodendrocyte precursor cell	OPC	Pdgfra	0.97	0.116	Vascular	2.297	0.315	Oligodendrocyte	False	True	ok	0.929	0.066	Vascular	2.424	0.136	Vascular	False	True	ok	False	True	True
+family	oligodendrocyte precursor cell	OPC	Cspg4	0.812	0.311	Vascular	1.266	0.56	Vascular	False	True	ok	0.761	0.174	Vascular	1.46	0.347	Vascular	False	True	ok	False	True	True
+family	central nervous system macrophage	CNS macrophage	Ptprc	0.556	0.004	Neural progenitor cell	1.128	0.01	Neural progenitor cell	False	True	ok	0.53	0.024	Neural progenitor cell	1.048	0.066	Neural progenitor cell	False	True	ok	False	True	True
+family	central nervous system macrophage	CNS macrophage	Mrc1	0.156	0.038	Glutamatergic	0.438	0.028	OPC	False	False	ok	0.025	0.009	GABAergic	0.062	0.016	Vascular	False	False	ok	False	False	True
+family	central nervous system macrophage	CNS macrophage	Tmem119	0.648	0.04	Vascular	1.601	0.051	Vascular	False	True	ok	0.308	0.024	Neural progenitor cell	0.579	0.036	Neural progenitor cell	False	True	ok	False	True	True
+family	central nervous system macrophage	CNS macrophage	P2ry12	0.895	0.192	OPC	2.617	0.213	OPC	False	True	ok	0.721	0.122	Glutamatergic	1.694	0.116	Glutamatergic	False	True	ok	False	True	True
+family	brain vascular cell	Vascular	Cldn5	0.267	0.008	Astrocyte	0.752	0.008	CNS macrophage	False	False	ok	0.586	0.063	Neural progenitor cell	1.779	0.152	Neural progenitor cell	False	True	ok	False	False	True
+family	brain vascular cell	Vascular	Flt1	0.495	0.024	CNS macrophage	1.4	0.017	OPC	False	True	ok	0.682	0.055	GABAergic	2.293	0.127	Neural progenitor cell	False	True	ok	False	True	True
+family	brain vascular cell	Vascular	Pdgfrb	0.553	0.368	Astrocyte	1.268	0.461	Astrocyte	True	False	ok	0.324	0.321	Astrocyte	0.823	0.514	Astrocyte	True	False	ok	True	False	True
+family	neural progenitor cell	Neural progenitor cell	Dcx	0.65	0.472	GABAergic	1.181	0.387	GABAergic	True	False	ok	0.13	0.388	GABAergic	0.226	0.466	GABAergic	True	False	ok	True	False	True
+family	neural progenitor cell	Neural progenitor cell	Dlx2	0.476	0.308	GABAergic	0.73	0.21	GABAergic	True	False	ok	0.016	0.054	GABAergic	0.034	0.049	GABAergic	True	False	ok	True	False	True
+family	neural progenitor cell	Neural progenitor cell	Eomes	0.073	0.004	Glutamatergic	0.098	0.004	Glutamatergic	False	False	ok	0.005	0.001	CNS macrophage	0.01	0.002	CNS macrophage	False	False	ok	False	False	True
+family	neural progenitor cell	Neural progenitor cell	Neurod1	0.0	0.042	Glutamatergic	0.0	0.014	Glutamatergic	True	False	ok	0.0	0.0	GABAergic	0.0	0.0	GABAergic	True	False	ok	True	False	True
+class	VIP GABAergic interneuron	VIP	Vip	0.906	0.478	SNCG	3.314	1.235	SNCG	True	False	ok	0.77	0.227	SNCG	2.009	0.486	SNCG	False	True	ok	True	False	True
+class	pvalb GABAergic cortical interneuron	PVALB	Pvalb	0.844	0.172	SST	1.819	0.14	SST	False	True	ok	0.257	0.12	Hippocampal neuron	0.312	0.244	Hippocampal neuron	False	False	ok	False	False	True
+class	sst GABAergic cortical interneuron	SST	Sst	0.972	0.214	PVALB	3.32	0.269	PVALB	False	True	ok	0.64	0.278	PVALB	1.557	0.472	PVALB	False	True	ok	False	True	True
+class	lamp5 GABAergic cortical interneuron	LAMP5	Lamp5	0.876	0.526	L2/3-6 IT	1.631	0.596	L2/3-6 IT	True	False	ok	0.623	0.227	L2/3-6 IT	0.882	0.37	Neural progenitor cell	False	True	ok	True	False	True
+class	sncg GABAergic cortical interneuron	SNCG	Sncg	0.56	0.09	Vascular	0.537	0.192	Vascular	False	True	ok	0.015	0.023	Vascular	0.013	0.038	Vascular	True	False	ok	True	False	True
+class	L2/3-6 intratelencephalic projecting glutamatergic neuron	L2/3-6 IT	Cux2	0.588	0.698	PVALB	0.693	0.665	OPC	True	False	ok	0.577	0.463	SST	0.902	0.665	SST	True	False	ok	True	False	True
+class	deep layer non-IT	deep layer non-IT	Fezf2	0.668	0.419	Hippocampal neuron	0.66	0.361	Hippocampal neuron	True	False	ok	0.326	0.096	Astrocyte	0.307	0.145	Astrocyte	False	True	ok	True	False	True
+class	deep layer non-IT	deep layer non-IT	Tle4	0.822	0.738	Astrocyte	1.17	1.118	Astrocyte	True	False	ok	0.781	0.566	Astrocyte	1.312	1.035	Astrocyte	True	False	ok	True	False	True
+class	hippocampal neuron	Hippocampal neuron	Prox1	0.267	0.856	VIP	0.379	1.29	VIP	True	False	ok	0.044	0.6	VIP	0.068	0.922	VIP	True	False	ok	True	False	True
+class	Cajal-Retzius cell	Cajal-Retzius cell	Reln	0.988	0.796	SST	3.502	1.746	LAMP5	True	False	ok	0.132	0.633	LAMP5	0.367	1.797	LAMP5	True	False	ok	True	False	True
+class	astrocyte	Astrocyte	Gfap	0.214	0.065	Neural progenitor cell	0.428	0.077	Neural progenitor cell	False	False	ok	0.281	0.139	Cajal-Retzius cell	0.563	0.308	Cajal-Retzius cell	False	False	ok	False	False	True
+class	astrocyte	Astrocyte	Aqp4	0.7	0.124	OPC	1.215	0.129	OPC	False	True	ok	0.494	0.128	Cajal-Retzius cell	0.893	0.251	Cajal-Retzius cell	False	True	ok	False	True	True
+class	brain vascular cell	Vascular	Cldn5	0.267	0.01	Macrophage	0.752	0.018	Cajal-Retzius cell	False	False	ok	0.586	0.114	Cajal-Retzius cell	1.779	0.288	Cajal-Retzius cell	False	True	ok	False	False	True
+class	brain vascular cell	Vascular	Pdgfrb	0.553	0.368	Astrocyte	1.268	0.461	Astrocyte	True	False	ok	0.324	0.321	Astrocyte	0.823	0.514	Astrocyte	True	False	ok	True	False	True
+class	central nervous system macrophage	Macrophage	Mrc1	0.066	0.246	Microglia	0.182	0.694	Microglia	True	False	ok	0.021	0.039	Microglia	0.043	0.128	Microglia	True	False	ok	True	False	True
+class	central nervous system macrophage	Macrophage	Pf4	0.02	0.194	Microglia	0.04	0.639	Microglia	True	False	ok	0.0	0.01	Vascular	0.001	0.019	Vascular	True	False	ok	True	False	True
+class	microglial cell	Microglia	Tmem119	0.73	0.566	Macrophage	2.023	1.179	Macrophage	True	False	ok	0.294	0.314	Macrophage	0.506	0.601	Macrophage	True	False	ok	True	False	True
+class	microglial cell	Microglia	P2ry12	0.892	0.898	Macrophage	2.763	2.472	Macrophage	True	False	ok	0.692	0.73	Macrophage	1.43	1.761	Macrophage	True	False	ok	True	False	True
+class	oligodendrocyte	Oligodendrocyte	Mog	0.848	0.118	Neural progenitor cell	2.284	0.145	Neural progenitor cell	False	True	ok	0.812	0.094	Neural progenitor cell	2.063	0.192	Neural progenitor cell	False	True	ok	False	True	True
+class	oligodendrocyte	Oligodendrocyte	Mbp	0.896	0.552	L2/3-6 IT	3.5	0.458	Neural progenitor cell	True	False	ok	0.979	0.529	L2/3-6 IT	3.563	1.079	Neural progenitor cell	True	False	ok	True	False	True
+class	oligodendrocyte precursor cell	OPC	Pdgfra	0.97	0.116	Vascular	2.297	0.315	Oligodendrocyte	False	True	ok	0.929	0.093	SNCG	2.424	0.178	SNCG	False	True	ok	False	True	True
+class	neural progenitor cell	Neural progenitor cell	Dcx	0.65	0.622	SNCG	1.181	0.526	SNCG	True	False	ok	0.13	0.508	deep layer non-IT	0.226	0.567	SNCG	True	False	ok	True	False	True
+class	neural progenitor cell	Neural progenitor cell	Dlx2	0.476	0.464	SNCG	0.73	0.305	SNCG	True	False	ok	0.016	0.107	VIP	0.034	0.112	VIP	True	False	ok	True	False	True
+class	neural progenitor cell	Neural progenitor cell	Eomes	0.073	0.045	Cajal-Retzius cell	0.098	0.054	Cajal-Retzius cell	True	False	ok	0.005	0.001	Microglia	0.01	0.002	Microglia	False	False	ok	True	False	True
+class	neural progenitor cell	Neural progenitor cell	Neurod1	0.0	0.078	Hippocampal neuron	0.0	0.029	Hippocampal neuron	True	False	ok	0.0	0.0	Cajal-Retzius cell	0.0	0.0	Cajal-Retzius cell	True	False	ok	True	False	True

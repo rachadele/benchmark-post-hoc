@@ -1,0 +1,1 @@
+Pipeline-style subclass marker heatmap for GSE214244.1 (mean raw count per predicted label, z-scored per gene; outlined cells are each label's own markers, * marks genes whose rows match no pipeline label), showing many outlined cells near zero and strong signal outside the outlines.

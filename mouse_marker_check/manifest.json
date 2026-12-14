@@ -1,0 +1,53 @@
+{
+ "data_version": {
+  "census_version": "2024-07-01",
+  "reference": "whole_cortex.h5ad from GET_CENSUS_ADATA, run npc_rename_test (test_mouse_local), 2 params.mm.json collections, subsample 500, seed 42",
+  "query": "GSE214244.1, CLASSIFY_SCVI predictions from the same run",
+  "marker_table": "sc-annotation-pipeline-rachel-dev origin/subclassmerged-default c88d4580e0ffec6da61f09cfa4105068ae326a23"
+ },
+ "timestamp": "2026-12-14T11:52:08-07:00",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/work/npc_rename_test/76/ad01b8bfb197976511079a3873776a/refs/whole_cortex.h5ad": "06ccc4789943ede0b0f05f2b41809799537d5b9deab0eff777a65b7534392dac",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/work/npc_rename_test/8f/02ab809d58e12f1c8208382d6a3e57/GSE214244.1_raw.h5ad": "55dc250cdd0ea3af021320a1bd87dd6938df480c4b185eee1a3d5bc9a1a65719",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/work/npc_rename_test/dc/96fcf7c234b1aef1118cb253b65a17/GSE214244.1_subclass_cell_type.tsv": "65ff661baf51504347a8064595ba2d6d2dc70b7a4f13f1b356bda0b8caf101e2",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/work/npc_rename_test/dc/96fcf7c234b1aef1118cb253b65a17/GSE214244.1_class_cell_type.tsv": "d6158b4bf37aea7da2769c0f85da22891f0a69c9c7323db1fd572d4c0a799cbf",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/work/npc_rename_test/dc/96fcf7c234b1aef1118cb253b65a17/GSE214244.1_family_cell_type.tsv": "e579ec1d7aabae616365eade35030590040fc69808a28a6f7c55e3f78296c581",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/work/npc_rename_test/88/cbc21471a2a425eca9a5729acfd469/GSE214244.1/GSE214244.1_subclass_cell_type_heatmap_mqc.tsv": "500f54a3538be7577a5f256544454a1e05845341c719b7c14a80cd36cb7c39a5",
+  "/space/grp/rschwartz/rschwartz/sc-annotation-pipeline-rachel-dev/assets/gemma_genes.tsv": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9"
+ },
+ "outputs": {
+  "README.md": "ed7077ab8b508462b39a19916342d70ad18479024d735eed372347390fd35f15",
+  "current_markers_scored.tsv": "153012970affeba27607941b5f300a074b86f2db247be8295b1fbd7de23a862c",
+  "current_markers_table.tsv": "521617f17ef005701d6ec8aa37cccc035838bee39e279cb6b3c4979ff55660c4",
+  "evaluate.log": "dec004f6834f7e4d6edc70338a1be25dea424e8f95dd9ac9c0823275f1e5d24d",
+  "evaluate.py": "eefd9145173ed19849c9c4d42797499f5b64d7be404b5197c3da66add3880e16",
+  "flagged_markers.tsv": "8781b23229971f7114410eed343ea44a9025a38ccd4e0b91890bd24f81cc4c1b",
+  "label_stats.log": "0b84c2eec00f6dc6f82e0d4763520b469f3fd9bd5c683337d4fce743d0b29f05",
+  "label_stats.py": "083f3c99b7db37cd53ff6add8b0c213bea987599d0f02ed6a93bf48c296e5cf8",
+  "make_manifest.py": "6a6f2d1e0f705aefe3f79f79fb57983b7d3c8cb01999836b321f3ef45b8b0b1b",
+  "marker_heatmap.py": "0edee9dc88817a4c4c62fc5b6fac2164fe22d8b313e6823aebffe87cafdc7a00",
+  "marker_heatmap_current.md": "11fcde3a0524b2e08fb179694bb46fe05344fdc6d02dea76374e2ae3603cc528",
+  "marker_heatmap_current.png": "d12106a93dc539ca456aba89a554199234aa4b34d94ed9394a58cc6e1bfdded6",
+  "marker_heatmap_current.tsv": "c133f3f81eae8c2109f6ee260519ad9778716524920878d795136ac19be88434",
+  "marker_rows_without_label.tsv": "a9beded92293f4a60427e5628512032f9b028714bad6a664955f779dc08547ca",
+  "query_class_detection.tsv.gz": "31cfb742e124fa8aff165ace56bd7ce07439a6705041cc2f40c53609d3f953a6",
+  "query_class_lognorm.tsv.gz": "a3fe371bd4ec845a89fb0937b1eb21fdf4f6708cb0a0cf4c3c469a9739202694",
+  "query_class_n.tsv": "7a314490486a6363e80f5927842c31533c064b8b73387f891af232bfe7378528",
+  "query_family_detection.tsv.gz": "924d4f7af48d180b0978f7e101aaf69b978200606f428d754d02416d4cce66d9",
+  "query_family_lognorm.tsv.gz": "b1786c000fd011e144ae90d64d1c68b3b3ddfb5b5b3784929bf87b25df11896d",
+  "query_family_n.tsv": "e972e1e70d2b1304b9a44eff99cd235ea8f1ad38d4e40a28419e4a9ef19a634d",
+  "query_subclass_detection.tsv.gz": "ed67594a62474affbff94956b17238bf76259779dc7c9852d15cb0cb2a6f40de",
+  "query_subclass_lognorm.tsv.gz": "9e6906aae91dcb2e8e12f6a85a6689c07bcd77cca246119f69ed9175812cfac7",
+  "query_subclass_n.tsv": "215d7307a69df7ddc398c00414ec2c6670787a8b1239df24847faf83b94b488b",
+  "ref_class_detection.tsv.gz": "85445576e2d45100edc7e2f022dd63bd28b2820d23637e2dc02ed98507430586",
+  "ref_class_lognorm.tsv.gz": "bafe60747966d274c934e69a353730dbeda79ea710b1b18fb55505e3ed822084",
+  "ref_class_n.tsv": "b277cdd2ffc03e7fa6b60358e853f3ebd699f40693a169529d74391db51b7431",
+  "ref_family_detection.tsv.gz": "df2034b2122d47753d7663ec78e141dfa64d29dfb7141f6cbae1fa59dcc21167",
+  "ref_family_lognorm.tsv.gz": "49fa9e0b867592156957009eaa17afb3ff51e1d82c4eb64fb1a4cb7452872823",
+  "ref_family_n.tsv": "cffd24af4a16f264936c7e5bec43bd1c3f70585a4d5224841c8aa85718369cba",
+  "ref_subclass_detection.tsv.gz": "1ebab2e0ebe95c7fee6ee11c990ffa10d85d0b305fb114da52348ab2a3974142",
+  "ref_subclass_lognorm.tsv.gz": "65b1aea5670fb7b8098b7c0c675c49b6be1d50589e9603419fcd9ca14e227d8e",
+  "ref_subclass_n.tsv": "6a13ca59b485e7f040968a480b9237854f7e01e7308a13929ead26cb56002243",
+  "run.sh": "870a643befea9538a020307221fbe4848e26d45e1e3b584a35a6d4e890548361"
+ }
+}
