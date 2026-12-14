@@ -1,0 +1,17 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/leukocyte_markers.py",
+ "script_sha256": "fd1720c1d0e3253f0a1b158fb3d1f761f121d592f790233b9adf8417b908ecb5",
+ "data_version": "Gemma author-labelled human h5ads, get_gemma_data.nf/all_homo_sapiens_samples/h5ad (CMC 100, Mathys-2023 427, GSE174332 66 samples; files dated 2026-08-17); author labels from h5ad obs cell_type",
+ "timestamp": "2026-12-14T11:13:16-07:00",
+ "inputs_sha256": {
+  "593 h5ad files (sha256 of sha256s; per-file list in inputs_sha256.txt)": "c0f283eefd722ad717c43d50f8d9c27758fa9bfd70ae73b64fa9d5f586aca93a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/inputs_sha256.txt": "1cf370f367d8a908cefd213bd42e2bca6dc4fea59b0c5d8db9dbb9986cb81449"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/candidates_per_sample.tsv.gz": "79b80725ead0af35e248886ea94903fec42a4314d8a5c7887c381cbcb508ffbe",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/candidates_by_study.tsv": "8e1c855cc1e08b596526ee2e4684fcd0a1cbd5221424d68269210297e84d83d6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/genome_scan_top.tsv": "5d4d92517839aae5a256db7aa3b2c2331744c71a86d0ca3f6bdd233847873f6d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/leukocyte_markers/run.log": "cf70c065507d0a2878c6315575032630793490153953aac2c3f1556cd6876584"
+ },
+ "note": "candidates_per_sample written as plain TSV by the run, gzipped afterwards (gzip -n); script now writes .tsv.gz directly"
+}
