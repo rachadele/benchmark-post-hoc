@@ -4,7 +4,7 @@
   "mouse": "evaluation_summary.nf census 2024-07-01, mus_musculus_split_taxonomy"
  },
  "source_commit_evaluation_summary_nf": "5db82c8877404be11852ca0a3d5b302468f06fed",
- "written": "2026-12-15T10:15:04-07:00",
+ "written": "2026-12-15T10:18:51-07:00",
  "fits": {
   "H0": {
    "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
@@ -380,10 +380,16 @@
    "mtime": "2026-12-15T10:14:19"
   },
   {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig_sample_re_compare.py",
+   "sha256": "2afc207a827f93f5d73665d6072037a0ec2115121c48fce7e535120a148b1997",
+   "bytes": 6257,
+   "mtime": "2026-12-15T10:18:43"
+  },
+  {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/make_manifest.py",
-   "sha256": "133b68fb87a0f7077a8d85d1ecac302e2f14f0c557187eca55edd39ab0fdc8fb",
-   "bytes": 3578,
-   "mtime": "2026-12-15T10:14:27"
+   "sha256": "67087b4d9dc6ffdad8daccb305156cd22332e4f990f2eabb2912e8a48c6b1a44",
+   "bytes": 3677,
+   "mtime": "2026-12-15T10:18:51"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/region_recode_pairs.tsv",
@@ -434,6 +440,12 @@
    "sha256": "151111656ee44255bfc76e22946f56e7cb229f53f3b455d7363148083010ad9d",
    "bytes": 1487,
    "mtime": "2026-12-15T10:14:20"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig_sample_re_compare.png",
+   "sha256": "6b90a36d567ea0617d85bdefc3c9f3edb030fc2536b8e5ccf16fdeba91e58228",
+   "bytes": 479459,
+   "mtime": "2026-12-15T10:18:44"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/disease_state_emmeans_estimates.tsv",
