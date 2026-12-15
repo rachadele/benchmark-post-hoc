@@ -4,7 +4,7 @@
   "mouse": "evaluation_summary.nf census 2024-07-01, mus_musculus_split_taxonomy"
  },
  "source_commit_evaluation_summary_nf": "5db82c8877404be11852ca0a3d5b302468f06fed",
- "written": "2026-12-15T10:18:51-07:00",
+ "written": "2026-12-15T10:23:37-07:00",
  "fits": {
   "H0": {
    "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
@@ -386,10 +386,28 @@
    "mtime": "2026-12-15T10:18:43"
   },
   {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig2_refit.sh",
+   "sha256": "1c3cc695ef4f424a2500609d3dde1d23bba68dd18f8ad4fb96e6f5f4d037f36c",
+   "bytes": 2791,
+   "mtime": "2026-12-15T10:19:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/plot_combined_figures_refit.R",
+   "sha256": "531afca9c86fdf1ce01cf15ca728dab91991be04b46ca6dfc12b3789e48e596f",
+   "bytes": 54255,
+   "mtime": "2026-12-15T10:19:19"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/bin_published/plot_combined_figures.R",
+   "sha256": "d4be18fca2d9054b56cb5e4e75329ebca1d930113faaf4099e79ad2943bc174f",
+   "bytes": 53699,
+   "mtime": "2026-12-15T10:19:05"
+  },
+  {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/make_manifest.py",
-   "sha256": "67087b4d9dc6ffdad8daccb305156cd22332e4f990f2eabb2912e8a48c6b1a44",
-   "bytes": 3677,
-   "mtime": "2026-12-15T10:18:51"
+   "sha256": "0553a277660c6b08a092cde2dd6348b902c3c6e426644c9aa3254b3db224b69b",
+   "bytes": 3826,
+   "mtime": "2026-12-15T10:23:25"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/region_recode_pairs.tsv",
@@ -428,6 +446,12 @@
    "sha256": "c78b6c5adfd6b84c92780575253b0d401250e44425573fe94e293938c87fc455",
    "bytes": 5888,
    "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig2_refit_preview.png",
+   "sha256": "eaee1420e041ab988a8e7f1efac6f440a2657e78102320dfef9e806315c5fcd8",
+   "bytes": 633719,
+   "mtime": "2026-12-15T10:23:07"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig2c_refit.png",

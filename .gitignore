@@ -39,3 +39,4 @@ knn_hippocampal_subsample/pipeline_celltype_subsample/
 # sample, donor and cell metadata: never commit (2026-12-09)
 **/split_sample_composition.tsv
 **/match_per_sample.tsv
+glmm_refit/.work/
