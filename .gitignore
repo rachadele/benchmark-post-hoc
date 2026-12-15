@@ -40,3 +40,23 @@ knn_hippocampal_subsample/pipeline_celltype_subsample/
 **/split_sample_composition.tsv
 **/match_per_sample.tsv
 glmm_refit/.work/
+# release prep (2026-12-15): run outputs and per-sample human tables
+.nfs*
+logs/
+*.nextflow.log*
+**/homo_sapiens/**/*per_sample*.tsv
+**/homo_sapiens/**/*by_sample*.tsv
+**/homo_sapiens/**/*per_cell*.tsv.gz
+**/homo_sapiens/**/*cell_flags*.tsv.gz
+**/homo_sapiens/**/*doublet_scores*.tsv.gz
+**/homo_sapiens/**/cell_distances.tsv.gz
+**/homo_sapiens/**/cell_qc.tsv.gz
+**/sample_f1.tsv
+**/*_per_sample.tsv
+**/*_per_sample.tsv.gz
+**/inputs_sha256.txt
+condition_effects_per_study/sample_f1.tsv
+celltype_study_variance/unknown_by_celltype_counts.tsv.gz
+celltype_study_variance/unknown_fraction_counts_relabel.tsv.gz
+f1_vs_support/f1_vs_support_points.tsv.gz
+pipeline_modes_compute/modes_f1.tsv
