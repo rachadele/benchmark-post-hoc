@@ -22,4 +22,4 @@ Create the conda env with `conda env create -f envs/scanpyenv.yml`.
 
 ## Manuscript outputs, license and citation
 
-This repository produced Figure S4 (`cutoff_eval/bin/fig_s4_v4.py --mad_full`). Nextflow reads conda environments from `CONDA_ENVS` (default `$HOME/anaconda3/envs`), so create each env from `envs/` under that directory with the name the configs use. The code is released under the Apache License 2.0 (`LICENSE`); cite it with `CITATION.cff`.
+This repository produced Figure S4 (`cutoff_eval/bin/fig_s4_v4.py --mad_full`). Nextflow reads conda environments from `CONDA_ENVS` (default `$HOME/anaconda3/envs`), so create each env from `envs/` under that directory with the name the configs use. The code is released under the MIT License (`LICENSE`); cite it with `CITATION.cff`.
