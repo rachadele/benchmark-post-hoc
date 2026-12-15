@@ -29,8 +29,11 @@ The scripts read absolute locations from `config/paths.env` (WORKSPACE, MANUSCRI
 
 ## Data not included
 
-Sample metadata (per-sample disease, sex, age and other donor attributes) and per-sample or per-cell result tables are not in this repository or its history. Fetch the metadata following METADATA.md at https://github.com/rachadele/sc-manuscript/blob/v1.0.0/METADATA.md, then rerun the upstream steps that write those tables. Large intermediate results are archived separately with the manuscript data.
+Sample metadata (per-sample disease, sex, age and other donor attributes) and per-sample or per-cell result tables are not in this repository or its history. Fetch the metadata following METADATA.md at METADATA.md in the Zenodo data record (https://doi.org/10.5281/zenodo.25254640), then rerun the upstream steps that write those tables. Large intermediate results are archived separately with the manuscript data.
 
 ## License and citation
 
 The code is released under the MIT License (`LICENSE`). Cite it with `CITATION.cff`.
+
+## Citation
+Each GitHub release of this repository is archived on Zenodo with a DOI (see the Zenodo badge or search Zenodo for the repository name); cite the release you used and the manuscript "Large-scale reference-guided cell type re-annotation of single-cell brain data" (Schwartz, Poirier-Morency and Pavlidis). The tables behind the figures and the sample metadata are in the Zenodo data record https://doi.org/10.5281/zenodo.25254640.
