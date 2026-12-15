@@ -1,0 +1,1141 @@
+{
+ "data_version": {
+  "human": "evaluation_summary.nf census 2024-07-01, homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20 (relabel-author-markers-2026-11-20 merged_input)",
+  "mouse": "evaluation_summary.nf census 2024-07-01, mus_musculus_split_taxonomy"
+ },
+ "source_commit_evaluation_summary_nf": "5db82c8877404be11852ca0a3d5b302468f06fed",
+ "written": "2026-12-14T17:45:47-07:00",
+ "fits": {
+  "H0": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
+   "rows": 721512,
+   "studies": 9,
+   "samples": 911,
+   "sample_frac": 1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 1079.55467867851,
+   "re_sd": {
+    "study": 0.654680320162063
+   },
+   "recode": {},
+   "finished": "2026-12-14T13:56:19-0700"
+  },
+  "H0_pin500": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
+   "rows": 721512,
+   "studies": 9,
+   "samples": 911,
+   "sample_frac": 1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 1048.66339564323,
+   "re_sd": {
+    "study": 0.654680320162063
+   },
+   "recode": {},
+   "finished": "2026-12-14T13:35:43-0700"
+  },
+  "H1": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
+   "rows": 721512,
+   "studies": 9,
+   "samples": 911,
+   "sample_frac": 1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 1050.55750274658,
+   "re_sd": {
+    "study": 0.65503008126417
+   },
+   "recode": {
+    "column": "pfc_as_dlpfc",
+    "pairs_true": 32,
+    "pairs": 99,
+    "rows_true_before": 5400,
+    "rows_true_after": 247968,
+    "studies_true_after": 9
+   },
+   "finished": "2026-12-14T13:55:48-0700"
+  },
+  "H1_pilot10_pin500": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
+   "rows": 70488,
+   "studies": 9,
+   "samples": 89,
+   "sample_frac": 0.1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 364.616443395615,
+   "re_sd": {
+    "study": 0.747135096102058
+   },
+   "recode": {
+    "column": "pfc_as_dlpfc",
+    "pairs_true": 32,
+    "pairs": 99,
+    "rows_true_before": 5400,
+    "rows_true_after": 247968,
+    "studies_true_after": 9
+   },
+   "finished": "2026-12-14T13:24:18-0700"
+  },
+  "H2": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study ) + (1 | study:query)",
+   "rows": 721512,
+   "studies": 9,
+   "samples": 911,
+   "sample_frac": 1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 14768.8485269547,
+   "re_sd": {
+    "study": 0.685781890814019,
+    "study:query": 0.481063826495121
+   },
+   "recode": {
+    "column": "pfc_as_dlpfc",
+    "pairs_true": 32,
+    "pairs": 99,
+    "rows_true_before": 5400,
+    "rows_true_after": 247968,
+    "studies_true_after": 9
+   },
+   "finished": "2026-12-14T17:44:27-0700"
+  },
+  "H2_pilot10_pin500": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study ) + (1 | study:query)",
+   "rows": 70488,
+   "studies": 9,
+   "samples": 89,
+   "sample_frac": 0.1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 1093.37393164635,
+   "re_sd": {
+    "study": 0.661374518852321,
+    "study:query": 0.523345952482102
+   },
+   "recode": {
+    "column": "pfc_as_dlpfc",
+    "pairs_true": 32,
+    "pairs": 99,
+    "rows_true_before": 5400,
+    "rows_true_after": 247968,
+    "studies_true_after": 9
+   },
+   "finished": "2026-12-14T13:36:33-0700"
+  },
+  "M0": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + treatment_state + method:cutoff + reference:method + (1 | study )",
+   "rows": 19584,
+   "studies": 7,
+   "samples": 68,
+   "sample_frac": 1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 55.3105323314667,
+   "re_sd": {
+    "study": 1.27418794271171
+   },
+   "recode": {},
+   "finished": "2026-12-14T13:18:28-0700"
+  },
+  "M1": {
+   "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + treatment_state + method:cutoff + reference:method + (1 | study ) + (1 | study:query)",
+   "rows": 19584,
+   "studies": 7,
+   "samples": 68,
+   "sample_frac": 1,
+   "convergence": 0,
+   "pdHess": true,
+   "seconds_fit_and_emmeans": 185.306105613708,
+   "re_sd": {
+    "study": 1.44736808074753,
+    "study:query": 0.486766282271577
+   },
+   "recode": {},
+   "finished": "2026-12-14T13:30:57-0700"
+  }
+ },
+ "inputs": [
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz",
+   "sha256": "39985418ef62a45bb75f2df5989ee79463189838ca1699dfac0ddacb3102365f",
+   "bytes": 89970315,
+   "mtime": "2026-11-23T22:26:23"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results_meta.tsv",
+   "sha256": "d1276bcb0dbcd60c782a55803103e5998c492f65f0cb4b54dfc75a7460eff972",
+   "bytes": 36504764,
+   "mtime": "2026-11-05T15:15:32"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/params.hs.cmc_only_relabel.json",
+   "sha256": "59e28b637aa60c12c0659ba304d45bf205f97eeb3f1a54dc4b18cea347df5496",
+   "bytes": 1057,
+   "mtime": "2026-11-22T19:39:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-tracking/docs/preflight_2026-12-07/preflight_2026-12-14_round3/data/region_recode/region_recode_pairs.tsv",
+   "sha256": "6c68e235fb5ca64fbf40dcde84463396b8b77cbf739932ffa29630986d86c83b",
+   "bytes": 15891,
+   "mtime": "2026-12-14T13:03:33"
+  }
+ ],
+ "published_tables": [
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "bac3d8e43649859054c9fd96ab3d01c0171c5ccea08f197d676403e3d46852e1",
+   "bytes": 397,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/disease_state_emmeans_summary.tsv",
+   "sha256": "48dc2ed3eb06f2a452ea3812154f90cb3599c67633427b5d2a68edc8644346d7",
+   "bytes": 641,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/method_cutoff_effects.tsv",
+   "sha256": "187f6d4e5873efce86b03be32ead55aaa2f5e8de87b4eb316715376e2b4fce1c",
+   "bytes": 7415,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/method_emmeans_estimates.tsv",
+   "sha256": "d14d60ca1136f966f245a3c813f50e131453a54428bb1f2af33a8ca6e9a53b73",
+   "bytes": 889,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/method_emmeans_summary.tsv",
+   "sha256": "bc686301e628c30ab0d625240a65ef2b1beae7cd04022d51827f7bf785cb30c0",
+   "bytes": 926,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/model_coefs.tsv",
+   "sha256": "5f67d87fec9e0a09ca1ea2fb3ff466ff4a975acfad268f48efacb2a5c84d82d6",
+   "bytes": 65186,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "2625dc2a91771fc17f8e692ac5d007fcbb12d410cfb08621426cf76e777416ce",
+   "bytes": 282845,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/reference_method_emmeans_summary.tsv",
+   "sha256": "b5412329450397596d7307280064ff511d5c766471276e120608c9f9860833a8",
+   "bytes": 13889,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/region_match_emmeans_estimates.tsv",
+   "sha256": "67b02fde1bf3f9a93d71639d8953d9aef59c40451c5aed028885fbb3af882199",
+   "bytes": 383,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/region_match_emmeans_summary.tsv",
+   "sha256": "5f4291123f708128eab25d6ab023cdd5408924d63ff27dd2ee813b09a6755301",
+   "bytes": 615,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/sex_emmeans_estimates.tsv",
+   "sha256": "e452c0ef84db605ba59e557048c7563cf379ac4b7269d9fb486fd1b32b7b5f91",
+   "bytes": 951,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/sex_emmeans_summary.tsv",
+   "sha256": "625ddfbc5d6b21a6b06f368cc97f45fb91d0eda397321033a1e6de49a8d3b39c",
+   "bytes": 902,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "4da69a92f83ed4ac592d2c38d25580f0cb6c15545c1c05c7d5e615c46b822f33",
+   "bytes": 1040,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "f2c5b18f802d9d9c7c5d6e7dedee949926ca4f1e1c6fda23f6dd8fa983c48ddb",
+   "bytes": 893,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_disease_state_+_sex_+_region_match_+_method:cutoff_+_reference:method/files/summary_emmeans.tsv",
+   "sha256": "48faa1e4bf8488a8baf06d7ab4782ef2f79b5504269556503288e1e953b59925",
+   "bytes": 342,
+   "mtime": "2026-11-23T23:15:47"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/method_cutoff_effects.tsv",
+   "sha256": "6c5b00d48831728b30d23f2b56399e4b79a4e4316498a3a7426b6719074a7974",
+   "bytes": 7395,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/method_emmeans_estimates.tsv",
+   "sha256": "e60d64cc79a006acba9dea892571e2e27e62fefc374c89a6bd1a65808dc72260",
+   "bytes": 1032,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/method_emmeans_summary.tsv",
+   "sha256": "9e775d6c2bba27e6aef84a12b97413e2f8568508fc7cff2353f99c383394b1fb",
+   "bytes": 922,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/model_coefs.tsv",
+   "sha256": "cef5cf1b581778acc0fb45753994fe1ce65941a8c18e49620d0c4e28d4553297",
+   "bytes": 36942,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "44c181c6d0cfbc7d83908737ef9e25d4838e3d572a6fb776e439cd59cd4229ef",
+   "bytes": 43756,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/reference_method_emmeans_summary.tsv",
+   "sha256": "4925922824bb980ee312f22295118b058751748f43284bfa9436a524863cd913",
+   "bytes": 5729,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "5079397a576846dc5dc5a86a63cacb3b82c409bf2e6193d0c3335efe3520a5a9",
+   "bytes": 1193,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "0045436942eaba653e167d82235b5f0debda6d1f69028b527b0d4e57840230b5",
+   "bytes": 894,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/summary_emmeans.tsv",
+   "sha256": "d84fbb3d2648f0c85ed73d618ba5cf8ea7ff99cbbfdce73393ec25683fcb392d",
+   "bytes": 344,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/treatment_emmeans_estimates.tsv",
+   "sha256": "9230c81d7e2a839dd9dff928933b371c012915a1523b132b025eccda69c36efa",
+   "bytes": 414,
+   "mtime": "2026-11-05T15:18:52"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_method:cutoff_+_reference:method/files/treatment_emmeans_summary.tsv",
+   "sha256": "b292f9deecbf666b021f8ebf6fac85973d6d82d3925e7f0834497f032d88cde4",
+   "bytes": 667,
+   "mtime": "2026-11-05T15:18:52"
+  }
+ ],
+ "code": [
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/refit.R",
+   "sha256": "8cb7fe9a67535dac9f90927c7e431f5c1f8e9410bdb65537dc4321b411f7ed3c",
+   "bytes": 6534,
+   "mtime": "2026-12-14T13:37:41"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/compare.py",
+   "sha256": "c5f8371d9ecd702413dcbb8365d20858b2f501a3c52b88bc51a38bf56b54fba2",
+   "bytes": 5084,
+   "mtime": "2026-12-14T13:17:12"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/make_manifest.py",
+   "sha256": "992441095b005357205a799e64aa92a6869f3f903da585687fe76a1b1b14ffe1",
+   "bytes": 3131,
+   "mtime": "2026-12-14T13:56:53"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/region_recode_pairs.tsv",
+   "sha256": "6c68e235fb5ca64fbf40dcde84463396b8b77cbf739932ffa29630986d86c83b",
+   "bytes": 15891,
+   "mtime": "2026-12-14T13:03:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/bin_published/model_performance_aggregated.R",
+   "sha256": "ea33e9cbe48f81c5b8f992c9e5f7941f535267a1125abe52fc5f1fe5786a8aa8",
+   "bytes": 5269,
+   "mtime": "2026-12-05T12:17:21"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/bin_published/model_functions.R",
+   "sha256": "c26ea80174aa91d595aa407541b0de7f393f952429b355d69657d5d561b3bcee",
+   "bytes": 8637,
+   "mtime": "2026-10-29T09:08:07"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/contrasts_human.tsv",
+   "sha256": "54be830d54288e9436c5e54eb3fd887a8dd87986ce6b360cf91f1eef2d4afd25",
+   "bytes": 15615,
+   "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/contrasts_mouse.tsv",
+   "sha256": "c78b6c5adfd6b84c92780575253b0d401250e44425573fe94e293938c87fc455",
+   "bytes": 5888,
+   "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "32398bf3806b7ca30bf8fc8334609afdfe62dfcb6cd943e0085323b34faaee0d",
+   "bytes": 179,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/disease_state_emmeans_summary.tsv",
+   "sha256": "024a15fcba2a51f9d892ed6deaf93fc997045704a79b6fe1f35d031e85a4c0c7",
+   "bytes": 261,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/method_cutoff_effects.tsv",
+   "sha256": "3bf08b45216065992c83712e487caee617c067a4db381a7e873d9ae11dc8622e",
+   "bytes": 2549,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/method_emmeans_estimates.tsv",
+   "sha256": "6d4527cd95fea921425a57795f2ed5bff1f1de169c3bffd989f8294047e402f2",
+   "bytes": 346,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/method_emmeans_summary.tsv",
+   "sha256": "e8f2aa2749eb8fbe685f632f7082a00153cb1b8c8253bfe77c1083acab2f5aad",
+   "bytes": 354,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/model_coefs.tsv",
+   "sha256": "b63a2d4f0061f2e5b09e1f298622fdaa84a1f1abc8feb486343f6fba276f6914",
+   "bytes": 21868,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "20070525d83a8b839e165ed63d36d93aed0a14169f2f88e05906a1f07f65f66c",
+   "bytes": 95533,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/reference_method_emmeans_summary.tsv",
+   "sha256": "f718f7724094ba5091ade9331c6a9b44ac060b952447a33b5c87b0c692d51adf",
+   "bytes": 4725,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/region_match_emmeans_estimates.tsv",
+   "sha256": "2d8c2800983513c0c31c4ff2d1db5bc1939ef715cb1da71b77bfa06df84c0718",
+   "bytes": 172,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/region_match_emmeans_summary.tsv",
+   "sha256": "7322c424697f2dbf65916fa6ca66f6a6704d88184cf17e10a20fb3f21e0396f4",
+   "bytes": 251,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/sex_emmeans_estimates.tsv",
+   "sha256": "8c79d6c3466e16a97cbf45eabcc8d14964b6d51c5cf6e2854ea02fc97956d5a0",
+   "bytes": 362,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/sex_emmeans_summary.tsv",
+   "sha256": "d006ae69e4a69375214bb9d1ec20d6e9b6d0177d0c0fb0b769be01cb16a42728",
+   "bytes": 344,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "5310adeca4097dbb2d64ce0c2010241eb6f52e05534c9302ef5a83eed1d5a418",
+   "bytes": 396,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "7395067eb0cf9478f11ee0880f12a3b4edec9dc2b46089c91b78234a7c59bb51",
+   "bytes": 348,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/summary_emmeans.tsv",
+   "sha256": "c69e883d07c699b29b7db8d12cf2f5461781cb91f68ff7ad956fbae1ddc2acae",
+   "bytes": 153,
+   "mtime": "2026-12-14T13:56:17"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/fit_info.json",
+   "sha256": "9d1b8689cd9d0c091b318e48b54d8dadb2b711de6eee4697bc430d7014cec911",
+   "bytes": 901,
+   "mtime": "2026-12-14T13:56:19"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "32398bf3806b7ca30bf8fc8334609afdfe62dfcb6cd943e0085323b34faaee0d",
+   "bytes": 179,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/disease_state_emmeans_summary.tsv",
+   "sha256": "181e57eec02251c63f6a9d8e8273548f6311f04d34b3e50d8e4639082f02ee77",
+   "bytes": 263,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/method_cutoff_effects.tsv",
+   "sha256": "03c3c5ebff02d58ddf16902a2a7948fd125926b59ed04f36554582002f89329c",
+   "bytes": 2543,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/method_emmeans_estimates.tsv",
+   "sha256": "6d4527cd95fea921425a57795f2ed5bff1f1de169c3bffd989f8294047e402f2",
+   "bytes": 346,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/method_emmeans_summary.tsv",
+   "sha256": "61b37b642c65e99b56659ab3db363a315c233e599b7d32487a66bda8ebf0be06",
+   "bytes": 352,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/model_coefs.tsv",
+   "sha256": "b63a2d4f0061f2e5b09e1f298622fdaa84a1f1abc8feb486343f6fba276f6914",
+   "bytes": 21868,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "20070525d83a8b839e165ed63d36d93aed0a14169f2f88e05906a1f07f65f66c",
+   "bytes": 95533,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/reference_method_emmeans_summary.tsv",
+   "sha256": "ebf29c23536ae92e82f837d6e33ca241cc1ae43a0b740f238e0a4be304f825ee",
+   "bytes": 4728,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/region_match_emmeans_estimates.tsv",
+   "sha256": "2d8c2800983513c0c31c4ff2d1db5bc1939ef715cb1da71b77bfa06df84c0718",
+   "bytes": 172,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/region_match_emmeans_summary.tsv",
+   "sha256": "d5dc626f7c57a2ffaf8b26cc98b12393167020f7a384fc07d7bd3e5777bfef83",
+   "bytes": 249,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/sex_emmeans_estimates.tsv",
+   "sha256": "8c79d6c3466e16a97cbf45eabcc8d14964b6d51c5cf6e2854ea02fc97956d5a0",
+   "bytes": 362,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/sex_emmeans_summary.tsv",
+   "sha256": "ca470612302c2b05d94aa5b5f0e1258c05f80e624bd1ad12c0440e8d3f0ffeb2",
+   "bytes": 342,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "5310adeca4097dbb2d64ce0c2010241eb6f52e05534c9302ef5a83eed1d5a418",
+   "bytes": 396,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "7395067eb0cf9478f11ee0880f12a3b4edec9dc2b46089c91b78234a7c59bb51",
+   "bytes": 348,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/files/summary_emmeans.tsv",
+   "sha256": "a05fe550327e945c2563e060274d957e882ce386e924710c79cafec1375295a1",
+   "bytes": 153,
+   "mtime": "2026-12-14T13:35:42"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0_pin500/fit_info.json",
+   "sha256": "9c261c1fdce6a4e2bd9e6a2acaa910e47f9ccc605eac8f35f3913c3ccb08a8fd",
+   "bytes": 901,
+   "mtime": "2026-12-14T13:35:43"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "a9da1d616328384800b9a0ed175bf81d3d031243f8dc68ba3b1dd86b6ab47451",
+   "bytes": 180,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/disease_state_emmeans_summary.tsv",
+   "sha256": "bcefa4e6ff9ef8d0b3946b35a8b98c81810202ed30cb01a888434f0b4965c0dc",
+   "bytes": 261,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/method_cutoff_effects.tsv",
+   "sha256": "688d3eeeccf69a190259263c27343c1b7a976d8a7bb4c996224e229d50165b83",
+   "bytes": 2552,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/method_emmeans_estimates.tsv",
+   "sha256": "d4a6e632d79fdf98138513c634f451ec269adf4a9e70f623d8a5cbcbf8ecb624",
+   "bytes": 348,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/method_emmeans_summary.tsv",
+   "sha256": "d42f3e56a8583b89f5abc10d70c80254db9cfede984f55628f3a44b625455def",
+   "bytes": 354,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/model_coefs.tsv",
+   "sha256": "25aec4e251a23408f4e980030bba14bd0ffe5c89083f109b28fbdacee6a49c53",
+   "bytes": 21792,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "72e98b7f998eeb8b89f80cce1e76bf1c416a09d59828e8ba896b58d535d60606",
+   "bytes": 95461,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/reference_method_emmeans_summary.tsv",
+   "sha256": "4a86a3245bdb96c42c59a72332c62f2c6801c20558db5f7ec366d677f3cdf64e",
+   "bytes": 4734,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/region_match_emmeans_estimates.tsv",
+   "sha256": "5c6ff179d1a950c58b1fe06933bf16fa52b25bf8811d9da0bcb4fc8fe4e67352",
+   "bytes": 156,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/region_match_emmeans_summary.tsv",
+   "sha256": "55f247b341f1cde3905fc66260080b5b0bca11b68faaf48ac82518857412ee7f",
+   "bytes": 250,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/sex_emmeans_estimates.tsv",
+   "sha256": "aebb54bbce8856e8da5e03fadadcddad03d904c9bf00ee8351ad24b4c1a47bfd",
+   "bytes": 360,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/sex_emmeans_summary.tsv",
+   "sha256": "b459645baff2cb7dfb9920fc8d0db3f78718246b3a8b5bf8b69737548eff44db",
+   "bytes": 344,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "046b243dfa3991468b1015ca9942b74400093173a739c4dccf3d120ee85d0f8e",
+   "bytes": 398,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "fc4b696e8e0d7f71b62183d8a3a6fac3fef4082a39aa0396ce8f072bc399a2fa",
+   "bytes": 346,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/files/summary_emmeans.tsv",
+   "sha256": "d06e1155b8ea6ca3a404949dbc59c6ac0eab11e1ff34085bd9f6af5fd63ec8e4",
+   "bytes": 153,
+   "mtime": "2026-12-14T13:55:46"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1/fit_info.json",
+   "sha256": "0eb761b6b76fbed1e9c632811a28f719721a0c744c14d79d308b670be22d1f8d",
+   "bytes": 1060,
+   "mtime": "2026-12-14T13:55:48"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "301a0aeb241f1f06ee42c55339a711985e7db18f083518d2658599e75703fa97",
+   "bytes": 180,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/disease_state_emmeans_summary.tsv",
+   "sha256": "b82ed5ed11223ba460ea5f245a2ddefa90b9422a97c1dfa9aa78d3e4c99acbe5",
+   "bytes": 263,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/method_cutoff_effects.tsv",
+   "sha256": "0937979c7fb5197740544c5d906cb30d105d64a79110245ca36ac14290a63016",
+   "bytes": 2548,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/method_emmeans_estimates.tsv",
+   "sha256": "6f5800bb20a5e537747d1d3b1b8c79902e2b0fece647924e8e90a3a781895813",
+   "bytes": 382,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/method_emmeans_summary.tsv",
+   "sha256": "b18f0d1ba03ffd4c6e9fc03c7c5ac9bb7af62ec86be5a776a321b4a6bd414df7",
+   "bytes": 349,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/model_coefs.tsv",
+   "sha256": "d57a9ea4e688473783ccd7df6cd8a81283fc34cb39da3fd297559bbf6574a69d",
+   "bytes": 22120,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "c597d9e1f57314eb8c10d66772722642783709186be5c0bcd5c105c2e1498c02",
+   "bytes": 97963,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/reference_method_emmeans_summary.tsv",
+   "sha256": "01d55a7eb3c8c664730d5cd4eb86fa69834069fbbff9b577dbf05e1ee97ac109",
+   "bytes": 4722,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/region_match_emmeans_estimates.tsv",
+   "sha256": "753ab67894d4557fa79fbbd9a8cf8a1d0250487d1f620d9d540b5173c97cccf5",
+   "bytes": 175,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/region_match_emmeans_summary.tsv",
+   "sha256": "317eec6e39ded0a53c128503953b9140c1b7b74717fb07c89e147a1ef5a3df38",
+   "bytes": 252,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/sex_emmeans_estimates.tsv",
+   "sha256": "e37ce9198fe7027c62bd790257b82924bfa9d4a5281f55f7a107ad629e82705d",
+   "bytes": 358,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/sex_emmeans_summary.tsv",
+   "sha256": "4b256355d0802b10df648a1a08d568b065ca1ce10316fe830900cc7e66d9bfa0",
+   "bytes": 344,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "f0a82cf527ad7014ea198be701ea4ff6b4eef959db8222f4486810309eb18a30",
+   "bytes": 398,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "5a676881d4162358315e1c9b44f804555287ad3a2db759fccbc309144506eff9",
+   "bytes": 344,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/files/summary_emmeans.tsv",
+   "sha256": "667979e2ad6e1e53305fb0555d317ab4d08ae1bd1870e2900a21bdb6de388fc2",
+   "bytes": 151,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H1_pilot10_pin500/fit_info.json",
+   "sha256": "37e5f95f1c8f578e7c13d64576eb602386c02b09743a8263f603d4526cccecbc",
+   "bytes": 1062,
+   "mtime": "2026-12-14T13:24:18"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "f2abeecfc2e1baec264982fe6bdbfb08b0156fb9644ff56c1c30cebdb63f1aef",
+   "bytes": 176,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/disease_state_emmeans_summary.tsv",
+   "sha256": "929aaadf9a89cc5ff4df691c4946ed66d0d901ebe62facd7422bbe76e9cd3965",
+   "bytes": 260,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/method_cutoff_effects.tsv",
+   "sha256": "39ae71735d45cb1e5003ada8a15fa2e9eccdc75133b449794ae9ebd3e36b414b",
+   "bytes": 2549,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/method_emmeans_estimates.tsv",
+   "sha256": "ebf2f4c24e487f6c766219da477c02a61777fc90ff13c26056462cbae00b77d4",
+   "bytes": 345,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/method_emmeans_summary.tsv",
+   "sha256": "f9302dd890caa082fbbec7d55ab0cec6e20c6474bdffcbe8e6a1b3eac5cdb674",
+   "bytes": 354,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/model_coefs.tsv",
+   "sha256": "9860d4e1a70b556b99f30c2d6d2828b0faa024ce7e0ba267cc2dac47297c90e3",
+   "bytes": 23357,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "55570600835e29e0608bdf6e6b031dca199640a57d1675d57ec8fd38bc584c88",
+   "bytes": 95145,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/reference_method_emmeans_summary.tsv",
+   "sha256": "21341fbe82f80592831fdcea66c5c111d18995a6b2755bf08a21a1889297023d",
+   "bytes": 4723,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/region_match_emmeans_estimates.tsv",
+   "sha256": "c5bb93f3745a59d8684d0ce00c3c21280bd40e9cb51731a569dd040297b535eb",
+   "bytes": 157,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/region_match_emmeans_summary.tsv",
+   "sha256": "80acd97697a287c7dd0283e882bfdc1ee3f21b2933d3238941ae2dec9399b7cd",
+   "bytes": 252,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/sex_emmeans_estimates.tsv",
+   "sha256": "0febfc2f766c5f3b41bcb66e8b35186832a7418cdec436194faca0d883df9639",
+   "bytes": 377,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/sex_emmeans_summary.tsv",
+   "sha256": "0f1be242876b9a697810e8afba62df8737f5da2b7952ae9bc59b9dc465dbbe60",
+   "bytes": 343,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "f95977f0a9b248243f14e43da6a447f523d463a090d820047b11a5fe482a28d1",
+   "bytes": 397,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "6cc26c4c0f3f22ccea68616fd6bf6b7deeeaab60dbfc3e9a5e6635a68d627cc9",
+   "bytes": 345,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/files/summary_emmeans.tsv",
+   "sha256": "2a8d905651791ff26be39538b5a45c74d9d223c7cb2a4d0ab72e03454e71dac8",
+   "bytes": 152,
+   "mtime": "2026-12-14T17:44:25"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2/fit_info.json",
+   "sha256": "57c15d626aa695da57ad1a3042b1630c6c129d0a04079056f962d42ae9531cae",
+   "bytes": 1120,
+   "mtime": "2026-12-14T17:44:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/disease_state_emmeans_estimates.tsv",
+   "sha256": "ea3f76af01fd3e4b2ce68522888c4bf0f9c2807c4045158c2a235682abb0f0c4",
+   "bytes": 173,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/disease_state_emmeans_summary.tsv",
+   "sha256": "77b15b0d8bfce94c4b558fa82d0356f96cf75f71c76b6fdb94a1db3d44657b50",
+   "bytes": 263,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/method_cutoff_effects.tsv",
+   "sha256": "db42a4ba033ff4068f9d4a44e01afbab3d159998a02e5aa67ae42ccac695e7bc",
+   "bytes": 2548,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/method_emmeans_estimates.tsv",
+   "sha256": "991f4017a56a1bc196f0fdd49ce0280231cbe5c3ebd1405811e4f524b63f83ef",
+   "bytes": 364,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/method_emmeans_summary.tsv",
+   "sha256": "8fe6e022e4fe96a9a5cd433dcd7ddad183eb8aca423f6a317f14fa225bbfd32c",
+   "bytes": 353,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/model_coefs.tsv",
+   "sha256": "087a9dfe62287bb73d86979d3dd9ab9a8ec3fa13e35020d5721d49265a17c3af",
+   "bytes": 23578,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "e2154f07641ab187f229bf184cd5d101105e6b65f928e9cd8b3c37d94b782c32",
+   "bytes": 97046,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/reference_method_emmeans_summary.tsv",
+   "sha256": "479336d7e799530eaf4daca7d92ba7445dc3868b6a319867a1f74781a73f794b",
+   "bytes": 4723,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/region_match_emmeans_estimates.tsv",
+   "sha256": "6ec88b3ea06cdb353583c313462a5042ad93c258bcf03b0d367f420b5cb637f7",
+   "bytes": 173,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/region_match_emmeans_summary.tsv",
+   "sha256": "cfa555fa3db10eb6ed95e96b6ecddaeac60c4fd535176ac15300c09129f64f71",
+   "bytes": 253,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/sex_emmeans_estimates.tsv",
+   "sha256": "fe69361843d2c1c6acb820183176ed1d0f860a61f1983b77dbac3a1e1d233196",
+   "bytes": 372,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/sex_emmeans_summary.tsv",
+   "sha256": "149ae670f8264adbd755508d49176bba72f5098d7a583beae3cbdaca462bb7f3",
+   "bytes": 342,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "71aae58283a5dad9e2e75b0920c723f45693ca0e2de1691dd0d0fd32776ba7f9",
+   "bytes": 398,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "07dcbfa34c2145f106bc27756da786ee522dd5081dd2a36b88a19c6856fa1d41",
+   "bytes": 348,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/files/summary_emmeans.tsv",
+   "sha256": "4b7144f44651b9fa121fd15fba59c98244c95703471c18af13f4328df31c2fc6",
+   "bytes": 153,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H2_pilot10_pin500/fit_info.json",
+   "sha256": "4d5378012646b96acaf9d668669401d90694c4466e7d40a954946e5e096133f7",
+   "bytes": 1120,
+   "mtime": "2026-12-14T13:36:33"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/method_cutoff_effects.tsv",
+   "sha256": "2c167c9833dc58d8b1984a9b0a4c08a1124ed521088367bd8bfdee555bd11b51",
+   "bytes": 2548,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/method_emmeans_estimates.tsv",
+   "sha256": "eff5b16c1fa57a964d611e7dbc97c15e57524dee1a95dd3ab9746c193f71ae78",
+   "bytes": 383,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/method_emmeans_summary.tsv",
+   "sha256": "a71ed45ac4478c3fdd6e736a93c8626353eb46a665a7d4a027581c7b8484affe",
+   "bytes": 354,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/model_coefs.tsv",
+   "sha256": "c5f1f700052d0f7b50982f39c4be3ecea72a2d27c8de78de2f0f5a115f420e92",
+   "bytes": 12471,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "f518777fc0eee87bff3bcae0c1bb3cd6b9ebe8d8f32a46457d7c23e0bac2bee2",
+   "bytes": 14672,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/reference_method_emmeans_summary.tsv",
+   "sha256": "c316798dab8c38a36bfaefcad2f6a750223ff119ec187f04ec243674deefca35",
+   "bytes": 1976,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "b7a85b421332f3def801d4845d0f503f3bd7e0e0e66c44422d3946e3f2402696",
+   "bytes": 447,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "441c3e18e5cc594353d03a610afde0bc8016f8d1ad99ccec289487c616220cbc",
+   "bytes": 348,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/summary_emmeans.tsv",
+   "sha256": "5a58b4c0e6b6749382c30e6d3037b18e84749a205bfff70020ea0ab8e9948676",
+   "bytes": 153,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/treatment_emmeans_estimates.tsv",
+   "sha256": "e434f7b5b21080628ee9c373fe6943b7ac22855ce352143b9052e3ffee2058ef",
+   "bytes": 185,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/files/treatment_emmeans_summary.tsv",
+   "sha256": "aa57a47921ba031b76671792d3240376084d1760251da5af558b3bce79d8065b",
+   "bytes": 271,
+   "mtime": "2026-12-14T13:18:27"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M0/fit_info.json",
+   "sha256": "ee68737292bfbf90297d29c0960d4591a08f90a84991b08f7259bbe3531a5e90",
+   "bytes": 851,
+   "mtime": "2026-12-14T13:18:28"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/method_cutoff_effects.tsv",
+   "sha256": "4ee313e7478b41d2b68c253ba5371b066137ad7be6d49154292983d83122d798",
+   "bytes": 2546,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/method_emmeans_estimates.tsv",
+   "sha256": "632a480d2712a3e8a6d52cdfe6f27fa4fe3f22b4f6f55dd2d95dfd7fe6fbd531",
+   "bytes": 383,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/method_emmeans_summary.tsv",
+   "sha256": "66212589d186e1311653653761bfcc4802ae1a13c752ff4c9b88267b330093b8",
+   "bytes": 352,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/model_coefs.tsv",
+   "sha256": "74ff01d0c2c3f6fbd1671711e02a88f00e1d05a22be83ae214f4866c16bfe69c",
+   "bytes": 13424,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/reference_method_emmeans_estimates.tsv",
+   "sha256": "16616062137c08e25cba2fa53ce11c1a503865d4a84d06b4ea4704e2ed502464",
+   "bytes": 14570,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/reference_method_emmeans_summary.tsv",
+   "sha256": "98c54dc2c33a1fbe2b64f9c6c6aea6d4de3c35ed9a77e571fe2583d3fac0312c",
+   "bytes": 1972,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/subsample_ref_emmeans_estimates.tsv",
+   "sha256": "caa4e4397b9e09b00b6369919e1702b3affa8a5bd0d25b46ded610ad4aeb1ab4",
+   "bytes": 452,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/subsample_ref_emmeans_summary.tsv",
+   "sha256": "731997600ddf1c894e562864d0681fa7ebad16bfe0d8cbad4e3fb2374145d89a",
+   "bytes": 348,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/summary_emmeans.tsv",
+   "sha256": "9bc0acfd79bc12f00e30087897c249106d44d8ba7159cbb5ac46e7be805f0a13",
+   "bytes": 153,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/treatment_emmeans_estimates.tsv",
+   "sha256": "7245569a87e71cbdb150c50982747cac2e6c11b1e4fa2cc5ee5afe439780d4aa",
+   "bytes": 182,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/files/treatment_emmeans_summary.tsv",
+   "sha256": "c535bc00cb899e2a308e3fe89ce0838048f0bc675eda13d7f94f6dffd735aa6d",
+   "bytes": 272,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/M1/fit_info.json",
+   "sha256": "0fc2b7e3febe7e808043a66d0e0feabf16edea05d1d1a20acbde1523f63a4058",
+   "bytes": 909,
+   "mtime": "2026-12-14T13:30:57"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fixed_effects_human.tsv",
+   "sha256": "a8577e5e44ea11e46d5fab62eeae5736d33c2197fc74bd892ff5b1e59f537d46",
+   "bytes": 22333,
+   "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fixed_effects_mouse.tsv",
+   "sha256": "4279aaf82fd84fa27d8d0fa55ff7eb5ee0bfdca184cd284c3aeb8160b53b3b07",
+   "bytes": 10383,
+   "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/star_changes.tsv",
+   "sha256": "a31e3a3a95003ee11e2de206ba29bdf1ac5803c340caa590095b933e932ad8ee",
+   "bytes": 7406,
+   "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/tables.md",
+   "sha256": "6e04abec4ce1fbf4687faf4961f9e00dd43c0b2c3b1c86cc7e43b089e144555b",
+   "bytes": 28717,
+   "mtime": "2026-12-14T17:45:07"
+  }
+ ]
+}

@@ -1,0 +1,4 @@
+"contrast"	"odds.ratio"	"SE"	"df"	"null"	"z.ratio"	"p.value"	"key"
+"seurat / scvi_rf"	0.934511590154413	0.0156517552222556	Inf	1	-4.04399614670393	0.000155376830376475	"subclass"
+"seurat / scvi_knn"	1.30299675658944	0.0206093451645201	Inf	1	16.7331854015394	0	"subclass"
+"scvi_rf / scvi_knn"	1.39430775425069	0.0221710555776804	Inf	1	20.9040651661983	0	"subclass"

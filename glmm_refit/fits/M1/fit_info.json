@@ -1,0 +1,27 @@
+{
+  "fit": "M1",
+  "input": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results_meta.tsv",
+  "key": "subclass",
+  "organism": "mus_musculus",
+  "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + treatment_state + method:cutoff + reference:method + (1 | study ) + (1 | study:query)",
+  "rows": 19584,
+  "studies": 7,
+  "samples": 68,
+  "sample_frac": 1,
+  "seed": 1,
+  "seconds_fit_and_emmeans": 185.306105613708,
+  "convergence": 0,
+  "message": "relative convergence (4)",
+  "pdHess": true,
+  "logLik": 19533.7937193367,
+  "AIC": -38985.5874386733,
+  "re_sd": {
+    "study": 1.44736808074753,
+    "study:query": 0.486766282271577
+  },
+  "recode": {},
+  "glmmTMB": "1.1.9",
+  "emmeans": "1.11.2.8",
+  "R": "R version 4.3.3 (2024-02-29)",
+  "finished": "2026-12-14T13:30:57-0700"
+}

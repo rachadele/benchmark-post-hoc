@@ -1,0 +1,100 @@
+study	reference	n_samples	current	query_area	query_source	ref_areas	strict	strict_no_whole	pfc_as_dlpfc	pfc_as_dlpfc_no_whole	same_lobe	same_lobe_no_whole
+CMC	Dissection Angular gyrus AnG	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	AnG	False	False	False	False	False	False
+CMC	Dissection Anterior cingulate cortex ACC	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	ACC	False	False	False	False	False	False
+CMC	Dissection Dorsolateral prefrontal cortex DFC	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	False	False	True	True	True	True
+CMC	Dissection Primary auditory cortexA1	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	A1	False	False	False	False	False	False
+CMC	Dissection Primary somatosensory cortex S1	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	S1	False	False	False	False	False	False
+CMC	Dissection Primary visual cortexV1	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	V1	False	False	False	False	False	False
+CMC	Human Multiple Cortical Areas SMART-seq	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	A1,ACC,M1,MTG,S1,V1	False	False	False	False	True	True
+CMC	Single-nucleus transcriptome data from the dlPFC	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	False	False	True	True	True	True
+CMC	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	False	False	True	True	True	True
+CMC	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	MTG	False	False	False	False	False	False
+CMC	whole cortex	100	False	PFC	query_datasets_table.tsv (no region in sample meta)	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	False	False	True	False	True	False
+GSE144136	Dissection Angular gyrus AnG	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	AnG	False	False	False	False	False	False
+GSE144136	Dissection Anterior cingulate cortex ACC	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	ACC	False	False	False	False	False	False
+GSE144136	Dissection Dorsolateral prefrontal cortex DFC	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	dlPFC	True	True	True	True	True	True
+GSE144136	Dissection Primary auditory cortexA1	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	A1	False	False	False	False	False	False
+GSE144136	Dissection Primary somatosensory cortex S1	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	S1	False	False	False	False	False	False
+GSE144136	Dissection Primary visual cortexV1	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	V1	False	False	False	False	False	False
+GSE144136	Human Multiple Cortical Areas SMART-seq	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	A1,ACC,M1,MTG,S1,V1	False	False	False	False	True	True
+GSE144136	Single-nucleus transcriptome data from the dlPFC	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	dlPFC	True	True	True	True	True	True
+GSE144136	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	dlPFC	True	True	True	True	True	True
+GSE144136	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	MTG	False	False	False	False	False	False
+GSE144136	whole cortex	34	False	dlPFC	sample meta BioSource 'Post-mortem dosolateral prefrontal cortex'	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	True	False	True	False	True	False
+GSE157827	Dissection Angular gyrus AnG	21	False	PFC	sample meta organism part 'prefrontal cortex'	AnG	False	False	False	False	False	False
+GSE157827	Dissection Anterior cingulate cortex ACC	21	False	PFC	sample meta organism part 'prefrontal cortex'	ACC	False	False	False	False	False	False
+GSE157827	Dissection Dorsolateral prefrontal cortex DFC	21	True	PFC	sample meta organism part 'prefrontal cortex'	dlPFC	False	False	True	True	True	True
+GSE157827	Dissection Primary auditory cortexA1	21	False	PFC	sample meta organism part 'prefrontal cortex'	A1	False	False	False	False	False	False
+GSE157827	Dissection Primary somatosensory cortex S1	21	False	PFC	sample meta organism part 'prefrontal cortex'	S1	False	False	False	False	False	False
+GSE157827	Dissection Primary visual cortexV1	21	False	PFC	sample meta organism part 'prefrontal cortex'	V1	False	False	False	False	False	False
+GSE157827	Human Multiple Cortical Areas SMART-seq	21	False	PFC	sample meta organism part 'prefrontal cortex'	A1,ACC,M1,MTG,S1,V1	False	False	False	False	True	True
+GSE157827	Single-nucleus transcriptome data from the dlPFC	21	True	PFC	sample meta organism part 'prefrontal cortex'	dlPFC	False	False	True	True	True	True
+GSE157827	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	21	True	PFC	sample meta organism part 'prefrontal cortex'	dlPFC	False	False	True	True	True	True
+GSE157827	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	21	False	PFC	sample meta organism part 'prefrontal cortex'	MTG	False	False	False	False	False	False
+GSE157827	whole cortex	21	False	PFC	sample meta organism part 'prefrontal cortex'	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	False	False	True	False	True	False
+GSE174332	Dissection Angular gyrus AnG	66	False	M1	sample meta region 'primary motor cortex'	AnG	False	False	False	False	False	False
+GSE174332	Dissection Anterior cingulate cortex ACC	66	False	M1	sample meta region 'primary motor cortex'	ACC	False	False	False	False	False	False
+GSE174332	Dissection Dorsolateral prefrontal cortex DFC	66	False	M1	sample meta region 'primary motor cortex'	dlPFC	False	False	False	False	True	True
+GSE174332	Dissection Primary auditory cortexA1	66	False	M1	sample meta region 'primary motor cortex'	A1	False	False	False	False	False	False
+GSE174332	Dissection Primary somatosensory cortex S1	66	False	M1	sample meta region 'primary motor cortex'	S1	False	False	False	False	False	False
+GSE174332	Dissection Primary visual cortexV1	66	False	M1	sample meta region 'primary motor cortex'	V1	False	False	False	False	False	False
+GSE174332	Human Multiple Cortical Areas SMART-seq	66	False	M1	sample meta region 'primary motor cortex'	A1,ACC,M1,MTG,S1,V1	True	True	True	True	True	True
+GSE174332	Single-nucleus transcriptome data from the dlPFC	66	False	M1	sample meta region 'primary motor cortex'	dlPFC	False	False	False	False	True	True
+GSE174332	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	66	False	M1	sample meta region 'primary motor cortex'	dlPFC	False	False	False	False	True	True
+GSE174332	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	66	False	M1	sample meta region 'primary motor cortex'	MTG	False	False	False	False	False	False
+GSE174332	whole cortex	66	False	M1	sample meta region 'primary motor cortex'	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	True	False	True	False	True	False
+GSE180928.1	Dissection Angular gyrus AnG	12	False	ACC	sample meta organism part 'cingulate cortex'	AnG	False	False	False	False	False	False
+GSE180928.1	Dissection Anterior cingulate cortex ACC	12	True	ACC	sample meta organism part 'cingulate cortex'	ACC	True	True	True	True	True	True
+GSE180928.1	Dissection Dorsolateral prefrontal cortex DFC	12	False	ACC	sample meta organism part 'cingulate cortex'	dlPFC	False	False	False	False	False	False
+GSE180928.1	Dissection Primary auditory cortexA1	12	False	ACC	sample meta organism part 'cingulate cortex'	A1	False	False	False	False	False	False
+GSE180928.1	Dissection Primary somatosensory cortex S1	12	False	ACC	sample meta organism part 'cingulate cortex'	S1	False	False	False	False	False	False
+GSE180928.1	Dissection Primary visual cortexV1	12	False	ACC	sample meta organism part 'cingulate cortex'	V1	False	False	False	False	False	False
+GSE180928.1	Human Multiple Cortical Areas SMART-seq	12	False	ACC	sample meta organism part 'cingulate cortex'	A1,ACC,M1,MTG,S1,V1	True	True	True	True	True	True
+GSE180928.1	Single-nucleus transcriptome data from the dlPFC	12	False	ACC	sample meta organism part 'cingulate cortex'	dlPFC	False	False	False	False	False	False
+GSE180928.1	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	12	False	ACC	sample meta organism part 'cingulate cortex'	dlPFC	False	False	False	False	False	False
+GSE180928.1	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	12	False	ACC	sample meta organism part 'cingulate cortex'	MTG	False	False	False	False	False	False
+GSE180928.1	whole cortex	12	False	ACC	sample meta organism part 'cingulate cortex'	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	True	False	True	False	True	False
+GSE211870	Dissection Angular gyrus AnG	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	AnG	False	False	False	False	False	False
+GSE211870	Dissection Anterior cingulate cortex ACC	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	ACC	False	False	False	False	False	False
+GSE211870	Dissection Dorsolateral prefrontal cortex DFC	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	dlPFC	False	False	True	True	True	True
+GSE211870	Dissection Primary auditory cortexA1	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	A1	False	False	False	False	False	False
+GSE211870	Dissection Primary somatosensory cortex S1	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	S1	False	False	False	False	False	False
+GSE211870	Dissection Primary visual cortexV1	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	V1	False	False	False	False	False	False
+GSE211870	Human Multiple Cortical Areas SMART-seq	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	A1,ACC,M1,MTG,S1,V1	False	False	False	False	True	True
+GSE211870	Single-nucleus transcriptome data from the dlPFC	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	dlPFC	False	False	True	True	True	True
+GSE211870	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	dlPFC	False	False	True	True	True	True
+GSE211870	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	MTG	False	False	False	False	False	False
+GSE211870	whole cortex	4	False	PFC	sample meta organism part 'adult prefrontal cortex'	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	False	False	True	False	True	False
+GSE237718	Dissection Angular gyrus AnG	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	AnG	False	False	False	False	False	False
+GSE237718	Dissection Anterior cingulate cortex ACC	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	ACC	False	False	False	False	False	False
+GSE237718	Dissection Dorsolateral prefrontal cortex DFC	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	dlPFC	False	False	False	False	False	False
+GSE237718	Dissection Primary auditory cortexA1	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	A1	False	False	False	False	True	True
+GSE237718	Dissection Primary somatosensory cortex S1	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	S1	False	False	False	False	False	False
+GSE237718	Dissection Primary visual cortexV1	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	V1	False	False	False	False	False	False
+GSE237718	Human Multiple Cortical Areas SMART-seq	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	A1,ACC,M1,MTG,S1,V1	False	False	True	True	True	True
+GSE237718	Single-nucleus transcriptome data from the dlPFC	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	dlPFC	False	False	False	False	False	False
+GSE237718	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	dlPFC	False	False	False	False	False	False
+GSE237718	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	MTG	False	False	True	True	True	True
+GSE237718	whole cortex	56	False	temporal	sample meta organism part 'Brain (temporal cortex)'	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	False	False	True	False	True	False
+Ling-2024	Dissection Angular gyrus AnG	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	AnG	False	False	False	False	False	False
+Ling-2024	Dissection Anterior cingulate cortex ACC	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	ACC	False	False	False	False	False	False
+Ling-2024	Dissection Dorsolateral prefrontal cortex DFC	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	True	True	True	True	True	True
+Ling-2024	Dissection Primary auditory cortexA1	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	A1	False	False	False	False	False	False
+Ling-2024	Dissection Primary somatosensory cortex S1	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	S1	False	False	False	False	False	False
+Ling-2024	Dissection Primary visual cortexV1	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	V1	False	False	False	False	False	False
+Ling-2024	Human Multiple Cortical Areas SMART-seq	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	A1,ACC,M1,MTG,S1,V1	False	False	False	False	True	True
+Ling-2024	Single-nucleus transcriptome data from the dlPFC	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	True	True	True	True	True	True
+Ling-2024	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	True	True	True	True	True	True
+Ling-2024	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	MTG	False	False	False	False	False	False
+Ling-2024	whole cortex	191	False	dlPFC	query_datasets_table.tsv (no region in sample meta)	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	True	False	True	False	True	False
+Mathys-2023	Dissection Angular gyrus AnG	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	AnG	False	False	False	False	False	False
+Mathys-2023	Dissection Anterior cingulate cortex ACC	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	ACC	False	False	False	False	False	False
+Mathys-2023	Dissection Dorsolateral prefrontal cortex DFC	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	False	False	True	True	True	True
+Mathys-2023	Dissection Primary auditory cortexA1	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	A1	False	False	False	False	False	False
+Mathys-2023	Dissection Primary somatosensory cortex S1	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	S1	False	False	False	False	False	False
+Mathys-2023	Dissection Primary visual cortexV1	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	V1	False	False	False	False	False	False
+Mathys-2023	Human Multiple Cortical Areas SMART-seq	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	A1,ACC,M1,MTG,S1,V1	False	False	False	False	True	True
+Mathys-2023	Single-nucleus transcriptome data from the dlPFC	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	False	False	True	True	True	True
+Mathys-2023	Whole Taxonomy - DLPFC Seattle Alzheimers Disease Atlas SEA-AD	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	dlPFC	False	False	True	True	True	True
+Mathys-2023	Whole Taxonomy - MTG Seattle Alzheimers Disease Atlas SEA-AD	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	MTG	False	False	False	False	False	False
+Mathys-2023	whole cortex	427	False	PFC	query_datasets_table.tsv (no region in sample meta)	A1,ACC,AnG,M1,MTG,S1,V1,dlPFC	False	False	True	False	True	False

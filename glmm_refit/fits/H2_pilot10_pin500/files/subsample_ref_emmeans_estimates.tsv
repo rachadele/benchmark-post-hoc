@@ -1,0 +1,4 @@
+"contrast"	"odds.ratio"	"SE"	"df"	"null"	"z.ratio"	"p.value"	"key"
+"subsample_ref500 / subsample_ref100"	1.11955935382291	0.00612447653180254	Inf	1	20.6446427792242	0	"subclass"
+"subsample_ref500 / subsample_ref50"	1.27390278928175	0.00687042344482168	Inf	1	44.8870551542514	0	"subclass"
+"subsample_ref100 / subsample_ref50"	1.13786087797115	0.00597057790000769	Inf	1	24.6131651472011	0	"subclass"
