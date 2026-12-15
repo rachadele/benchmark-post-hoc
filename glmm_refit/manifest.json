@@ -4,7 +4,7 @@
   "mouse": "evaluation_summary.nf census 2024-07-01, mus_musculus_split_taxonomy"
  },
  "source_commit_evaluation_summary_nf": "5db82c8877404be11852ca0a3d5b302468f06fed",
- "written": "2026-12-14T17:45:47-07:00",
+ "written": "2026-12-15T10:15:04-07:00",
  "fits": {
   "H0": {
    "formula": "macro_f1 ~ reference + method + cutoff + subsample_ref + disease_state + sex + region_match + method:cutoff + reference:method + (1 | study )",
@@ -159,6 +159,18 @@
   }
  },
  "inputs": [
+  {
+   "path": "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/scvi_vs_seurat_species/glmm_contrasts_hs.tsv",
+   "sha256": "b797596db930fb2fec9088e53b9e55fa9322883349cf30dea563753f7497c333",
+   "bytes": 1235,
+   "mtime": "2026-12-01T11:48:54"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/scvi_vs_seurat_species/glmm_contrasts_mm.tsv",
+   "sha256": "1542fc8fa133b5f1f48ef3d777f23c78540f21bb47c29c129dea7645c8467e57",
+   "bytes": 1153,
+   "mtime": "2026-11-09T14:54:47"
+  },
   {
    "path": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz",
    "sha256": "39985418ef62a45bb75f2df5989ee79463189838ca1699dfac0ddacb3102365f",
@@ -356,10 +368,22 @@
    "mtime": "2026-12-14T13:17:12"
   },
   {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/contrasts_compare.py",
+   "sha256": "9c261f4c8e32c74791b83cece84d458f08936a7db62db707a83b9aa15a9c30de",
+   "bytes": 8212,
+   "mtime": "2026-12-15T10:13:36"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig2c_refit.R",
+   "sha256": "b3172f205d3466193a59029d345c02b48b16171f4dc177463ecf23e73ab23fde",
+   "bytes": 4897,
+   "mtime": "2026-12-15T10:14:19"
+  },
+  {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/make_manifest.py",
-   "sha256": "992441095b005357205a799e64aa92a6869f3f903da585687fe76a1b1b14ffe1",
-   "bytes": 3131,
-   "mtime": "2026-12-14T13:56:53"
+   "sha256": "133b68fb87a0f7077a8d85d1ecac302e2f14f0c557187eca55edd39ab0fdc8fb",
+   "bytes": 3578,
+   "mtime": "2026-12-15T10:14:27"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/region_recode_pairs.tsv",
@@ -382,6 +406,12 @@
  ],
  "outputs": [
   {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/contrasts_compare.tsv",
+   "sha256": "20ffa779ac440947fd2153d7a94f09494fef9c9ff5c2728317788abfa7d1a7fd",
+   "bytes": 23632,
+   "mtime": "2026-12-15T10:13:40"
+  },
+  {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/contrasts_human.tsv",
    "sha256": "54be830d54288e9436c5e54eb3fd887a8dd87986ce6b360cf91f1eef2d4afd25",
    "bytes": 15615,
@@ -392,6 +422,18 @@
    "sha256": "c78b6c5adfd6b84c92780575253b0d401250e44425573fe94e293938c87fc455",
    "bytes": 5888,
    "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig2c_refit.png",
+   "sha256": "a2bd6d1dcade0316d554058a0579cbfc19e2d43b665cfe2ccf21c0ea087366f2",
+   "bytes": 151721,
+   "mtime": "2026-12-15T10:14:21"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fig2c_refit_values.tsv",
+   "sha256": "151111656ee44255bfc76e22946f56e7cb229f53f3b455d7363148083010ad9d",
+   "bytes": 1487,
+   "mtime": "2026-12-15T10:14:20"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/fits/H0/files/disease_state_emmeans_estimates.tsv",
@@ -1124,6 +1166,12 @@
    "sha256": "4279aaf82fd84fa27d8d0fa55ff7eb5ee0bfdca184cd284c3aeb8160b53b3b07",
    "bytes": 10383,
    "mtime": "2026-12-14T17:45:07"
+  },
+  {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/species_difference.tsv",
+   "sha256": "32500903cf916b29174afbe4faa4a3c5f0266c5185cd4399ebd8cf84bc38da51",
+   "bytes": 1287,
+   "mtime": "2026-12-15T10:13:40"
   },
   {
    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/glmm_refit/star_changes.tsv",

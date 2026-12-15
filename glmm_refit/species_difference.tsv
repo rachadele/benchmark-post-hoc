@@ -1,0 +1,13 @@
+row	fit	contrast	estimate	SE	lo	hi	p	check_manuscript_estimate	check_manuscript_SE
+per_species	H0	scvi_rf - seurat	0.019709	0.00346487	0.0129179	0.0265002	1.28348e-08	0.019709	0.00346487
+per_species	H0	scvi_knn - seurat	-0.0155933	0.00266	-0.0208069	-0.0103797	4.56865e-09	-0.0155933	0.00266
+per_species	H2	scvi_rf - seurat	0.0152995	0.00294767	0.00952207	0.0210769	2.09878e-07		
+per_species	H2	scvi_knn - seurat	-0.0193789	0.00355909	-0.0263547	-0.0124031	5.18348e-08		
+per_species	M0	scvi_rf - seurat	-0.0353724	0.013518	-0.0618677	-0.00887715	0.00887867	-0.0353724	0.0135159
+per_species	M0	scvi_knn - seurat	-0.0215813	0.00866601	-0.0385667	-0.00459591	0.0127622	-0.0215813	0.00866482
+per_species	M1	scvi_rf - seurat	-0.033923	0.015112	-0.0635426	-0.0043035	0.0247827		
+per_species	M1	scvi_knn - seurat	-0.0206558	0.00951185	-0.039299	-0.00201255	0.0298871		
+human_minus_mouse	published (H0 - M0)	scvi_rf - seurat	0.0550815	0.013955	0.0277297	0.0824332	7.91099e-05		
+human_minus_mouse	published (H0 - M0)	scvi_knn - seurat	0.00598794	0.00906506	-0.0117796	0.0237555	0.5089		
+human_minus_mouse	refit (H2 - M1)	scvi_rf - seurat	0.0492225	0.0153968	0.0190448	0.0794003	0.00138898		
+human_minus_mouse	refit (H2 - M1)	scvi_knn - seurat	0.00127691	0.0101559	-0.0186287	0.0211825	0.899945		

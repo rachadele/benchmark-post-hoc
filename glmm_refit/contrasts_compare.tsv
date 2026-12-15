@@ -1,0 +1,126 @@
+organism	base_fit	refit	panel	factor	contrast	scale	est_base	lo_base	hi_base	p_base	est_refit	lo_refit	hi_refit	p_refit	star_base	star_refit	star_change	ci_width_ratio
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.0	F1	0.856392	0.79294	0.902783		0.868918	0.805552	0.913843				False	0.985871
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.05	F1	0.856392	0.792941	0.902783		0.868918	0.805552	0.913843				False	0.985872
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.1	F1	0.856392	0.79294	0.902783		0.868918	0.805552	0.913843				False	0.985871
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.15	F1	0.856385	0.792932	0.902778		0.86891	0.805541	0.913837				False	0.985886
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.2	F1	0.856263	0.792768	0.902691		0.868793	0.80538	0.913756				False	0.985934
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.25	F1	0.855953	0.792354	0.90247		0.868497	0.804973	0.913552				False	0.986045
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.5	F1	0.834955	0.764637	0.88736		0.848352	0.77759	0.89951				False	0.993451
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.75	F1	0.75797	0.6679	0.829835		0.772634	0.679875	0.844657				False	1.01758
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.0	F1	0.891694	0.84094	0.927646		0.903596	0.854179	0.937492				False	0.960869
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.05	F1	0.891694	0.84094	0.927646		0.903596	0.854179	0.937492				False	0.960869
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.1	F1	0.891694	0.84094	0.927646		0.903596	0.854179	0.937492				False	0.960867
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.15	F1	0.891613	0.840829	0.92759		0.90354	0.854099	0.937454				False	0.960742
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.2	F1	0.890379	0.839121	0.926732		0.902446	0.852535	0.936718				False	0.960865
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.25	F1	0.886082	0.833191	0.923737		0.898294	0.846621	0.933917				False	0.964111
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.5	F1	0.789189	0.706234	0.853576		0.800782	0.715274	0.865441				False	1.01917
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.75	F1	0.530882	0.420876	0.637967		0.537748	0.420978	0.650518				False	1.05734
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.0	F1	0.871985	0.813924	0.913847		0.888297	0.832491	0.927138				False	0.947195
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.05	F1	0.871985	0.813924	0.913847		0.888296	0.832491	0.927137				False	0.947196
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.1	F1	0.871985	0.813924	0.913847		0.888296	0.832491	0.927137				False	0.947197
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.15	F1	0.871985	0.813924	0.913847		0.888296	0.832491	0.927137				False	0.947197
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.2	F1	0.871959	0.813889	0.913829		0.888276	0.832463	0.927124				False	0.947183
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.25	F1	0.871818	0.813698	0.913729		0.888147	0.832281	0.927036				False	0.947253
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.5	F1	0.859191	0.796681	0.904779		0.876193	0.815598	0.918858				False	0.955252
+human	H0	H2	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.75	F1	0.747351	0.655127	0.821628		0.768325	0.674548	0.841433				False	1.00231
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.05 / cutoff 0	odds_ratio	0.999997	0.987887	1.01226	0.9996	0.999996	0.989834	1.01026	0.999358	ns	ns	False	0.83831
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.1 / cutoff 0	odds_ratio	1	0.987891	1.01226	0.999905	0.999998	0.989835	1.01026	0.999636	ns	ns	False	0.838308
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.15 / cutoff 0	odds_ratio	1	0.987891	1.01226	0.999802	0.999998	0.989836	1.01026	0.999767	ns	ns	False	0.838308
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.2 / cutoff 0	odds_ratio	0.999771	0.987664	1.01203	0.970564	0.999797	0.989637	1.01006	0.968904	ns	ns	False	0.838338
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.25 / cutoff 0	odds_ratio	0.998511	0.986422	1.01075	0.810449	0.998492	0.988348	1.00874	0.772049	ns	ns	False	0.838292
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.5 / cutoff 0	odds_ratio	0.895798	0.885173	0.906551	4.96207e-73	0.889948	0.881091	0.898895	1.6273e-115	***	***	False	0.832845
+human	H0	H2	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.75 / cutoff 0	odds_ratio	0.434269	0.429487	0.439105	0	0.417037	0.413182	0.420928	0	***	***	False	0.80528
+human	H0	H2	2B	Method	scvi_rf / scvi_knn	odds_ratio	1.38061	1.36407	1.39735	0	1.41399	1.39982	1.4283	0	***	***	False	0.855865
+human	H0	H2	2B	Method	seurat / scvi_knn	odds_ratio	1.14223	1.12891	1.15572	0	1.19966	1.18791	1.21152	0	***	***	False	0.880819
+human	H0	H2	2B	Method	seurat / scvi_rf	odds_ratio	0.827341	0.817052	0.83776	0	0.848422	0.839584	0.857352	0	***	***	False	0.858005
+human	H0	H2	2D	Disease/Treatment	control / disease	odds_ratio	1.06478	1.06122	1.06836	3.38854e-294	1.07633	1.00972	1.14734	0.0240231	***	*	True	19.2554
+human	H0	H2	2D	Region match	FALSE / TRUE	odds_ratio	1.01784	0.999065	1.03696	0.0626777	0.850388	0.844749	0.856064	0	ns	***	True	0.298572
+human	H0	H2	2D	Sex	female / None	odds_ratio	3.33125	1.19062	9.32057	0.0568576	3.6451	1.21974	10.8931	0.0536589	ns	ns	False	1.18985
+human	H0	H2	2D	Sex	female / male	odds_ratio	0.965179	0.961797	0.968572	0	0.960162	0.898972	1.02552	0.447184	***	ns	True	18.678
+human	H0	H2	2D	Sex	male / None	odds_ratio	3.45144	1.23358	9.65681	0.047986	3.79634	1.27119	11.3376	0.0444382	*	*	False	1.19507
+human	H0	H2	2D	Subsampling	subsample_ref100 / subsample_ref50	odds_ratio	1.13307	1.12863	1.13754	0	1.14222	1.13848	1.14597	0	***	***	False	0.840591
+human	H0	H2	2D	Subsampling	subsample_ref500 / subsample_ref100	odds_ratio	1.10569	1.10117	1.11022	0	1.11595	1.11214	1.11977	0	***	***	False	0.843204
+human	H0	H2	2D	Subsampling	subsample_ref500 / subsample_ref50	odds_ratio	1.25282	1.24778	1.25789	0	1.27466	1.27037	1.27896	0	***	***	False	0.849647
+human	H0	H2	2E	Reference (method within reference)	(Human Multiple Cortical Areas SMART-seq scvi_rf) / (Human Multiple Cortical Areas SMART-seq scvi_knn)	odds_ratio	1.5647	1.53946	1.59035	0	1.57807	1.55678	1.59964	0	***	***	False	0.84218
+human	H0	H2	2E	Reference (method within reference)	(Human Multiple Cortical Areas SMART-seq seurat) / (Human Multiple Cortical Areas SMART-seq scvi_knn)	odds_ratio	1.6017	1.57553	1.62831	0	1.68791	1.66466	1.71148	0	***	***	False	0.887053
+human	H0	H2	2E	Reference (method within reference)	(Human Multiple Cortical Areas SMART-seq seurat) / (Human Multiple Cortical Areas SMART-seq scvi_rf)	odds_ratio	1.02365	1.00629	1.0413	0.692833	1.0696	1.05435	1.08508	3.87468e-13	ns	***	True	0.877735
+human	H0	H2	2E	Reference (method within reference)	(Single-nucleus transcriptome data from the dlPFC scvi_rf) / (Single-nucleus transcriptome data from the dlPFC scvi_knn)	odds_ratio	1.11041	1.09173	1.12942	0	1.12187	1.10604	1.13792	0	***	***	False	0.845618
+human	H0	H2	2E	Reference (method within reference)	(Single-nucleus transcriptome data from the dlPFC seurat) / (Single-nucleus transcriptome data from the dlPFC scvi_knn)	odds_ratio	0.96914	0.952888	0.98567	0.0854291	1.00124	0.987115	1.01557	1	ns	ns	False	0.868068
+human	H0	H2	2E	Reference (method within reference)	(Single-nucleus transcriptome data from the dlPFC seurat) / (Single-nucleus transcriptome data from the dlPFC scvi_rf)	odds_ratio	0.872776	0.857793	0.88802	0	0.892479	0.879619	0.905528	0	***	***	False	0.857184
+human	H0	H2	2E	Reference (method within reference)	(Whole Taxonomy / DLPFC Seattle Alzheimers Disease Atlas SEA-AD scvi_rf) / (Whole Taxonomy / DLPFC Seattle Alzheimers Disease Atlas SEA-AD scvi_knn)	odds_ratio	1.6991	1.66873	1.73002	0	1.75436	1.72804	1.78108	0	***	***	False	0.86544
+human	H0	H2	2E	Reference (method within reference)	(Whole Taxonomy / DLPFC Seattle Alzheimers Disease Atlas SEA-AD seurat) / (Whole Taxonomy / DLPFC Seattle Alzheimers Disease Atlas SEA-AD scvi_knn)	odds_ratio	1.33509	1.3113	1.35931	0	1.40288	1.38185	1.42423	0	***	***	False	0.882647
+human	H0	H2	2E	Reference (method within reference)	(Whole Taxonomy / DLPFC Seattle Alzheimers Disease Atlas SEA-AD seurat) / (Whole Taxonomy / DLPFC Seattle Alzheimers Disease Atlas SEA-AD scvi_rf)	odds_ratio	0.785762	0.770929	0.80088	0	0.799654	0.786977	0.812535	0	***	***	False	0.853356
+human	H0	H2	2E	Reference (method within reference)	(Whole Taxonomy / MTG Seattle Alzheimers Disease Atlas SEA-AD scvi_rf) / (Whole Taxonomy / MTG Seattle Alzheimers Disease Atlas SEA-AD scvi_knn)	odds_ratio	1.41013	1.38463	1.4361	0	1.48214	1.45974	1.50489	0	***	***	False	0.877189
+human	H0	H2	2E	Reference (method within reference)	(Whole Taxonomy / MTG Seattle Alzheimers Disease Atlas SEA-AD seurat) / (Whole Taxonomy / MTG Seattle Alzheimers Disease Atlas SEA-AD scvi_knn)	odds_ratio	1.11407	1.09414	1.13437	0	1.1842	1.16642	1.20224	0	***	***	False	0.890411
+human	H0	H2	2E	Reference (method within reference)	(Whole Taxonomy / MTG Seattle Alzheimers Disease Atlas SEA-AD seurat) / (Whole Taxonomy / MTG Seattle Alzheimers Disease Atlas SEA-AD scvi_rf)	odds_ratio	0.790047	0.775177	0.805203	0	0.798976	0.786397	0.811757	0	***	***	False	0.844634
+human	H0	H2	2E	Reference (method within reference)	Dissection Angular gyrus AnG scvi_rf / Dissection Angular gyrus AnG scvi_knn	odds_ratio	1.25856	1.23609	1.28144	0	1.30167	1.28225	1.32138	0	***	***	False	0.863035
+human	H0	H2	2E	Reference (method within reference)	Dissection Angular gyrus AnG seurat / Dissection Angular gyrus AnG scvi_knn	odds_ratio	1.09333	1.07368	1.11333	2.37588e-13	1.15823	1.14077	1.17595	0	***	***	False	0.887375
+human	H0	H2	2E	Reference (method within reference)	Dissection Angular gyrus AnG seurat / Dissection Angular gyrus AnG scvi_rf	odds_ratio	0.86871	0.852563	0.885163	0	0.889801	0.875965	0.903856	0	***	***	False	0.855553
+human	H0	H2	2E	Reference (method within reference)	Dissection Anterior cingulate cortex ACC scvi_rf / Dissection Anterior cingulate cortex ACC scvi_knn	odds_ratio	1.44256	1.41754	1.46802	0	1.47558	1.45423	1.49725	0	***	***	False	0.852323
+human	H0	H2	2E	Reference (method within reference)	Dissection Anterior cingulate cortex ACC seurat / Dissection Anterior cingulate cortex ACC scvi_knn	odds_ratio	1.29934	1.27653	1.32255	0	1.37867	1.35839	1.39925	0	***	***	False	0.888025
+human	H0	H2	2E	Reference (method within reference)	Dissection Anterior cingulate cortex ACC seurat / Dissection Anterior cingulate cortex ACC scvi_rf	odds_ratio	0.900717	0.88422	0.917523	1.46549e-13	0.934318	0.920029	0.94883	2.88325e-13	***	***	False	0.864824
+human	H0	H2	2E	Reference (method within reference)	Dissection Dorsolateral prefrontal cortex DFC scvi_rf / Dissection Dorsolateral prefrontal cortex DFC scvi_knn	odds_ratio	1.44185	1.41898	1.4651	0	1.44296	1.42393	1.46224	0	***	***	False	0.830845
+human	H0	H2	2E	Reference (method within reference)	Dissection Dorsolateral prefrontal cortex DFC seurat / Dissection Dorsolateral prefrontal cortex DFC scvi_knn	odds_ratio	1.10105	1.08369	1.11868	0	1.14372	1.12863	1.15901	0	***	***	False	0.868398
+human	H0	H2	2E	Reference (method within reference)	Dissection Dorsolateral prefrontal cortex DFC seurat / Dissection Dorsolateral prefrontal cortex DFC scvi_rf	odds_ratio	0.763633	0.751161	0.776311	0	0.792621	0.781822	0.803569	0	***	***	False	0.8647
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary auditory cortexA1 scvi_rf / Dissection Primary auditory cortexA1 scvi_knn	odds_ratio	1.2099	1.1884	1.23179	0	1.24804	1.22952	1.26684	0	***	***	False	0.859981
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary auditory cortexA1 seurat / Dissection Primary auditory cortexA1 scvi_knn	odds_ratio	1.03819	1.01972	1.057	0.0168191	1.10649	1.08998	1.12325	0	*	***	True	0.892548
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary auditory cortexA1 seurat / Dissection Primary auditory cortexA1 scvi_rf	odds_ratio	0.858082	0.842299	0.87416	0	0.88658	0.87295	0.900422	0	***	***	False	0.862237
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary somatosensory cortex S1 scvi_rf / Dissection Primary somatosensory cortex S1 scvi_knn	odds_ratio	1.27791	1.25515	1.30107	0	1.31764	1.29808	1.3375	0	***	***	False	0.858454
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary somatosensory cortex S1 seurat / Dissection Primary somatosensory cortex S1 scvi_knn	odds_ratio	1.08705	1.06774	1.1067	4.03566e-13	1.15025	1.13313	1.16763	0	***	***	False	0.885299
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary somatosensory cortex S1 seurat / Dissection Primary somatosensory cortex S1 scvi_rf	odds_ratio	0.850645	0.83492	0.866665	0	0.872959	0.859498	0.886631	0	***	***	False	0.85471
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary visual cortexV1 scvi_rf / Dissection Primary visual cortexV1 scvi_knn	odds_ratio	1.34734	1.32402	1.37107	0	1.3621	1.3424	1.38209	0	***	***	False	0.843465
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary visual cortexV1 seurat / Dissection Primary visual cortexV1 scvi_knn	odds_ratio	1.33168	1.30822	1.35556	0	1.39147	1.3709	1.41235	0	***	***	False	0.875512
+human	H0	H2	2E	Reference (method within reference)	Dissection Primary visual cortexV1 seurat / Dissection Primary visual cortexV1 scvi_rf	odds_ratio	0.988377	0.970413	1.00667	0.999999	1.02156	1.00602	1.03734	0.654163	ns	ns	False	0.863916
+human	H0	H2	2E	Reference (method within reference)	whole cortex scvi_rf / whole cortex scvi_knn	odds_ratio	1.53013	1.5042	1.55651	0	1.58075	1.55842	1.60341	0	***	***	False	0.860208
+human	H0	H2	2E	Reference (method within reference)	whole cortex seurat / whole cortex scvi_knn	odds_ratio	0.795637	0.782729	0.808759	0	0.815658	0.804592	0.826876	0	***	***	False	0.856107
+human	H0	H2	2E	Reference (method within reference)	whole cortex seurat / whole cortex scvi_rf	odds_ratio	0.519981	0.511093	0.529023	0	0.515993	0.50863	0.523463	0	***	***	False	0.827275
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.0	F1	0.885196	0.749811	0.952009		0.89595	0.744528	0.962181				False	1.07643
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.05	F1	0.885196	0.74981	0.952009		0.89595	0.744529	0.962181				False	1.07643
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.1	F1	0.885196	0.749811	0.952009		0.89595	0.744528	0.962181				False	1.07643
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.15	F1	0.885196	0.749811	0.952009		0.89595	0.744528	0.962181				False	1.07643
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.2	F1	0.885117	0.749666	0.951974		0.895872	0.74437	0.96215				False	1.07648
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.25	F1	0.884871	0.749212	0.951863		0.895635	0.743887	0.962058				False	1.07658
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.5	F1	0.862191	0.708623	0.941504		0.874688	0.702605	0.953752				False	1.07843
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_knn @ cutoff 0.75	F1	0.80047	0.609315	0.911657		0.816212	0.600523	0.929178				False	1.08703
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.0	F1	0.871588	0.725151	0.945833		0.882832	0.71833	0.95701				False	1.08156
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.05	F1	0.871588	0.725151	0.945833		0.882832	0.71833	0.95701				False	1.08156
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.1	F1	0.87159	0.725154	0.945834		0.882833	0.718333	0.957011				False	1.08156
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.15	F1	0.869983	0.7223	0.945097		0.881264	0.715273	0.956386				False	1.08221
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.2	F1	0.856845	0.699402	0.939015		0.869116	0.692082	0.9515				False	1.08266
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.25	F1	0.832327	0.658673	0.927374		0.846153	0.650555	0.942024				False	1.08473
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.5	F1	0.613605	0.381726	0.803326		0.631491	0.367123	0.835046				False	1.10987
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	scvi_rf @ cutoff 0.75	F1	0.294591	0.139648	0.517951		0.301026	0.127211	0.559965				False	1.14394
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.0	F1	0.906477	0.790224	0.961449		0.916363	0.787592	0.970037				False	1.06553
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.05	F1	0.906478	0.790224	0.961449		0.916364	0.787593	0.970038				False	1.06552
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.1	F1	0.906477	0.790223	0.961449		0.916363	0.787592	0.970037				False	1.06553
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.15	F1	0.906477	0.790223	0.961449		0.916363	0.787592	0.970037				False	1.06553
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.2	F1	0.90649	0.790247	0.961454		0.916374	0.787617	0.970042				False	1.06552
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.25	F1	0.906489	0.790246	0.961454		0.916367	0.787601	0.970039				False	1.06559
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.5	F1	0.896748	0.771461	0.957166		0.907439	0.768408	0.966631				False	1.0674
+mouse	M0	M1	2A	Threshold (F1 by method and cutoff)	seurat @ cutoff 0.75	F1	0.844048	0.677828	0.932987		0.858191	0.671958	0.947032				False	1.07805
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.05 / cutoff 0	odds_ratio	1	0.941953	1.06163	0.999933	1.00001	0.948684	1.05411	0.999783	ns	ns	False	0.880901
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.1 / cutoff 0	odds_ratio	0.999997	0.941948	1.06162	0.999911	0.999999	0.948676	1.0541	0.999957	ns	ns	False	0.880898
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.15 / cutoff 0	odds_ratio	0.999999	0.94195	1.06163	0.999985	0.999999	0.948676	1.0541	0.999956	ns	ns	False	0.880895
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.2 / cutoff 0	odds_ratio	1.00014	0.942085	1.06178	0.99624	1.00015	0.948817	1.05426	0.995608	ns	ns	False	0.880899
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.25 / cutoff 0	odds_ratio	1.00014	0.94208	1.06177	0.996386	1.00005	0.948729	1.05416	0.998394	ns	ns	False	0.880802
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.5 / cutoff 0	odds_ratio	0.896053	0.844785	0.950433	0.000261039	0.894789	0.849523	0.942467	2.70241e-05	***	***	False	0.879744
+mouse	M0	M1	2A	Threshold (Seurat, cutoff vs 0)	cutoff 0.75 / cutoff 0	odds_ratio	0.558386	0.527873	0.590663	7.93e-92	0.552345	0.525646	0.580401	6.29262e-122	***	***	False	0.872035
+mouse	M0	M1	2B	Method	scvi_rf / scvi_knn	odds_ratio	0.880286	0.832519	0.930793	2.22785e-05	0.875039	0.833302	0.918866	2.58455e-07	***	***	False	0.870664
+mouse	M0	M1	2B	Method	seurat / scvi_knn	odds_ratio	1.25706	1.18577	1.33264	6.59472e-14	1.27242	1.20872	1.33947	3.4639e-14	***	***	False	0.890249
+mouse	M0	M1	2B	Method	seurat / scvi_rf	odds_ratio	1.42802	1.34826	1.51249	0	1.45413	1.3825	1.52947	0	***	***	False	0.894923
+mouse	M0	M1	2D	Disease/Treatment	no treatment / treatment	odds_ratio	1.05208	1.02725	1.07752	3.09153e-05	1.0724	0.75624	1.52074	0.694887	***	ns	True	15.2105
+mouse	M0	M1	2D	Subsampling	subsample_ref100 / subsample_ref50	odds_ratio	1.05962	1.0391	1.08056	1.9633e-08	1.06391	1.04579	1.08234	4.74298e-12	***	***	False	0.881603
+mouse	M0	M1	2D	Subsampling	subsample_ref500 / subsample_ref100	odds_ratio	1.01789	0.99772	1.03846	0.191631	1.01466	0.99699	1.03264	0.235596	ns	ns	False	0.875149
+mouse	M0	M1	2D	Subsampling	subsample_ref500 / subsample_ref50	odds_ratio	1.07858	1.0574	1.10018	2.47025e-13	1.0795	1.06089	1.09844	2.63123e-14	***	***	False	0.878022
+mouse	M0	M1	2E	Reference (method within reference)	(Single-cell RNA-seq for all cortical  hippocampal regions 10x scvi_rf) / (Single-cell RNA-seq for all cortical  hippocampal regions 10x scvi_knn)	odds_ratio	0.99691	0.931978	1.06637	1	0.993742	0.936588	1.05438	1	ns	ns	False	0.876513
+mouse	M0	M1	2E	Reference (method within reference)	(Single-cell RNA-seq for all cortical  hippocampal regions 10x seurat) / (Single-cell RNA-seq for all cortical  hippocampal regions 10x scvi_knn)	odds_ratio	1.62479	1.51246	1.74547	0	1.68231	1.57876	1.79266	0	***	***	False	0.918036
+mouse	M0	M1	2E	Reference (method within reference)	(Single-cell RNA-seq for all cortical  hippocampal regions 10x seurat) / (Single-cell RNA-seq for all cortical  hippocampal regions 10x scvi_rf)	odds_ratio	1.62983	1.51886	1.7489	0	1.69291	1.59034	1.80209	0	***	***	False	0.920493
+mouse	M0	M1	2E	Reference (method within reference)	(Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4 scvi_rf) / (Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4 scvi_knn)	odds_ratio	0.732254	0.686501	0.781057	1.04583e-13	0.724924	0.6851	0.767063	3.73035e-14	***	***	False	0.866819
+mouse	M0	M1	2E	Reference (method within reference)	(Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4 seurat) / (Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4 scvi_knn)	odds_ratio	0.963049	0.900009	1.0305	0.995146	0.946729	0.892156	1.00464	0.814494	ns	ns	False	0.861973
+mouse	M0	M1	2E	Reference (method within reference)	(Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4 seurat) / (Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4 scvi_rf)	odds_ratio	1.31518	1.2313	1.40478	1.67977e-13	1.30597	1.23269	1.3836	1.59206e-13	***	***	False	0.869847
+mouse	M0	M1	2E	Reference (method within reference)	An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types scvi_rf / An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types scvi_knn	odds_ratio	0.895117	0.839578	0.95433	0.0339318	0.88765	0.839254	0.938836	0.00184026	*	**	True	0.867799
+mouse	M0	M1	2E	Reference (method within reference)	An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types seurat / An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types scvi_knn	odds_ratio	1.49398	1.39776	1.59683	0	1.50125	1.41597	1.59168	0	***	***	False	0.882663
+mouse	M0	M1	2E	Reference (method within reference)	An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types seurat / An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types scvi_rf	odds_ratio	1.66904	1.56223	1.78314	0	1.69127	1.5959	1.79233	0	***	***	False	0.889216
+mouse	M0	M1	2E	Reference (method within reference)	whole cortex scvi_rf / whole cortex scvi_knn	odds_ratio	0.918963	0.86133	0.980451	0.304274	0.916858	0.866377	0.97028	0.107163	ns	ns	False	0.872248
+mouse	M0	M1	2E	Reference (method within reference)	whole cortex seurat / whole cortex scvi_knn	odds_ratio	1.06816	0.998864	1.14226	0.742539	1.0963	1.03358	1.16284	0.0923402	ns	ns	False	0.901431
+mouse	M0	M1	2E	Reference (method within reference)	whole cortex seurat / whole cortex scvi_rf	odds_ratio	1.16235	1.08788	1.24192	0.000521992	1.19572	1.12814	1.26735	1.13546e-07	***	***	False	0.903768

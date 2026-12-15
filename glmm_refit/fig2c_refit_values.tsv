@@ -1,0 +1,31 @@
+fit	organism	predictor	type	n_coef	magnitude
+H0	Human	Study (random)	random	NA	0.654680320162063
+H0	Human	Disease/Treatment	fixed	1	0.0627706929998146
+H0	Human	Method	fixed	2	0.1626134202589164
+H0	Human	Reference	fixed	10	0.3391498035874903
+H0	Human	Region match	fixed	1	0.017680186062004
+H0	Human	Sex	fixed	1	0.0354419203779664
+H0	Human	Subsampling	fixed	2	0.08834188505858782
+H0	Human	Threshold	fixed	7	0.3109159562976092
+M0	Mouse	Study (random)	random	NA	1.27418794271171
+M0	Mouse	Disease/Treatment	fixed	1	0.0507738554219079
+M0	Mouse	Method	fixed	2	0.07834819375505514
+M0	Mouse	Reference	fixed	3	0.5031727371780664
+M0	Mouse	Subsampling	fixed	2	0.04095207791532682
+M0	Mouse	Threshold	fixed	7	0.2172349659395946
+H2	Human	Study (random)	random	NA	0.685781890814019
+H2	Human	Sample (random)	random	NA	0.481063826495121
+H2	Human	Disease/Treatment	fixed	1	0.0735601993677686
+H2	Human	Method	fixed	2	0.1864272140456598
+H2	Human	Reference	fixed	10	0.4068918902337282
+H2	Human	Region match	fixed	1	0.162063102696288
+H2	Human	Sex	fixed	1	0.0406532885301636
+H2	Human	Subsampling	fixed	2	0.09402539349965064
+H2	Human	Threshold	fixed	7	0.3259992819018294
+M1	Mouse	Study (random)	random	NA	1.44736808074753
+M1	Mouse	Sample (random)	random	NA	0.486766282271577
+M1	Mouse	Disease/Treatment	fixed	1	0.0699007015238789
+M1	Mouse	Method	fixed	2	0.0842716696330767
+M1	Mouse	Reference	fixed	3	0.5312852701518483
+M1	Mouse	Subsampling	fixed	2	0.04380316222786043
+M1	Mouse	Threshold	fixed	7	0.221278928759467
