@@ -9,5 +9,5 @@ authors:
   - family-names: Pavlidis
     given-names: Paul
     affiliation: University of British Columbia
-license: Apache-2.0
+license: MIT
 repository-code: "https://github.com/rachadele/unlabeled-cells"
