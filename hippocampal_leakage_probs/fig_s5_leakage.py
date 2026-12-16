@@ -13,9 +13,13 @@ C: median top probability of hippocampal calls (filled) vs other cells of the ro
    sample, then the mean over samples with >= 1 such cell (open only where the method made no hippocampal call).
 D: fraction of cortical excitatory cells called hippocampal vs cortical glutamatergic F1 (leakage_vs_f1.tsv), one point
    per study x reference x subsample x classifier x cutoff, studies D_STUDIES (only GSE124952 and GSE181021.2 have
-   cortical excitatory author labels); colour classifier, filled cutoff 0, open cutoff 0.5; Pearson r over all points.
+   cortical excitatory author labels); colour classifier, filled cutoff 0, open cutoff 0.5; Spearman rho over all points and at cutoff 0; the dashed
+   line is an OLS fit at cutoff 0, drawn only as a visual guide.
 E: fraction of GSE185454 hippocampal excitatory cells called cortical vs hippocampal glutamatergic F1, same points,
    colour reference (the MOp atlas has no hippocampal types, so its F1 is undefined and it drops out).
+D, E partial correlation (fig_s5_values.tsv only): rank-based partial Spearman of leakage vs F1 given frac_unknown;
+   x, F1 and frac_unknown are rank-transformed first, the x and F1 ranks are residualised on [1, rank frac_unknown]
+   by OLS, and the residuals are correlated; p from t = rho * sqrt(df / (1 - rho^2)), df = n - 3.
 Row labels: mean cells per sample (all samples of the study with cells of that author type).
 Cells are never pooled across samples for plotted values; pooled values stay in fig_s5_values.tsv for comparison.
 The earlier panels (author-group percents over references, QC comparisons, per-sample excitatory percents) are no
@@ -252,8 +256,8 @@ def main():
             reference=REFS.get(r.reference, (r.reference,))[0], subsample=r.subsample_ref, cutoff=r.cutoff, n=r.n)
     lf = pd.read_csv(paths["leakage_vs_f1.tsv"], sep="\t")
     lf = lf[(lf.truth_family == CTX) & lf.study.isin(["GSE124952", "GSE181021.2"]) & (lf.cutoff == 0)].dropna(subset=["f1"])
-    r_, p_ = sst.pearsonr(lf.leak, lf.f1)
-    val("text", "pearson_r_leak_vs_cortical_f1", r_, n=len(lf), p=p_, f1_range=f"{lf.f1.min():.3f}-{lf.f1.max():.3f}")
+    r_, p_ = sst.spearmanr(lf.leak, lf.f1)
+    val("text", "spearman_rho_leak_vs_cortical_f1", r_, n=len(lf), p=p_, f1_range=f"{lf.f1.min():.3f}-{lf.f1.max():.3f}")
 
     # ---------- D and E: leakage vs F1 of the true family ----------
     lfa = pd.read_csv(paths["leakage_vs_f1.tsv"], sep="\t")
@@ -262,23 +266,25 @@ def main():
     assert set(de.reference) <= set(REF_COL), set(de.reference)
     fits = {}
     for pan, d_, xcol in (("D", dd, "frac_pred_hippocampal"), ("E", de, "frac_pred_cortical")):
-        fits[pan] = sst.pearsonr(d_[xcol], d_.f1)
-        val(pan, "pearson_r_leak_vs_f1", fits[pan][0], n=len(d_), p=fits[pan][1], cutoff="all",
+        fits[pan] = tuple(sst.spearmanr(d_[xcol], d_.f1))
+        val(pan, "spearman_rho_leak_vs_f1", fits[pan][0], n=len(d_), p=fits[pan][1], cutoff="all",
             studies=",".join(sorted(d_.study.unique())))
         for c in sorted(d_.cutoff.unique()):
             dc = d_[d_.cutoff == c]
-            rc, pc = sst.pearsonr(dc[xcol], dc.f1)
-            val(pan, "pearson_r_leak_vs_f1", rc, n=len(dc), p=pc, cutoff=c)
+            rc, pc = sst.spearmanr(dc[xcol], dc.f1)
+            val(pan, "spearman_rho_leak_vs_f1", rc, n=len(dc), p=pc, cutoff=c)
             if c == 0:
                 fits[pan + "0"] = (rc, pc, len(dc))
-        # partial r of x vs F1 controlling for the unknown fraction (residuals of OLS on [1, frac_unknown])
-        Z = np.column_stack([np.ones(len(d_)), d_.frac_unknown.values])
+        # rank-based partial rho of x vs F1 given the unknown fraction: rank x, F1 and frac_unknown, then
+        # residualise the x and F1 ranks on [1, rank frac_unknown] by OLS and correlate the residuals
+        rk = lambda v: sst.rankdata(v)
+        Z = np.column_stack([np.ones(len(d_)), rk(d_.frac_unknown.values)])
         res = lambda v: v - Z @ np.linalg.lstsq(Z, v, rcond=None)[0]
-        rp = np.corrcoef(res(d_[xcol].values), res(d_.f1.values))[0, 1]
+        rp = np.corrcoef(res(rk(d_[xcol].values)), res(rk(d_.f1.values)))[0, 1]
         dfp = len(d_) - 3
         pp = 2 * sst.t.sf(abs(rp) * np.sqrt(dfp / (1 - rp ** 2)), dfp)
         fits[pan + "p"] = (rp, pp, len(d_))
-        val(pan, "partial_r_leak_vs_f1_given_frac_unknown", rp, n=len(d_), p=pp, cutoff="all")
+        val(pan, "partial_spearman_rho_leak_vs_f1_given_frac_unknown", rp, n=len(d_), p=pp, cutoff="all")
 
     # ================= figure =================
     calls = pd.read_csv(paths["s5_calls.tsv"], sep="\t")
@@ -460,7 +466,7 @@ def main():
         r0, _, n0 = fits[let + "0"]
         rp, _, npp = fits[let + "p"]
         ax.text(1.0, 1.03,
-                f"all: r = {fits[let][0]:.2f} (n = {len(d_)})\ncutoff 0: r = {r0:.2f} (n = {n0})", transform=ax.transAxes,
+                f"all: \u03c1 = {fits[let][0]:.2f} (n = {len(d_)})\ncutoff 0: \u03c1 = {r0:.2f} (n = {n0})", transform=ax.transAxes,
                 ha="right", va="bottom", fontsize=TXT)
         ax.set_ylim(0, 1.04)
         ax.set_yticks([0, 0.5, 1], ["0", "0.5", "1"])
@@ -476,7 +482,8 @@ def main():
             mlines.Line2D([], [], ls="", marker="o", ms=6, mfc="white", mec="0.4", mew=0.9, label="Cutoff 0.5")]
     he_ = [mlines.Line2D([], [], ls="", marker=REFS[k][1], ms=6, color=c, label=REFS[k][0].replace("Isocortex-HPF ", ""))
            for k, c in REF_COL.items()]
-    ax_e.legend(handles=he_ + hcut, loc="upper left", bbox_to_anchor=(1.03, 1.08), handletextpad=0.2,
+    hfit = [mlines.Line2D([], [], color="0.3", lw=1.0, ls="--", label="OLS fit")]
+    ax_e.legend(handles=he_ + hcut + hfit, loc="upper left", bbox_to_anchor=(1.03, 1.08), handletextpad=0.2,
                 borderaxespad=0.0, labelspacing=0.3, title="Reference", alignment="left")
 
     qa = check_layout(fig, [ax_a, ax_c, ax_d, ax_e] + axes_b)
