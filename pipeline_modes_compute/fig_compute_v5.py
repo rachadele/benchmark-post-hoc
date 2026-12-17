@@ -8,14 +8,14 @@ Inputs (all on disk, written by compute_summary.py from the Nextflow trace files
 Run set as v4: ref_50, ref_100 and ref_500; queue-capped ref_100 runs and runs that reused cached
 tasks (n_cached > 0) are left out (listed in the manifest). 123 runs.
 
-Panels (one dot per study on every box; box = quartiles, whiskers = min to max; filled box and solid
-whiskers = whole study, open box and dashed whiskers = per sample; log y):
+Panels (one dot per study on every box; box = quartiles, whiskers = min to max; filled box = whole study,
+open box = per sample; colour and group headers = classifier; log y):
   A CPU hours per run by classifier and reference cells per type (50, 100, 500)
   B wall time per run; gray lines = median of all runs in each mode
   C peak memory per run (largest task); gray lines = median of all runs in each mode
-  D CPU hours of the classification step; label above each Seurat per-sample box = median Seurat /
-    median scVI RF (per sample) at that reference size
-  E peak memory of the classification step; same label
+  D CPU hours of the classification step
+  E peak memory of the classification step
+  (the Seurat / scVI RF median ratios for D and E are in the caption notes, not on the figure)
   A to E share the x layout (classifier x 50, 100, 500 reference cells per type); the x title is
   printed once per column, under E (left) and D (right).
   F peak memory vs input cells per study (log-log); one dot per study and mode = median over that
@@ -24,7 +24,8 @@ whiskers = whole study, open box and dashed whiskers = per sample; log y):
 Every number drawn as text, or quoted in the caption notes (figure_S6_caption_notes.md), is computed
 here and written to pipeline_compute_v5_labels.tsv; its shown_in column says where each one appears.
 The figure carries no explanatory note: box, whisker, dot and median-line meanings and the D, E ratio
-numbers are explained in the caption (figure_S6_caption_notes.md). Only the mode legend stays.
+ratios are given in the caption (figure_S6_caption_notes.md). Classifier is the main encoding (group
+headers and colour); mode is only filled vs open box, explained by the one-row legend.
 
 Writes, in this folder (one fixed path each, overwritten on rerun):
   pipeline_compute_v5.png              the figure, 183 mm wide
@@ -32,7 +33,7 @@ Writes, in this folder (one fixed path each, overwritten on rerun):
   pipeline_compute_v5_by_study.tsv     panel F: per study x mode median peak memory and input cells
   pipeline_compute_v5_labels.tsv       every number printed in the figure, with the rows behind it
   pipeline_compute_v5_layout_qa.json   figstyle.check_layout result
-  figure_S6_caption_notes.md           caption wording (legend meanings, median and ratio values)
+  figure_S6_caption_notes.md           caption wording (legend meanings, median lines, D/E ratios)
   manifest_pipeline_compute_v5.json    input/output sha256, data_version, timestamps, git commit
 """
 import datetime as dt
@@ -119,8 +120,7 @@ for col in ["classify_cpu_h", "classify_peak_mem_gb"]:
             ratio[(col, m, ref)] = lab(f"ratio_{col}_seurat_over_rf_{m}_ref{ref}", a.median() / b.median(),
                                        pd.concat([a, b]), f"median Seurat / median scVI RF over studies, "
                                        f"{MODE_LABEL[m].lower()}, {where}",
-                                       f"{'D' if col == 'classify_cpu_h' else 'E'} number above Seurat {ref}"
-                                       if (m == "sample" and ref != "all") else "not shown")
+                                       "caption notes" if ref != "all" else "not shown")
 top = bys[bys["mode"] == "study"].sort_values("median_peak_mem_gb").iloc[-1]
 lab("max_study_median_peak_mem_gb_whole_study", top.median_peak_mem_gb,
     d[(d.study == top.study) & (d["mode"] == "study")], f"{top.study}, {top.n_cells} cells", "F label")
@@ -141,12 +141,11 @@ OFF, W = 0.24, 0.4
 
 
 def draw_box(ax, x, v, c, filled, w=W):
-    ls = "-" if filled else (0, (3, 1.6))
     ax.boxplot(v, positions=[x], widths=w, whis=(0, 100), showfliers=False, patch_artist=True,
                manage_ticks=False,
                boxprops=dict(facecolor=c if filled else "white", edgecolor=c, lw=1.1),
                medianprops=dict(color="white" if filled else c, lw=1.6),
-               whiskerprops=dict(color=c, lw=1.1, ls=ls), capprops=dict(color=c, lw=1.1), zorder=2)
+               whiskerprops=dict(color=c, lw=1.1), capprops=dict(color=c, lw=1.1), zorder=2)
     jit = rng.uniform(-w * 0.28, w * 0.28, len(v))
     ax.scatter(x + jit, v, s=9, zorder=3, linewidths=0.6,
                facecolors=TEXT if filled else "white", edgecolors=TEXT if filled else c)
@@ -209,12 +208,7 @@ for k, (col, ylab) in enumerate(PANELS):
         lo = min(lo, mode_med[(col, "sample")])
         for m in MODES:   # values given in the caption (no free x range for an in-panel label)
             ax.axhline(mode_med[(col, m)], color=MED, lw=0.9, ls=(0, (4, 2)), zorder=1)
-    log_y(ax, lo, hi, top=3.0 if col.startswith("classify") else 1.35)
-    if col.startswith("classify"):
-        # Seurat / scVI RF median ratio, per sample, at each reference size, in a row above the Seurat boxes.
-        for r, ref in enumerate(REFS):
-            ax.text(2 * GP + r * RP, 0.95, f"{ratio[(col, 'sample', ref)]:.0f}", color=COL["seurat"],
-                    ha="center", va="top", fontsize=figstyle.TXT, transform=ax.get_xaxis_transform())
+    log_y(ax, lo, hi)
     ax.set_xticks(ticks)
     ax.set_xticklabels(tl)
     ax.set_xlim(XL, XR)
@@ -252,19 +246,19 @@ lax = fig.add_axes([0, 0, 1, LEG_MM / H_MM])
 lax.set_xlim(0, W_MM)
 lax.set_ylim(0, LEG_MM)
 lax.axis("off")
-for m, x0 in [("study", 26), ("sample", 106)]:
+for m, x0 in [("study", 42), ("sample", 106)]:
     filled = m == "study"
     v = LEG_MM / 2 + np.array([-4.6, -2.2, 0, 1.6, 4.6])
     lax.boxplot(v, positions=[x0], widths=4.6, whis=(0, 100), showfliers=False,
                 patch_artist=True, manage_ticks=False,
                 boxprops=dict(facecolor="#7f7f7f" if filled else "white", edgecolor="#7f7f7f", lw=1.1),
                 medianprops=dict(color="white" if filled else "#7f7f7f", lw=1.6),
-                whiskerprops=dict(color="#7f7f7f", lw=1.1, ls="-" if filled else (0, (3, 1.6))),
+                whiskerprops=dict(color="#7f7f7f", lw=1.1),
                 capprops=dict(color="#7f7f7f", lw=1.1))
     lax.scatter([x0 - 0.9, x0 + 0.9], [LEG_MM / 2 - 1.1, LEG_MM / 2 + 0.8], s=9, linewidths=0.6, zorder=3,
                 facecolors=TEXT if filled else "white", edgecolors=TEXT if filled else "#7f7f7f")
     t = lax.text(x0 + 4.5, LEG_MM / 2, MODE_LABEL[m], color=TEXT, fontsize=figstyle.AX, va="center")
-    lax.annotate("  (filled, solid whiskers)" if filled else "  (open, dashed whiskers)",
+    lax.annotate("  (filled box)" if filled else "  (open box)",
                  xy=(1, 0.5), xycoords=t, va="center", ha="left", color=AXIS, fontsize=figstyle.TXT)
 
 # Caption notes: the wording that used to sit in the figure, with numbers from this run.
@@ -275,20 +269,21 @@ with open(OUT_CAPTION, "w") as fh:
         "Written by fig_compute_v5.py; numbers come from pipeline_compute_v5_labels.tsv. This text was "
         "removed from the figure and belongs in the caption.\n\n"
         "- Boxes show quartiles, whiskers show the range, and dots show one study each.\n"
-        "- Filled boxes with solid whiskers show whole-study runs; open boxes with dashed whiskers show "
-        "per-sample runs (panel F: filled dots whole study, open dots per sample).\n"
+        "- Colour and the group headers give the classifier. Filled boxes show whole-study runs and open "
+        "boxes show per-sample runs (panel F: filled dots whole study, open dots per sample).\n"
         "- Gray dashed lines show the median of all runs in each mode, over all classifiers and reference "
         "sizes: B, {:.2f} h per sample and {:.2f} h whole study; C and F, {:.1f} GB per sample and {:.1f} GB "
         "whole study.\n"
-        "- Numbers above the Seurat boxes in D and E give the median Seurat / median scVI RF ratio per "
-        "sample at each reference size (D: {}; E: {} for 50, 100, 500 cells per type).\n"
+        "- Seurat needed more resources in the classification step than scVI RF. Median Seurat / median "
+        "scVI RF ratio at 50, 100 and 500 reference cells per type: D (CPU hours), {} per sample and {} "
+        "whole study; E (peak memory), {} per sample and {} whole study.\n"
         "- Panel F shows one dot per study and mode: the median over that study's runs (three classifiers "
         "x three reference sizes). The labelled point is the largest whole-study median ({}, "
         "{:.1f} GB).\n".format(
             mode_med[("wall_h", "sample")], mode_med[("wall_h", "study")],
             mode_med[("peak_mem_gb", "sample")], mode_med[("peak_mem_gb", "study")],
-            ", ".join(f"{ratio[('classify_cpu_h', 'sample', r)]:.0f}" for r in REFS),
-            ", ".join(f"{ratio[('classify_peak_mem_gb', 'sample', r)]:.0f}" for r in REFS),
+            *[", ".join(f"{ratio[(c, m, r)]:.0f}" for r in REFS)
+              for c in ["classify_cpu_h", "classify_peak_mem_gb"] for m in MODES[::-1]],
             top.study, top.median_peak_mem_gb))
 
 fig.align_ylabels(axes[0::2])
