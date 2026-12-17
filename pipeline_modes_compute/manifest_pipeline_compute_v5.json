@@ -1,6 +1,6 @@
 {
  "script": "pipeline_modes_compute/fig_compute_v5.py",
- "git_commit_at_run": "072fc95cec9ced08ad280796df5d819b3a379e12",
+ "git_commit_at_run": "fe3a315d07aa3455411180a5904ed8c7e3c5e436",
  "script_uncommitted_at_run": false,
  "data_version": "sc-annotation-pipeline v2.2.0 frozen worktree (465552e for the first 36 ref_100 runs, d985985 for the rest; see pipeline_commit column); census 2024-07-01, subsample_ref 50/100/500, cutoff 0, seed 42",
  "upstream_summary_run_at": "2026-10-29T20:50:48.772424+00:00",
@@ -32,19 +32,20 @@
   "pipeline_modes_compute/manifest_compute.json": "4e9fdb5fc535bc4d967dd3ae8885cb8fd5974b8e390044d0e2ae2006b666ebd0",
   "figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
   "manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
-  "pipeline_modes_compute/fig_compute_v5.py": "46b858e14917e9488fc5fa6cc1176ea11e38386e2490454d9a7a43cb789799c2"
+  "pipeline_modes_compute/fig_compute_v5.py": "038dcb5f8b3c223cc97ff2d7005ee7382f63b2da8648578b3cd6d003b0041fc6"
  },
  "outputs": {
-  "pipeline_modes_compute/pipeline_compute_v5.png": "08f601c59299feddb8a4a59c89f692a442375faa651ff5ac03f7a45a9f7d5f4b",
+  "pipeline_modes_compute/pipeline_compute_v5.png": "fe7884f6e2187d032bb2f3eaed110ac96fe97dab10ec8ce86f200b3e19356772",
   "pipeline_modes_compute/pipeline_compute_v5_values.tsv": "91a3be7e5ed44dd8ef9400b88c5eea7744c3ef4a58609113f6d99062bf9de053",
   "pipeline_modes_compute/pipeline_compute_v5_by_study.tsv": "589ca49dfc29b5482c945481bd4bc39782590260d9c7494f37e02d1edcda072f",
-  "pipeline_modes_compute/pipeline_compute_v5_labels.tsv": "7cd44374cd0ac20a1a680c98b4ab1d22ec9b586dc783c502910c081e00c2bc37",
-  "pipeline_modes_compute/pipeline_compute_v5_layout_qa.json": "38153ade1f1f795c1312804533f8386ae87f83aeb577a61abfeb831b2289571b"
+  "pipeline_modes_compute/pipeline_compute_v5_labels.tsv": "461847918cc0b17a2e027623fce694d396fa98b1767a709fadcff121c0d70662",
+  "pipeline_modes_compute/pipeline_compute_v5_layout_qa.json": "01fa0032c61ad4a38c1481db4ae17abdd2d407ee386a16ab16d6e26f0b936918",
+  "pipeline_modes_compute/figure_S6_caption_notes.md": "10f8975dfaca24cd5ae412343976ed7b3304783cb9a77e3b11c951c23dc1bfa7"
  },
  "figure_mm": [
   183,
-  240
+  223
  ],
  "dpi": 600,
- "run_at": "2026-12-16T19:45:50-07:00"
+ "run_at": "2026-12-16T19:58:55-07:00"
 }
