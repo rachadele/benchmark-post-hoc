@@ -1,0 +1,15 @@
+study	mode	n_cells	n_runs	median_peak_mem_gb
+GSE211870	sample	11640	9	6.3
+GSE185454	sample	30323	9	6.8
+GSE124952	sample	41615	9	6.9
+GSE214244.1	sample	45247	9	9.7
+GSE144136	sample	78886	9	6.9
+GSE247339.1	sample	175606	9	6.8
+PTSDBrainomics	sample	198572	9	11.6
+GSE211870	study	11640	9	6.8
+GSE185454	study	30323	9	10.9
+GSE124952	study	41615	9	15.5
+GSE214244.1	study	45247	6	13.7
+GSE144136	study	78886	9	20.6
+GSE247339.1	study	175606	9	19.1
+PTSDBrainomics	study	198572	9	66.7

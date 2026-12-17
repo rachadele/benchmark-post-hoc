@@ -1,0 +1,8 @@
+label	value	n_runs	detail
+median_wall_h_study	0.424585	60	all runs, all reference sizes
+median_peak_mem_gb_study	16.4	60	all runs, all reference sizes
+median_wall_h_sample	0.22484	63	all runs, all reference sizes
+median_peak_mem_gb_sample	7.2	63	all runs, all reference sizes
+ratio_classify_cpu_h_seurat_over_rf_sample_ref500	13.268056968463886	14	median Seurat / median scVI RF, per sample, ref 500
+ratio_classify_peak_mem_gb_seurat_over_rf_sample_ref500	7.936845387417264	14	median Seurat / median scVI RF, per sample, ref 500
+max_study_median_peak_mem_gb_whole_study	66.7	9	PTSDBrainomics, 198572 cells
