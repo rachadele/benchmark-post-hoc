@@ -21,7 +21,10 @@ whiskers = whole study, open box and dashed whiskers = per sample; log y):
   F peak memory vs input cells per study (log-log); one dot per study and mode = median over that
     study's runs (3 classifiers x 3 reference sizes); gray lines = median of all runs in each mode;
     the largest whole-study value is labelled.
-Every number drawn as text is computed here and written to pipeline_compute_v5_labels.tsv.
+Every number drawn as text, or quoted in the caption notes (figure_S6_caption_notes.md), is computed
+here and written to pipeline_compute_v5_labels.tsv; its shown_in column says where each one appears.
+The figure carries no explanatory note: box, whisker, dot and median-line meanings and the D, E ratio
+numbers are explained in the caption (figure_S6_caption_notes.md). Only the mode legend stays.
 
 Writes, in this folder (one fixed path each, overwritten on rerun):
   pipeline_compute_v5.png              the figure, 183 mm wide
@@ -29,6 +32,7 @@ Writes, in this folder (one fixed path each, overwritten on rerun):
   pipeline_compute_v5_by_study.tsv     panel F: per study x mode median peak memory and input cells
   pipeline_compute_v5_labels.tsv       every number printed in the figure, with the rows behind it
   pipeline_compute_v5_layout_qa.json   figstyle.check_layout result
+  figure_S6_caption_notes.md           caption wording (legend meanings, median and ratio values)
   manifest_pipeline_compute_v5.json    input/output sha256, data_version, timestamps, git commit
 """
 import datetime as dt
@@ -92,17 +96,19 @@ bys.to_csv(OUT_STUDY, sep="\t", index=False)
 labels = []
 
 
-def lab(name, value, rows, detail):
-    labels.append(dict(label=name, value=value, n_runs=int(len(rows)), detail=detail))
+def lab(name, value, rows, detail, shown_in="not shown"):
+    labels.append(dict(label=name, value=value, n_runs=int(len(rows)), detail=detail, shown_in=shown_in))
     return value
 
 
 mode_med = {}
 for m in MODES:
     r = d[d["mode"] == m]
-    mode_med[("wall_h", m)] = lab(f"median_wall_h_{m}", r.wall_h.median(), r, "all runs, all reference sizes")
+    mode_med[("wall_h", m)] = lab(f"median_wall_h_{m}", r.wall_h.median(), r, "all runs, all reference sizes",
+                                  "B gray dashed line (unlabelled); value in caption")
     mode_med[("peak_mem_gb", m)] = lab(f"median_peak_mem_gb_{m}", r.peak_mem_gb.median(), r,
-                                       "all runs, all reference sizes")
+                                       "all runs, all reference sizes",
+                                       "C gray dashed line, F labelled line; value in caption")
 ratio = {}
 for col in ["classify_cpu_h", "classify_peak_mem_gb"]:
     for m in MODES:
@@ -112,15 +118,22 @@ for col in ["classify_cpu_h", "classify_peak_mem_gb"]:
             where = "pooled over reference sizes 50, 100, 500" if ref == "all" else f"ref {ref}"
             ratio[(col, m, ref)] = lab(f"ratio_{col}_seurat_over_rf_{m}_ref{ref}", a.median() / b.median(),
                                        pd.concat([a, b]), f"median Seurat / median scVI RF over studies, "
-                                       f"{MODE_LABEL[m].lower()}, {where}")
+                                       f"{MODE_LABEL[m].lower()}, {where}",
+                                       f"{'D' if col == 'classify_cpu_h' else 'E'} number above Seurat {ref}"
+                                       if (m == "sample" and ref != "all") else "not shown")
 top = bys[bys["mode"] == "study"].sort_values("median_peak_mem_gb").iloc[-1]
 lab("max_study_median_peak_mem_gb_whole_study", top.median_peak_mem_gb,
-    d[(d.study == top.study) & (d["mode"] == "study")], f"{top.study}, {top.n_cells} cells")
+    d[(d.study == top.study) & (d["mode"] == "study")], f"{top.study}, {top.n_cells} cells", "F label")
 pd.DataFrame(labels).to_csv(OUT_LABELS, sep="\t", index=False)
 
-# Layout: 2 columns x 3 rows at 183 mm, legend strip below.
-fig = plt.figure(figsize=(183 * MM, 240 * MM))
-gs = fig.add_gridspec(3, 2, left=0.105, right=0.975, top=0.958, bottom=0.175,
+# Layout: 2 columns x 3 rows at 183 mm, one-row legend strip below. Margins are set in mm so the
+# panels keep the size they had at 240 mm (top 10.1 mm, panel block 187.9 mm); the bottom margin holds
+# the x titles (11 mm) and the legend row.
+W_MM, H_MM = 183, 223
+LEG_MM, XT_MM = 12, 13            # legend row height; space for x tick labels and title above it
+fig = plt.figure(figsize=(W_MM * MM, H_MM * MM))
+gs = fig.add_gridspec(3, 2, left=0.105, right=0.975, top=1 - 10.08 / H_MM,
+                      bottom=(LEG_MM + XT_MM) / H_MM,
                       hspace=0.5, wspace=0.36)
 axes = [fig.add_subplot(gs[i // 2, i % 2]) for i in range(6)]
 rng = np.random.default_rng(42)
@@ -194,7 +207,7 @@ for k, (col, ylab) in enumerate(PANELS):
     lo, hi = d[col].min(), d[col].max()
     if col in MEDLINE:
         lo = min(lo, mode_med[(col, "sample")])
-        for m in MODES:   # values printed in the legend note (no free x range for an in-panel label)
+        for m in MODES:   # values given in the caption (no free x range for an in-panel label)
             ax.axhline(mode_med[(col, m)], color=MED, lw=0.9, ls=(0, (4, 2)), zorder=1)
     log_y(ax, lo, hi, top=3.0 if col.startswith("classify") else 1.35)
     if col.startswith("classify"):
@@ -234,31 +247,49 @@ ax.annotate(f"{top.median_peak_mem_gb:.1f} GB", (top.n_cells, top.median_peak_me
             color=TEXT, fontsize=figstyle.TXT)
 style(ax, "Peak memory per run,\nstudy median (GB)", "Input cells per study", "F")
 
-# Legend strip below the panels.
-lax = fig.add_axes([0.06, 0.0, 0.92, 0.115])
-lax.set_xlim(0, 100)
-lax.set_ylim(0, 10)
+# Legend row below the panels: one glyph per mode, centered.
+lax = fig.add_axes([0, 0, 1, LEG_MM / H_MM])
+lax.set_xlim(0, W_MM)
+lax.set_ylim(0, LEG_MM)
 lax.axis("off")
-for m, x0 in [("study", 2), ("sample", 28)]:
+for m, x0 in [("study", 26), ("sample", 106)]:
     filled = m == "study"
-    v = 5 + np.array([-3.2, -1.4, 0, 1.0, 3.2])
-    lax.boxplot(v, positions=[x0], widths=2.2, whis=(0, 100), showfliers=False,
+    v = LEG_MM / 2 + np.array([-4.6, -2.2, 0, 1.6, 4.6])
+    lax.boxplot(v, positions=[x0], widths=4.6, whis=(0, 100), showfliers=False,
                 patch_artist=True, manage_ticks=False,
                 boxprops=dict(facecolor="#7f7f7f" if filled else "white", edgecolor="#7f7f7f", lw=1.1),
                 medianprops=dict(color="white" if filled else "#7f7f7f", lw=1.6),
                 whiskerprops=dict(color="#7f7f7f", lw=1.1, ls="-" if filled else (0, (3, 1.6))),
                 capprops=dict(color="#7f7f7f", lw=1.1))
-    lax.scatter([x0 - 0.4, x0 + 0.4], [4.4, 5.6], s=9, linewidths=0.6, zorder=3,
+    lax.scatter([x0 - 0.9, x0 + 0.9], [LEG_MM / 2 - 1.1, LEG_MM / 2 + 0.8], s=9, linewidths=0.6, zorder=3,
                 facecolors=TEXT if filled else "white", edgecolors=TEXT if filled else "#7f7f7f")
-    lax.text(x0 + 2.5, 6.2, MODE_LABEL[m], color=TEXT, fontsize=figstyle.AX, va="center")
-    lax.text(x0 + 2.5, 3.0, "filled, solid whiskers" if filled else "open, dashed whiskers",
-             color=AXIS, fontsize=figstyle.TXT, va="center")
-lax.text(57, 5, "Box: quartiles; whiskers: range;\n"
-         "dots: one per study. Gray dashed\nlines: median of all runs per mode\n(B: {:.2f}, {:.2f} h; C, F: {:.1f}, {:.1f} GB).\n"
-         "D, E, numbers: Seurat / scVI RF\nmedian ratio, per sample.".format(
-             mode_med[("wall_h", "sample")], mode_med[("wall_h", "study")],
-             mode_med[("peak_mem_gb", "sample")], mode_med[("peak_mem_gb", "study")]), color=AXIS,
-         fontsize=figstyle.TXT, va="center")
+    t = lax.text(x0 + 4.5, LEG_MM / 2, MODE_LABEL[m], color=TEXT, fontsize=figstyle.AX, va="center")
+    lax.annotate("  (filled, solid whiskers)" if filled else "  (open, dashed whiskers)",
+                 xy=(1, 0.5), xycoords=t, va="center", ha="left", color=AXIS, fontsize=figstyle.TXT)
+
+# Caption notes: the wording that used to sit in the figure, with numbers from this run.
+OUT_CAPTION = os.path.join(HERE, "figure_S6_caption_notes.md")
+with open(OUT_CAPTION, "w") as fh:
+    fh.write(
+        "# Figure S6 caption notes\n\n"
+        "Written by fig_compute_v5.py; numbers come from pipeline_compute_v5_labels.tsv. This text was "
+        "removed from the figure and belongs in the caption.\n\n"
+        "- Boxes show quartiles, whiskers show the range, and dots show one study each.\n"
+        "- Filled boxes with solid whiskers show whole-study runs; open boxes with dashed whiskers show "
+        "per-sample runs (panel F: filled dots whole study, open dots per sample).\n"
+        "- Gray dashed lines show the median of all runs in each mode, over all classifiers and reference "
+        "sizes: B, {:.2f} h per sample and {:.2f} h whole study; C and F, {:.1f} GB per sample and {:.1f} GB "
+        "whole study.\n"
+        "- Numbers above the Seurat boxes in D and E give the median Seurat / median scVI RF ratio per "
+        "sample at each reference size (D: {}; E: {} for 50, 100, 500 cells per type).\n"
+        "- Panel F shows one dot per study and mode: the median over that study's runs (three classifiers "
+        "x three reference sizes). The labelled point is the largest whole-study median ({}, "
+        "{:.1f} GB).\n".format(
+            mode_med[("wall_h", "sample")], mode_med[("wall_h", "study")],
+            mode_med[("peak_mem_gb", "sample")], mode_med[("peak_mem_gb", "study")],
+            ", ".join(f"{ratio[('classify_cpu_h', 'sample', r)]:.0f}" for r in REFS),
+            ", ".join(f"{ratio[('classify_peak_mem_gb', 'sample', r)]:.0f}" for r in REFS),
+            top.study, top.median_peak_mem_gb))
 
 fig.align_ylabels(axes[0::2])
 fig.align_ylabels(axes[1::2])
@@ -288,8 +319,8 @@ json.dump({
                             "tasks (n_cached > 0) dropped because their traces are incomplete (as v4)",
     "inputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p) for p in inputs},
     "outputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p)
-                for p in [OUT_PNG, OUT_VALUES, OUT_STUDY, OUT_LABELS, OUT_QA]},
-    "figure_mm": [183, 240], "dpi": 600,
+                for p in [OUT_PNG, OUT_VALUES, OUT_STUDY, OUT_LABELS, OUT_QA, OUT_CAPTION]},
+    "figure_mm": [W_MM, H_MM], "dpi": 600,
     "run_at": dt.datetime.now(dt.timezone.utc).astimezone().isoformat(timespec="seconds"),
 }, open(OUT_MANIFEST, "w"), indent=1)
 print("wrote", OUT_PNG)
