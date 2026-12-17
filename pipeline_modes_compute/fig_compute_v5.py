@@ -1,27 +1,32 @@
 #!/usr/bin/env python
-"""Supplementary Figure S6 (pipeline compute), version 5: boxplots over the seven studies.
-
-Replaces the scatter-and-fit layout of v4 with one box per classifier x reference size x mode,
-drafted in sc-manuscript (documents/compute_audit/fig_compute_simple.py, commit 93b7359).
+"""Supplementary Figure S6 (pipeline compute): panels matched to Supplementary Note 7.
 
 Inputs (all on disk, written by compute_summary.py from the Nextflow trace files):
-  compute_summary.tsv   one row per run (cpu_h, wall_h, peak_rss_gb = largest task peak_rss)
+  compute_summary.tsv   one row per run (cpu_h, wall_h, peak_rss_gb = largest task peak_rss, n_cells)
   compute_by_stage.tsv  one row per run x pipeline step (classification cpu_h and peak_rss_gb)
   manifest_compute.json data_version and the sha256 of every trace file compute_summary.py read
-Same runs as v4: ref_50, ref_100 and ref_500; queue-capped ref_100 runs and runs that reused
-cached tasks (n_cached > 0) are left out (listed in the manifest).
+Run set as v4: ref_50, ref_100 and ref_500; queue-capped ref_100 runs and runs that reused cached
+tasks (n_cached > 0) are left out (listed in the manifest). 123 runs.
+
+Panels (one dot per study on every box; box = quartiles, whiskers = min to max; filled box and solid
+whiskers = whole study, open box and dashed whiskers = per sample; log y):
+  A CPU hours per run by classifier and reference cells per type (50, 100, 500)
+  B wall time per run, 500 reference cells per type; gray lines = median of all runs in each mode
+  C peak memory per run, 500 reference cells per type
+  D CPU hours of the classification step, 500 cells per type; label = Seurat / scVI RF per sample
+  E peak memory of the classification step, 500 cells per type; same label
+  F peak memory vs input cells per study (log-log); one dot per study and mode = median over that
+    study's runs (3 classifiers x 3 reference sizes); gray lines = median of all runs in each mode;
+    the largest whole-study value is labelled.
+Every number drawn as text is computed here and written to pipeline_compute_v5_labels.tsv.
 
 Writes, in this folder (one fixed path each, overwritten on rerun):
   pipeline_compute_v5.png              the figure, 183 mm wide
-  pipeline_compute_v5_values.tsv       one row per run, the five plotted values
+  pipeline_compute_v5_values.tsv       one row per run, the plotted values
+  pipeline_compute_v5_by_study.tsv     panel F: per study x mode median peak memory and input cells
+  pipeline_compute_v5_labels.tsv       every number printed in the figure, with the rows behind it
   pipeline_compute_v5_layout_qa.json   figstyle.check_layout result
   manifest_pipeline_compute_v5.json    input/output sha256, data_version, timestamps, git commit
-
-Layout. x = classifier (colour) x reference cells per type; per group two boxes, filled with solid
-whiskers = whole study, open with dashed whiskers = per sample. Box = quartiles, line = median,
-whiskers = min to max, dots = one per study (seven). Log y. A CPU hours per run, B wall time per run,
-C peak memory per run, D CPU hours of the classification step, E peak memory of the classification
-step. Mode legend in the sixth slot.
 """
 import datetime as dt
 import hashlib
@@ -46,19 +51,16 @@ COL = {k: PALETTE["classifier"][v] for k, v in CLF_LABEL.items()}
 MODES = ["study", "sample"]
 MODE_LABEL = {"study": "Whole study", "sample": "Per sample"}
 REFS = [50, 100, 500]
-TEXT, AXIS = "#333333", "#666666"   # neutral grays for text and axes
+DEFAULT_REF = 500
+TEXT, AXIS, MED = "#333333", "#666666", "#9a9a9a"   # text, axes, median marks
 TICKS = [0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500]
-PANELS = [("cpu_h", "CPU hours per run"),
-          ("wall_h", "Wall time per run (h)"),
-          ("peak_mem_gb", "Peak memory\nper run (GB)"),
-          ("classify_cpu_h", "Classification\nCPU hours"),
-          ("classify_peak_mem_gb", "Classification peak\nmemory (GB)")]
 
 SUMMARY = os.path.join(HERE, "compute_summary.tsv")
 BY_STAGE = os.path.join(HERE, "compute_by_stage.tsv")
 UPSTREAM_MANIFEST = os.path.join(HERE, "manifest_compute.json")
 P = lambda x: os.path.join(HERE, f"pipeline_compute_v5{x}")  # noqa: E731
 OUT_PNG, OUT_VALUES, OUT_QA = P(".png"), P("_values.tsv"), P("_layout_qa.json")
+OUT_STUDY, OUT_LABELS = P("_by_study.tsv"), P("_labels.tsv")
 OUT_MANIFEST = os.path.join(HERE, "manifest_pipeline_compute_v5.json")
 KEY = ["study", "classifier", "mode", "ref_n"]
 
@@ -71,94 +73,200 @@ st = st[~st.queue_capped & (st.stage == "classification")][KEY + ["cpu_h", "peak
 st = st.rename(columns={"cpu_h": "classify_cpu_h", "peak_rss_gb": "classify_peak_mem_gb"})
 d = s[KEY + ["n_cells", "n_samples", "cpu_h", "wall_h", "peak_rss_gb"]].rename(
     columns={"peak_rss_gb": "peak_mem_gb"}).merge(st, on=KEY, how="left", validate="1:1")
-assert d[[c for c, _ in PANELS]].notna().all().all(), "missing classification step"
+VALS = ["cpu_h", "wall_h", "peak_mem_gb", "classify_cpu_h", "classify_peak_mem_gb"]
+assert d[VALS].notna().all().all(), "missing classification step"
 d = d.sort_values(KEY).reset_index(drop=True)
 d.to_csv(OUT_VALUES, sep="\t", index=False)
 print(d.groupby(["classifier", "mode", "ref_n"]).size().unstack())
+d500 = d[d.ref_n == DEFAULT_REF]
 
-# Layout: 2 columns x 3 rows at 183 mm, so each panel has room for 18 boxes and unrotated labels.
-fig = plt.figure(figsize=(183 * MM, 215 * MM))
-gs = fig.add_gridspec(3, 2, left=0.105, right=0.985, top=0.95, bottom=0.065,
+# Panel F: per study, then per mode (median over the study's 9 runs; runs are not pooled across studies).
+bys = (d.groupby(["study", "mode"]).agg(n_cells=("n_cells", "first"), n_runs=("peak_mem_gb", "size"),
+                                        median_peak_mem_gb=("peak_mem_gb", "median"))
+       .reset_index().sort_values(["mode", "n_cells"]))
+assert (d.groupby("study").n_cells.nunique() == 1).all()
+bys.to_csv(OUT_STUDY, sep="\t", index=False)
+
+# Every number printed on the figure.
+labels = []
+
+
+def lab(name, value, rows, detail):
+    labels.append(dict(label=name, value=value, n_runs=int(len(rows)), detail=detail))
+    return value
+
+
+mode_med = {}
+for m in MODES:
+    r = d[d["mode"] == m]
+    mode_med[("wall_h", m)] = lab(f"median_wall_h_{m}", r.wall_h.median(), r, "all runs, all reference sizes")
+    mode_med[("peak_mem_gb", m)] = lab(f"median_peak_mem_gb_{m}", r.peak_mem_gb.median(), r,
+                                       "all runs, all reference sizes")
+ratio = {}
+for col in ["classify_cpu_h", "classify_peak_mem_gb"]:
+    a = d500[(d500.classifier == "seurat") & (d500["mode"] == "sample")][col]
+    b = d500[(d500.classifier == "rf") & (d500["mode"] == "sample")][col]
+    ratio[col] = lab(f"ratio_{col}_seurat_over_rf_sample_ref{DEFAULT_REF}", a.median() / b.median(),
+                     pd.concat([a, b]), f"median Seurat / median scVI RF, per sample, ref {DEFAULT_REF}")
+top = bys[bys["mode"] == "study"].sort_values("median_peak_mem_gb").iloc[-1]
+lab("max_study_median_peak_mem_gb_whole_study", top.median_peak_mem_gb,
+    d[(d.study == top.study) & (d["mode"] == "study")], f"{top.study}, {top.n_cells} cells")
+pd.DataFrame(labels).to_csv(OUT_LABELS, sep="\t", index=False)
+
+# Layout: 2 columns x 3 rows at 183 mm, legend strip below.
+fig = plt.figure(figsize=(183 * MM, 228 * MM))
+gs = fig.add_gridspec(3, 2, left=0.105, right=0.975, top=0.955, bottom=0.14,
                       hspace=0.5, wspace=0.36)
-axes = [fig.add_subplot(gs[i // 2, i % 2]) for i in range(5)]
+axes = [fig.add_subplot(gs[i // 2, i % 2]) for i in range(6)]
 rng = np.random.default_rng(42)
 OFF, W = 0.24, 0.4
-RP, GP = 1.3, 3.9   # pitch between reference sizes and between classifiers
 
 
-def draw_box(ax, x, v, c, filled):
+def draw_box(ax, x, v, c, filled, w=W):
     ls = "-" if filled else (0, (3, 1.6))
-    ax.boxplot(v, positions=[x], widths=W, whis=(0, 100), showfliers=False, patch_artist=True,
-               boxprops=dict(facecolor=c if filled else "white", edgecolor=c, lw=1.1,
-                             alpha=1),
+    ax.boxplot(v, positions=[x], widths=w, whis=(0, 100), showfliers=False, patch_artist=True,
+               manage_ticks=False,
+               boxprops=dict(facecolor=c if filled else "white", edgecolor=c, lw=1.1),
                medianprops=dict(color="white" if filled else c, lw=1.6),
-               whiskerprops=dict(color=c, lw=1.1, ls=ls), capprops=dict(color=c, lw=1.1),
-               zorder=2)
-    jit = rng.uniform(-W * 0.28, W * 0.28, len(v))
+               whiskerprops=dict(color=c, lw=1.1, ls=ls), capprops=dict(color=c, lw=1.1), zorder=2)
+    jit = rng.uniform(-w * 0.28, w * 0.28, len(v))
     ax.scatter(x + jit, v, s=9, zorder=3, linewidths=0.6,
                facecolors=TEXT if filled else "white", edgecolors=TEXT if filled else c)
 
 
-for k, (ax, (col, lab)) in enumerate(zip(axes, PANELS)):
-    ticks, tlabels = [], []
-    for i, c in enumerate(CLF):
-        for r, ref in enumerate(REFS):
-            xr = i * GP + r * RP
-            ticks.append(xr)
-            tlabels.append(str(ref))
-            for j, m in enumerate(MODES):
-                v = d[(d.classifier == c) & (d["mode"] == m) & (d.ref_n == ref)][col].to_numpy()
-                draw_box(ax, xr + (-OFF if j == 0 else OFF), v, COL[c], m == "study")
-        ax.text(i * GP + RP, 1.01, CLF_LABEL[c], color=TEXT, ha="center", va="bottom",
-                fontsize=figstyle.TXT, fontweight="bold", transform=ax.get_xaxis_transform())
-        if i:
-            ax.axvline(i * GP - (GP - 2 * RP) / 2, color="0.88", lw=0.8, zorder=0)
+def log_y(ax, lo, hi, pad=1.35, top=1.35):
     ax.set_yscale("log")
-    lo, hi = d[col].min(), d[col].max()
-    ax.set_ylim(lo / 1.35, hi * 1.35)
-    yt = [t for t in TICKS if lo / 1.35 <= t <= hi * 1.35]
-    ax.yaxis.set_major_locator(FixedLocator(yt))
+    ax.set_ylim(lo / pad, hi * top)
+    ax.yaxis.set_major_locator(FixedLocator([t for t in TICKS if lo / pad <= t <= hi * top]))
     ax.yaxis.set_minor_locator(NullLocator())
     ax.yaxis.set_major_formatter(FuncFormatter(lambda y, _: f"{y:g}"))
-    ax.set_xticks(ticks)
-    ax.set_xticklabels(tlabels)
-    ax.set_xlim(-(GP - 2 * RP) / 2, 2 * GP + 2 * RP + (GP - 2 * RP) / 2)
-    ax.set_ylabel(lab, color=TEXT)
-    ax.set_xlabel("Reference cells per type", color=TEXT, labelpad=3)
+
+
+def style(ax, ylab, xlab, letter):
+    ax.set_ylabel(ylab, color=TEXT)
+    ax.set_xlabel(xlab, color=TEXT, labelpad=3)
     ax.tick_params(colors=AXIS, labelcolor=TEXT)
     for sp in ax.spines.values():
         sp.set_color(AXIS)
     ax.grid(axis="y", color="0.92", lw=0.6)
     ax.set_axisbelow(True)
-    ax.text(-0.22, 1.01, "ABCDE"[k], transform=ax.transAxes, fontsize=figstyle.LET,
+    ax.text(-0.22, 1.01, letter, transform=ax.transAxes, fontsize=figstyle.LET,
             fontweight="bold", color="black", va="bottom", ha="left")
 
-# Sixth slot: legend drawn as two miniature boxes so box fill, median and whisker style all show.
-lax = fig.add_subplot(gs[2, 1])
-lax.set_xlim(0, 10)
+
+def hline(ax, y, text, va, x, ha):
+    """Gray dashed median line with a short value label at data x (keeps clear of boxes and dots)."""
+    ax.axhline(y, color=MED, lw=0.9, ls=(0, (4, 2)), zorder=1)
+    ax.text(x, y * (1.07 if va == "bottom" else 1 / 1.07), text, color=AXIS, ha=ha, va=va,
+            fontsize=figstyle.TXT, zorder=4)
+
+
+# A: CPU hours by reference size.
+ax = axes[0]
+RP, GP = 1.3, 3.9
+ticks, tl = [], []
+for i, c in enumerate(CLF):
+    for r, ref in enumerate(REFS):
+        xr = i * GP + r * RP
+        ticks.append(xr)
+        tl.append(str(ref))
+        for j, m in enumerate(MODES):
+            v = d[(d.classifier == c) & (d["mode"] == m) & (d.ref_n == ref)].cpu_h.to_numpy()
+            draw_box(ax, xr + (-OFF if j == 0 else OFF), v, COL[c], m == "study")
+    ax.text(i * GP + RP, 1.01, CLF_LABEL[c], color=TEXT, ha="center", va="bottom",
+            fontsize=figstyle.TXT, fontweight="bold", transform=ax.get_xaxis_transform())
+    if i:
+        ax.axvline(i * GP - (GP - 2 * RP) / 2, color="0.88", lw=0.8, zorder=0)
+log_y(ax, d.cpu_h.min(), d.cpu_h.max())
+ax.set_xticks(ticks)
+ax.set_xticklabels(tl)
+ax.set_xlim(-(GP - 2 * RP) / 2, 2 * GP + 2 * RP + (GP - 2 * RP) / 2)
+style(ax, "CPU hours per run", "Reference cells per type", "A")
+
+# B to E: default reference size, x = classifier.
+PANELS = [("wall_h", "Wall time per run (h)"),
+          ("peak_mem_gb", "Peak memory\nper run (GB)"),
+          ("classify_cpu_h", "Classification CPU\nhours per run"),
+          ("classify_peak_mem_gb", "Classification peak\nmemory per run (GB)")]
+for k, (col, ylab) in enumerate(PANELS):
+    ax = axes[k + 1]
+    for i, c in enumerate(CLF):
+        for j, m in enumerate(MODES):
+            v = d500[(d500.classifier == c) & (d500["mode"] == m)][col].to_numpy()
+            draw_box(ax, i + (-0.21 if j == 0 else 0.21), v, COL[c], m == "study", w=0.34)
+    ax.set_xticks(range(3))
+    ax.set_xticklabels([CLF_LABEL[c] for c in CLF])
+    ax.set_xlim(-0.55, 2.55)
+    lo, hi = d500[col].min(), d500[col].max()
+    if col == "wall_h":
+        lo, hi = min(lo, mode_med[(col, "sample")]), max(hi, mode_med[(col, "study")])
+        log_y(ax, lo, hi, top=2.2)
+        for m, va in [("study", "bottom"), ("sample", "top")]:
+            hline(ax, mode_med[(col, m)], f"{mode_med[(col, m)]:.2f} h", va, 3.0, "right")
+        ax.set_xlim(-0.55, 3.05)
+    else:
+        log_y(ax, lo, hi, top=2.6 if col.startswith("classify") else 1.35)
+    if col.startswith("classify"):
+        unit = "CPU time" if col == "classify_cpu_h" else "peak memory"
+        ax.text(0.03, 0.97, f"Seurat / scVI RF, per sample:\n{ratio[col]:.0f}\u00d7 {unit}",
+                transform=ax.transAxes, ha="left", va="top", color=TEXT, fontsize=figstyle.TXT)
+    style(ax, ylab, "", "BCDE"[k])
+
+# F: peak memory vs input cells, one dot per study and mode.
+ax = axes[5]
+for m in MODES:
+    b = bys[bys["mode"] == m]
+    filled = m == "study"
+    ax.scatter(b.n_cells, b.median_peak_mem_gb, s=30, zorder=3, linewidths=1.1,
+               facecolors=TEXT if filled else "white", edgecolors=TEXT)
+ax.set_xscale("log")
+xs = [10000, 20000, 50000, 100000, 200000]
+ax.xaxis.set_major_locator(FixedLocator(xs))
+ax.xaxis.set_minor_locator(NullLocator())
+ax.xaxis.set_major_formatter(FuncFormatter(lambda x, _: f"{x / 1000:g}k"))
+ax.set_xlim(bys.n_cells.min() / 1.4, bys.n_cells.max() * 1.4)
+log_y(ax, min(bys.median_peak_mem_gb.min(), mode_med[("peak_mem_gb", "sample")]),
+      bys.median_peak_mem_gb.max(), top=1.6)
+ax.yaxis.set_major_locator(FixedLocator([t for t in [2, 5, 10, 20, 50, 100]
+                                         if ax.get_ylim()[0] <= t <= ax.get_ylim()[1]]))
+XLAB = np.sqrt(bys.n_cells.min() * bys.n_cells.max()) * 1.8   # empty band between the mid-size and largest studies
+for m, va in [("study", "top"), ("sample", "bottom")]:
+    v = mode_med[("peak_mem_gb", m)]
+    hline(ax, v, f"{v:.1f} GB", va, XLAB, "center")
+ax.annotate(f"{top.median_peak_mem_gb:.1f} GB", (top.n_cells, top.median_peak_mem_gb),
+            xytext=(-8, 0), textcoords="offset points", ha="right", va="center",
+            color=TEXT, fontsize=figstyle.TXT)
+style(ax, "Peak memory per run,\nstudy median (GB)", "Input cells per study", "F")
+
+# Legend strip below the panels.
+lax = fig.add_axes([0.06, 0.0, 0.92, 0.09])
+lax.set_xlim(0, 100)
 lax.set_ylim(0, 10)
 lax.axis("off")
-lax.text(0.4, 9.3, "Mode", color=TEXT, fontsize=figstyle.AX, fontweight="bold", va="center")
-for row, (m, y0) in enumerate([("study", 6.6), ("sample", 3.4)]):
+for m, x0 in [("study", 2), ("sample", 29)]:
     filled = m == "study"
-    v = y0 + np.array([-1.6, -0.6, 0, 0.5, 1.6])
-    lax.boxplot(v, positions=[1.2], widths=0.9, vert=True, whis=(0, 100), showfliers=False,
+    v = 5 + np.array([-3.2, -1.4, 0, 1.0, 3.2])
+    lax.boxplot(v, positions=[x0], widths=2.2, whis=(0, 100), showfliers=False,
                 patch_artist=True, manage_ticks=False,
                 boxprops=dict(facecolor="#7f7f7f" if filled else "white", edgecolor="#7f7f7f", lw=1.1),
                 medianprops=dict(color="white" if filled else "#7f7f7f", lw=1.6),
                 whiskerprops=dict(color="#7f7f7f", lw=1.1, ls="-" if filled else (0, (3, 1.6))),
                 capprops=dict(color="#7f7f7f", lw=1.1))
-    lax.scatter([1.05, 1.35], [y0 - 0.3, y0 + 0.25], s=9, linewidths=0.6, zorder=3,
+    lax.scatter([x0 - 0.4, x0 + 0.4], [4.4, 5.6], s=9, linewidths=0.6, zorder=3,
                 facecolors=TEXT if filled else "white", edgecolors=TEXT if filled else "#7f7f7f")
-    lax.text(2.2, y0 + 0.5, MODE_LABEL[m], color=TEXT, fontsize=figstyle.TXT, va="center")
-    lax.text(2.2, y0 - 0.6, "filled box, solid whiskers" if filled else "open box, dashed whiskers",
+    lax.text(x0 + 2.5, 6.2, MODE_LABEL[m], color=TEXT, fontsize=figstyle.AX, va="center")
+    lax.text(x0 + 2.5, 3.0, "filled, solid whiskers" if filled else "open, dashed whiskers",
              color=AXIS, fontsize=figstyle.TXT, va="center")
-lax.text(0.4, -0.4, "Box: quartiles; whiskers: range;\ndots: one per study (7)",
-         color=AXIS, fontsize=figstyle.TXT, va="bottom")
+lax.text(57, 5, f"B to E: {DEFAULT_REF} reference cells per type.\n"
+         "Box: quartiles; whiskers: range;\n"
+         "dots: one per study. Gray dashed\nlines (B, F): median of all runs.", color=AXIS,
+         fontsize=figstyle.TXT, va="center")
 
-fig.align_ylabels(axes)
+fig.align_ylabels(axes[0::2])
+fig.align_ylabels(axes[1::2])
 qa = figstyle.save(fig, OUT_PNG, OUT_QA, title_axes=axes)
 print("layout QA:", qa)
+print(pd.DataFrame(labels))
 
 sha = lambda p: hashlib.sha256(open(p, "rb").read()).hexdigest()  # noqa: E731
 try:
@@ -181,8 +289,9 @@ json.dump({
     "excluded_runs_reason": "queue-capped ref_100 runs left out (as v4); runs that reused cached "
                             "tasks (n_cached > 0) dropped because their traces are incomplete (as v4)",
     "inputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p) for p in inputs},
-    "outputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p) for p in [OUT_PNG, OUT_VALUES, OUT_QA]},
-    "figure_mm": [183, 215], "dpi": 600,
+    "outputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p)
+                for p in [OUT_PNG, OUT_VALUES, OUT_STUDY, OUT_LABELS, OUT_QA]},
+    "figure_mm": [183, 228], "dpi": 600,
     "run_at": dt.datetime.now(dt.timezone.utc).astimezone().isoformat(timespec="seconds"),
 }, open(OUT_MANIFEST, "w"), indent=1)
 print("wrote", OUT_PNG)
