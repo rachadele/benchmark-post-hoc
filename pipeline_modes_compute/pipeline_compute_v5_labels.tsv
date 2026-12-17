@@ -3,6 +3,20 @@ median_wall_h_study	0.424585	60	all runs, all reference sizes
 median_peak_mem_gb_study	16.4	60	all runs, all reference sizes
 median_wall_h_sample	0.22484	63	all runs, all reference sizes
 median_peak_mem_gb_sample	7.2	63	all runs, all reference sizes
-ratio_classify_cpu_h_seurat_over_rf_sample_ref500	13.268056968463886	14	median Seurat / median scVI RF, per sample, ref 500
-ratio_classify_peak_mem_gb_seurat_over_rf_sample_ref500	7.936845387417264	14	median Seurat / median scVI RF, per sample, ref 500
+ratio_classify_cpu_h_seurat_over_rf_study_ref50	37.92855576402934	14	median Seurat / median scVI RF over studies, whole study, ref 50
+ratio_classify_cpu_h_seurat_over_rf_study_ref100	54.57415457415457	12	median Seurat / median scVI RF over studies, whole study, ref 100
+ratio_classify_cpu_h_seurat_over_rf_study_ref500	32.31275154608815	14	median Seurat / median scVI RF over studies, whole study, ref 500
+ratio_classify_cpu_h_seurat_over_rf_study_refall	38.49663106393465	40	median Seurat / median scVI RF over studies, whole study, pooled over reference sizes 50, 100, 500
+ratio_classify_cpu_h_seurat_over_rf_sample_ref50	20.508072994304186	14	median Seurat / median scVI RF over studies, per sample, ref 50
+ratio_classify_cpu_h_seurat_over_rf_sample_ref100	16.728599265872116	14	median Seurat / median scVI RF over studies, per sample, ref 100
+ratio_classify_cpu_h_seurat_over_rf_sample_ref500	13.268056968463886	14	median Seurat / median scVI RF over studies, per sample, ref 500
+ratio_classify_cpu_h_seurat_over_rf_sample_refall	16.728599265872116	42	median Seurat / median scVI RF over studies, per sample, pooled over reference sizes 50, 100, 500
+ratio_classify_peak_mem_gb_seurat_over_rf_study_ref50	10.118406889128094	14	median Seurat / median scVI RF over studies, whole study, ref 50
+ratio_classify_peak_mem_gb_seurat_over_rf_study_ref100	11.214973047034116	12	median Seurat / median scVI RF over studies, whole study, ref 100
+ratio_classify_peak_mem_gb_seurat_over_rf_study_ref500	9.763292099003937	14	median Seurat / median scVI RF over studies, whole study, ref 500
+ratio_classify_peak_mem_gb_seurat_over_rf_study_refall	9.977815283040897	40	median Seurat / median scVI RF over studies, whole study, pooled over reference sizes 50, 100, 500
+ratio_classify_peak_mem_gb_seurat_over_rf_sample_ref50	3.777445502478949	14	median Seurat / median scVI RF over studies, per sample, ref 50
+ratio_classify_peak_mem_gb_seurat_over_rf_sample_ref100	3.589321767740971	14	median Seurat / median scVI RF over studies, per sample, ref 100
+ratio_classify_peak_mem_gb_seurat_over_rf_sample_ref500	7.936845387417264	14	median Seurat / median scVI RF over studies, per sample, ref 500
+ratio_classify_peak_mem_gb_seurat_over_rf_sample_refall	5.514157973174367	42	median Seurat / median scVI RF over studies, per sample, pooled over reference sizes 50, 100, 500
 max_study_median_peak_mem_gb_whole_study	66.7	9	PTSDBrainomics, 198572 cells
