@@ -6,7 +6,7 @@
 set -euo pipefail
 L=${L:-/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07}
 N=$(cd "$(dirname "$0")" && pwd)
-OUT=${OUT:-/space/grp/rschwartz/rschwartz/release_prep/bph_s4/s4_out}
+OUT=${OUT:-/space/grp/rschwartz/rschwartz/release_prep/bph_s4b/s4_out}
 py=/home/rschwartz/anaconda3/envs/scanpyenv/bin/python
 export PYTHONNOUSERSITE=1
 cd $N/confidence_qc && $py bin/confidence_qc.py --from_cache --combined unscaled --results_in $L/confidence_qc/results \

@@ -15,10 +15,13 @@ for with-unlabeled, each over the studies' median rho (same box style as D), wit
 Unscaled combined filter (Rachel, 2026-12-17; manuscript run): --mad_dir mad_sweep_full_pre_normmax_2026-12-09 reads the
 sweep kept before the 2026-12-09 normalisation, where combined is the plain largest of the four distances with one common
 k (flag d_combined > k), and --rho_root confidence_qc/results_unscaled_2026-12-17 the matching panel E rho. k = 5 on that
-curve is not the pipeline mask (mito default 20), so B draws no default circle on the combined curve; instead a star
-marks the pipeline's default mask (UMI, genes, residual 5 MADs, mito 20, plus Scrublet doublets; the OR of the flags,
-column pipeline_mask of <mad_dir>/cell_distances.tsv.gz), per sample, median over samples within study, then median
-over studies (every Figure S4 study, Ling-2024 included), labelled in the panel.
+curve is not the pipeline mask (mito default 20), so B draws no default circle on the combined curve; instead a zoom
+inset near the origin marks the pipeline's default mask (UMI, genes, residual 5 MADs, mito 20, plus Scrublet doublets; the
+OR of the flags, column pipeline_mask of <mad_dir>/cell_distances.tsv.gz) as a white diamond (human) or circle (mouse), per
+sample, median over samples within study, then median over studies (every Figure S4 study, Ling-2024 included); one legend
+entry, no label in the panel (2026-12-17 layout fix: the two species' points overlapped at full scale).
+Ling-2024 (no chrM genes) is left out of the mito curve only; its combined distance is the max of UMI, genes and residual,
+as in panel E, so B and E use the same studies (Rachel, 2026-12-17).
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -59,6 +62,7 @@ import figstyle as fs  # noqa: E402
 import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import Patch  # noqa: E402
+from matplotlib.legend_handler import HandlerTuple  # noqa: E402
 
 # Result tables: beside the code unless S4_DATA_DIR names the rerun directory that holds them.
 RERUN = os.environ.get("S4_DATA_DIR", os.path.dirname(_CODE))
@@ -92,6 +96,7 @@ if a.mad:
         INPUTS[f"{o}/mad_auc"] = f"{MAD_ROOT}/{o}/{sub}/mad_auc.tsv"
         if a.mad_full:
             INPUTS[f"{o}/mad_cells"] = f"{MAD_ROOT}/{o}/{sub}/cell_distances.tsv.gz"
+PM_MARK = {"homo_sapiens": "D", "mus_musculus": "o"}  # species markers, as in C
 UNSCALED = a.mad_full and "pre_normmax" in a.mad_dir  # combined = plain max, one common k: k = 5 is not the pipeline mask
 CQ_ROOT = a.rho_root or f"{RERUN}/confidence_qc/results"
 for o in ORGS:
@@ -111,7 +116,7 @@ AUC_STUDY = {o: _as[_as.organism == o].groupby("method").auc_unlabeled_lower.mea
 L = dict(roc="A", mad="B", f1="C", qc="D") if a.mad else dict(roc="A", f1="B", qc="C")
 
 # Layout in mm from the top: (top, bottom) of each row
-ROWS = [(36, 98), (122, 162)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
+ROWS = [(44, 106), (130, 170)] if a.mad_full else [(36, 98), (122, 162)] if a.mad else [(30, 92), (116, 156)]
 E_TOP = ROWS[-1][1] + 19  # panel E: two rows (human, mouse) of 4 metric axes below D
 E_ROWS = [(E_TOP, E_TOP + 25), (E_TOP + 30, E_TOP + 55)]
 FH = E_ROWS[-1][1] + 54  # room for E's vertical classifier labels
@@ -177,19 +182,20 @@ MNAME = {"umi": "UMI", "genes": "Genes", "mito": "% mito", "resid": "Residual", 
 if a.mad:
     axD = fig.add_subplot(gA[0, 1])
     mad_ends = []
-    NOMITO = {}  # organism -> Figure S4 studies without chrM genes (excluded from mito and combined)
+    NOMITO = {}  # organism -> Figure S4 studies without chrM genes (excluded from the mito curve only)
     MAD_K = {}  # median (FPR, TPR) of the combined curve at k = 1 to 5 (with --mad_full), printed below
     for o in ORGS:
         t = R(f"{o}/mad")
         t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4")]
-        # Ling-2024 rule (rerun copy, 2026-12-08): a study with no mito rows (no chrM genes) is left out of mito and of
-        # combined, whose distance would otherwise silently omit mito. Counts, genes and residual keep every study.
+        # Ling-2024 rule (Rachel, 2026-12-17; replaces the 2026-12-08 rule): a study with no mito rows (no chrM genes) is
+        # left out of the mito curve only. Its combined distance is the max of the distances it has (UMI, genes, residual),
+        # as in panel E, so B and E use the same studies (caption note).
         NOMITO[o] = sorted(set(t.study) - set(t.loc[(t.metric == "mito") & t.tpr_unlabeled_flagged.notna(), "study"]))
         if NOMITO[o]:
-            print(o, "excluded from mito and combined MAD (no chrM genes):", NOMITO[o])
+            print(o, "excluded from mito MAD only; combined without mito (no chrM genes):", NOMITO[o])
         tc = t[~t.study.isin(NOMITO[o])]
         for mt in MCOL:
-            tm = tc if mt in ("mito", "combined") else t
+            tm = tc if mt == "mito" else t
             sw = tm[(tm.metric == mt) & (tm.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
             if sw.empty:  # residual only in mad_sweep_full
                 continue
@@ -201,11 +207,10 @@ if a.mad:
                 continue  # the default mask is drawn as its own point below
             dft = tm[(tm.metric == mt) & (tm.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
-        cm = tc[(tc.metric == "combined") & (tc.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
+        cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
         cm = cm.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index().iloc[0]  # nmads 1: curve end
         # mean of per-study AUCs over the Figure S4 studies (each study weighted equally), not the pooled-cell AUC
-        nm = NOMITO[o]
-        pa = R(f"{o}/mad_auc").query("in_fig_s4 and study != 'pooled_fig_s4' and metric == 'combined' and study not in @nm").auc_unlabeled_higher.mean()
+        pa = R(f"{o}/mad_auc").query("in_fig_s4 and study != 'pooled_fig_s4' and metric == 'combined'").auc_unlabeled_higher.mean()
         mad_ends.append((cm.tpr_unlabeled_flagged, cm.fpr_labeled_flagged, f"{ABBR[o]} {pa:.2f}", MCOL["combined"]))
     if UNSCALED:  # pipeline default mask (MAD 5/5/20/5 + Scrublet, OR): per sample, median within study, median over studies
         PMASK = {}
@@ -217,19 +222,30 @@ if a.mad:
             cdm["pm"] = cdm.pipeline_mask.astype(str) == "True"
             ps = cdm.groupby(["study", "sample_id", "unl"]).pm.mean().groupby(["study", "unl"]).median().groupby("unl").median()
             PMASK[o] = (ps[False], ps[True], cdm.study.nunique())
-            axD.scatter(ps[False], ps[True], marker="*", s=170, color="#FFFFFF", edgecolor="black", lw=1.0, zorder=7, clip_on=False)
             print(o, f"pipeline mask, per-sample median: labeled {100 * ps[False]:.3f}%, unlabeled {100 * ps[True]:.3f}% "
                      f"({cdm.study.nunique()} studies)")
-        xm, ym = max(v[0] for v in PMASK.values()), max(v[1] for v in PMASK.values())
-        # direct label in the empty upper left, with a leader down to the stars (lower left corner)
-        axD.text(0.03, 0.97, "Pipeline\nmask", fontsize=fs.TXT, ha="left", va="top", linespacing=1.0, zorder=6)
-        axD.plot([xm + 0.01, 0.06], [ym + 0.04, 0.81], color="black", lw=0.7, zorder=6)
+        # the two species' masks sit within 0.01 of each other near the origin: a zoom inset in B's empty area below the
+        # diagonal shows the combined curves there with the mask as a white diamond (human) or circle (mouse)
+        XZ = 0.01 * np.ceil(round(max(v[0] for v in PMASK.values()) / 0.01 + 0.2, 6))
+        YZ = 0.05 * np.ceil(round(max(v[1] for v in PMASK.values()) / 0.05 + 0.5, 6))
+        axZ = axD.inset_axes([0.64, 0.40, 0.22, 0.24])
+        for o in ORGS:
+            t = R(f"{o}/mad")
+            t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4") & (t.metric == "combined") & (t.nmads != "default")]
+            med = t.assign(k=t.nmads.astype(float)).groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index()
+            axZ.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL["combined"], lw=1.4, ls=LS[o])
+            axZ.scatter(PMASK[o][0], PMASK[o][1], marker=PM_MARK[o], s=45, color="#FFFFFF", edgecolor="black", lw=1.0, zorder=5)
+        axZ.set(xlim=(0, XZ), ylim=(0, YZ), xticks=[0, XZ], yticks=[0, YZ])
+        axZ.set_xticklabels(["", f"{XZ:g}"]); axZ.set_yticklabels(["", f"{YZ:g}"])  # 0 at the corner, as on B
+        axZ.tick_params(length=2, pad=1); axZ.tick_params(axis="y", labelleft=False, labelright=True, left=False, right=True)
+        for sp in axZ.spines.values():
+            sp.set_visible(True); sp.set_linewidth(0.7)
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
     if not a.mad_full:
         auc_labels(axD, mad_ends)
         axD.text(0.98, 0.04, "mean AUC\nover studies", fontsize=fs.TXT, ha="right", va="bottom")
     else:  # the k = 1 point sits mid-curve on the full curve: AUCs go in the empty lower right instead
-        axD.text(0.98, 0.04, "Combined,\nmean AUC\n" + "\n".join(e[2] for e in mad_ends), fontsize=fs.TXT,
+        axD.text(0.98, 0.04, "Combined AUC\n" + "\n".join(e[2] for e in mad_ends), fontsize=fs.TXT,
                  ha="right", va="bottom", linespacing=1.15)
     if a.mad_full:
         for o, kk in MAD_K.items():
@@ -344,8 +360,8 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
-      *([Line2D([], [], marker="*", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=10,
-                label=f"Pipeline mask ({L.get('mad')})")] if a.mad and UNSCALED else []),
+      *([(Line2D([], [], marker="D", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=6),
+          Line2D([], [], marker="o", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=7))] if a.mad and UNSCALED else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
@@ -353,7 +369,9 @@ h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black"
 if a.mad:  # QC metrics of D join the classifier legend
     h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=MNAME[mt]) for mt in MCOL] + h[3:]  # QC colours appear only in B
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
-fig.legend(handles=h2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25)
+lab2 = [f"Pipeline mask, Hs / Mm ({L.get('mad')}, inset)" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
+fig.legend(handles=h2, labels=lab2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25,
+           handler_map={tuple: HandlerTuple(ndivide=None, pad=0.6)})
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
            title=f"Dot area: nuclei in the group ({L['qc']}, {L['rho']})", frameon=False)
 hs = [Line2D([], [], marker="o", ls="", markerfacecolor=c, markeredgecolor="black", markeredgewidth=0.5, ms=7, label=f"{ABBR[o]} {st}")
