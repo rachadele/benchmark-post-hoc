@@ -24,6 +24,10 @@ over studies per organism, classifier, variant, scope and metric); results/figur
 layout_qa.json; results/manifest.json (input and output sha256, git commit, data_version, timestamp).
 --from_cache (2026-12-09): read cells from results/conf_cache/<organism>.parquet (bin/build_conf_cache.py, one pass
 over the prediction tables) instead of the prediction tables; the manifest then lists the cache and its manifest as inputs.
+--combined unscaled (Rachel, 2026-12-17): d_combined is recomputed from the stored distances as the plain largest of the
+four, max(d_umi, d_genes, d_mito, d_resid) over the available ones (no division by the pipeline defaults), for Figure S4E
+with the unscaled combined filter. --results_in names the results folder to read (cell_qc, conf_cache; default
+<code>/results, or $CQ_RESULTS) and --outdir a new folder for every output (default: the same folder).
 """
 import argparse, datetime, glob, hashlib, json, os, subprocess, sys
 import numpy as np, pandas as pd
@@ -38,13 +42,17 @@ import matplotlib.pyplot as plt  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RES = f"{ROOT}/results"
+ap = argparse.ArgumentParser(); ap.add_argument("--from_cache", action="store_true")
+ap.add_argument("--combined", choices=["stored", "unscaled"], default="stored")
+ap.add_argument("--results_in", default=os.environ.get("CQ_RESULTS", f"{ROOT}/results"))
+ap.add_argument("--outdir", default=None); ARGS = ap.parse_args()
+RES = ARGS.results_in
+OUTRES = ARGS.outdir or RES
 MIN_CELLS, MIN_TYPE = 20, 50
 METRICS = ["log1p_total_counts", "log1p_n_genes", "pct_mito", "d_umi", "d_genes", "d_mito", "d_resid", "d_combined"]
 MNAME = {"log1p_total_counts": "UMI counts", "log1p_n_genes": "Detected genes", "pct_mito": "% mitochondrial counts"}
 VARIANTS = ["labeled", "labeled_unlabeled_run", "with_unlabeled"]
 INPUTS = {}
-ap = argparse.ArgumentParser(); ap.add_argument("--from_cache", action="store_true"); ARGS = ap.parse_args()
 CACHE_DIR = f"{RES}/conf_cache"
 _CACHE = {}
 
@@ -128,6 +136,8 @@ by_sample = []
 for org, o in ORG.items():
     qcf = f"{RES}/{org}/cell_qc/cell_qc.tsv.gz"; INPUTS[qcf] = sha(qcf)
     qc = pd.read_csv(qcf, sep="\t", dtype={"sample_id": str, "cell_id": str}).drop(columns=["study", "author_unlabeled"])
+    if ARGS.combined == "unscaled":  # plain max of the available distances (2026-12-17)
+        qc["d_combined"] = np.nanmax(qc[["d_umi", "d_genes", "d_mito", "d_resid"]].values.astype(float), axis=1)
     for m in METHODS:
         for variant in VARIANTS:
             run, studies = ("deployed", o["studies"]) if variant == "labeled" else ("unlabeled", o["unlabeled_studies"])
@@ -152,11 +162,11 @@ T = (B.groupby(K).median_rho.agg(median_over_studies="median", min_over_studies=
                                  n_studies=lambda x: int(x.notna().sum())).reset_index())
 outs = []
 for org in ORG:
-    od = f"{RES}/{org}/confidence_qc"; os.makedirs(od, exist_ok=True)
+    od = f"{OUTRES}/{org}/confidence_qc"; os.makedirs(od, exist_ok=True)
     S[S.organism == org].to_csv(f"{od}/rho_by_sample.tsv", sep="\t", index=False, float_format="%.4g")
     B[B.organism == org].to_csv(f"{od}/rho_by_study.tsv", sep="\t", index=False, float_format="%.4g")
     outs += [f"{od}/rho_by_sample.tsv", f"{od}/rho_by_study.tsv"]
-T.to_csv(f"{RES}/rho_summary.tsv", sep="\t", index=False, float_format="%.4g"); outs.append(f"{RES}/rho_summary.tsv")
+T.to_csv(f"{OUTRES}/rho_summary.tsv", sep="\t", index=False, float_format="%.4g"); outs.append(f"{OUTRES}/rho_summary.tsv")
 print(T[(T.scope == "all") | (T.method == "scvi_rf")].query("metric in @MNAME").round(3).to_string())
 
 # Figure: scVI RF, one panel per Note 5 metric; studies on x (human, then mouse), median rho over samples (marker) and
@@ -192,9 +202,9 @@ fig.legend(handles=h, loc="upper center", ncol=3, bbox_to_anchor=(0.55, 1.0), co
 fig.tight_layout(rect=(0, 0, 1, 0.9))
 for ax, L in zip(axes, "ABC"):
     ax.text(-0.02, 1.02, L, transform=ax.transAxes, fontsize=fs.LET, fontweight="bold", va="bottom", ha="right")
-os.makedirs(f"{RES}/figures", exist_ok=True)
-png = f"{RES}/figures/confidence_qc_scvi_rf.png"
-fs.save(fig, png, qa_json=f"{RES}/figures/layout_qa.json")
+os.makedirs(f"{OUTRES}/figures", exist_ok=True)
+png = f"{OUTRES}/figures/confidence_qc_scvi_rf.png"
+fs.save(fig, png, qa_json=f"{OUTRES}/figures/layout_qa.json")
 outs += [png]
 
 git = lambda repo, *x: subprocess.run(["git", "-C", repo, *x], capture_output=True, text=True).stdout.strip()
@@ -202,7 +212,7 @@ json.dump({"timestamp": datetime.datetime.now().isoformat(timespec="seconds"), "
            "script_uncommitted_changes": bool(git(ROOT, "status", "--porcelain", "--", os.path.abspath(__file__))),
            "data_version": {org: {"deployed": o["deployed"], "unlabeled": o["unlabeled"], "reference": "whole_cortex",
                                   "ref_cells_per_type": 500, "cutoff": 0} for org, o in ORG.items()},
-           "settings": {"from_cache": ARGS.from_cache, "min_cells": MIN_CELLS, "min_type_cells": MIN_TYPE, "metrics": METRICS},
+           "settings": {"from_cache": ARGS.from_cache, "combined": ARGS.combined, "results_in": RES, "min_cells": MIN_CELLS, "min_type_cells": MIN_TYPE, "metrics": METRICS},
            "outputs": {p: sha(p) for p in outs}, "n_inputs": len(INPUTS),
            "inputs": {**INPUTS, fs.PALETTE_TSV: sha(fs.PALETTE_TSV), f"{BPH}/figstyle.py": sha(f"{BPH}/figstyle.py")}},
-          open(f"{RES}/manifest.json", "w"), indent=1)
+          open(f"{OUTRES}/manifest.json", "w"), indent=1)

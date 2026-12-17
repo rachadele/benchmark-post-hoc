@@ -5,13 +5,20 @@ Run (manuscript figure): PYTHONNOUSERSITE=1 /home/rschwartz/anaconda3/envs/scanp
 Panel E reads ../confidence_qc/results/<organism>/confidence_qc/rho_by_study.tsv (confidence_qc/bin/confidence_qc.py):
 per-study median over samples of the Spearman rho between top-class probability and the per-sample MAD distances of
 Note 5: counts (d_umi, two-sided), genes (d_genes, two-sided), % mito (d_mito, upper side only), the pipeline's
-genes-vs-counts residual (d_resid) and combined (d_combined, the cutoff-normalized max: max(d_umi / 5, d_genes / 5,
-d_mito / 20, d_resid / 5) over the available distances, Rachel 2026-12-09), scope "all", for the labeled cells of
+genes-vs-counts residual (d_resid) and combined (d_combined; with --rho_root .../results_unscaled_2026-12-17 the plain
+largest of the four, unscaled, Rachel 2026-12-17; the default rho_by_study holds the 2026-12-09 cutoff-normalized max), scope "all", for the labeled cells of
 the Note 5 runs (variant labeled_unlabeled_run) and for the same samples with their author-unlabeled cells
 (with_unlabeled); the same 3 human and 7 mouse studies as the other panels. One row per species, one column per metric;
 drawn as D: per classifier (x groups, labelled under the bottom row), a white box for labeled cells only and a grey box
 for with-unlabeled, each over the studies' median rho (same box style as D), with one dot per study in D's study colour
 (dot area from the study's cells in that set, D's scale). No joining lines.
+Unscaled combined filter (Rachel, 2026-12-17; manuscript run): --mad_dir mad_sweep_full_pre_normmax_2026-12-09 reads the
+sweep kept before the 2026-12-09 normalisation, where combined is the plain largest of the four distances with one common
+k (flag d_combined > k), and --rho_root confidence_qc/results_unscaled_2026-12-17 the matching panel E rho. k = 5 on that
+curve is not the pipeline mask (mito default 20), so B draws no default circle on the combined curve; instead a star
+marks the pipeline's default mask (UMI, genes, residual 5 MADs, mito 20, plus Scrublet doublets; the OR of the flags,
+column pipeline_mask of <mad_dir>/cell_distances.tsv.gz), per sample, median over samples within study, then median
+over studies (every Figure S4 study, Ling-2024 included), labelled in the panel.
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -61,6 +68,8 @@ ap.add_argument("--outdir", default=f"{ROOT}/results/manuscript_figure")
 ap.add_argument("--png", default=f"{ROOT}/results/manuscript_figure/unlabeled_cutoff_v4.png")
 ap.add_argument("--mad", action="store_true", help="add panel D (MAD QC sweep) next to A")
 ap.add_argument("--mad_full", action="store_true", help="with --mad: full empirical MAD curves in B (mad_sweep_full)")
+ap.add_argument("--mad_dir", default="mad_sweep_full", help="with --mad_full: folder under qc_mask_overlap/results/<organism>")
+ap.add_argument("--rho_root", default=None, help="results folder holding <organism>/confidence_qc/rho_by_study.tsv and manifest.json")
 ap.add_argument("--tag", default="v4", help="suffix of layout_qa_<tag>.json and manifest_<tag>.json")
 a = ap.parse_args()
 a.mad = a.mad or a.mad_full
@@ -78,10 +87,13 @@ INPUTS["auc_study"] = f"{ROOT}/results/manuscript_figure/auc_vs_delta_f1.tsv"  #
 MAD_ROOT = f"{RERUN}/qc_mask_overlap/results"
 if a.mad:
     for o in ORGS:
-        sub, tsv = ("mad_sweep_full", "mad_sweep_full.tsv") if a.mad_full else ("mad_sweep", "mad_sweep.tsv")
+        sub, tsv = (a.mad_dir, "mad_sweep_full.tsv") if a.mad_full else ("mad_sweep", "mad_sweep.tsv")
         INPUTS[f"{o}/mad"] = f"{MAD_ROOT}/{o}/{sub}/{tsv}"
         INPUTS[f"{o}/mad_auc"] = f"{MAD_ROOT}/{o}/{sub}/mad_auc.tsv"
-CQ_ROOT = f"{RERUN}/confidence_qc/results"
+        if a.mad_full:
+            INPUTS[f"{o}/mad_cells"] = f"{MAD_ROOT}/{o}/{sub}/cell_distances.tsv.gz"
+UNSCALED = a.mad_full and "pre_normmax" in a.mad_dir  # combined = plain max, one common k: k = 5 is not the pipeline mask
+CQ_ROOT = a.rho_root or f"{RERUN}/confidence_qc/results"
 for o in ORGS:
     INPUTS[f"{o}/rho"] = f"{CQ_ROOT}/{o}/confidence_qc/rho_by_study.tsv"
 INPUTS["cq_manifest"] = f"{CQ_ROOT}/manifest.json"
@@ -185,6 +197,8 @@ if a.mad:
             axD.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL[mt], lw=1.6, ls=LS[o])
             if a.mad_full and mt == "combined":  # median points at k = 1 to 5, printed only (not drawn)
                 MAD_K[o] = med.loc[[1.0, 2.0, 3.0, 4.0, 5.0]]
+            if UNSCALED and mt == "combined":
+                continue  # the default mask is drawn as its own point below
             dft = tm[(tm.metric == mt) & (tm.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
         cm = tc[(tc.metric == "combined") & (tc.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
@@ -193,6 +207,23 @@ if a.mad:
         nm = NOMITO[o]
         pa = R(f"{o}/mad_auc").query("in_fig_s4 and study != 'pooled_fig_s4' and metric == 'combined' and study not in @nm").auc_unlabeled_higher.mean()
         mad_ends.append((cm.tpr_unlabeled_flagged, cm.fpr_labeled_flagged, f"{ABBR[o]} {pa:.2f}", MCOL["combined"]))
+    if UNSCALED:  # pipeline default mask (MAD 5/5/20/5 + Scrublet, OR): per sample, median within study, median over studies
+        PMASK = {}
+        for o in ORGS:
+            cdm = R(f"{o}/mad_cells", usecols=["study", "sample_id", "unlabeled", "pipeline_mask"], dtype={"sample_id": str})
+            st = set(R(f"{o}/mad").query("in_fig_s4 and study != 'pooled_fig_s4'").study)
+            cdm = cdm[cdm.study.isin(st)]
+            cdm["unl"] = cdm.unlabeled.astype(str) == "True"
+            cdm["pm"] = cdm.pipeline_mask.astype(str) == "True"
+            ps = cdm.groupby(["study", "sample_id", "unl"]).pm.mean().groupby(["study", "unl"]).median().groupby("unl").median()
+            PMASK[o] = (ps[False], ps[True], cdm.study.nunique())
+            axD.scatter(ps[False], ps[True], marker="*", s=170, color="#FFFFFF", edgecolor="black", lw=1.0, zorder=7, clip_on=False)
+            print(o, f"pipeline mask, per-sample median: labeled {100 * ps[False]:.3f}%, unlabeled {100 * ps[True]:.3f}% "
+                     f"({cdm.study.nunique()} studies)")
+        xm, ym = max(v[0] for v in PMASK.values()), max(v[1] for v in PMASK.values())
+        # direct label in the empty upper left, with a leader down to the stars (lower left corner)
+        axD.text(0.03, 0.97, "Pipeline\nmask", fontsize=fs.TXT, ha="left", va="top", linespacing=1.0, zorder=6)
+        axD.plot([xm + 0.01, 0.06], [ym + 0.04, 0.81], color="black", lw=0.7, zorder=6)
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
     if not a.mad_full:
         auc_labels(axD, mad_ends)
@@ -313,6 +344,8 @@ h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black"
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
       *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
+      *([Line2D([], [], marker="*", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=10,
+                label=f"Pipeline mask ({L.get('mad')})")] if a.mad and UNSCALED else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
       Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled")]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")

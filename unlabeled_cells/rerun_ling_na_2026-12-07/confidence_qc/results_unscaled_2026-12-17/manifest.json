@@ -1,0 +1,56 @@
+{
+ "timestamp": "2026-12-17T10:45:48",
+ "git_commit": "437e6b381c058c9457a51c2b628a52550978bace",
+ "script_uncommitted_changes": true,
+ "data_version": {
+  "homo_sapiens": {
+   "deployed": "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0",
+   "unlabeled": "/cosmos/data/nextflow-eval-pipeline/results/human_unlabeled_paper_studies_ling_na_2026-12-07/gap_false/ref_500/cutoff_0",
+   "reference": "whole_cortex",
+   "ref_cells_per_type": 500,
+   "cutoff": 0
+  },
+  "mus_musculus": {
+   "deployed": "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_500/cutoff_0",
+   "unlabeled": "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes_with_unlabeled_test_split/mus_musculus/ratio_native/ref_500/cutoff_0",
+   "reference": "whole_cortex",
+   "ref_cells_per_type": 500,
+   "cutoff": 0
+  }
+ },
+ "settings": {
+  "from_cache": true,
+  "combined": "unscaled",
+  "results_in": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results",
+  "min_cells": 20,
+  "min_type_cells": 50,
+  "metrics": [
+   "log1p_total_counts",
+   "log1p_n_genes",
+   "pct_mito",
+   "d_umi",
+   "d_genes",
+   "d_mito",
+   "d_resid",
+   "d_combined"
+  ]
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/release_prep/bph_s4/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results_unscaled_2026-12-17/homo_sapiens/confidence_qc/rho_by_sample.tsv": "56901d03c66246273ff22bfd7a925ed58e51afae500acdebc4e5ff7509c8d3bb",
+  "/space/grp/rschwartz/rschwartz/release_prep/bph_s4/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results_unscaled_2026-12-17/homo_sapiens/confidence_qc/rho_by_study.tsv": "37c13b027d9de7a6063b92652c0fe23c49df09f744393b939621eb4a3f40256f",
+  "/space/grp/rschwartz/rschwartz/release_prep/bph_s4/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results_unscaled_2026-12-17/mus_musculus/confidence_qc/rho_by_sample.tsv": "2b2edb4e7f95aef7f1091da070af84038d09439307d99aafbb425e623cf906b0",
+  "/space/grp/rschwartz/rschwartz/release_prep/bph_s4/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results_unscaled_2026-12-17/mus_musculus/confidence_qc/rho_by_study.tsv": "6926887c6e6743ec6a19d28e05f01dcfccdcc686283cfd16b3832883cc2dc268",
+  "/space/grp/rschwartz/rschwartz/release_prep/bph_s4/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results_unscaled_2026-12-17/rho_summary.tsv": "24d3413e9edf3a0a3f217d01f052fec7de450e312357611ec249dd654410442a",
+  "/space/grp/rschwartz/rschwartz/release_prep/bph_s4/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results_unscaled_2026-12-17/figures/confidence_qc_scvi_rf.png": "d19a3f91ed01c27acc21225d04b6f167199ed76f337419e768bd190c915e28bb"
+ },
+ "n_inputs": 5,
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results/homo_sapiens/cell_qc/cell_qc.tsv.gz": "6f649123c0841b197570604f2b2a2bf1afbbd08a7dbd774156ae35666621f966",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results/conf_cache/homo_sapiens.parquet": "aa269352199bd4dd32d65b92ef9dea337afa7eb05216227b5555fe90982d3ba4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results/conf_cache/manifest.json": "524af6ead0bff104c83c5a5db77c95dfb564364d84f2a95092f5086f728dfad4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results/mus_musculus/cell_qc/cell_qc.tsv.gz": "e6b7f60b39edde5dabca0b34a66f24e7590fea781fa31888674b2c49ac50b0d0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/confidence_qc/results/conf_cache/mus_musculus.parquet": "62935e1f2b897188dc1eddb85d7e94ca9633f4ffc51027de973f7dcbce75191f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
+ }
+}
