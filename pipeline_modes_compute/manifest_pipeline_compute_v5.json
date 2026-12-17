@@ -1,0 +1,48 @@
+{
+ "script": "pipeline_modes_compute/fig_compute_v5.py",
+ "git_commit_at_run": "25063bd38e4b2221847be5717ac4a01d2a568682",
+ "script_uncommitted_at_run": false,
+ "data_version": "sc-annotation-pipeline v2.2.0 frozen worktree (465552e for the first 36 ref_100 runs, d985985 for the rest; see pipeline_commit column); census 2024-07-01, subsample_ref 50/100/500, cutoff 0, seed 42",
+ "upstream_summary_run_at": "2026-10-29T20:50:48.772424+00:00",
+ "n_runs_plotted": 123,
+ "excluded_runs": [
+  {
+   "study": "GSE214244.1",
+   "classifier": "rf",
+   "mode": "study",
+   "ref_n": 100
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "knn",
+   "mode": "study",
+   "ref_n": 100
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "seurat",
+   "mode": "study",
+   "ref_n": 100
+  }
+ ],
+ "excluded_runs_reason": "queue-capped ref_100 runs left out (as v4); runs that reused cached tasks (n_cached > 0) dropped because their traces are incomplete (as v4)",
+ "inputs": {
+  "pipeline_modes_compute/compute_summary.tsv": "87aa5f02333bf042d2031584c8249211f30828ebe74e3ca04157f20f704b9215",
+  "pipeline_modes_compute/compute_by_stage.tsv": "891b1f7d3436f905ad7b634c13642ec9c57d6eefb66729683e94871647f7934b",
+  "pipeline_modes_compute/manifest_compute.json": "4e9fdb5fc535bc4d967dd3ae8885cb8fd5974b8e390044d0e2ae2006b666ebd0",
+  "figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+  "manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+  "pipeline_modes_compute/fig_compute_v5.py": "87ad654d398e7f572bda5fa6fce9206069890ca6d743ac98bcf5247af082eacb"
+ },
+ "outputs": {
+  "pipeline_modes_compute/pipeline_compute_v5.png": "424eef7609c468b4ab01e293f46caa81d8b4aa900af8e6e592902a632c2dd4b7",
+  "pipeline_modes_compute/pipeline_compute_v5_values.tsv": "91a3be7e5ed44dd8ef9400b88c5eea7744c3ef4a58609113f6d99062bf9de053",
+  "pipeline_modes_compute/pipeline_compute_v5_layout_qa.json": "c99c79dd683361fd31c176f99f679d30996124ce09cf43f8772d93b389fee784"
+ },
+ "figure_mm": [
+  183,
+  215
+ ],
+ "dpi": 600,
+ "run_at": "2026-12-16T19:15:47-07:00"
+}
