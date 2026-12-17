@@ -11,10 +11,13 @@ tasks (n_cached > 0) are left out (listed in the manifest). 123 runs.
 Panels (one dot per study on every box; box = quartiles, whiskers = min to max; filled box and solid
 whiskers = whole study, open box and dashed whiskers = per sample; log y):
   A CPU hours per run by classifier and reference cells per type (50, 100, 500)
-  B wall time per run, 500 reference cells per type; gray lines = median of all runs in each mode
-  C peak memory per run, 500 reference cells per type
-  D CPU hours of the classification step, 500 cells per type; label = Seurat / scVI RF per sample
-  E peak memory of the classification step, 500 cells per type; same label
+  B wall time per run; gray lines = median of all runs in each mode
+  C peak memory per run (largest task); gray lines = median of all runs in each mode
+  D CPU hours of the classification step; label above each Seurat per-sample box = median Seurat /
+    median scVI RF (per sample) at that reference size
+  E peak memory of the classification step; same label
+  A to E share the x layout (classifier x 50, 100, 500 reference cells per type); the x title is
+  printed once per column, under E (left) and D (right).
   F peak memory vs input cells per study (log-log); one dot per study and mode = median over that
     study's runs (3 classifiers x 3 reference sizes); gray lines = median of all runs in each mode;
     the largest whole-study value is labelled.
@@ -51,7 +54,6 @@ COL = {k: PALETTE["classifier"][v] for k, v in CLF_LABEL.items()}
 MODES = ["study", "sample"]
 MODE_LABEL = {"study": "Whole study", "sample": "Per sample"}
 REFS = [50, 100, 500]
-DEFAULT_REF = 500
 TEXT, AXIS, MED = "#333333", "#666666", "#9a9a9a"   # text, axes, median marks
 TICKS = [0.005, 0.01, 0.02, 0.05, 0.1, 0.2, 0.5, 1, 2, 5, 10, 20, 50, 100, 200, 500]
 
@@ -78,7 +80,6 @@ assert d[VALS].notna().all().all(), "missing classification step"
 d = d.sort_values(KEY).reset_index(drop=True)
 d.to_csv(OUT_VALUES, sep="\t", index=False)
 print(d.groupby(["classifier", "mode", "ref_n"]).size().unstack())
-d500 = d[d.ref_n == DEFAULT_REF]
 
 # Panel F: per study, then per mode (median over the study's 9 runs; runs are not pooled across studies).
 bys = (d.groupby(["study", "mode"]).agg(n_cells=("n_cells", "first"), n_runs=("peak_mem_gb", "size"),
@@ -104,18 +105,22 @@ for m in MODES:
                                        "all runs, all reference sizes")
 ratio = {}
 for col in ["classify_cpu_h", "classify_peak_mem_gb"]:
-    a = d500[(d500.classifier == "seurat") & (d500["mode"] == "sample")][col]
-    b = d500[(d500.classifier == "rf") & (d500["mode"] == "sample")][col]
-    ratio[col] = lab(f"ratio_{col}_seurat_over_rf_sample_ref{DEFAULT_REF}", a.median() / b.median(),
-                     pd.concat([a, b]), f"median Seurat / median scVI RF, per sample, ref {DEFAULT_REF}")
+    for m in MODES:
+        for ref in REFS + ["all"]:
+            r = d[d["mode"] == m] if ref == "all" else d[(d["mode"] == m) & (d.ref_n == ref)]
+            a, b = r[r.classifier == "seurat"][col], r[r.classifier == "rf"][col]
+            where = "pooled over reference sizes 50, 100, 500" if ref == "all" else f"ref {ref}"
+            ratio[(col, m, ref)] = lab(f"ratio_{col}_seurat_over_rf_{m}_ref{ref}", a.median() / b.median(),
+                                       pd.concat([a, b]), f"median Seurat / median scVI RF over studies, "
+                                       f"{MODE_LABEL[m].lower()}, {where}")
 top = bys[bys["mode"] == "study"].sort_values("median_peak_mem_gb").iloc[-1]
 lab("max_study_median_peak_mem_gb_whole_study", top.median_peak_mem_gb,
     d[(d.study == top.study) & (d["mode"] == "study")], f"{top.study}, {top.n_cells} cells")
 pd.DataFrame(labels).to_csv(OUT_LABELS, sep="\t", index=False)
 
 # Layout: 2 columns x 3 rows at 183 mm, legend strip below.
-fig = plt.figure(figsize=(183 * MM, 228 * MM))
-gs = fig.add_gridspec(3, 2, left=0.105, right=0.975, top=0.955, bottom=0.14,
+fig = plt.figure(figsize=(183 * MM, 240 * MM))
+gs = fig.add_gridspec(3, 2, left=0.105, right=0.975, top=0.958, bottom=0.175,
                       hspace=0.5, wspace=0.36)
 axes = [fig.add_subplot(gs[i // 2, i % 2]) for i in range(6)]
 rng = np.random.default_rng(42)
@@ -161,56 +166,47 @@ def hline(ax, y, text, va, x, ha):
             fontsize=figstyle.TXT, zorder=4)
 
 
-# A: CPU hours by reference size.
-ax = axes[0]
-RP, GP = 1.3, 3.9
-ticks, tl = [], []
-for i, c in enumerate(CLF):
-    for r, ref in enumerate(REFS):
-        xr = i * GP + r * RP
-        ticks.append(xr)
-        tl.append(str(ref))
-        for j, m in enumerate(MODES):
-            v = d[(d.classifier == c) & (d["mode"] == m) & (d.ref_n == ref)].cpu_h.to_numpy()
-            draw_box(ax, xr + (-OFF if j == 0 else OFF), v, COL[c], m == "study")
-    ax.text(i * GP + RP, 1.01, CLF_LABEL[c], color=TEXT, ha="center", va="bottom",
-            fontsize=figstyle.TXT, fontweight="bold", transform=ax.get_xaxis_transform())
-    if i:
-        ax.axvline(i * GP - (GP - 2 * RP) / 2, color="0.88", lw=0.8, zorder=0)
-log_y(ax, d.cpu_h.min(), d.cpu_h.max())
-ax.set_xticks(ticks)
-ax.set_xticklabels(tl)
-ax.set_xlim(-(GP - 2 * RP) / 2, 2 * GP + 2 * RP + (GP - 2 * RP) / 2)
-style(ax, "CPU hours per run", "Reference cells per type", "A")
-
-# B to E: default reference size, x = classifier.
-PANELS = [("wall_h", "Wall time per run (h)"),
+# A to E: x = classifier x reference cells per type; two boxes (modes) per position.
+PANELS = [("cpu_h", "CPU hours per run"),
+          ("wall_h", "Wall time per run (h)"),
           ("peak_mem_gb", "Peak memory\nper run (GB)"),
           ("classify_cpu_h", "Classification CPU\nhours per run"),
           ("classify_peak_mem_gb", "Classification peak\nmemory per run (GB)")]
+RP, GP = 1.3, 3.9   # pitch between reference sizes and between classifiers
+XL = -(GP - 2 * RP) / 2
+XR = 2 * GP + 2 * RP - XL
+MEDLINE = ("wall_h", "peak_mem_gb")
 for k, (col, ylab) in enumerate(PANELS):
-    ax = axes[k + 1]
+    ax = axes[k]
+    ticks, tl = [], []
     for i, c in enumerate(CLF):
-        for j, m in enumerate(MODES):
-            v = d500[(d500.classifier == c) & (d500["mode"] == m)][col].to_numpy()
-            draw_box(ax, i + (-0.21 if j == 0 else 0.21), v, COL[c], m == "study", w=0.34)
-    ax.set_xticks(range(3))
-    ax.set_xticklabels([CLF_LABEL[c] for c in CLF])
-    ax.set_xlim(-0.55, 2.55)
-    lo, hi = d500[col].min(), d500[col].max()
-    if col == "wall_h":
-        lo, hi = min(lo, mode_med[(col, "sample")]), max(hi, mode_med[(col, "study")])
-        log_y(ax, lo, hi, top=2.2)
-        for m, va in [("study", "bottom"), ("sample", "top")]:
-            hline(ax, mode_med[(col, m)], f"{mode_med[(col, m)]:.2f} h", va, 3.0, "right")
-        ax.set_xlim(-0.55, 3.05)
-    else:
-        log_y(ax, lo, hi, top=2.6 if col.startswith("classify") else 1.35)
+        for r, ref in enumerate(REFS):
+            xr = i * GP + r * RP
+            ticks.append(xr)
+            tl.append(str(ref))
+            for j, m in enumerate(MODES):
+                v = d[(d.classifier == c) & (d["mode"] == m) & (d.ref_n == ref)][col].to_numpy()
+                draw_box(ax, xr + (-OFF if j == 0 else OFF), v, COL[c], m == "study")
+        ax.text(i * GP + RP, 1.01, CLF_LABEL[c], color=TEXT, ha="center", va="bottom",
+                fontsize=figstyle.TXT, fontweight="bold", transform=ax.get_xaxis_transform())
+        if i:
+            ax.axvline(i * GP + XL, color="0.88", lw=0.8, zorder=0)
+    lo, hi = d[col].min(), d[col].max()
+    if col in MEDLINE:
+        lo = min(lo, mode_med[(col, "sample")])
+        for m in MODES:   # values printed in the legend note (no free x range for an in-panel label)
+            ax.axhline(mode_med[(col, m)], color=MED, lw=0.9, ls=(0, (4, 2)), zorder=1)
+    log_y(ax, lo, hi, top=3.0 if col.startswith("classify") else 1.35)
     if col.startswith("classify"):
-        unit = "CPU time" if col == "classify_cpu_h" else "peak memory"
-        ax.text(0.03, 0.97, f"Seurat / scVI RF, per sample:\n{ratio[col]:.0f}\u00d7 {unit}",
-                transform=ax.transAxes, ha="left", va="top", color=TEXT, fontsize=figstyle.TXT)
-    style(ax, ylab, "", "BCDE"[k])
+        # Seurat / scVI RF median ratio, per sample, at each reference size, in a row above the Seurat boxes.
+        for r, ref in enumerate(REFS):
+            ax.text(2 * GP + r * RP, 0.95, f"{ratio[(col, 'sample', ref)]:.0f}", color=COL["seurat"],
+                    ha="center", va="top", fontsize=figstyle.TXT, transform=ax.get_xaxis_transform())
+    ax.set_xticks(ticks)
+    ax.set_xticklabels(tl)
+    ax.set_xlim(XL, XR)
+    # One x title per column, under the lowest boxplot panel of that column (E left, D right).
+    style(ax, ylab, "Reference cells per type" if k in (3, 4) else "", "ABCDE"[k])
 
 # F: peak memory vs input cells, one dot per study and mode.
 ax = axes[5]
@@ -239,11 +235,11 @@ ax.annotate(f"{top.median_peak_mem_gb:.1f} GB", (top.n_cells, top.median_peak_me
 style(ax, "Peak memory per run,\nstudy median (GB)", "Input cells per study", "F")
 
 # Legend strip below the panels.
-lax = fig.add_axes([0.06, 0.0, 0.92, 0.09])
+lax = fig.add_axes([0.06, 0.0, 0.92, 0.115])
 lax.set_xlim(0, 100)
 lax.set_ylim(0, 10)
 lax.axis("off")
-for m, x0 in [("study", 2), ("sample", 29)]:
+for m, x0 in [("study", 2), ("sample", 28)]:
     filled = m == "study"
     v = 5 + np.array([-3.2, -1.4, 0, 1.0, 3.2])
     lax.boxplot(v, positions=[x0], widths=2.2, whis=(0, 100), showfliers=False,
@@ -257,9 +253,11 @@ for m, x0 in [("study", 2), ("sample", 29)]:
     lax.text(x0 + 2.5, 6.2, MODE_LABEL[m], color=TEXT, fontsize=figstyle.AX, va="center")
     lax.text(x0 + 2.5, 3.0, "filled, solid whiskers" if filled else "open, dashed whiskers",
              color=AXIS, fontsize=figstyle.TXT, va="center")
-lax.text(57, 5, f"B to E: {DEFAULT_REF} reference cells per type.\n"
-         "Box: quartiles; whiskers: range;\n"
-         "dots: one per study. Gray dashed\nlines (B, F): median of all runs.", color=AXIS,
+lax.text(57, 5, "Box: quartiles; whiskers: range;\n"
+         "dots: one per study. Gray dashed\nlines: median of all runs per mode\n(B: {:.2f}, {:.2f} h; C, F: {:.1f}, {:.1f} GB).\n"
+         "D, E, numbers: Seurat / scVI RF\nmedian ratio, per sample.".format(
+             mode_med[("wall_h", "sample")], mode_med[("wall_h", "study")],
+             mode_med[("peak_mem_gb", "sample")], mode_med[("peak_mem_gb", "study")]), color=AXIS,
          fontsize=figstyle.TXT, va="center")
 
 fig.align_ylabels(axes[0::2])
@@ -291,7 +289,7 @@ json.dump({
     "inputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p) for p in inputs},
     "outputs": {os.path.relpath(p, os.path.dirname(HERE)): sha(p)
                 for p in [OUT_PNG, OUT_VALUES, OUT_STUDY, OUT_LABELS, OUT_QA]},
-    "figure_mm": [183, 228], "dpi": 600,
+    "figure_mm": [183, 240], "dpi": 600,
     "run_at": dt.datetime.now(dt.timezone.utc).astimezone().isoformat(timespec="seconds"),
 }, open(OUT_MANIFEST, "w"), indent=1)
 print("wrote", OUT_PNG)
