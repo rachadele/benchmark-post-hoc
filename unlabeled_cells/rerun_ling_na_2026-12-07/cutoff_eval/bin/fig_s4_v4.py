@@ -116,6 +116,8 @@ if a.mad:
         if a.mad_full:
             INPUTS[f"{o}/mad_cells"] = f"{MAD_ROOT}/{o}/{sub}/cell_distances.tsv.gz"
 PM_MARK = {"homo_sapiens": "D", "mus_musculus": "o"}  # species markers, as in C
+# B marker areas (pt^2), halved from 70 and 30 (Rachel, 2026-12-18); legend markers use ms = sqrt(area) to match
+S_MASK, S_METRIC = 35, 15
 UNSCALED = a.mad_full and "pre_normmax" in a.mad_dir  # combined = plain max, one common k: k = 5 is not the pipeline mask
 # proposed mask (2026-12-18): per organism, the mask's flagged fractions and per-metric cutoffs, read from disk
 PROP = None
@@ -253,7 +255,7 @@ if a.mad:
                 dft = med.loc[[kk for kk in med.index if np.isclose(kk, PROP[o]["k"][mt])]].iloc[0]
             else:
                 dft = tm[(tm.metric == mt) & (tm.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
-            axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
+            axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=S_METRIC, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
         cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
         cm = cm.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index().iloc[0]  # nmads 1: curve end
         # mean of per-study AUCs over the Figure S4 studies (each study weighted equally), not the pooled-cell AUC
@@ -281,7 +283,7 @@ if a.mad:
         # no zoom inset (Rachel via manuscript-server, 2026-12-18): the mask sits on B's own axes as a white diamond (human) or
         # white circle (mouse), larger than and unlike the filled per-metric circles
         for o in ORGS:
-            axD.scatter(PMASK[o][0], PMASK[o][1], marker=PM_MARK[o], s=70, color="#FFFFFF", edgecolor="black", lw=1.3, zorder=6)
+            axD.scatter(PMASK[o][0], PMASK[o][1], marker=PM_MARK[o], s=S_MASK, color="#FFFFFF", edgecolor="black", lw=1.3, zorder=6)
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
     if not a.mad_full:
         auc_labels(axD, mad_ends)
@@ -403,11 +405,10 @@ LU = [Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  #
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
-      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=(f"Configuration cutoffs ({L.get('mad')}), MADs\nUMI/genes/residual/mito:\n" + ", ".join(
-          f"{ABBR[o]} " + "/".join(f"{PROP[o]['k'][mt]:g}" for mt in ("umi", "genes", "resid", "mito")) for o in ORGS)
+      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=np.sqrt(S_METRIC), label=(f"Configuration cutoffs ({L.get('mad')})"  # short label, cutoff values dropped (Rachel via manuscript-server, 2026-12-18)
           if PROP else f"Pipeline default nmads ({L.get('mad')})"))] if a.mad else []),
-      *([(Line2D([], [], marker="D", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=6),
-          Line2D([], [], marker="o", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=7))] if a.mad and UNSCALED else []),
+      *([(Line2D([], [], marker="D", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=np.sqrt(S_MASK)),
+          Line2D([], [], marker="o", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=np.sqrt(S_MASK)))] if a.mad and UNSCALED else []),
       ]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
