@@ -29,6 +29,14 @@ aggregation sample_median, the same per sample, median within study, median over
 circles from the old defaults (5, and 20 for mito) to the proposed per-metric cutoffs k_umi, k_genes, k_resid, k_mito of
 the same rows, read off each metric's sweep (median over studies). The legend calls them "Configuration cutoffs (B)" and
 "Configuration mask, Hs / Mm (B, inset)" (Rachel via manuscript-server, 2026-12-18: no "proposed" or "nmads" on the figure).
+Nine-study human configuration (Rachel, 2026-12-18): --human_summary <qc_audit>/all_human/results/full_mask_summary.tsv
+(sc-manuscript documents/qc_audit/data_driven_thresholds/all_human) replaces the human rows of --mask_summary: rows
+cutoff_set --human_cutoff_set (default all9_1pct, the cutoffs chosen on all nine human studies at a 1% labeled flag rate),
+rule full_mask, eval_set --human_eval_set (default all9). Unlabeled cells exist only in the four Figure S4 studies, so the
+unlabeled fraction is over those four; with eval_set all9 the labeled fraction is the median over all nine human studies
+(eval_set S4 gives the four-study value). Mouse keeps the --mask_summary rows. The legend prints each species' cutoffs
+(UMI/genes/residual/mito, read from the same rows).
+No zoom inset (Rachel via manuscript-server, 2026-12-18): both species' mask markers sit on B's own axes.
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -82,6 +90,9 @@ ap.add_argument("--mad_full", action="store_true", help="with --mad: full empiri
 ap.add_argument("--mad_dir", default="mad_sweep_full", help="with --mad_full: folder under qc_mask_overlap/results/<organism>")
 ap.add_argument("--rho_root", default=None, help="results folder holding <organism>/confidence_qc/rho_by_study.tsv and manifest.json")
 ap.add_argument("--mask_summary", default=None, help="full_mask_summary.tsv: proposed mask (inset) and per-metric cutoffs (circles)")
+ap.add_argument("--human_summary", default=None, help="all_human full_mask_summary.tsv: nine-study human configuration (replaces human rows)")
+ap.add_argument("--human_cutoff_set", default="all9_1pct", help="cutoff_set row key in --human_summary")
+ap.add_argument("--human_eval_set", default="all9", help="eval_set row key in --human_summary (all9 or S4)")
 ap.add_argument("--tag", default="v4", help="suffix of layout_qa_<tag>.json and manifest_<tag>.json")
 a = ap.parse_args()
 a.mad = a.mad or a.mad_full
@@ -117,12 +128,24 @@ if a.mask_summary:
         assert len(r_) == 2 and r_.n_studies.nunique() == 1, o
         PROP[o] = dict(frac=(r_.loc["labeled", "pct_median_over_studies"] / 100, r_.loc["unlabeled", "pct_median_over_studies"] / 100),
                        n=int(r_.n_studies.iloc[0]), k={mt: float(r_[f"k_{mt}"].iloc[0]) for mt in ("umi", "genes", "resid", "mito")})
+if a.human_summary:  # nine-study human configuration (2026-12-18): unlabeled over the S4 studies, labeled over eval_set
+    assert PROP, "--human_summary needs --mask_summary (mouse rows)"
+    _hs = pd.read_csv(a.human_summary, sep="\t").query("cutoff_set == @a.human_cutoff_set and rule == 'full_mask' and eval_set == @a.human_eval_set")
+    r_ = _hs.set_index("group")
+    assert len(r_) == 2, r_
+    PROP["homo_sapiens"] = dict(frac=(r_.loc["labeled", "pct_median_over_studies"] / 100, r_.loc["unlabeled", "pct_median_over_studies"] / 100),
+                                n=int(r_.loc["unlabeled", "n_studies"]), n_lab=int(r_.loc["labeled", "n_studies"]),
+                                k={mt: float(r_[f"k_{mt}"].iloc[0]) for mt in ("umi", "genes", "resid", "mito")},
+                                rows=f"cutoff_set {a.human_cutoff_set}, rule full_mask, eval_set {a.human_eval_set}")
+    print("human configuration rows:", PROP["homo_sapiens"])
 CQ_ROOT = a.rho_root or f"{RERUN}/confidence_qc/results"
 for o in ORGS:
     INPUTS[f"{o}/rho"] = f"{CQ_ROOT}/{o}/confidence_qc/rho_by_study.tsv"
 INPUTS["cq_manifest"] = f"{CQ_ROOT}/manifest.json"
 if a.mask_summary:
     INPUTS["mask_summary"] = a.mask_summary
+if a.human_summary:
+    INPUTS["human_summary"] = a.human_summary
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -255,22 +278,10 @@ if a.mad:
             PMASK[o] = (ps[False], ps[True], cdm.study.nunique())
             print(o, f"pipeline mask, per-sample median: labeled {100 * ps[False]:.3f}%, unlabeled {100 * ps[True]:.3f}% "
                      f"({cdm.study.nunique()} studies)")
-        # the two species' masks sit within 0.01 of each other near the origin: a zoom inset in B's empty area below the
-        # diagonal shows the combined curves there with the mask as a white diamond (human) or circle (mouse)
-        XZ = 0.01 * np.ceil(round(max(v[0] for v in PMASK.values()) / 0.01 * 1.25, 6))  # 25% margin: no marker on the edge (2026-12-18)
-        YZ = 0.05 * np.ceil(round(max(v[1] for v in PMASK.values()) / 0.05 * 1.25, 6))
-        axZ = axD.inset_axes([0.64, 0.40, 0.22, 0.24])
+        # no zoom inset (Rachel via manuscript-server, 2026-12-18): the mask sits on B's own axes as a white diamond (human) or
+        # white circle (mouse), larger than and unlike the filled per-metric circles
         for o in ORGS:
-            t = R(f"{o}/mad")
-            t = t[t.in_fig_s4 & (t.study != "pooled_fig_s4") & (t.metric == "combined") & (t.nmads != "default")]
-            med = t.assign(k=t.nmads.astype(float)).groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index()
-            axZ.plot(med.fpr_labeled_flagged, med.tpr_unlabeled_flagged, color=MCOL["combined"], lw=1.4, ls=LS[o])
-            axZ.scatter(PMASK[o][0], PMASK[o][1], marker=PM_MARK[o], s=45, color="#FFFFFF", edgecolor="black", lw=1.0, zorder=5)
-        axZ.set(xlim=(0, XZ), ylim=(0, YZ), xticks=[0, XZ], yticks=[0, YZ])
-        axZ.set_xticklabels(["", f"{XZ:g}"]); axZ.set_yticklabels(["", f"{YZ:g}"])  # 0 at the corner, as on B
-        axZ.tick_params(length=2, pad=1); axZ.tick_params(axis="y", labelleft=False, labelright=True, left=False, right=True)
-        for sp in axZ.spines.values():
-            sp.set_visible(True); sp.set_linewidth(0.7)
+            axD.scatter(PMASK[o][0], PMASK[o][1], marker=PM_MARK[o], s=70, color="#FFFFFF", edgecolor="black", lw=1.3, zorder=6)
     axD.plot([0, 1], [0, 1], ls=":", color="#888888", lw=1)
     if not a.mad_full:
         auc_labels(axD, mad_ends)
@@ -387,20 +398,24 @@ for i, o in enumerate(ORGS):
 
 h = [Patch(facecolor=COL[m], edgecolor="none", label=NAME[m]) for m in METHODS]  # colour patches; line style is species only
 h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo_sapiens" else "o", ms=5, label=ORGS[o]) for o in ORGS]
+LU = [Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
+      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled")]  # left legend: room for the cutoff numbers on the right (2026-12-18)
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
-      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"{'Configuration cutoffs' if PROP else 'Pipeline default nmads'} ({L.get('mad')})")] if a.mad else []),
+      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=(f"Configuration cutoffs ({L.get('mad')}), MADs\nUMI/genes/residual/mito:\n" + ", ".join(
+          f"{ABBR[o]} " + "/".join(f"{PROP[o]['k'][mt]:g}" for mt in ("umi", "genes", "resid", "mito")) for o in ORGS)
+          if PROP else f"Pipeline default nmads ({L.get('mad')})"))] if a.mad else []),
       *([(Line2D([], [], marker="D", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=6),
           Line2D([], [], marker="o", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=7))] if a.mad and UNSCALED else []),
-      Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
-      Patch(facecolor="#999999", edgecolor="black", lw=0.8, label="Unlabeled")]
+      ]
 h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black", markeredgewidth=0.5, ms=np.sqrt(float(dot_size(n))), label=f"{n // 1000:,}k")
       for n in (2000, 30000, 300000)]
 if a.mad:  # QC metrics of D join the classifier legend
     h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=MNAME[mt]) for mt in MCOL] + h[3:]  # QC colours appear only in B
+h = h + LU
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
-lab2 = [f"{'Configuration' if PROP else 'Pipeline'} mask, Hs / Mm ({L.get('mad')}, inset)" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
+lab2 = [f"{'Configuration mask + Scrublet' if PROP else 'Pipeline mask'}, Hs / Mm ({L.get('mad')})" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
 fig.legend(handles=h2, labels=lab2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25,
            handler_map={tuple: HandlerTuple(ndivide=None, pad=0.6)})
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
