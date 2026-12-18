@@ -27,7 +27,8 @@ documents/qc_audit/data_driven_thresholds/checks/qc_cutoff_checks.py) moves the 
 the proposed one (rows cutoffs "new", rule full_mask: the MAD flags at the per-species cutoffs plus Scrublet doublets;
 aggregation sample_median, the same per sample, median within study, median over studies as above), and the per-metric
 circles from the old defaults (5, and 20 for mito) to the proposed per-metric cutoffs k_umi, k_genes, k_resid, k_mito of
-the same rows, read off each metric's sweep (median over studies). The legend names both "proposed".
+the same rows, read off each metric's sweep (median over studies). The legend calls them "Configuration cutoffs (B)" and
+"Configuration mask, Hs / Mm (B, inset)" (Rachel via manuscript-server, 2026-12-18: no "proposed" or "nmads" on the figure).
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -389,7 +390,7 @@ h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
-      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"{'Proposed' if PROP else 'Pipeline default'} nmads ({L.get('mad')})")] if a.mad else []),
+      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"{'Configuration cutoffs' if PROP else 'Pipeline default nmads'} ({L.get('mad')})")] if a.mad else []),
       *([(Line2D([], [], marker="D", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=6),
           Line2D([], [], marker="o", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=7))] if a.mad and UNSCALED else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
@@ -399,7 +400,7 @@ h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black"
 if a.mad:  # QC metrics of D join the classifier legend
     h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=MNAME[mt]) for mt in MCOL] + h[3:]  # QC colours appear only in B
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
-lab2 = [f"{'Proposed' if PROP else 'Pipeline'} mask, Hs / Mm ({L.get('mad')}, inset)" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
+lab2 = [f"{'Configuration' if PROP else 'Pipeline'} mask, Hs / Mm ({L.get('mad')}, inset)" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
 fig.legend(handles=h2, labels=lab2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25,
            handler_map={tuple: HandlerTuple(ndivide=None, pad=0.6)})
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
