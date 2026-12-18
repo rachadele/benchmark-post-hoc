@@ -22,6 +22,12 @@ sample, median over samples within study, then median over studies (every Figure
 entry, no label in the panel (2026-12-17 layout fix: the two species' points overlapped at full scale).
 Ling-2024 (no chrM genes) is left out of the mito curve only; its combined distance is the max of UMI, genes and residual,
 as in panel E, so B and E use the same studies (Rachel, 2026-12-17).
+Proposed mask (Rachel, 2026-12-18): --mask_summary <qc_audit checks>/results/full_mask_summary.tsv (sc-manuscript
+documents/qc_audit/data_driven_thresholds/checks/qc_cutoff_checks.py) moves the inset marker from the old 5/5/5/20 mask to
+the proposed one (rows cutoffs "new", rule full_mask: the MAD flags at the per-species cutoffs plus Scrublet doublets;
+aggregation sample_median, the same per sample, median within study, median over studies as above), and the per-metric
+circles from the old defaults (5, and 20 for mito) to the proposed per-metric cutoffs k_umi, k_genes, k_resid, k_mito of
+the same rows, read off each metric's sweep (median over studies). The legend names both "proposed".
 Writes manifest_v4.json with data_version (copied from confidence_qc/results/manifest.json) besides the v3 fields.
 
 v3 notes follow.
@@ -74,6 +80,7 @@ ap.add_argument("--mad", action="store_true", help="add panel D (MAD QC sweep) n
 ap.add_argument("--mad_full", action="store_true", help="with --mad: full empirical MAD curves in B (mad_sweep_full)")
 ap.add_argument("--mad_dir", default="mad_sweep_full", help="with --mad_full: folder under qc_mask_overlap/results/<organism>")
 ap.add_argument("--rho_root", default=None, help="results folder holding <organism>/confidence_qc/rho_by_study.tsv and manifest.json")
+ap.add_argument("--mask_summary", default=None, help="full_mask_summary.tsv: proposed mask (inset) and per-metric cutoffs (circles)")
 ap.add_argument("--tag", default="v4", help="suffix of layout_qa_<tag>.json and manifest_<tag>.json")
 a = ap.parse_args()
 a.mad = a.mad or a.mad_full
@@ -98,10 +105,23 @@ if a.mad:
             INPUTS[f"{o}/mad_cells"] = f"{MAD_ROOT}/{o}/{sub}/cell_distances.tsv.gz"
 PM_MARK = {"homo_sapiens": "D", "mus_musculus": "o"}  # species markers, as in C
 UNSCALED = a.mad_full and "pre_normmax" in a.mad_dir  # combined = plain max, one common k: k = 5 is not the pipeline mask
+# proposed mask (2026-12-18): per organism, the mask's flagged fractions and per-metric cutoffs, read from disk
+PROP = None
+if a.mask_summary:
+    assert UNSCALED, "--mask_summary needs the unscaled sweep (inset)"
+    _ms = pd.read_csv(a.mask_summary, sep="\t").query("cutoffs == 'new' and rule == 'full_mask' and aggregation == 'sample_median'")
+    PROP = {}
+    for o in ORGS:
+        r_ = _ms[_ms.organism == o].set_index("group")
+        assert len(r_) == 2 and r_.n_studies.nunique() == 1, o
+        PROP[o] = dict(frac=(r_.loc["labeled", "pct_median_over_studies"] / 100, r_.loc["unlabeled", "pct_median_over_studies"] / 100),
+                       n=int(r_.n_studies.iloc[0]), k={mt: float(r_[f"k_{mt}"].iloc[0]) for mt in ("umi", "genes", "resid", "mito")})
 CQ_ROOT = a.rho_root or f"{RERUN}/confidence_qc/results"
 for o in ORGS:
     INPUTS[f"{o}/rho"] = f"{CQ_ROOT}/{o}/confidence_qc/rho_by_study.tsv"
 INPUTS["cq_manifest"] = f"{CQ_ROOT}/manifest.json"
+if a.mask_summary:
+    INPUTS["mask_summary"] = a.mask_summary
 INPUTS["palette"], INPUTS["figstyle"] = fs.PALETTE_TSV, f"{BPH}/figstyle.py"
 R = lambda k, **kw: pd.read_csv(INPUTS[k], sep="\t", **kw)
 D = {o: {k: R(f"{o}/{k}") for k in ("roc", "conf", "trade")} for o in ORGS}
@@ -205,7 +225,10 @@ if a.mad:
                 MAD_K[o] = med.loc[[1.0, 2.0, 3.0, 4.0, 5.0]]
             if UNSCALED and mt == "combined":
                 continue  # the default mask is drawn as its own point below
-            dft = tm[(tm.metric == mt) & (tm.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
+            if PROP:  # proposed per-metric cutoff: that k's row of each study, median over studies (as the curve)
+                dft = med.loc[[kk for kk in med.index if np.isclose(kk, PROP[o]["k"][mt])]].iloc[0]
+            else:
+                dft = tm[(tm.metric == mt) & (tm.nmads == "default")][["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median()
             axD.scatter(dft.fpr_labeled_flagged, dft.tpr_unlabeled_flagged, marker="o", s=30, color=MCOL[mt], edgecolor="black", lw=0.5, zorder=3)
         cm = t[(t.metric == "combined") & (t.nmads != "default")].assign(k=lambda x: x.nmads.astype(float))
         cm = cm.groupby("k")[["fpr_labeled_flagged", "tpr_unlabeled_flagged"]].median().sort_index().iloc[0]  # nmads 1: curve end
@@ -215,6 +238,13 @@ if a.mad:
     if UNSCALED:  # pipeline default mask (MAD 5/5/20/5 + Scrublet, OR): per sample, median within study, median over studies
         PMASK = {}
         for o in ORGS:
+            if PROP:  # proposed mask from the QC-audit summary; same studies as B
+                st = set(R(f"{o}/mad").query("in_fig_s4 and study != 'pooled_fig_s4'").study)
+                assert PROP[o]["n"] == len(st), (o, PROP[o]["n"], len(st))
+                PMASK[o] = (*PROP[o]["frac"], PROP[o]["n"])
+                print(o, f"proposed mask {PROP[o]['k']}, per-sample median: labeled {100 * PMASK[o][0]:.3f}%, "
+                         f"unlabeled {100 * PMASK[o][1]:.3f}% ({PROP[o]['n']} studies)")
+                continue
             cdm = R(f"{o}/mad_cells", usecols=["study", "sample_id", "unlabeled", "pipeline_mask"], dtype={"sample_id": str})
             st = set(R(f"{o}/mad").query("in_fig_s4 and study != 'pooled_fig_s4'").study)
             cdm = cdm[cdm.study.isin(st)]
@@ -226,8 +256,8 @@ if a.mad:
                      f"({cdm.study.nunique()} studies)")
         # the two species' masks sit within 0.01 of each other near the origin: a zoom inset in B's empty area below the
         # diagonal shows the combined curves there with the mask as a white diamond (human) or circle (mouse)
-        XZ = 0.01 * np.ceil(round(max(v[0] for v in PMASK.values()) / 0.01 + 0.2, 6))
-        YZ = 0.05 * np.ceil(round(max(v[1] for v in PMASK.values()) / 0.05 + 0.5, 6))
+        XZ = 0.01 * np.ceil(round(max(v[0] for v in PMASK.values()) / 0.01 * 1.25, 6))  # 25% margin: no marker on the edge (2026-12-18)
+        YZ = 0.05 * np.ceil(round(max(v[1] for v in PMASK.values()) / 0.05 * 1.25, 6))
         axZ = axD.inset_axes([0.64, 0.40, 0.22, 0.24])
         for o in ORGS:
             t = R(f"{o}/mad")
@@ -359,7 +389,7 @@ h += [Line2D([], [], color="#555555", lw=1.6, ls=LS[o], marker="D" if o == "homo
 h2 = [Line2D([], [], marker="s", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Threshold 0.5 ({L['roc']})"),
       Line2D([], [], color="#888888", lw=4, alpha=0.6, marker="o", markerfacecolor="#888888", markeredgecolor="black", ms=6,
              label="Optimal threshold across studies:\nmedian (dot), min to max (bar)"),
-      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"Pipeline default nmads ({L.get('mad')})")] if a.mad else []),
+      *([Line2D([], [], marker="o", ls="", color="#888888", markeredgecolor="black", ms=6, label=f"{'Proposed' if PROP else 'Pipeline default'} nmads ({L.get('mad')})")] if a.mad else []),
       *([(Line2D([], [], marker="D", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=6),
           Line2D([], [], marker="o", ls="", markerfacecolor="#FFFFFF", markeredgecolor="black", ms=7))] if a.mad and UNSCALED else []),
       Patch(facecolor="#FFFFFF", edgecolor="black", lw=0.8, label="Labeled"),  # D and E (E: grey = with unlabeled cells added)
@@ -369,7 +399,7 @@ h3 = [Line2D([], [], marker="o", ls="", color="#BBBBBB", markeredgecolor="black"
 if a.mad:  # QC metrics of D join the classifier legend
     h = h[:3] + [Patch(facecolor=MCOL[mt], edgecolor="none", label=MNAME[mt]) for mt in MCOL] + h[3:]  # QC colours appear only in B
 fig.legend(handles=h, loc="upper left", ncol=3 if a.mad else 2, bbox_to_anchor=(0.0, 1.0), handletextpad=0.4, labelspacing=0.25, columnspacing=1.0)
-lab2 = [f"Pipeline mask, Hs / Mm ({L.get('mad')}, inset)" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
+lab2 = [f"{'Proposed' if PROP else 'Pipeline'} mask, Hs / Mm ({L.get('mad')}, inset)" if isinstance(x, tuple) else x.get_label() for x in h2]  # one entry
 fig.legend(handles=h2, labels=lab2, loc="upper right", ncol=1, bbox_to_anchor=(1.0, 1.0), handletextpad=0.4, labelspacing=0.25,
            handler_map={tuple: HandlerTuple(ndivide=None, pad=0.6)})
 fig.legend(handles=h3, loc="lower center", ncol=3, bbox_to_anchor=(0.5, 0.0), handletextpad=0.3, columnspacing=1.0,
