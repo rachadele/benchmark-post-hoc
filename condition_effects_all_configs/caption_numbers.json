@@ -1,0 +1,236 @@
+{
+ "n_configs": {
+  "human": 792,
+  "mouse": 288
+ },
+ "n_study_tests": 9,
+ "n_study_significant": 1,
+ "studies": [
+  {
+   "study": "CMC",
+   "group": "Schizophrenia",
+   "n_control": 53,
+   "n_group": 47,
+   "diff_control_minus_group": 0.049332,
+   "p": 0.0015986,
+   "p_adj": 0.014387,
+   "n_configs_adj_lt_05": 297,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "GSE144136",
+   "group": "Major Depressive Disorder (MDD)",
+   "n_control": 17,
+   "n_group": 17,
+   "diff_control_minus_group": -0.0046117,
+   "p": 0.67937,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 0,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "GSE157827",
+   "group": "Alzheimer disease",
+   "n_control": 9,
+   "n_group": 12,
+   "diff_control_minus_group": -0.01383,
+   "p": 0.74912,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 0,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "GSE174332",
+   "group": "FTLD",
+   "n_control": 17,
+   "n_group": 26,
+   "diff_control_minus_group": 0.0072272,
+   "p": 0.39145,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 0,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "GSE174332",
+   "group": "ALS",
+   "n_control": 17,
+   "n_group": 23,
+   "diff_control_minus_group": 0.0081033,
+   "p": 0.56559,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 1,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "GSE237718",
+   "group": "AD",
+   "n_control": 27,
+   "n_group": 29,
+   "diff_control_minus_group": 0.00066202,
+   "p": 0.96077,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 7,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "Ling-2024",
+   "group": "Affected",
+   "n_control": 97,
+   "n_group": 94,
+   "diff_control_minus_group": -0.0028305,
+   "p": 0.60327,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 0,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "Mathys-2023",
+   "group": "yes",
+   "n_control": 189,
+   "n_group": 238,
+   "diff_control_minus_group": 0.0049849,
+   "p": 0.24183,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 2,
+   "n_configs_tested": 792
+  },
+  {
+   "study": "GSE124952",
+   "group": "cocaine",
+   "n_control": 6,
+   "n_group": 6,
+   "diff_control_minus_group": 0.011555,
+   "p": 0.93723,
+   "p_adj": 0.96077,
+   "n_configs_adj_lt_05": 0,
+   "n_configs_tested": 288
+  }
+ ],
+ "n_celltype_differences": {
+  "human": {
+   "descriptive": 0,
+   "tested per configuration": 113
+  },
+  "mouse": {
+   "descriptive": 59,
+   "tested per configuration": 7
+  }
+ },
+ "max_abs_celltype_difference": 0.2022,
+ "largest_celltype_difference": [
+  {
+   "study": "GSE144136",
+   "group": "Major Depressive Disorder (MDD)",
+   "label": "PVALB",
+   "n_control": 15,
+   "n_group": 14,
+   "diff_control_minus_group": 0.2022,
+   "n_configs": 792
+  },
+  {
+   "study": "GSE174332",
+   "group": "ALS",
+   "label": "L6b",
+   "n_control": 14,
+   "n_group": 20,
+   "diff_control_minus_group": 0.17903,
+   "n_configs": 792
+  },
+  {
+   "study": "CMC",
+   "group": "Schizophrenia",
+   "label": "L6 CT",
+   "n_control": 33,
+   "n_group": 32,
+   "diff_control_minus_group": 0.16838,
+   "n_configs": 792
+  }
+ ],
+ "median_celltype_difference": [
+  {
+   "study": "CMC",
+   "group": "Schizophrenia",
+   "diff_control_minus_group": 0.0354535
+  },
+  {
+   "study": "GSE144136",
+   "group": "Major Depressive Disorder (MDD)",
+   "diff_control_minus_group": -0.0071192
+  },
+  {
+   "study": "GSE157827",
+   "group": "Alzheimer disease",
+   "diff_control_minus_group": -0.018863500000000002
+  },
+  {
+   "study": "GSE174332",
+   "group": "ALS",
+   "diff_control_minus_group": 0.00090222
+  },
+  {
+   "study": "GSE174332",
+   "group": "FTLD",
+   "diff_control_minus_group": 0.000381955
+  },
+  {
+   "study": "GSE237718",
+   "group": "AD",
+   "diff_control_minus_group": 0.0011111
+  },
+  {
+   "study": "Ling-2024",
+   "group": "Affected",
+   "diff_control_minus_group": 0.0016663
+  },
+  {
+   "study": "Mathys-2023",
+   "group": "yes",
+   "diff_control_minus_group": 0.0033376
+  },
+  {
+   "study": "GSE124952",
+   "group": "cocaine",
+   "diff_control_minus_group": -0.0045234
+  },
+  {
+   "study": "GSE181021.2",
+   "group": "Setd1a CRISPR-Cas9",
+   "diff_control_minus_group": -0.018106
+  },
+  {
+   "study": "GSE185454",
+   "group": "HDACi - CFC",
+   "diff_control_minus_group": 0.036804
+  },
+  {
+   "study": "GSE199460.2",
+   "group": "EAE",
+   "diff_control_minus_group": 0.027139
+  },
+  {
+   "study": "GSE214244.1",
+   "group": "AppNL-G-F/NL-G-F",
+   "diff_control_minus_group": 0.0019255499999999998
+  },
+  {
+   "study": "GSE247339.1",
+   "group": "T4",
+   "diff_control_minus_group": 0.039829500000000004
+  },
+  {
+   "study": "GSE247339.1",
+   "group": "TBI",
+   "diff_control_minus_group": 0.02846
+  },
+  {
+   "study": "GSE247339.2",
+   "group": "T4",
+   "diff_control_minus_group": 0.055088
+  },
+  {
+   "study": "GSE247339.2",
+   "group": "TBI",
+   "diff_control_minus_group": 0.044661
+  }
+ ]
+}

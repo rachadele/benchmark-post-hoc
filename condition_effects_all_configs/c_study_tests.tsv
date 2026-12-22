@@ -1,0 +1,18 @@
+organism	study	group	n_control	n_group	mean_f1_control	mean_f1_group	diff_control_minus_group	W	p	status	n_configs	n_configs_tested	n_configs_adj_lt_05	p_adj
+human	CMC	Schizophrenia	53	47	0.87344	0.82411	0.049332	788	0.0015986	tested	792	792	297	0.014387
+human	GSE144136	Major Depressive Disorder (MDD)	17	17	0.74317	0.74779	-0.0046117	157	0.67937	tested	792	792	0	0.96077
+human	GSE157827	Alzheimer disease	9	12	0.82385	0.83768	-0.01383	59	0.74912	tested	792	792	0	0.96077
+human	GSE174332	ALS	17	23	0.9126	0.9045	0.0081033	174	0.56559	tested	792	792	1	0.96077
+human	GSE174332	FTLD	17	26	0.9126	0.90538	0.0072272	186	0.39145	tested	792	792	0	0.96077
+human	GSE237718	AD	27	29	0.95003	0.94937	0.00066202	388	0.96077	tested	792	792	7	0.96077
+human	Ling-2024	Affected	97	94	0.85889	0.86172	-0.0028305	4758	0.60327	tested	792	792	0	0.96077
+human	Mathys-2023	yes	189	238	0.89926	0.89427	0.0049849	21008	0.24183	tested	792	792	2	0.96077
+mouse	GSE124952	cocaine	6	6	0.81508	0.80352	0.011555	17	0.93723	tested	288	288	0	0.96077
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	2	2	0.77798	0.82656	-0.048583			too few samples	288	0	0	
+mouse	GSE185454	HDACi - CFC	2	2	0.77986	0.72936	0.050493			too few samples	288	0	0	
+mouse	GSE199460.2	EAE	3	2	0.9908	0.96366	0.027139			too few samples	288	0	0	
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	2	1	0.83372	0.84262	-0.0088932			too few samples	288	0	0	
+mouse	GSE247339.1	T4	1	8	0.77003	0.65667	0.11336			too few samples	288	0	0	
+mouse	GSE247339.1	TBI	1	10	0.77003	0.71107	0.058967			too few samples	288	0	0	
+mouse	GSE247339.2	T4	1	8	0.76106	0.71108	0.049983			too few samples	288	0	0	
+mouse	GSE247339.2	TBI	1	9	0.76106	0.72637	0.034687			too few samples	288	0	0	

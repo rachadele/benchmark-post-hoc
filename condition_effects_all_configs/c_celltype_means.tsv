@@ -1,0 +1,180 @@
+organism	study	group	label	n_control	n_group	mean_f1_control	mean_f1_group	diff_control_minus_group	n_configs	n_configs_adj_lt_05	status
+human	CMC	Schizophrenia	Astrocyte	49	43	0.95723	0.95579	0.0014434	792	0	tested per configuration
+human	CMC	Schizophrenia	Chandelier	24	15	0.93341	0.90667	0.026746	720	0	tested per configuration
+human	CMC	Schizophrenia	Endothelial	15	12	0.85721	0.81752	0.039689	792	0	tested per configuration
+human	CMC	Schizophrenia	Immune	7	10	0.55846	0.40068	0.15777	144	0	tested per configuration
+human	CMC	Schizophrenia	L2/3-6 IT	53	47	0.9089	0.89536	0.013537	792	0	tested per configuration
+human	CMC	Schizophrenia	L5 ET	4	6	0.63955	0.48913	0.15042	792	0	tested per configuration
+human	CMC	Schizophrenia	L5/6 NP	33	32	0.93328	0.8936	0.039679	792	0	tested per configuration
+human	CMC	Schizophrenia	L6 CT	33	32	0.74044	0.57206	0.16838	792	0	tested per configuration
+human	CMC	Schizophrenia	L6b	31	31	0.76575	0.65926	0.10649	792	0	tested per configuration
+human	CMC	Schizophrenia	LAMP5	46	44	0.88511	0.88852	-0.003414	792	0	tested per configuration
+human	CMC	Schizophrenia	Microglia	26	19	0.85994	0.77127	0.088674	792	6	tested per configuration
+human	CMC	Schizophrenia	OPC	43	33	0.92511	0.9397	-0.014593	792	0	tested per configuration
+human	CMC	Schizophrenia	Oligodendrocyte	50	44	0.95496	0.9387	0.016269	792	0	tested per configuration
+human	CMC	Schizophrenia	PAX6	18	14	0.82939	0.72459	0.1048	720	0	tested per configuration
+human	CMC	Schizophrenia	PVALB	51	46	0.92828	0.89705	0.031228	792	0	tested per configuration
+human	CMC	Schizophrenia	Pericyte	15	16	0.67471	0.69714	-0.022428	216	0	tested per configuration
+human	CMC	Schizophrenia	SNCG	35	26	0.70794	0.70686	0.0010707	720	0	tested per configuration
+human	CMC	Schizophrenia	SST	41	42	0.89372	0.82981	0.06391	792	0	tested per configuration
+human	CMC	Schizophrenia	VIP	46	41	0.86002	0.77748	0.082548	792	0	tested per configuration
+human	CMC	Schizophrenia	VLMC	13	12	0.64528	0.61753	0.027756	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	Astrocyte	16	11	0.78598	0.81278	-0.026803	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	Endothelial	7	5	0.73616	0.66793	0.06823	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	GABAergic	17	17	0.88398	0.8911	-0.0071192	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	Glutamatergic	17	17	0.71493	0.73402	-0.019088	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	L2/3-6 IT	17	17	0.85017	0.88763	-0.037456	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	Microglia	10	10	0.75775	0.76128	-0.0035295	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	OPC	16	15	0.68627	0.68437	0.0019013	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	Oligodendrocyte	17	16	0.7626	0.72086	0.041747	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	PVALB	15	14	0.64059	0.43839	0.2022	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	SST	15	15	0.58229	0.66641	-0.084117	792	0	tested per configuration
+human	GSE144136	Major Depressive Disorder (MDD)	VIP	17	17	0.74675	0.81716	-0.070412	792	0	tested per configuration
+human	GSE157827	Alzheimer disease	Astrocyte	9	12	0.91549	0.95705	-0.041559	792	0	tested per configuration
+human	GSE157827	Alzheimer disease	Endothelial	4	7	0.21409	0.37495	-0.16086	792	0	tested per configuration
+human	GSE157827	Alzheimer disease	GABAergic	9	12	0.86743	0.89567	-0.028233	792	0	tested per configuration
+human	GSE157827	Alzheimer disease	Glutamatergic	9	12	0.7854	0.79489	-0.009494	792	0	tested per configuration
+human	GSE157827	Alzheimer disease	Microglia	8	11	0.81144	0.8053	0.0061417	792	0	tested per configuration
+human	GSE157827	Alzheimer disease	Oligodendrocyte	9	12	0.96685	0.95895	0.007901	792	0	tested per configuration
+human	GSE174332	ALS	Astrocyte	17	22	0.97565	0.97463	0.0010193	792	1	tested per configuration
+human	GSE174332	ALS	Chandelier	7	13	0.96316	0.9501	0.013065	720	0	tested per configuration
+human	GSE174332	ALS	Endothelial	3	12	0.92848	0.91358	0.014895	792	0	tested per configuration
+human	GSE174332	ALS	GABAergic	14	19	0.95033	0.94955	0.00078514	792	0	tested per configuration
+human	GSE174332	ALS	Glutamatergic	16	21	0.90619	0.91764	-0.011441	792	0	tested per configuration
+human	GSE174332	ALS	L2/3-6 IT	16	23	0.89415	0.9031	-0.0089458	792	0	tested per configuration
+human	GSE174332	ALS	L5 ET	6	6	0.95914	0.97138	-0.01224	792	0	tested per configuration
+human	GSE174332	ALS	L6b	14	20	0.75197	0.57294	0.17903	792	0	tested per configuration
+human	GSE174332	ALS	Microglia	17	19	0.93351	0.92446	0.0090571	792	0	tested per configuration
+human	GSE174332	ALS	OPC	17	22	0.95449	0.94739	0.0071027	792	0	tested per configuration
+human	GSE174332	ALS	Oligodendrocyte	17	23	0.99178	0.99233	-0.00054931	792	1	tested per configuration
+human	GSE174332	ALS	PVALB	14	18	0.80812	0.90647	-0.098344	792	0	tested per configuration
+human	GSE174332	ALS	SST	10	19	0.91054	0.9066	0.0039378	792	0	tested per configuration
+human	GSE174332	ALS	VIP	9	20	0.92624	0.91343	0.012809	792	0	tested per configuration
+human	GSE174332	ALS	Vascular	5	7	0.77921	0.82017	-0.040957	792	0	tested per configuration
+human	GSE174332	ALS	deep layer non-IT	8	13	0.86358	0.89609	-0.032512	792	0	tested per configuration
+human	GSE174332	FTLD	Astrocyte	17	25	0.97565	0.97568	-3.1778e-05	792	0	tested per configuration
+human	GSE174332	FTLD	Chandelier	7	7	0.96316	0.94156	0.021601	720	0	tested per configuration
+human	GSE174332	FTLD	Endothelial	3	11	0.92848	0.91178	0.0167	792	0	tested per configuration
+human	GSE174332	FTLD	GABAergic	14	19	0.95033	0.94518	0.0051529	792	0	tested per configuration
+human	GSE174332	FTLD	Glutamatergic	16	24	0.90619	0.89308	0.013112	792	0	tested per configuration
+human	GSE174332	FTLD	L2/3-6 IT	16	24	0.89415	0.88684	0.0073098	792	0	tested per configuration
+human	GSE174332	FTLD	L5 ET	6	4	0.95914	0.97022	-0.011083	792	0	tested per configuration
+human	GSE174332	FTLD	L6b	14	23	0.75197	0.6047	0.14727	792	0	tested per configuration
+human	GSE174332	FTLD	Microglia	17	26	0.93351	0.91874	0.014776	792	0	tested per configuration
+human	GSE174332	FTLD	OPC	17	25	0.95449	0.95664	-0.0021526	792	0	tested per configuration
+human	GSE174332	FTLD	Oligodendrocyte	17	26	0.99178	0.99109	0.00068538	792	0	tested per configuration
+human	GSE174332	FTLD	PVALB	14	21	0.80812	0.9255	-0.11738	792	0	tested per configuration
+human	GSE174332	FTLD	SST	10	20	0.91054	0.93501	-0.024477	792	1	tested per configuration
+human	GSE174332	FTLD	VIP	9	15	0.92624	0.92616	7.853e-05	792	0	tested per configuration
+human	GSE174332	FTLD	Vascular	5	8	0.77921	0.838	-0.058792	792	0	tested per configuration
+human	GSE174332	FTLD	deep layer non-IT	8	9	0.86358	0.88347	-0.019896	792	0	tested per configuration
+human	GSE237718	AD	Astrocyte	27	28	0.97857	0.97231	0.0062555	792	0	tested per configuration
+human	GSE237718	AD	GABAergic	27	28	0.93899	0.95228	-0.013285	792	0	tested per configuration
+human	GSE237718	AD	Glutamatergic	27	29	0.92842	0.92731	0.0011111	792	0	tested per configuration
+human	GSE237718	AD	Microglia	26	29	0.93189	0.92999	0.0019013	792	0	tested per configuration
+human	GSE237718	AD	OPC	27	29	0.94465	0.94908	-0.0044262	792	0	tested per configuration
+human	GSE237718	AD	Oligodendrocyte	27	29	0.9902	0.99017	3.5364e-05	792	0	tested per configuration
+human	GSE237718	AD	Vascular	7	8	0.8887	0.85102	0.037679	792	0	tested per configuration
+human	Ling-2024	Affected	Astrocyte	97	94	0.96021	0.95641	0.0038034	792	0	tested per configuration
+human	Ling-2024	Affected	Endothelial	75	67	0.54754	0.60077	-0.053237	792	0	tested per configuration
+human	Ling-2024	Affected	L2/3-6 IT	97	94	0.88458	0.87646	0.0081235	792	1	tested per configuration
+human	Ling-2024	Affected	L5 ET	13	8	0.86523	0.89404	-0.028815	792	0	tested per configuration
+human	Ling-2024	Affected	L5/6 NP	34	38	0.96742	0.96465	0.0027662	792	0	tested per configuration
+human	Ling-2024	Affected	L6 CT	62	60	0.94396	0.91506	0.028905	792	1	tested per configuration
+human	Ling-2024	Affected	L6b	47	53	0.89381	0.92148	-0.027668	792	0	tested per configuration
+human	Ling-2024	Affected	LAMP5	93	88	0.84892	0.84443	0.0044936	792	0	tested per configuration
+human	Ling-2024	Affected	Microglia	90	83	0.82096	0.81929	0.0016663	792	0	tested per configuration
+human	Ling-2024	Affected	OPC	97	94	0.93703	0.94157	-0.0045444	792	0	tested per configuration
+human	Ling-2024	Affected	Oligodendrocyte	95	93	0.90719	0.90618	0.0010098	792	0	tested per configuration
+human	Ling-2024	Affected	PVALB	95	90	0.85345	0.80547	0.047977	792	0	tested per configuration
+human	Ling-2024	Affected	SNCG	73	69	0.64763	0.69199	-0.044361	720	0	tested per configuration
+human	Ling-2024	Affected	SST	85	89	0.91501	0.88291	0.032106	792	0	tested per configuration
+human	Ling-2024	Affected	VIP	94	92	0.90278	0.9097	-0.0069211	792	0	tested per configuration
+human	Mathys-2023	yes	Astrocyte	180	232	0.96832	0.96534	0.0029826	792	0	tested per configuration
+human	Mathys-2023	yes	Chandelier	80	106	0.91124	0.90753	0.0037028	720	0	tested per configuration
+human	Mathys-2023	yes	Endothelial	48	67	0.87343	0.87499	-0.0015598	792	0	tested per configuration
+human	Mathys-2023	yes	GABAergic	178	214	0.9435	0.937	0.0064972	792	0	tested per configuration
+human	Mathys-2023	yes	Glutamatergic	150	186	0.73716	0.72006	0.017101	792	0	tested per configuration
+human	Mathys-2023	yes	L2/3-6 IT	189	237	0.89375	0.88628	0.0074716	792	0	tested per configuration
+human	Mathys-2023	yes	L5 ET	23	33	0.85857	0.92714	-0.068571	792	0	tested per configuration
+human	Mathys-2023	yes	L5/6 NP	95	121	0.94872	0.95682	-0.0080982	792	0	tested per configuration
+human	Mathys-2023	yes	L6 CT	113	135	0.89092	0.88102	0.0099054	792	0	tested per configuration
+human	Mathys-2023	yes	L6b	120	136	0.90676	0.90307	0.0036926	792	0	tested per configuration
+human	Mathys-2023	yes	LAMP5	165	206	0.84818	0.83017	0.018011	792	0	tested per configuration
+human	Mathys-2023	yes	Microglia	171	211	0.90318	0.90861	-0.0054306	792	6	tested per configuration
+human	Mathys-2023	yes	OPC	184	226	0.95442	0.94981	0.0046096	792	0	tested per configuration
+human	Mathys-2023	yes	Oligodendrocyte	189	235	0.97781	0.97695	0.00085935	792	0	tested per configuration
+human	Mathys-2023	yes	PAX6	49	55	0.85568	0.83205	0.023625	720	0	tested per configuration
+human	Mathys-2023	yes	PVALB	167	205	0.95617	0.96558	-0.0094102	792	0	tested per configuration
+human	Mathys-2023	yes	Pericyte	31	47	0.63977	0.69939	-0.059619	216	0	tested per configuration
+human	Mathys-2023	yes	SMC	19	17	0.77961	0.69267	0.086931	144	0	tested per configuration
+human	Mathys-2023	yes	SST	135	170	0.88792	0.85123	0.036687	792	0	tested per configuration
+human	Mathys-2023	yes	T Cell	24	25	0.732	0.78558	-0.053581	144	0	tested per configuration
+human	Mathys-2023	yes	VIP	159	186	0.88114	0.88014	0.0010003	792	0	tested per configuration
+human	Mathys-2023	yes	Vascular	41	39	0.62334	0.63828	-0.014943	792	0	tested per configuration
+mouse	GSE124952	cocaine	Astrocyte	5	6	0.91067	0.92292	-0.012252	288	0	tested per configuration
+mouse	GSE124952	cocaine	Cortical glutamatergic	6	6	0.75328	0.74367	0.0096079	288	0	tested per configuration
+mouse	GSE124952	cocaine	Endothelial	6	6	0.92079	0.92749	-0.0067083	288	0	tested per configuration
+mouse	GSE124952	cocaine	GABAergic	6	6	0.80501	0.75655	0.048458	288	0	tested per configuration
+mouse	GSE124952	cocaine	Microglia	4	5	0.7439	0.74843	-0.0045234	288	0	tested per configuration
+mouse	GSE124952	cocaine	OPC	4	5	0.5985	0.62615	-0.027646	144	0	tested per configuration
+mouse	GSE124952	cocaine	Oligodendrocyte	5	6	0.80619	0.78294	0.023251	288	0	tested per configuration
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	Astrocyte	2	2	0.87431	0.87878	-0.0044706	288	0	descriptive
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	Cortical glutamatergic	2	2	0.8208	0.8427	-0.021899	288	0	descriptive
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	Endothelial	2	2	0.93906	0.94712	-0.0080624	288	0	descriptive
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	GABAergic	2	2	0.55967	0.80844	-0.24876	288	0	descriptive
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	Microglia	2	2	0.66647	0.69888	-0.032407	288	0	descriptive
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	OPC	2	2	0.76003	0.72956	0.030474	144	0	descriptive
+mouse	GSE181021.2	Setd1a CRISPR-Cas9	Oligodendrocyte	2	2	0.79946	0.81756	-0.018106	288	0	descriptive
+mouse	GSE185454	HDACi - CFC	Astrocyte	2	2	0.97167	0.89669	0.074979	288	0	descriptive
+mouse	GSE185454	HDACi - CFC	CA1-ProS	2	2	0.64255	0.62459	0.01796	216	0	descriptive
+mouse	GSE185454	HDACi - CFC	CA3	2	2	0.62568	0.70663	-0.080958	216	0	descriptive
+mouse	GSE185454	HDACi - CFC	DG	2	2	0.90732	0.85804	0.049278	216	0	descriptive
+mouse	GSE185454	HDACi - CFC	GABAergic	2	2	0.91889	0.88209	0.036804	288	0	descriptive
+mouse	GSE185454	HDACi - CFC	Hippocampal glutamatergic	2	2	0.53357	0.30787	0.2257	216	0	descriptive
+mouse	GSE185454	HDACi - CFC	Microglia	2	2	0.56855	0.59509	-0.026544	288	0	descriptive
+mouse	GSE185454	HDACi - CFC	OPC	1	2	0.98611	0.59028	0.39583	144	0	descriptive
+mouse	GSE185454	HDACi - CFC	Oligodendrocyte	2	2	0.94407	0.94105	0.0030146	288	0	descriptive
+mouse	GSE199460.2	EAE	Endothelial	3	2	0.9908	0.96366	0.027139	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	Astrocyte	2	1	0.95975	0.96723	-0.0074787	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	Cortical glutamatergic	2	1	0.86997	0.81855	0.051418	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	Endothelial	1	1	0.93056	0.96106	-0.030506	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	GABAergic	2	1	0.93139	0.90811	0.023286	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	Microglia	2	1	0.53408	0.53802	-0.0039391	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	OPC	2	1	0.9952	0.97632	0.018877	144	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	Oligodendrocyte	2	1	0.8502	0.84241	0.0077902	288	0	descriptive
+mouse	GSE214244.1	AppNL-G-F/NL-G-F	Pericyte	2	1	0.54745	0.69236	-0.14491	144	0	descriptive
+mouse	GSE247339.1	T4	Astrocyte	1	7	0.88073	0.83155	0.049186	288	0	descriptive
+mouse	GSE247339.1	T4	Endothelial	1	8	0.88514	0.88084	0.0042993	288	0	descriptive
+mouse	GSE247339.1	T4	Macrophage	1	7	0.055763	0.084828	-0.029065	144	0	descriptive
+mouse	GSE247339.1	T4	Microglia	1	8	0.71154	0.66923	0.042303	288	0	descriptive
+mouse	GSE247339.1	T4	Neuron	1	8	0.81044	0.77309	0.037356	288	0	descriptive
+mouse	GSE247339.1	T4	OPC	1	8	0.75467	0.65623	0.098441	144	0	descriptive
+mouse	GSE247339.1	T4	Oligodendrocyte	1	8	0.80448	0.80146	0.0030271	288	0	descriptive
+mouse	GSE247339.1	T4	Vascular	1	8	0.84243	0.77778	0.064644	288	0	descriptive
+mouse	GSE247339.1	TBI	Astrocyte	1	10	0.88073	0.81947	0.061262	288	0	descriptive
+mouse	GSE247339.1	TBI	Endothelial	1	10	0.88514	0.9008	-0.015653	288	0	descriptive
+mouse	GSE247339.1	TBI	Macrophage	1	9	0.055763	0.065732	-0.0099684	144	0	descriptive
+mouse	GSE247339.1	TBI	Microglia	1	10	0.71154	0.67808	0.033458	288	0	descriptive
+mouse	GSE247339.1	TBI	Neuron	1	10	0.81044	0.81061	-0.00016606	288	0	descriptive
+mouse	GSE247339.1	TBI	OPC	1	10	0.75467	0.61262	0.14205	144	0	descriptive
+mouse	GSE247339.1	TBI	Oligodendrocyte	1	10	0.80448	0.78102	0.023462	288	0	descriptive
+mouse	GSE247339.1	TBI	Vascular	1	10	0.84243	0.78538	0.057051	288	0	descriptive
+mouse	GSE247339.2	T4	Astrocyte	1	8	0.90981	0.80985	0.099955	288	0	descriptive
+mouse	GSE247339.2	T4	Endothelial	1	8	0.97071	0.91563	0.055088	288	0	descriptive
+mouse	GSE247339.2	T4	Macrophage	1	7	0.074301	0.054011	0.02029	144	0	descriptive
+mouse	GSE247339.2	T4	Microglia	1	8	0.71512	0.69154	0.023581	288	0	descriptive
+mouse	GSE247339.2	T4	Neural stem cell	1	7	0.74176	0.48761	0.25415	144	0	descriptive
+mouse	GSE247339.2	T4	Neuron	1	8	0.58706	0.70292	-0.11586	288	0	descriptive
+mouse	GSE247339.2	T4	OPC	1	8	0.7027	0.53493	0.16777	144	0	descriptive
+mouse	GSE247339.2	T4	Oligodendrocyte	1	8	0.79348	0.77303	0.020445	288	0	descriptive
+mouse	GSE247339.2	T4	Vascular	1	8	0.91006	0.78017	0.12989	288	0	descriptive
+mouse	GSE247339.2	TBI	Astrocyte	1	9	0.90981	0.86706	0.042744	288	0	descriptive
+mouse	GSE247339.2	TBI	Endothelial	1	9	0.97071	0.90773	0.062985	288	0	descriptive
+mouse	GSE247339.2	TBI	Macrophage	1	8	0.074301	0.02964	0.044661	144	0	descriptive
+mouse	GSE247339.2	TBI	Microglia	1	9	0.71512	0.7249	-0.0097736	288	0	descriptive
+mouse	GSE247339.2	TBI	Neural stem cell	1	8	0.74176	0.52804	0.21372	144	0	descriptive
+mouse	GSE247339.2	TBI	Neuron	1	8	0.58706	0.58647	0.00058689	288	0	descriptive
+mouse	GSE247339.2	TBI	OPC	1	9	0.7027	0.593	0.1097	144	0	descriptive
+mouse	GSE247339.2	TBI	Oligodendrocyte	1	9	0.79348	0.78492	0.0085593	288	0	descriptive
+mouse	GSE247339.2	TBI	Vascular	1	9	0.91006	0.85542	0.05464	288	0	descriptive

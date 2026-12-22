@@ -1,0 +1,97 @@
+{
+ "human_configs": 792,
+ "human_configs_any_study_sig": 299,
+ "human_configs_cutoff0": 99,
+ "human_configs_cutoff0_any_study_sig": 38,
+ "non_cmc_sig_tests": 10,
+ "cmc": {
+  "n_sig": 297,
+  "n_configs": 792,
+  "n_raw_sig": 645,
+  "n_lower_in_cases": 788,
+  "n_sig_lower_in_cases": 297,
+  "diff_range": [
+   -0.020471,
+   0.09296
+  ],
+  "by_method": {
+   "scvi_knn": [
+    159,
+    264
+   ],
+   "scvi_rf": [
+    51,
+    264
+   ],
+   "seurat": [
+    87,
+    264
+   ]
+  },
+  "cutoff0_by_method": {
+   "scvi_knn": [
+    19,
+    33
+   ],
+   "scvi_rf": [
+    6,
+    33
+   ],
+   "seurat": [
+    13,
+    33
+   ]
+  },
+  "cutoff0_diff_range": [
+   0.017167,
+   0.077649
+  ],
+  "aggregated_by_method": {
+   "scvi_knn": [
+    22,
+    24,
+    0.057686,
+    0.077689
+   ],
+   "scvi_rf": [
+    1,
+    24,
+    0.042825,
+    0.073877
+   ],
+   "seurat": [
+    0,
+    24,
+    -0.00067633,
+    0.048293
+   ]
+  }
+ },
+ "celltype_sig_cutoff0": [
+  {
+   "method": "scvi_rf",
+   "reference": "Single-nucleus transcriptome data from the dlPFC",
+   "subsample_ref": 500,
+   "cutoff": 0.0,
+   "study": "CMC",
+   "group": "Schizophrenia",
+   "label": "Microglia",
+   "p_adj": 0.027777
+  },
+  {
+   "method": "seurat",
+   "reference": "whole cortex",
+   "subsample_ref": 500,
+   "cutoff": 0.0,
+   "study": "Mathys-2023",
+   "group": "yes",
+   "label": "Microglia",
+   "p_adj": 0.029787
+  }
+ ],
+ "cmc_a_human_only_family": {
+  "scvi_knn": 0.0018808,
+  "scvi_rf": 0.09908,
+  "seurat": 0.32686
+ }
+}

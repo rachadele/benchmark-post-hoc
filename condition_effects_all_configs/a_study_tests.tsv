@@ -1,0 +1,52 @@
+method	reference	subsample_ref	cutoff	organism	study	group	n_control	n_group	mean_f1_control	mean_f1_group	diff_control_minus_group	W	p	status	p_adj	n_tests_in_family	p_adj_all_configs
+scvi_knn	whole cortex	500	0	human	CMC	Schizophrenia	53	47	0.92313	0.85486	0.068273	712.5	0.0002351	tested	0.0021159	9	0.0063476
+scvi_knn	whole cortex	500	0	human	GSE144136	Major Depressive Disorder (MDD)	17	17	0.7545	0.76834	-0.013849	156	0.70478	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	human	GSE157827	Alzheimer disease	9	12	0.82776	0.84963	-0.02187	60	0.69589	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	human	GSE174332	ALS	17	23	0.95615	0.94605	0.010105	160	0.337	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	human	GSE174332	FTLD	17	26	0.95615	0.95043	0.0057284	210	0.79359	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	human	GSE237718	AD	27	29	0.97294	0.9652	0.0077403	335.5	0.36043	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	human	Ling-2024	Affected	97	94	0.85076	0.85665	-0.0058896	4779	0.56551	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	human	Mathys-2023	yes	189	238	0.91995	0.9212	-0.001248	23078	0.64302	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	mouse	GSE124952	cocaine	6	6	0.89383	0.876	0.017824	16	0.81818	tested	0.81818	9	0.90318
+scvi_knn	whole cortex	500	0	mouse	GSE181021.2	Setd1a CRISPR-Cas9	2	2	0.77656	0.93461	-0.15806			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE185454	HDACi - CFC	2	2	0.79263	0.68122	0.11141			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE199460.2	EAE	3	2	0.99832	0.99495	0.0033755			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE214244.1	AppNL-G-F/NL-G-F	2	1	0.77242	0.79257	-0.020152			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE247339.1	T4	1	8	0.83565	0.68362	0.15203			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE247339.1	TBI	1	10	0.83565	0.77006	0.065593			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE247339.2	T4	1	8	0.85975	0.76297	0.096782			too few samples		9	
+scvi_knn	whole cortex	500	0	mouse	GSE247339.2	TBI	1	9	0.85975	0.80073	0.059021			too few samples		9	
+scvi_rf	whole cortex	500	0	human	CMC	Schizophrenia	53	47	0.91258	0.86243	0.050153	883	0.012385	tested	0.11146	9	0.1672
+scvi_rf	whole cortex	500	0	human	GSE144136	Major Depressive Disorder (MDD)	17	17	0.79395	0.80454	-0.01059	151	0.83627	tested	0.83627	9	0.90318
+scvi_rf	whole cortex	500	0	human	GSE157827	Alzheimer disease	9	12	0.85363	0.87385	-0.020217	64	0.49959	tested	0.80092	9	0.90318
+scvi_rf	whole cortex	500	0	human	GSE174332	ALS	17	23	0.96663	0.96105	0.0055806	154	0.25914	tested	0.80092	9	0.90318
+scvi_rf	whole cortex	500	0	human	GSE174332	FTLD	17	26	0.96663	0.96009	0.0065411	190	0.44485	tested	0.80092	9	0.90318
+scvi_rf	whole cortex	500	0	human	GSE237718	AD	27	29	0.98805	0.99036	-0.0023163	424	0.53394	tested	0.80092	9	0.90318
+scvi_rf	whole cortex	500	0	human	Ling-2024	Affected	97	94	0.88607	0.88994	-0.0038675	4688.5	0.73556	tested	0.83627	9	0.90318
+scvi_rf	whole cortex	500	0	human	Mathys-2023	yes	189	238	0.94286	0.9446	-0.0017409	23644	0.36083	tested	0.80092	9	0.90318
+scvi_rf	whole cortex	500	0	mouse	GSE124952	cocaine	6	6	0.89541	0.90327	-0.0078635	20	0.81818	tested	0.83627	9	0.90318
+scvi_rf	whole cortex	500	0	mouse	GSE181021.2	Setd1a CRISPR-Cas9	2	2	0.7511	0.86554	-0.11444			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE185454	HDACi - CFC	2	2	0.78872	0.70452	0.0842			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE199460.2	EAE	3	2	0.99832	1	-0.001675			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE214244.1	AppNL-G-F/NL-G-F	2	1	0.81219	0.82712	-0.01493			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE247339.1	T4	1	8	0.81495	0.67517	0.13978			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE247339.1	TBI	1	10	0.81495	0.72415	0.090805			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE247339.2	T4	1	8	0.80043	0.73704	0.063389			too few samples		9	
+scvi_rf	whole cortex	500	0	mouse	GSE247339.2	TBI	1	9	0.80043	0.75022	0.050208			too few samples		9	
+seurat	whole cortex	500	0	human	CMC	Schizophrenia	53	47	0.8768	0.83711	0.039688	993	0.081715	tested	0.36772	9	0.55157
+seurat	whole cortex	500	0	human	GSE144136	Major Depressive Disorder (MDD)	17	17	0.77536	0.79201	-0.016657	174	0.31786	tested	0.63824	9	0.90318
+seurat	whole cortex	500	0	human	GSE157827	Alzheimer disease	9	12	0.87298	0.85738	0.015602	52	0.91511	tested	0.93574	9	0.93574
+seurat	whole cortex	500	0	human	GSE174332	ALS	17	23	0.91099	0.92871	-0.017726	226	0.41131	tested	0.63824	9	0.90318
+seurat	whole cortex	500	0	human	GSE174332	FTLD	17	26	0.91099	0.8881	0.022891	168	0.19218	tested	0.57654	9	0.90318
+seurat	whole cortex	500	0	human	GSE237718	AD	27	29	0.93839	0.93091	0.0074807	342.5	0.42549	tested	0.63824	9	0.90318
+seurat	whole cortex	500	0	human	Ling-2024	Affected	97	94	0.88729	0.88989	-0.0026016	4699	0.71494	tested	0.91921	9	0.90318
+seurat	whole cortex	500	0	human	Mathys-2023	yes	189	238	0.89773	0.88135	0.016371	20218	0.07278	tested	0.36772	9	0.55157
+seurat	whole cortex	500	0	mouse	GSE124952	cocaine	6	6	0.94659	0.94701	-0.00041451	19	0.93574	tested	0.93574	9	0.93574
+seurat	whole cortex	500	0	mouse	GSE181021.2	Setd1a CRISPR-Cas9	2	2	0.87416	0.97037	-0.09621			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE185454	HDACi - CFC	2	2	0.93542	0.85184	0.083579			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE199460.2	EAE	3	2	1	1	0			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE214244.1	AppNL-G-F/NL-G-F	2	1	0.90756	0.975	-0.067437			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE247339.1	T4	1	8	0.82539	0.76783	0.057557			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE247339.1	TBI	1	10	0.82539	0.7676	0.057788			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE247339.2	T4	1	8	0.70222	0.72605	-0.023832			too few samples		9	
+seurat	whole cortex	500	0	mouse	GSE247339.2	TBI	1	9	0.70222	0.70369	-0.0014679			too few samples		9	

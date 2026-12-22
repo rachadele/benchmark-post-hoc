@@ -1,0 +1,53 @@
+{
+ "scripts": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/fig_condition_effects_all_configs.py": "c6eed09d0487ef6a7ddf051e96b164879573eb209e271ee224348f346190daf6",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/config_mean_tables.py": "7233acd8d920b750d716fefd16db92c123ebc00932f42c5b47982f4c951c4fee",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
+ },
+ "git_commit": "93e9e59c5d5af57ad0ed000fe3a7a88bba72418b",
+ "note": "scripts not committed at run time",
+ "copied_from": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_per_study/fig_condition_effects.py",
+ "data_version": "census 2024-07-01",
+ "run_at": "2026-12-22T15:09:29-07:00",
+ "source_tables": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "39985418ef62a45bb75f2df5989ee79463189838ca1699dfac0ddacb3102365f",
+   "mtime": "2026-11-23T22:26:23.200956"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "4fc0e021d1770bff50126f919b8c60505a52e4d3476af9ed0ebc2a22b55b80bf",
+   "mtime": "2026-11-23T22:26:23.828996"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "665cf6b176678613924b5135deb0453944c6ad99f8310abe7d53563f2fa15634",
+   "mtime": "2026-11-05T15:14:58.179427"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "0524407e13c223108baf096db3f5ab143cdcce467b93947a1a250f7e5cbf9a34",
+   "mtime": "2026-11-05T15:14:58.376440"
+  }
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/manifest.json": "23eeecc7d965dd9f97ceb8f4b53ce8e55c0b0e31190444497862f350512fb495",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/c_sample_mean_f1.tsv": "f0baa91248a1f83221bb85dafb8cd105f21ae772ba3bae1b9699e27f15c3c08a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/c_study_tests.tsv": "34fb5b8aeb3d693bcc96b84406253bc81422f580cf50e6c2dd8c5fc923768065",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/c_celltype_means.tsv": "e63f8758990d61d68fd2a3a930f67cf957ec4b4ed56bb8a64c56ff0bea4d7088",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/a_study_tests.tsv": "e8ce956957a19c27ae72dccd3015be2826cfd62bdb00244307ddd279f9577d14",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/b_study_tests.tsv": "6d074b04b0139bdea698fd79f95491c7c81fbf14eaf56cccd9505e72849fab75",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/b_celltype_tests.tsv.gz": "3266e0942da3a19a3a5a12f1b6305e7341131bfd1bbb7c0474ab9bfc0706a3ac",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_human.tsv": "dfb07b6acdfdc7129a8ca438af835aaaf0f29e423fd4617b04cd0cf5f9b322bf",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/census_map_mouse_author.tsv": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/condition_effects_all_configs.png": "62cfccdda3c4da3e27dc5e2f1dbbc4f917b5b7523865395603ef905e865de348",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/caption_numbers.json": "20ec79af7610a51f994d1ae768c1a6e23f05d3bcf1cdb4e200bf67a87f02da9b",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/report_numbers.json": "dd90bbf029fb4d0286531a58bda84134e037e37b235b5b5728071c12f0fb9b25"
+ },
+ "layout_qa": {
+  "n_text": 131,
+  "width_mm": 183.0,
+  "height_mm": 356.0,
+  "failures": []
+ }
+}

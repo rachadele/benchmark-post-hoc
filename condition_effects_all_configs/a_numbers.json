@@ -1,0 +1,15 @@
+{
+ "n_configs": 3,
+ "n_human_configs": 3,
+ "n_study_tests": 27,
+ "n_celltype_tests": 360,
+ "n_configs_with_significant_study": 1,
+ "n_configs_with_significant_celltype": 1,
+ "n_configs_with_either": 2,
+ "n_significant_study_tests": 1,
+ "n_significant_celltype_tests": 1,
+ "min_study_p_adj": 0.002115870544084909,
+ "min_celltype_p_adj": 0.029786696917183088,
+ "n_study_all_configs_bh": 1,
+ "n_celltype_all_configs_bh": 0
+}
