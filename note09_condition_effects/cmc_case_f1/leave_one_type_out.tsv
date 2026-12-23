@@ -1,0 +1,67 @@
+method	dropped	diff	p_perm	p_wilcoxon
+scvi_rf	none	0.050153	0.0028997	
+scvi_rf	Astrocyte	0.054252		0.012385
+scvi_rf	Chandelier	0.049575		0.014182
+scvi_rf	Endothelial	0.049389		0.011009
+scvi_rf	Immune	0.045985		0.027532
+scvi_rf	L2/3-6 IT	0.053794		0.014153
+scvi_rf	L5 ET	0.046788		0.023027
+scvi_rf	L5/6 NP	0.049594		0.015309
+scvi_rf	L6 CT	0.044922		0.016482
+scvi_rf	L6b	0.048394		0.019498
+scvi_rf	LAMP5	0.056272		0.0059582
+scvi_rf	Microglia	0.047289		0.018307
+scvi_rf	OPC	0.052278		0.011451
+scvi_rf	Oligodendrocyte	0.052511		0.013912
+scvi_rf	PAX6	0.044881		0.034508
+scvi_rf	PVALB	0.052992		0.013002
+scvi_rf	Pericyte	0.056096		0.0049726
+scvi_rf	SMC	0.050335		0.012877
+scvi_rf	SNCG	0.049402		0.019898
+scvi_rf	SST	0.048657		0.012877
+scvi_rf	VIP	0.049202		0.0083875
+scvi_rf	VLMC	0.050608		0.010168
+scvi_knn	none	0.068273	0.00019998	
+scvi_knn	Astrocyte	0.074123		0.00025494
+scvi_knn	Chandelier	0.066479		0.00033742
+scvi_knn	Endothelial	0.068913		0.00021967
+scvi_knn	Immune	0.060243		0.0010478
+scvi_knn	L2/3-6 IT	0.074292		0.00020725
+scvi_knn	L5 ET	0.065236		0.0006051
+scvi_knn	L5/6 NP	0.070704		0.00026902
+scvi_knn	L6 CT	0.062372		0.0007684
+scvi_knn	L6b	0.063097		0.00044354
+scvi_knn	LAMP5	0.07279		0.00015583
+scvi_knn	Microglia	0.066615		0.00014124
+scvi_knn	OPC	0.071609		0.00032428
+scvi_knn	Oligodendrocyte	0.071267		0.00029153
+scvi_knn	PAX6	0.06395		0.00068683
+scvi_knn	PVALB	0.07187		0.00025492
+scvi_knn	Pericyte	0.064931		0.0005058
+scvi_knn	SMC	0.068473		0.00017893
+scvi_knn	SNCG	0.074518		3.9622e-05
+scvi_knn	SST	0.064401		0.0003075
+scvi_knn	VIP	0.06845		0.00015801
+scvi_knn	VLMC	0.069399		0.00018904
+seurat	none	0.039688	0.034497	
+seurat	Astrocyte	0.041252		0.10749
+seurat	Chandelier	0.04136		0.05224
+seurat	Endothelial	0.044628		0.035423
+seurat	Immune	0.036115		0.096637
+seurat	L2/3-6 IT	0.043691		0.080434
+seurat	L5 ET	0.037335		0.10159
+seurat	L5/6 NP	0.041148		0.069245
+seurat	L6 CT	0.032648		0.12093
+seurat	L6b	0.035819		0.11128
+seurat	LAMP5	0.041459		0.057472
+seurat	Microglia	0.034144		0.14978
+seurat	OPC	0.046507		0.0402
+seurat	Oligodendrocyte	0.041394		0.091881
+seurat	PAX6	0.034383		0.11366
+seurat	PVALB	0.042394		0.085414
+seurat	Pericyte	0.03921		0.074635
+seurat	SMC	0.039871		0.082933
+seurat	SNCG	0.046008		0.027305
+seurat	SST	0.036231		0.087281
+seurat	VIP	0.036552		0.087918
+seurat	VLMC	0.041303		0.071389

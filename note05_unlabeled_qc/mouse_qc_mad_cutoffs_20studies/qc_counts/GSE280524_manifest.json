@@ -1,0 +1,31 @@
+{
+  "study": "GSE280524",
+  "doublet_status": "ok",
+  "skipped_samples": [],
+  "inputs_sha256": {
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505362_CA223_CD1d_KO/matrix.mtx.gz": "d48e9db92ef5efe40f639816d0ba160810b9e98cb3ed498f3fe85a2dc28155cd",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505362_CA223_CD1d_KO/features.tsv.gz": "823fc876ca192448b84c3c5f4b96af13f02b49f44689eb3463dbd30ebefa5c1f",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505362_CA223_CD1d_KO/barcodes.tsv.gz": "f48000fcdb8f72672c64be33d358e711dc1eb75179b993bc07dff00dfa15c4ba",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505363_CA235_WT/matrix.mtx.gz": "2703d9f5a7d81510cedf3519ec92a884a46cbfbb6a805b03dd25d127322cd174",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505363_CA235_WT/features.tsv.gz": "823fc876ca192448b84c3c5f4b96af13f02b49f44689eb3463dbd30ebefa5c1f",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505363_CA235_WT/barcodes.tsv.gz": "1a35ffa9f9116dd23d75a85765a90033fdb5ba5e56a343f766c432fe8c70f4bf",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505364_CA207_CD1d_KO/matrix.mtx.gz": "f929ac8f54238c781c08fc865d0807d0b4fa0cc5d82dc88d3f873a26d2df38ad",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505364_CA207_CD1d_KO/features.tsv.gz": "823fc876ca192448b84c3c5f4b96af13f02b49f44689eb3463dbd30ebefa5c1f",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505364_CA207_CD1d_KO/barcodes.tsv.gz": "618d41f9b7de4fa0e6bb7ccee770d2a26469a69d5ba5ef3915f1c69990d3e1ca",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505365_CA218_WT/matrix.mtx.gz": "57e822596b508b6913c22ebbdacfb760dba219227517179fd0ba0c7ed88767a1",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505365_CA218_WT/features.tsv.gz": "823fc876ca192448b84c3c5f4b96af13f02b49f44689eb3463dbd30ebefa5c1f",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE280524/1505365_CA218_WT/barcodes.tsv.gz": "e53654d018f29cf89a706d397dd7e652ff6529ecc0afaa83929f426a3065a2a3"
+  },
+  "generated_at_utc": "2026-12-22T18:06:12.289473+00:00",
+  "nmads": {
+    "mito": 20,
+    "umi": 5,
+    "genes": 5,
+    "counts": 5
+  },
+  "qc_utils_path": "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/bin/qc_utils.py",
+  "qc_utils_sha256": "fad778685a30a3b9cda0ea9d9717223c19212d71b2b05d8fed6cd27ce7583a85",
+  "mito_rule": "ensembl_id",
+  "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "script_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
+}

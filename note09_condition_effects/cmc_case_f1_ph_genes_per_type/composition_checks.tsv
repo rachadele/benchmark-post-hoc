@@ -1,0 +1,15 @@
+test	n	estimate	p
+neuron_prop vs case (Welch)	88	0.040638	0.35784
+neuron_prop vs agonal signature, glia (prior composite) (Spearman)	80	-0.20443	0.06892
+neuron_prop vs agonal signature, Micro alone (below threshold) (Spearman)	15	0.14901	0.59609
+scvi_rf macro F1 ~ case + neuron_prop: neuron_prop coefficient; % gap removed 2.7	88	-0.040448	0.39329
+scvi_knn macro F1 ~ case + neuron_prop: neuron_prop coefficient; % gap removed 3.2	88	-0.060001	0.18036
+seurat macro F1 ~ case + neuron_prop: neuron_prop coefficient; % gap removed 9.2	88	-0.1032	0.023147
+all_config_mean macro F1 ~ case + neuron_prop: neuron_prop coefficient; % gap removed 7.5	88	-0.10094	0.0073317
+neuron_prop_counts vs case (Welch)	88	0.012774	0.69972
+neuron_prop_counts vs agonal signature, glia (prior composite) (Spearman)	80	-0.25234	0.023934
+neuron_prop_counts vs agonal signature, Micro alone (below threshold) (Spearman)	15	0.032143	0.90946
+scvi_rf macro F1 ~ case + neuron_prop_counts: neuron_prop_counts coefficient; % gap removed -0.5	88	0.021326	0.72529
+scvi_knn macro F1 ~ case + neuron_prop_counts: neuron_prop_counts coefficient; % gap removed 0.1	88	-0.0081492	0.88211
+seurat macro F1 ~ case + neuron_prop_counts: neuron_prop_counts coefficient; % gap removed 1.4	88	-0.051345	0.39759
+all_config_mean macro F1 ~ case + neuron_prop_counts: neuron_prop_counts coefficient; % gap removed 1.4	88	-0.060124	0.20373

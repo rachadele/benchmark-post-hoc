@@ -1,0 +1,132 @@
+setting	author_label	predicted_label	n_cells	pct
+deployed_scvi_rf_aggregated_500	Endothelial	Endothelial	417	62.43
+deployed_scvi_rf_aggregated_500	Endothelial	Pericyte	112	16.77
+deployed_scvi_rf_aggregated_500	Endothelial	SMC	41	6.14
+deployed_scvi_rf_aggregated_500	Endothelial	Erythroid	32	4.79
+deployed_scvi_rf_aggregated_500	Endothelial	VLMC	32	4.79
+deployed_scvi_rf_aggregated_500	Endothelial	Oligodendrocyte	23	3.44
+deployed_scvi_rf_aggregated_500	Endothelial	L2/3-6 IT	5	0.75
+deployed_scvi_rf_aggregated_500	Endothelial	Astrocyte	3	0.45
+deployed_scvi_rf_aggregated_500	Endothelial	T Cell	1	0.15
+deployed_scvi_rf_aggregated_500	Endothelial	Macrophage	1	0.15
+deployed_scvi_rf_aggregated_500	Endothelial	Microglia	1	0.15
+deployed_scvi_rf_aggregated_500	Pericyte	VLMC	73	50.69
+deployed_scvi_rf_aggregated_500	Pericyte	Pericyte	68	47.22
+deployed_scvi_rf_aggregated_500	Pericyte	SMC	2	1.39
+deployed_scvi_rf_aggregated_500	Pericyte	Endothelial	1	0.69
+deployed_scvi_rf_aggregated_500	SMC	SMC	35	83.33
+deployed_scvi_rf_aggregated_500	SMC	VLMC	2	4.76
+deployed_scvi_rf_aggregated_500	SMC	Pericyte	2	4.76
+deployed_scvi_rf_aggregated_500	SMC	Endothelial	2	4.76
+deployed_scvi_rf_aggregated_500	SMC	Oligodendrocyte	1	2.38
+deployed_scvi_rf_aggregated_500	VLMC	VLMC	44	100.0
+deployed_scvi_rf_aggregated_500	Vascular	Vascular	149	85.14
+deployed_scvi_rf_aggregated_500	Vascular	Astrocyte	21	12.0
+deployed_scvi_rf_aggregated_500	Vascular	Oligodendrocyte	2	1.14
+deployed_scvi_rf_aggregated_500	Vascular	Glutamatergic	2	1.14
+deployed_scvi_rf_aggregated_500	Vascular	GABAergic	1	0.57
+deployed_scvi_rf_aggregated_500	Microglia	Microglia	2357	75.69
+deployed_scvi_rf_aggregated_500	Microglia	Immune	734	23.57
+deployed_scvi_rf_aggregated_500	Microglia	Glutamatergic	11	0.35
+deployed_scvi_rf_aggregated_500	Microglia	Oligodendrocyte	6	0.19
+deployed_scvi_rf_aggregated_500	Microglia	Astrocyte	4	0.13
+deployed_scvi_rf_aggregated_500	Microglia	GABAergic	1	0.03
+deployed_scvi_rf_aggregated_500	Microglia	Vascular	1	0.03
+deployed_scvi_rf_aggregated_500	T Cell	T Cell	58	92.06
+deployed_scvi_rf_aggregated_500	T Cell	Myeloid	3	4.76
+deployed_scvi_rf_aggregated_500	T Cell	Microglia	1	1.59
+deployed_scvi_rf_aggregated_500	T Cell	B Cell	1	1.59
+deployed_scvi_rf_aggregated_500	Immune	Microglia	20	54.05
+deployed_scvi_rf_aggregated_500	Immune	Immune	16	43.24
+deployed_scvi_rf_aggregated_500	Immune	OPC	1	2.7
+pooled_refs_with_type	Endothelial	Endothelial	44809	67.76
+pooled_refs_with_type	Endothelial	VLMC	9127	13.8
+pooled_refs_with_type	Endothelial	Pericyte	3486	5.27
+pooled_refs_with_type	Endothelial	Oligodendrocyte	2359	3.57
+pooled_refs_with_type	Endothelial	L2/3-6 IT	1960	2.96
+pooled_refs_with_type	Endothelial	Erythroid	1347	2.04
+pooled_refs_with_type	Endothelial	Astrocyte	1062	1.61
+pooled_refs_with_type	Endothelial	Microglia	978	1.48
+pooled_refs_with_type	Endothelial	SMC	381	0.58
+pooled_refs_with_type	Endothelial	L5 ET	348	0.53
+pooled_refs_with_type	Endothelial	L6 CT	71	0.11
+pooled_refs_with_type	Endothelial	LAMP5	60	0.09
+pooled_refs_with_type	Endothelial	OPC	27	0.04
+pooled_refs_with_type	Endothelial	SST	23	0.03
+pooled_refs_with_type	Endothelial	Macrophage	21	0.03
+pooled_refs_with_type	Endothelial	L6b	20	0.03
+pooled_refs_with_type	Endothelial	Chandelier	16	0.02
+pooled_refs_with_type	Endothelial	PVALB	13	0.02
+pooled_refs_with_type	Endothelial	T Cell	11	0.02
+pooled_refs_with_type	Endothelial	PAX6	4	0.01
+pooled_refs_with_type	Endothelial	VIP	3	0.0
+pooled_refs_with_type	Endothelial	Myeloid	2	0.0
+pooled_refs_with_type	Endothelial	L5/6 NP	2	0.0
+pooled_refs_with_type	Endothelial	SNCG	1	0.0
+pooled_refs_with_type	Endothelial	B Cell	1	0.0
+pooled_refs_with_type	Pericyte	Pericyte	2993	76.98
+pooled_refs_with_type	Pericyte	VLMC	581	14.94
+pooled_refs_with_type	Pericyte	Astrocyte	118	3.03
+pooled_refs_with_type	Pericyte	SMC	73	1.88
+pooled_refs_with_type	Pericyte	Endothelial	41	1.05
+pooled_refs_with_type	Pericyte	Erythroid	33	0.85
+pooled_refs_with_type	Pericyte	Microglia	16	0.41
+pooled_refs_with_type	Pericyte	L2/3-6 IT	12	0.31
+pooled_refs_with_type	Pericyte	LAMP5	9	0.23
+pooled_refs_with_type	Pericyte	Oligodendrocyte	9	0.23
+pooled_refs_with_type	Pericyte	L5/6 NP	2	0.05
+pooled_refs_with_type	Pericyte	PVALB	1	0.03
+pooled_refs_with_type	SMC	SMC	586	77.51
+pooled_refs_with_type	SMC	Pericyte	44	5.82
+pooled_refs_with_type	SMC	Endothelial	33	4.37
+pooled_refs_with_type	SMC	Erythroid	33	4.37
+pooled_refs_with_type	SMC	Oligodendrocyte	20	2.65
+pooled_refs_with_type	SMC	VLMC	20	2.65
+pooled_refs_with_type	SMC	Microglia	7	0.93
+pooled_refs_with_type	SMC	L2/3-6 IT	3	0.4
+pooled_refs_with_type	SMC	L6 CT	3	0.4
+pooled_refs_with_type	SMC	T Cell	2	0.26
+pooled_refs_with_type	SMC	L5/6 NP	2	0.26
+pooled_refs_with_type	SMC	L5 ET	2	0.26
+pooled_refs_with_type	SMC	Macrophage	1	0.13
+pooled_refs_with_type	VLMC	VLMC	3394	77.92
+pooled_refs_with_type	VLMC	Astrocyte	521	11.96
+pooled_refs_with_type	VLMC	Microglia	172	3.95
+pooled_refs_with_type	VLMC	L2/3-6 IT	166	3.81
+pooled_refs_with_type	VLMC	Endothelial	47	1.08
+pooled_refs_with_type	VLMC	Oligodendrocyte	32	0.73
+pooled_refs_with_type	VLMC	Pericyte	11	0.25
+pooled_refs_with_type	VLMC	VIP	4	0.09
+pooled_refs_with_type	VLMC	Chandelier	4	0.09
+pooled_refs_with_type	VLMC	OPC	2	0.05
+pooled_refs_with_type	VLMC	Erythroid	2	0.05
+pooled_refs_with_type	VLMC	SMC	1	0.02
+pooled_refs_with_type	Vascular	Vascular	12225	70.56
+pooled_refs_with_type	Vascular	Astrocyte	3213	18.55
+pooled_refs_with_type	Vascular	Glutamatergic	882	5.09
+pooled_refs_with_type	Vascular	Microglia	504	2.91
+pooled_refs_with_type	Vascular	Oligodendrocyte	301	1.74
+pooled_refs_with_type	Vascular	GABAergic	166	0.96
+pooled_refs_with_type	Vascular	OPC	26	0.15
+pooled_refs_with_type	Vascular	Immune	8	0.05
+pooled_refs_with_type	Microglia	Microglia	282944	91.78
+pooled_refs_with_type	Microglia	Immune	20235	6.56
+pooled_refs_with_type	Microglia	Glutamatergic	2038	0.66
+pooled_refs_with_type	Microglia	Oligodendrocyte	1160	0.38
+pooled_refs_with_type	Microglia	Astrocyte	934	0.3
+pooled_refs_with_type	Microglia	Vascular	590	0.19
+pooled_refs_with_type	Microglia	GABAergic	344	0.11
+pooled_refs_with_type	Microglia	OPC	41	0.01
+pooled_refs_with_type	T Cell	T Cell	906	79.89
+pooled_refs_with_type	T Cell	Microglia	121	10.67
+pooled_refs_with_type	T Cell	Myeloid	50	4.41
+pooled_refs_with_type	T Cell	B Cell	28	2.47
+pooled_refs_with_type	T Cell	Endothelial	14	1.23
+pooled_refs_with_type	T Cell	Macrophage	10	0.88
+pooled_refs_with_type	T Cell	Erythroid	2	0.18
+pooled_refs_with_type	T Cell	SMC	1	0.09
+pooled_refs_with_type	T Cell	SNCG	1	0.09
+pooled_refs_with_type	T Cell	Oligodendrocyte	1	0.09
+pooled_refs_with_type	Immune	Immune	363	54.5
+pooled_refs_with_type	Immune	Microglia	285	42.79
+pooled_refs_with_type	Immune	OPC	18	2.7

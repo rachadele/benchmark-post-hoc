@@ -1,0 +1,74 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/fig_compute_simple_draft.py",
+ "git_commit_at_run": "93e9e59c5d5af57ad0ed000fe3a7a88bba72418b",
+ "data_version": "sc-annotation-pipeline v2.2.0 frozen worktree (465552e for the first 36 ref_100 runs, d985985 for the rest; see pipeline_commit column); census 2024-07-01, subsample_ref 50/100/500, cutoff 0, seed 42",
+ "upstream_summary_run_at": "2026-10-29T20:50:48.772424+00:00",
+ "aggregation": "one value per study per classifier x mode x reference size (per-sample runs summed over sample tasks); medians across studies; runs and cells never pooled",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/compute_summary.tsv": {
+   "sha256": "87aa5f02333bf042d2031584c8249211f30828ebe74e3ca04157f20f704b9215",
+   "mtime": "2026-10-29T13:52:00.234236-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/manifest_compute.json": {
+   "sha256": "4e9fdb5fc535bc4d967dd3ae8885cb8fd5974b8e390044d0e2ae2006b666ebd0",
+   "mtime": "2026-10-29T13:52:14.344127-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": {
+   "sha256": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f",
+   "mtime": "2026-11-06T13:23:49.800361-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv": {
+   "sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+   "mtime": "2026-10-29T12:19:17.529655-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/fig_compute_simple_draft.py": {
+   "sha256": "d6c57126f8412ef7a2e4d6ce3424ead51e286ef09381c251b2753af541852285",
+   "mtime": "2026-12-21T11:18:08.173605-07:00"
+  }
+ },
+ "n_studies": 7,
+ "excluded_runs": [
+  {
+   "study": "GSE214244.1",
+   "classifier": "rf",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 4,
+   "n_tasks": 2
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "knn",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 4,
+   "n_tasks": 2
+  },
+  {
+   "study": "GSE214244.1",
+   "classifier": "seurat",
+   "mode": "study",
+   "ref_n": 100,
+   "n_cached": 7,
+   "n_tasks": 2
+  }
+ ],
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/pipeline_compute_simple_draft.png": "57cc6002018def5fa777629c68c6633e6503d1a0c20847879c696aef2da619d8",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/pipeline_compute_simple_draft_values.tsv": "f98dcb37723602dd0b0be6623fa373817b374ceadd0cbe8b45482de8daf9334a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/pipeline_compute_simple_draft_medians.tsv": "01bf7b7b3724b093f3f0501c942849b10754835ce0592c59a168f3a77f001c94",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/pipeline_compute_simple_draft_layout_qa.json": "40dd598fbae9e6d945ba7b758879d5e5a9b8fe86bb67af7fbb461fd373d52795",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/pipeline_modes_compute/simple_draft/pipeline_compute_simple_draft_caption.md": "aaa33a356cb4ff2b3f786733053a1c54ea7d1bfb0f8ac75266514b0dc32653a8"
+ },
+ "figure_mm": [
+  183.0,
+  200.0
+ ],
+ "dpi": 600,
+ "run_at": "2026-12-21T11:18:11-07:00",
+ "panel_letters": "A, B, C (C was F in the 2026-12-21T11:03 draft)",
+ "previous_png_sha256": "e7f327a8d5efa05bcb3185cebdcb84c139a2f12ac6816b3f778c892c8bbb87d4",
+ "previous_run_at": "2026-12-21T11:09:04-07:00",
+ "change": "panel C: per-sample open rings drawn above filled whole-study dots (zorder 5 vs 4, face none, s=80 vs 26), so coinciding studies show a dot inside a ring",
+ "run_folder_copy": "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/figs6_panelC_open_on_top_20261221T1117/pipeline_compute_simple_draft.png"
+}

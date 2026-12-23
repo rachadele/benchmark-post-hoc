@@ -1,0 +1,10 @@
+{
+ "timestamp": "2026-12-21T23:50:29-07:00",
+ "script_sha256": "48549265774b3acc85219e7b7b547a5abcf9ad4eaa21f6d22ebd9d7515998ded",
+ "figure_sha256": "840517a85e5079278db83971da9befd0d74f0ace14ce3ce631ada8d50c27b66a",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/confidence_per_study.tsv": "f94b329fd9116391bb9e577f7e2ce17e34f67fb147884a39426d13ce05256d59",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/homo_sapiens/mad_per_study.tsv": "fdfb8cbfb5ffc25a115e6b30bb2752e74d891d48bb03d2e6ccf8e2129b091fb0",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/homo_sapiens/configuration_flags_per_study.tsv": "9cedcf45a1d5839bbe46f3cf676732af35988303ee5c72166156f0066cfad216"
+ }
+}

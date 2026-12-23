@@ -1,0 +1,7 @@
+organism	scheme	method	observed_score	observed_rank	score_ci_lo	score_ci_hi	p_rank1	p_rank1_strict	n_resamples_tied_first	median_rank	rank_lo	rank_hi	n_units	observed_best_reference	n_studies	n_resamples
+homo_sapiens	baseline	scvi_rf	0.898223	1	0.810003	0.965167	0.559	0.559	0	1	1	3	3	WT-DSADAS	9	2000
+homo_sapiens	baseline	seurat	0.896551	2	0.821974	0.957222	0.291	0.291	0	2	1	3	3	DACCA	9	2000
+homo_sapiens	baseline	scvi_knn	0.896172	3	0.818376	0.95742	0.15	0.15	0	2	1	3	3	DPSCS	9	2000
+homo_sapiens	penalized	scvi_rf	0.890327	1	0.804547	0.957179	0.551	0.551	0	1	1	3	3	WT-DSADAS	9	2000
+homo_sapiens	penalized	seurat	0.888887	2	0.815083	0.949829	0.2995	0.2995	0	2	1	3	3	DACCA	9	2000
+homo_sapiens	penalized	scvi_knn	0.888448	3	0.812555	0.94968	0.1495	0.1495	0	2	1	3	3	DPSCS	9	2000

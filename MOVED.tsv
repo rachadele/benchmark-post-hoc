@@ -1,0 +1,63 @@
+old_path	new_path	date	feeds	symlink_at_old_path
+glmm_refit	fig2_glmm/glmm_refit	2026-12-22	Figure 2 (Methods: Evaluation)	no
+celltype_study_variance	fig3_celltype_f1/celltype_study_variance	2026-12-22	Figure 3, Note 4, Figure S3	yes
+f1_vs_support	fig3_celltype_f1/f1_vs_support	2026-12-22	Figure 3, Note 4, Figure S3	yes
+f1_vs_prevalence	fig3_celltype_f1/f1_vs_prevalence	2026-12-22	Figure 3, Note 4, Figure S3	yes
+gse144136_labels	fig3_author_labels/gse144136_labels	2026-12-22	Results: study of origin; Discussion (author labels)	no
+gse270951_low_f1	fig3_author_labels/gse270951_low_f1	2026-12-22	Results: study of origin; Discussion (author labels)	no
+relabel_author_markers	fig3_author_labels/relabel_author_markers	2026-12-22	Results: study of origin; Discussion (author labels)	yes
+relabel_marker_check	fig3_author_labels/relabel_marker_check	2026-12-22	Results: study of origin; Discussion (author labels)	no
+deep_nonit_mislabel	fig3_author_labels/deep_nonit_mislabel	2026-12-22	Results: study of origin; Discussion (author labels)	no
+opc_precision_recall	results_opc_confusion/opc_precision_recall	2026-12-22	Results (OPC recall); Discussion	no
+opc_destinations_by_reference	results_opc_confusion/opc_destinations_by_reference	2026-12-22	Results (OPC recall); Discussion	no
+opc_aggregated_reference_composition	results_opc_confusion/opc_aggregated_reference_composition	2026-12-22	Results (OPC recall); Discussion	no
+hippo_opc_progenitor	results_opc_confusion/hippo_opc_progenitor	2026-12-22	Results (OPC recall); Discussion	no
+npc_markers	results_opc_confusion/npc_markers	2026-12-22	Results (OPC recall); Discussion	no
+de_permutation_null	fig4_de_agreement/de_permutation_null	2026-12-22	Figure 4 null (read by psychENCODE-reanalysis)	yes
+psychencode_cohort_correlation	methods_query_selection/psychencode_cohort_correlation	2026-12-22	Methods: Query datasets (CMC only)	no
+final_study_correlation	methods_query_selection/final_study_correlation	2026-12-22	Methods: Query datasets (CMC only)	no
+qc_annotation_survey	archive/qc_annotation_survey	2026-12-22	Note 1, Figure S1 (superseded: Figure S1 builds from sc-manuscript documents/qc_annotation_survey)	no
+merge_rule	results_de_merge_level/merge_rule	2026-12-22	Results: Gemma DE merge level (manuscript.md line 93)	yes
+merge_rule_mouse	results_de_merge_level/merge_rule_mouse	2026-12-22	Results: Gemma DE merge level (manuscript.md line 93)	yes
+entorhinal_nomenclature	note02_taxonomy/entorhinal_nomenclature	2026-12-22	Note 2, Figure S2	no
+taxonomy_hierarchy_no_global	note02_taxonomy/taxonomy_hierarchy_no_global	2026-12-22	Note 2, Figure S2	no
+unlabeled_cells	note05_unlabeled_qc/unlabeled_cells	2026-12-22	Note 5, Figure S4; Note 12 MAD defaults	yes
+unlabeled_plus_unknown	note05_unlabeled_qc/unlabeled_plus_unknown	2026-12-22	Note 5, Figure S4; Note 12 MAD defaults	no
+mouse_qc_mad_cutoffs_20studies	note05_unlabeled_qc/mouse_qc_mad_cutoffs_20studies	2026-12-22	Note 5, Figure S4; Note 12 MAD defaults	no
+reference_coverage	note06_references/reference_coverage	2026-12-22	Note 6, Figure S5	yes
+absent_type_destinations	note06_references/absent_type_destinations	2026-12-22	Note 6, Figure S5	yes
+bootstrap_rank_summaries	note06_references/bootstrap_rank_summaries	2026-12-22	Note 6, Figure S5	no
+note6_combined_figure	note06_references/note6_combined_figure	2026-12-22	Note 6, Figure S5	yes
+vascular_immune_confusion	note06_references/vascular_immune_confusion	2026-12-22	Note 6, Figure S5	no
+pipeline_modes_compute	note07_08_compute_modes/pipeline_modes_compute	2026-12-22	Notes 7-8, Figures S6-S7	yes
+condition_effects_per_study	note09_condition_effects/condition_effects_per_study	2026-12-22	Note 9, Figure S8	yes
+condition_effects_all_configs	note09_condition_effects/condition_effects_all_configs	2026-12-22	Note 9, Figure S8	yes
+cmc_case_f1	note09_condition_effects/cmc_case_f1	2026-12-22	Note 9, Figure S8	no
+cmc_case_f1_ph	note09_condition_effects/cmc_case_f1_ph	2026-12-22	Note 9, Figure S8	no
+cmc_case_f1_ph_genes	note09_condition_effects/cmc_case_f1_ph_genes	2026-12-22	Note 9, Figure S8	no
+cmc_case_f1_ph_genes_per_type	note09_condition_effects/cmc_case_f1_ph_genes_per_type	2026-12-22	Note 9, Figure S8	no
+cmc_case_f1_markers	note09_condition_effects/cmc_case_f1_markers	2026-12-22	Note 9, Figure S8	no
+hippocampal_leakage_probs	note10_hippocampal/hippocampal_leakage_probs	2026-12-22	Note 10, Figure S9	yes
+knn_hippocampal_subsample	note10_hippocampal/knn_hippocampal_subsample	2026-12-22	Note 10, Figure S9	yes
+knn_hippocampal_production_census	note10_hippocampal/knn_hippocampal_production_census	2026-12-22	Note 10, Figure S9	yes
+human_marker_check	note12_pipeline_gemma/human_marker_check	2026-12-22	Note 12; Results: pipeline in Gemma	no
+mouse_marker_check	note12_pipeline_gemma/mouse_marker_check	2026-12-22	Note 12; Results: pipeline in Gemma	no
+leukocyte_markers	note12_pipeline_gemma/leukocyte_markers	2026-12-22	Note 12; Results: pipeline in Gemma	no
+clc_name_audit	note12_pipeline_gemma/clc_name_audit	2026-12-22	Note 12; Results: pipeline in Gemma	no
+mito_gene_naming	note12_pipeline_gemma/mito_gene_naming	2026-12-22	Note 12; Results: pipeline in Gemma	no
+filtered_input_detection	note12_pipeline_gemma/filtered_input_detection	2026-12-22	Note 12; Results: pipeline in Gemma	no
+low_depth_filtered_candidates	note12_pipeline_gemma/low_depth_filtered_candidates	2026-12-22	Note 12; Results: pipeline in Gemma	no
+mouse_test_sample_26pct	note12_pipeline_gemma/mouse_test_sample_26pct	2026-12-22	Note 12; Results: pipeline in Gemma	no
+mouse_region_split	mouse_20study_update/mouse_region_split	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+mouse_manuscript_update	mouse_20study_update/mouse_manuscript_update	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+evalsum_region_matched	mouse_20study_update/evalsum_region_matched	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+region_matched_pipeline	mouse_20study_update/region_matched_pipeline	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+mouse_l4_f1_drop	mouse_20study_update/mouse_l4_f1_drop	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+mouse_seed_spread	mouse_20study_update/mouse_seed_spread	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+mouse_seed_spread_new_labelset	mouse_20study_update/mouse_seed_spread_new_labelset	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+mouse_map_isolation	mouse_20study_update/mouse_map_isolation	2026-12-22	Mouse rerun feeding Figures 1-3, S2-S3, S5, S8-S9 (pending)	no
+study_level_audit	qa/study_level_audit	2026-12-22	Preflight averaging audit (writes sc-manuscript/documents/averaging_audit.tsv)	no
+hippocampal_leakage	archive/hippocampal_leakage	2026-12-22	superseded	no
+seurat_persample_vs_study	archive/seurat_persample_vs_study	2026-12-22	superseded	yes
+cmc_case_f1_summary	note09_condition_effects/cmc_case_f1_summary	2026-12-22	Note 9, Figure S8 (CMC case-control F1 summary)	no
+logs_npc_rename.log	archive/logs_npc_rename.log	2026-12-22	stray log	no

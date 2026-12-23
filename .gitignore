@@ -40,23 +40,23 @@ knn_hippocampal_subsample/pipeline_celltype_subsample/
 **/split_sample_composition.tsv
 **/match_per_sample.tsv
 glmm_refit/.work/
-# release prep (2026-12-15): run outputs and per-sample human tables
-.nfs*
-logs/
-*.nextflow.log*
-**/homo_sapiens/**/*per_sample*.tsv
-**/homo_sapiens/**/*by_sample*.tsv
-**/homo_sapiens/**/*per_cell*.tsv.gz
-**/homo_sapiens/**/*cell_flags*.tsv.gz
-**/homo_sapiens/**/*doublet_scores*.tsv.gz
-**/homo_sapiens/**/cell_distances.tsv.gz
-**/homo_sapiens/**/cell_qc.tsv.gz
-**/sample_f1.tsv
-**/*_per_sample.tsv
-**/*_per_sample.tsv.gz
-**/inputs_sha256.txt
-condition_effects_per_study/sample_f1.tsv
-celltype_study_variance/unknown_by_celltype_counts.tsv.gz
-celltype_study_variance/unknown_fraction_counts_relabel.tsv.gz
-f1_vs_support/f1_vs_support_points.tsv.gz
-pipeline_modes_compute/modes_f1.tsv
+# folders moved one level down on 2026-12-22 (MOVED.tsv): keep the same files ignored at the new depth
+**/author_cell_annotations/
+**/gemma_inventory/raw/
+**/gemma_check/raw*/
+note10_hippocampal/knn_hippocampal_subsample/pipeline_celltype_subsample/
+fig2_glmm/glmm_refit/.work/
+
+# Sample-level tables (sample names, per-sample or per-donor values) and caches stay on the server; they go to the Zenodo data record only.
+*per_sample*
+*persample*
+*per_donor*
+*sample_f1.tsv
+*qc_all_samples.tsv
+*unassignable_samples.tsv
+*querycells*
+*cell_distances.tsv.gz
+*_per_query.tsv
+*f1_per_sample.tsv
+*ols_cache.json
+*splice_manifest.tsv

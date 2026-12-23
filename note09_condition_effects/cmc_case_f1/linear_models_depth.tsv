@@ -1,0 +1,73 @@
+method	outcome	samples	model	n	case_coef	ci_lo	ci_hi	p	depth_coef	depth_p	pct_neurons_coef	PMI_coef	PMI_p	r2
+scvi_rf	macro_f1	all_samples	unadjusted	100	-0.050153	-0.083896	-0.01641	0.0035781						0.085624
+scvi_rf	macro_f1	all_samples	depth	100	-0.043667	-0.074567	-0.012767	0.0056095	0.034631	7.8339e-05				0.21264
+scvi_rf	macro_f1	all_samples	neurons	100	-0.048529	-0.082291	-0.014767	0.0048438			-0.00047092			0.098785
+scvi_rf	macro_f1	all_samples	depth+neurons	100	-0.041675	-0.07261	-0.01074	0.0082792	0.035259	3.1262e-05	-0.00054362			0.23013
+scvi_rf	macro_f1	complete_cases	unadjusted	88	-0.060488	-0.097116	-0.02386	0.0012092						0.11775
+scvi_rf	macro_f1	complete_cases	depth	88	-0.05212	-0.085445	-0.018796	0.0021736	0.036029	5.6506e-05				0.25608
+scvi_rf	macro_f1	complete_cases	depth+PMI	88	-0.042731	-0.076644	-0.0088168	0.01353	0.034166	0.00010686		-0.00074778	0.21078	0.27675
+scvi_rf	macro_f1	complete_cases	neurons	88	-0.058844	-0.09556	-0.022129	0.0016824			-0.00040444			0.12645
+scvi_rf	macro_f1	complete_cases	depth+neurons	88	-0.050294	-0.08368	-0.016908	0.0031518	0.036231	3.4927e-05	-0.00043795			0.26627
+scvi_rf	macro_f1	complete_cases	depth+neurons+PMI	88	-0.041654	-0.075243	-0.008065	0.015075	0.034447	6.4527e-05	-0.00038436	-0.00070584	0.23786	0.28453
+scvi_rf	macro_f1	complete_cases	depth+donor	88	-0.036556	-0.069512	-0.0036004	0.029699	0.03477	5.7336e-05		-0.0011071	0.066933	0.39031
+scvi_rf	macro_f1	complete_cases	all_within_type_depth	88	-0.027906	-0.05967	0.0038587	0.085093	0.041966	5.5331e-07	-0.00086906	-0.0013248	0.042574	0.46011
+scvi_rf	accuracy	all_samples	unadjusted	100	-0.020586	-0.031614	-0.0095582	0.00025349						0.12902
+scvi_rf	accuracy	all_samples	depth	100	-0.018434	-0.028591	-0.0082779	0.00037451	0.01149	3.1687e-06				0.25405
+scvi_rf	accuracy	all_samples	neurons	100	-0.020073	-0.031182	-0.0089642	0.00039779			-0.00014883			0.14077
+scvi_rf	accuracy	all_samples	depth+neurons	100	-0.0178	-0.028094	-0.007507	0.00070053	0.01169	1.5478e-06	-0.00017293			0.26989
+scvi_rf	accuracy	complete_cases	unadjusted	88	-0.025475	-0.036832	-0.014117	1.1019e-05						0.20016
+scvi_rf	accuracy	complete_cases	depth	88	-0.022714	-0.033009	-0.012418	1.5313e-05	0.011889	4.5418e-07				0.34451
+scvi_rf	accuracy	complete_cases	depth+PMI	88	-0.020964	-0.031404	-0.010525	8.2854e-05	0.011542	6.5508e-06		-0.0001393	0.40827	0.35138
+scvi_rf	accuracy	complete_cases	neurons	88	-0.024838	-0.036169	-0.013507	1.7359e-05			-0.00015674			0.21267
+scvi_rf	accuracy	complete_cases	depth+neurons	88	-0.022014	-0.032325	-0.011703	2.8576e-05	0.011967	4.3746e-07	-0.00016781			0.35884
+scvi_rf	accuracy	complete_cases	depth+neurons+PMI	88	-0.02052	-0.030783	-0.010258	8.8904e-05	0.011658	5.3977e-06	-0.00015854	-0.000122	0.47747	0.36407
+scvi_rf	accuracy	complete_cases	depth+donor	88	-0.019875	-0.031222	-0.0085278	0.00059701	0.01201	1.784e-05		-0.00021883	0.19723	0.39794
+scvi_rf	accuracy	complete_cases	all_within_type_depth	88	-0.01484	-0.024591	-0.0050887	0.0028565	0.017503	3.2601e-10	-0.00031042	-0.00031642	0.049277	0.58868
+scvi_knn	macro_f1	all_samples	unadjusted	100	-0.068273	-0.1001	-0.036446	2.6186e-05						0.16206
+scvi_knn	macro_f1	all_samples	depth	100	-0.060229	-0.088212	-0.032245	2.461e-05	0.042952	8.6146e-08				0.36161
+scvi_knn	macro_f1	all_samples	neurons	100	-0.065899	-0.097302	-0.034496	3.9059e-05			-0.00068842			0.19078
+scvi_knn	macro_f1	all_samples	depth+neurons	100	-0.057375	-0.084786	-0.029963	4.0894e-05	0.043852	1.8069e-09	-0.00077884			0.39828
+scvi_knn	macro_f1	complete_cases	unadjusted	88	-0.076928	-0.11047	-0.043391	6.9324e-06						0.20313
+scvi_knn	macro_f1	complete_cases	depth	88	-0.066684	-0.095728	-0.037641	6.7912e-06	0.044107	5.7039e-08				0.42423
+scvi_knn	macro_f1	complete_cases	depth+PMI	88	-0.063778	-0.099029	-0.028526	0.0003911	0.043531	5.9911e-08		-0.00023148	0.68639	0.42634
+scvi_knn	macro_f1	complete_cases	neurons	88	-0.07449	-0.10767	-0.041305	1.0848e-05			-0.00060001			0.22353
+scvi_knn	macro_f1	complete_cases	depth+neurons	88	-0.06401	-0.092478	-0.035543	1.0475e-05	0.044403	3.64e-09	-0.00064107			0.44751
+scvi_knn	macro_f1	complete_cases	depth+neurons+PMI	88	-0.062017	-0.095984	-0.02805	0.00034555	0.043991	3.7636e-09	-0.0006287	-0.00016288	0.77656	0.44855
+scvi_knn	macro_f1	complete_cases	depth+donor	88	-0.063504	-0.098084	-0.028923	0.00031907	0.041979	2.3307e-06		-0.00032379	0.57606	0.45924
+scvi_knn	macro_f1	complete_cases	all_within_type_depth	88	-0.055853	-0.087525	-0.024181	0.00054749	0.047459	4.0051e-08	-0.00090774	-0.00056221	0.33915	0.5376
+scvi_knn	accuracy	all_samples	unadjusted	100	-0.027595	-0.042539	-0.012652	0.00029533						0.12728
+scvi_knn	accuracy	all_samples	depth	100	-0.023448	-0.035695	-0.011201	0.00017501	0.022145	9.71e-06				0.38228
+scvi_knn	accuracy	all_samples	neurons	100	-0.026222	-0.040552	-0.011893	0.00033502			-0.00039826			0.17349
+scvi_knn	accuracy	all_samples	depth+neurons	100	-0.021817	-0.033616	-0.010019	0.00028964	0.022659	7.5242e-07	-0.00044498			0.43983
+scvi_knn	accuracy	complete_cases	unadjusted	88	-0.032865	-0.048531	-0.017198	3.9291e-05						0.18082
+scvi_knn	accuracy	complete_cases	depth	88	-0.027742	-0.040035	-0.015448	9.7351e-06	0.022058	1.8114e-05				0.45054
+scvi_knn	accuracy	complete_cases	depth+PMI	88	-0.026598	-0.041079	-0.012118	0.00031804	0.021831	1.7344e-05		-9.1043e-05	0.7118	0.45213
+scvi_knn	accuracy	complete_cases	neurons	88	-0.0311	-0.045777	-0.016423	3.2811e-05			-0.00043418			0.23293
+scvi_knn	accuracy	complete_cases	depth+neurons	88	-0.025845	-0.037384	-0.014305	1.1351e-05	0.022268	1.8591e-06	-0.00045478			0.50769
+scvi_knn	accuracy	complete_cases	depth+neurons+PMI	88	-0.025334	-0.038376	-0.012292	0.00014056	0.022162	2.0883e-06	-0.0004516	-4.1764e-05	0.86376	0.50802
+scvi_knn	accuracy	complete_cases	depth+donor	88	-0.02702	-0.042067	-0.011974	0.00043206	0.022617	4.1567e-05		-0.00010414	0.66501	0.4876
+scvi_knn	accuracy	complete_cases	all_within_type_depth	88	-0.021415	-0.034359	-0.0084717	0.0011837	0.027255	9.0537e-08	-0.00055207	-0.00019118	0.39302	0.61347
+seurat	macro_f1	all_samples	unadjusted	100	-0.039688	-0.077089	-0.0022877	0.037539						0.044441
+seurat	macro_f1	all_samples	depth	100	-0.032062	-0.066382	0.0022581	0.067099	0.04072	4.4399e-05				0.18998
+seurat	macro_f1	all_samples	neurons	100	-0.036608	-0.073088	-0.00012841	0.049199			-0.0008933			0.08369
+seurat	macro_f1	all_samples	depth+neurons	100	-0.028472	-0.062214	0.0052695	0.098154	0.041851	3.2213e-06	-0.00097959			0.23707
+seurat	macro_f1	complete_cases	unadjusted	88	-0.045441	-0.084993	-0.0058888	0.024336						0.059099
+seurat	macro_f1	complete_cases	depth	88	-0.036341	-0.072544	-0.00013711	0.049139	0.039185	0.0001173				0.20461
+seurat	macro_f1	complete_cases	depth+PMI	88	-0.033997	-0.074879	0.0068846	0.10312	0.03872	0.00016967		-0.00018664	0.78	0.20575
+seurat	macro_f1	complete_cases	neurons	88	-0.041247	-0.07929	-0.0032041	0.033583			-0.001032			0.10943
+seurat	macro_f1	complete_cases	depth+neurons	88	-0.031883	-0.067128	0.0033618	0.076226	0.039678	1.1491e-05	-0.0010687			0.25855
+seurat	macro_f1	complete_cases	depth+neurons+PMI	88	-0.031019	-0.069464	0.0074263	0.11379	0.039499	1.8986e-05	-0.0010633	-7.061e-05	0.91292	0.25872
+seurat	macro_f1	complete_cases	depth+donor	88	-0.037501	-0.080299	0.0052974	0.085913	0.03771	0.00025955		-0.00038227	0.58977	0.28239
+seurat	macro_f1	complete_cases	all_within_type_depth	88	-0.026931	-0.068244	0.014382	0.20137	0.044656	1.7964e-05	-0.0013214	-0.0006264	0.39506	0.39169
+seurat	accuracy	all_samples	unadjusted	100	-0.021425	-0.034776	-0.0080745	0.0016588						0.098186
+seurat	accuracy	all_samples	depth	100	-0.01873	-0.030916	-0.0065449	0.0025895	0.014389	0.00019764				0.23596
+seurat	accuracy	all_samples	neurons	100	-0.020578	-0.033833	-0.007322	0.0023455			-0.00024576			0.12071
+seurat	accuracy	all_samples	depth+neurons	100	-0.017719	-0.029995	-0.0054421	0.0046722	0.014708	6.565e-05	-0.00027608			0.26431
+seurat	accuracy	complete_cases	unadjusted	88	-0.025065	-0.038856	-0.011273	0.00036791						0.14033
+seurat	accuracy	complete_cases	depth	88	-0.021849	-0.034194	-0.0095035	0.00052283	0.013849	0.00052807				0.28218
+seurat	accuracy	complete_cases	depth+PMI	88	-0.021234	-0.035806	-0.0066623	0.0042894	0.013727	0.00058615		-4.8928e-05	0.82397	0.28279
+seurat	accuracy	complete_cases	neurons	88	-0.023681	-0.036951	-0.010411	0.00046924			-0.00034057			0.18311
+seurat	accuracy	complete_cases	depth+neurons	88	-0.020374	-0.032469	-0.0082794	0.00096114	0.014012	0.00017263	-0.00035352			0.32825
+seurat	accuracy	complete_cases	depth+neurons+PMI	88	-0.020246	-0.033987	-0.0065054	0.0038785	0.013985	0.00020047	-0.00035273	-1.0439e-05	0.9607	0.32828
+seurat	accuracy	complete_cases	depth+donor	88	-0.021721	-0.037389	-0.0060517	0.0065887	0.014568	0.0002454		-8.4421e-05	0.69169	0.35665
+seurat	accuracy	complete_cases	all_within_type_depth	88	-0.015227	-0.02866	-0.001795	0.026291	0.020972	2.9887e-07	-0.00049328	-0.00019241	0.33233	0.57342

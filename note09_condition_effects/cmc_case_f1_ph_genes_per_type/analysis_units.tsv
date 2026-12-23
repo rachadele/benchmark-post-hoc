@@ -1,0 +1,28 @@
+cell_type	unit	level	unit_members	overlaps_standalone	n_control	n_case	reason	subclass	class	broad
+Astro	Astro	alone	Astro	False	41	34	meets threshold alone	Astrocyte	Astrocyte	glia
+L2.3_IT	L2.3_IT	alone	L2.3_IT	False	49	46	meets threshold alone	L2/3-6 IT	L2/3-6 IT	Glutamatergic
+L4_IT	L4_IT	alone	L4_IT	False	48	42	meets threshold alone	L2/3-6 IT	L2/3-6 IT	Glutamatergic
+L5.6_NP	L5.6_NP	alone	L5.6_NP	False	35	29	meets threshold alone	L5/6 NP	deep layer non-IT	Glutamatergic
+L5_IT	L5_IT	alone	L5_IT	False	49	44	meets threshold alone	L2/3-6 IT	L2/3-6 IT	Glutamatergic
+L6_CT	L6_CT	alone	L6_CT	False	38	28	meets threshold alone	L6 CT	deep layer non-IT	Glutamatergic
+L6_IT	L6_IT	alone	L6_IT	False	50	44	meets threshold alone	L2/3-6 IT	L2/3-6 IT	Glutamatergic
+L6_IT_Car3	L6_IT_Car3	alone	L6_IT_Car3	False	36	24	meets threshold alone	L2/3-6 IT	L2/3-6 IT	Glutamatergic
+L6b	L6b	alone	L6b	False	35	31	meets threshold alone	L6b	deep layer non-IT	Glutamatergic
+Lamp5	Lamp5	alone	Lamp5	False	41	34	meets threshold alone	LAMP5	LAMP5	GABAergic
+Lamp5_Lhx6	Lamp5_Lhx6	alone	Lamp5_Lhx6	False	33	29	meets threshold alone	LAMP5	LAMP5	GABAergic
+OPC	OPC	alone	OPC	False	32	31	meets threshold alone	OPC	OPC	glia
+Oligo	Oligo	alone	Oligo	False	45	36	meets threshold alone	Oligodendrocyte	Oligodendrocyte	glia
+Pvalb	Pvalb	alone	Pvalb	False	47	42	meets threshold alone	PVALB	PVALB	GABAergic
+Sncg	Sncg	alone	Sncg	False	28	24	meets threshold alone	SNCG	SNCG	GABAergic
+Sst	Sst	alone	Sst	False	36	31	meets threshold alone	SST	SST	GABAergic
+Vip	Vip	alone	Vip	False	44	37	meets threshold alone	VIP	VIP	GABAergic
+Chandelier	sparse GABAergic	broad class	Chandelier+Pax6+Sst_Chodl	False	30	25	pooled with sparse types of broad class GABAergic	Chandelier	Chandelier	GABAergic
+Pax6	sparse GABAergic	broad class	Chandelier+Pax6+Sst_Chodl	False	30	25	pooled with sparse types of broad class GABAergic	PAX6	PAX6	GABAergic
+Sst_Chodl	sparse GABAergic	broad class	Chandelier+Pax6+Sst_Chodl	False	30	25	pooled with sparse types of broad class GABAergic	SST	SST	GABAergic
+L5_ET	class deep layer non-IT	class (with standalone types)	L5.6_NP+L5_ET+L6_CT+L6b	True	48	40	no sparse peer pool met threshold; merged into full class deep layer non-IT	L5 ET	deep layer non-IT	Glutamatergic
+Endo	sparse non-neuron	family	Endo+Immune+Micro+PC+SMC+VLMC	False	29	21	pooled with sparse types of family non-neuron	Endothelial	Vascular	vascular/immune
+Immune	sparse non-neuron	family	Endo+Immune+Micro+PC+SMC+VLMC	False	29	21	pooled with sparse types of family non-neuron	Immune	Immune	vascular/immune
+Micro	sparse non-neuron	family	Endo+Immune+Micro+PC+SMC+VLMC	False	29	21	pooled with sparse types of family non-neuron	Microglia	Microglia	glia
+PC	sparse non-neuron	family	Endo+Immune+Micro+PC+SMC+VLMC	False	29	21	pooled with sparse types of family non-neuron	Pericyte	Vascular	vascular/immune
+SMC	sparse non-neuron	family	Endo+Immune+Micro+PC+SMC+VLMC	False	29	21	pooled with sparse types of family non-neuron	SMC	Vascular	vascular/immune
+VLMC	sparse non-neuron	family	Endo+Immune+Micro+PC+SMC+VLMC	False	29	21	pooled with sparse types of family non-neuron	VLMC	Vascular	vascular/immune

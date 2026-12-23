@@ -1,0 +1,272 @@
+short_name	status	n_cells	mask_true_frac	non_outlier_true_frac	non_outlier_in_mask_frac	counts_outlier_outside_mask_frac	umi_outlier_outside_mask_frac	genes_outlier_outside_mask_frac	mito_outlier_outside_mask_frac	predicted_doublet_outside_mask_frac	verdict
+GSE152715.1	ok	21487	0.0268	0.9732	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE152715.2	ok	18171	0.0354	0.9646	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+Batiuk-2022	no_mask										no_clc
+GSE180138.2	no_mask										no_clc
+GSE188545	no_mask										no_clc
+GSE200881	no_mask										no_clc
+GSE202210	no_mask										no_clc
+GSE224905.1	no_mask										no_clc
+GSE237254	no_mask										no_clc
+Malhotra-2025.1	no_mask										no_clc
+Malhotra-2025.2	no_mask										no_clc
+SEA-AD-DLPFC-2024	no_mask										no_clc
+SEA-AD-MTG-2024	no_mask										no_clc
+GSE127449.2	no_mask										no_clc
+GSE140231.1	no_mask										no_clc
+GSE141552	no_mask										no_clc
+GSE153807	no_mask										no_clc
+GSE159947	no_mask										no_clc
+GSE161224	no_mask										no_clc
+GSE163122.1	no_mask										no_clc
+GSE163122.3	no_mask										no_clc
+GSE163122.5	no_mask										no_clc
+GSE163323.3	no_mask										no_clc
+GSE167490	no_mask										no_clc
+GSE167492	no_mask										no_clc
+GSE175814	no_mask										no_clc
+GSE175958.1	no_mask										no_clc
+GSE175958.2	no_mask										no_clc
+GSE178257	no_mask										no_clc
+GSE198640	no_mask										no_clc
+GSE198835.1	no_mask										no_clc
+GSE201048	no_mask										no_clc
+GSE212068	no_mask										no_clc
+GSE213364	no_mask										no_clc
+GSE222007.1	no_mask										no_clc
+GSE222007.2	no_mask										no_clc
+GSE224686.1	no_mask										no_clc
+GSE224686.2	no_mask										no_clc
+GSE224759	no_mask										no_clc
+GSE226072	no_mask										no_clc
+GSE229372	no_mask										no_clc
+GSE233639	ok	55902	0.0255	0.9745	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE235193	no_mask										no_clc
+GSE235914	no_mask										no_clc
+GSE238206	no_mask										no_clc
+GSE242198.1	no_mask										no_clc
+GSE242198.2	no_mask										no_clc
+GSE242198.3	no_mask										no_clc
+GSE245339	no_mask										no_clc
+GSE247070.1	no_mask										no_clc
+GSE247070.2	no_mask										no_clc
+GSE247102	no_mask										no_clc
+GSE247416	no_mask										no_clc
+GSE247963	no_mask										no_clc
+GSE249644	no_mask										no_clc
+GSE250378.1	no_mask										no_clc
+GSE250378.2	no_mask										no_clc
+GSE253640.1	no_mask										no_clc
+GSE254999	no_mask										no_clc
+GSE255369.1	no_mask										no_clc
+GSE255369.3	no_mask										no_clc
+GSE261494	no_mask										no_clc
+GSE262778	no_mask										no_clc
+GSE263392.1	no_mask										no_clc
+GSE264452	no_mask										no_clc
+GSE267301	no_mask										no_clc
+GSE269544	no_mask										no_clc
+GSE269748.4	ok	141295	0.0173	0.9827	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE270158	no_mask										no_clc
+GSE271156	no_mask										no_clc
+GSE272062	no_mask										no_clc
+GSE272760.1	no_mask										no_clc
+GSE272760.2	no_mask										no_clc
+GSE273765	no_mask										no_clc
+GSE274829.2	no_mask										no_clc
+GSE278619	no_mask										no_clc
+GSE279548	no_mask										no_clc
+GSE280296	no_mask										no_clc
+GSE280368.2	no_mask										no_clc
+GSE280569	no_mask										no_clc
+GSE282329	no_mask										no_clc
+GSE286094	no_mask										no_clc
+GSE290150	no_mask										no_clc
+GSE295078	no_mask										no_clc
+GSE296027	no_mask										no_clc
+GSE296073.3	no_mask										no_clc
+GSE297666	no_mask										no_clc
+CMC	ok	456460	0.0127	0.9873	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+MultiomeBrain	ok	134645	0.0209	0.9791	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+PTSDBrainomics	ok	198572	0.0075	0.9925	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+SZBDMulti-Seq	ok	603209	0.0177	0.9823	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+UCLA-ASD	ok	438756	0.0093	0.9907	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+Velmeshev-2019.1	ok	22196	0.0014	0.9986	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+Velmeshev-2019.2	ok	41439	0.0034	0.9966	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+DevBrain	ok	102936	0.0182	0.9818	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE124952	ok	41615	0.0525	0.9475	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE133283	ok	55725	0.0488	0.9512	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE143758.1	ok	93460	0.054	0.946	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE143758.3	ok	148234	0.0109	0.9891	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE151723	ok	11626	0.0637	0.9363	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE152872	ok	43243	0.0762	0.9238	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE153824	ok	4005	0.0722	0.9278	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE154208	ok	48459	0.0701	0.9299	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE156183	ok	105964	0.0575	0.9425	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE157985	ok	33314	0.0359	0.9641	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE158962.2	ok	82987	0.0662	0.9338	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE160523	ok	17237	0.015	0.985	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE160763	ok	40666	0.0412	0.9588	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE161227	ok	202967	0.0552	0.9448	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE161230	ok	107649	0.0595	0.9405	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE165457	ok	63445	0.0533	0.9467	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE169510	ok	7772	0.0135	0.9865	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE171393	ok	29681	0.0473	0.9527	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE173242	ok	74529	0.0487	0.9513	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE180672	ok	205286	0.0018	0.9982	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE181021.2	ok	21749	0.0653	0.9347	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE181786	ok	97591	0.1314	0.8686	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE182765	ok	87297	0.0561	0.9439	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE183757	ok	91835	0.0761	0.9239	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE185063	ok	163652	0.0247	0.9753	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE185454	ok	30323	0.0547	0.9453	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE190012	ok	67063	0.0838	0.9162	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE191016	ok	35075	0.0608	0.9392	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE197341	ok	93365	0.0336	0.9664	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE198014	ok	114118	0.0655	0.9345	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE198027.3	ok	94644	0.0883	0.9117	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE198835.2	ok	262975	0.0297	0.9703	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE199027	ok	970122	0.9507	0.0493	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE200275	ok	115773	0.0896	0.9104	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE202704.1	ok	67698	0.0186	0.9814	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE202704.2	ok	72226	0.0309	0.9691	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE204770.1	ok	66708	0.0531	0.9469	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE204770.2	ok	148576	0.0581	0.9419	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE206204	ok	22551	0.0411	0.9589	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE210258.1	ok	23722	0.0997	0.9003	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE210258.2	ok	34800	0.1303	0.8697	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE210258.3	ok	101602	0.1033	0.8967	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE211088.2	ok	243382	0.0138	0.9862	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE211340	ok	79193	0.0481	0.9519	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE212351	ok	56896	0.0168	0.9832	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE212576.1	ok	36655	0.0047	0.9953	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE214244.1	ok	58050	0.0006	0.9994	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE214273	ok	6464	0.0701	0.9299	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE215440.1	ok	31785	0.0861	0.9139	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE215440.2	ok	31691	0.067	0.933	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE216146	ok	19834	0.0517	0.9483	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE216766	ok	35694	0.0504	0.9496	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE217464	ok	13705	0.0138	0.9862	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE217854	ok	177818	0.0431	0.9569	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE218309	ok	72519	0.0144	0.9856	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE218572.1	ok	143341	0.0372	0.9628	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE218572.2	ok	159543	0.0297	0.9703	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE218572.5	ok	126614	0.0365	0.9635	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE220548	ok	101794	0.0128	0.9872	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE221215	ok	98439	0.0009	0.9991	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE221702	ok	225449	0.0233	0.9767	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE221712	ok	433416	0.0111	0.9889	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE221856.1	ok	44492	0.0428	0.9572	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE221856.3	ok	93070	0.0214	0.9786	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE221959	ok	237270	0.0217	0.9783	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE222185	ok	48420	0.0539	0.9461	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE222430	ok	49592	0.0304	0.9696	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE223423	ok	75418	0.0289	0.9711	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE225554	ok	46437	0.0397	0.9603	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE226207	ok	46013	0.1212	0.8788	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE226822	ok	64705	0.0323	0.9677	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE227313	ok	433504	0.0641	0.9359	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE227515	ok	94547	0.0438	0.9562	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE229259	ok	35035	0.003	0.997	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE229373	ok	12116	0.22	0.78	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE230077	ok	20359	0.0889	0.9111	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE230451	ok	67291	0.0872	0.9128	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE230942	ok	29451	0.0422	0.9578	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE232429	ok	20740	0.0449	0.9551	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE234278	ok	18763	0.0096	0.9904	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE234419	ok	9748	0.0144	0.9856	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE234421	ok	21585	0.0138	0.9862	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE235490	ok	140678	0.0116	0.9884	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE237816.2	ok	41129	0.0064	0.9936	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE240687	ok	47558	0.036	0.964	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE240975	ok	50439	0.0648	0.9352	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE241349	ok	63051	0.0403	0.9597	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE241553	ok	158218	0.0505	0.9495	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE242153	ok	170326	0.0415	0.9585	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE242180	ok	102862	0.0142	0.9858	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE243018	ok	35284	0.0721	0.9279	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE245201	ok	159851	0.0236	0.9764	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE246090	ok	91869	0.0755	0.9245	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE249268	ok	38807	0.0733	0.9267	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE249504	ok	55119	0.0832	0.9168	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE252939	ok	66996	0.0806	0.9194	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE254104	ok	214966	0.0573	0.9427	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE255369.2	ok	54608	0.049	0.951	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE260687	ok	23483	0.0064	0.9936	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE261148	ok	44951	0.0221	0.9779	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE261596	ok	185643	0.0683	0.9317	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE262426	ok	167737	0.0007	0.9993	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE263191	ok	22197	0.0054	0.9946	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE263392.2	ok	31561	0.0159	0.9841	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE266033.1	ok	26786	0.0314	0.9686	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE266033.2	ok	28333	0.061	0.939	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE267545.1	ok	27200	0.0856	0.9144	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE267764	ok	44970	0.0494	0.9506	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE267933	ok	20684	0.1787	0.8213	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE268144	ok	17695	0.0422	0.9578	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE268343	ok	57004	0.0599	0.9401	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE268642	ok	77823	0.0585	0.9415	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE269499.2	ok	111679	0.042	0.958	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE269748.1	ok	140330	0.0494	0.9506	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE269748.2	ok	61227	0.0402	0.9598	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE269748.3	ok	88346	0.07	0.93	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE270139	ok	22691	0.0162	0.9838	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE270386	ok	37681	0.0648	0.9352	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE270798	ok	55133	0.0402	0.9598	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE271421	ok	422384	0.0457	0.9543	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE272098.2	ok	189032	0.0651	0.9349	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE272344	ok	95211	0.0444	0.9556	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE272808	ok	51496	0.0433	0.9567	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE272813	ok	81410	0.0689	0.9311	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE274763	ok	148284	0.0603	0.9397	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE275205	ok	19809	0.079	0.921	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE276652	ok	66155	0.0054	0.9946	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE277155	ok	36078	0.0562	0.9438	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE278199	ok	83627	0.185	0.815	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE279550	ok	164943	0.0799	0.9201	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE280524	ok	36388	0.0174	0.9826	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE282308	ok	80692	0.023	0.977	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE283187	ok	136130	0.0197	0.9803	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE283595	ok	203119	0.0076	0.9924	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE284463	ok	39617	0.0091	0.9909	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE284797	ok	94525	0.0502	0.9498	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE285713	ok	249318	0.0945	0.9055	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE285822	ok	64115	0.0226	0.9774	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE287769	ok	108266	0.0713	0.9287	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE288733	ok	35030	0.0605	0.9395	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE289589	ok	48274	0.0473	0.9527	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE291600	ok	158291	0.095	0.905	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE291781	ok	26067	0.0185	0.9815	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE291902	ok	56567	0.0962	0.9038	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE291951	ok	107746	0.0068	0.9932	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE292137.1	ok	80931	0.0605	0.9395	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE292904	ok	18950	0.1475	0.8525	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE293769	ok	55640	0.0265	0.9735	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE295077	ok	137047	0.0268	0.9732	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE295459	ok	109554	0.0171	0.9829	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE295514	ok	122761	0.0947	0.9053	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE297542	ok	42924	0.0307	0.9693	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE297721	ok	303627	0.0542	0.9458	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE299894	ok	36423	0.0666	0.9334	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE300079	ok	187862	0.0459	0.9541	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE300690	ok	47385	0.0214	0.9786	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE301920	ok	21831	0.0047	0.9953	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE302153.1	ok	127453	0.0373	0.9627	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE302153.2	ok	131720	0.0248	0.9752	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE303092.1	ok	29964	0.0171	0.9829	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE303092.2	ok	14863	0.0359	0.9641	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE304073	ok	115744	0.0452	0.9548	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE304383.1	ok	156294	0.0372	0.9628	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE304383.2	ok	93048	0.1257	0.8743	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE304696	ok	40236	0.0503	0.9497	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE306263	ok	179893	0.3038	0.6962	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE306925.1	ok	48388	0.1347	0.8653	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE306925.2	ok	68230	0.0516	0.9484	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE308428	ok	30110	0.0801	0.9199	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE308748	ok	65557	0.0562	0.9438	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE312503.1	ok	65290	0.0869	0.9131	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE312503.2	ok	46226	0.0791	0.9209	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE314609	ok	249064	0.1073	0.8927	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE315736	ok	38726	0.0592	0.9408	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE316011	ok	62281	0.0559	0.9441	0.0	0.0	0.0	0.0	0.0	0.0	consistent
+GSE325586	ok	26798	0.1574	0.8426	0.0	0.0	0.0	0.0	0.0	0.0	consistent

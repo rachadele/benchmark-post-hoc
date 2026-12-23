@@ -1,0 +1,47 @@
+key	label	ref_support
+subclass	Astrocyte	50
+subclass	CA1-ProS	50
+subclass	VIP	50
+subclass	SUB-ProS	50
+subclass	SST	50
+subclass	SNCG	50
+subclass	PVALB	50
+subclass	Oligodendrocyte	50
+subclass	NP	50
+subclass	Microglia	50
+subclass	LAMP5	50
+subclass	L6b	50
+subclass	L5 ET	50
+subclass	L2/3-6 IT	50
+subclass	Endothelial	50
+subclass	DG	50
+subclass	Cajal-Retzius cell	50
+subclass	CT	50
+subclass	CA3	50
+subclass	CA2-IG-FC	50
+subclass	SMC	47
+subclass	VLMC	44
+subclass	L4 RSP-ACA	21
+class	Hippocampal neuron	250
+class	deep layer non-IT	200
+class	Vascular	141
+class	L2/3-6 IT	71
+class	Astrocyte	50
+class	Cajal-Retzius cell	50
+class	LAMP5	50
+class	Microglia	50
+class	Oligodendrocyte	50
+class	PVALB	50
+class	SNCG	50
+class	SST	50
+class	VIP	50
+family	Cortical glutamatergic	271
+family	GABAergic	250
+family	Hippocampal glutamatergic	250
+family	Vascular	141
+family	Astrocyte	50
+family	CNS macrophage	50
+family	Cajal-Retzius cell	50
+family	Oligodendrocyte	50
+global	Neuron	821
+global	Non-neuron	291

@@ -1,0 +1,322 @@
+{
+ "generated": "2026-12-19T14:02:04",
+ "data_version": "mus_musculus_region_split_refs_20studies_cap100_2026-12-18",
+ "baseline": "mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17",
+ "census_version": "2024-07-01",
+ "code": {
+  "annotation_benchmark": "4918778acac04f7beb0d9aada70c88f11d98f03c",
+  "evaluation_summary_nf": "6355fa966d737d21a7732529959f7f88f4c4b27b"
+ },
+ "results_dir": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18",
+ "evalsum_dir": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18",
+ "reference_cache": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_region_split_2026-12-18",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "724e3e8f9d243571d0e5ed37f472f61f2584130b7813428a3ac8eec1836dbd51",
+   "bytes": 9447473,
+   "mtime": "2026-12-18T03:54:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "ec3e7e53e7bf17d4da6144ff68b24a47448e4731ddb946741620f34f88e2b14f",
+   "bytes": 24667081,
+   "mtime": "2026-12-18T03:54:26"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "e1b9a41c9cb310355f50d9a5d9b516a560ead40f667647fe73370a1bc76c3b71",
+   "bytes": 23115861,
+   "mtime": "2026-12-18T19:22:28"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "577e474fbc28e4b11d2211df55e6149e0c362447e6404e3d87fac8482a9aa465",
+   "bytes": 60080371,
+   "mtime": "2026-12-18T19:22:28"
+  },
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark-mouse-extra-studies/meta/census_map_mouse_author.tsv": {
+   "sha256": "cf9d7ebffe3c85f50f8c8b5657ab060db98c2d1ca0e081c33bd76e5bf457ee61",
+   "bytes": 3093,
+   "mtime": "2026-12-18T10:49:49"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/predict/ref_50/params.yaml": {
+   "sha256": "21cf35cdb8b6eb6033ef8ddc380625b262287a50e65f5f3b62bcecff5eea0db2",
+   "bytes": 1650,
+   "mtime": "2026-12-18T11:03:02"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_50/score_params.yaml": {
+   "sha256": "e90351dc6d95eabc9a78a17d20bc8f31bd3afa5e7d2a591762bd2132d75ce131",
+   "bytes": 769,
+   "mtime": "2026-12-18T14:10:16"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_50/score_trace.txt": {
+   "sha256": "8752778aea28cbf71870846cf25a367a71eca7d971952bca3f247a3a6620a3de",
+   "bytes": 831277,
+   "mtime": "2026-12-18T16:51:09"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/predict/ref_100/params.yaml": {
+   "sha256": "1569c48f8d0990fdb99461e3f7e5e6901aa9c223c65a3c0c21d8c6dbeace1687",
+   "bytes": 1738,
+   "mtime": "2026-12-18T10:53:00"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_100/score_params.yaml": {
+   "sha256": "9d1b000911d35594d3c860083fb09525583b2a946cc380c868947ee520456b7c",
+   "bytes": 771,
+   "mtime": "2026-12-18T14:09:43"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_100/score_trace.txt": {
+   "sha256": "205b93fe559399c3428e43af452a084bb5b0705f12e963bb3a50a4a5094e64ad",
+   "bytes": 831291,
+   "mtime": "2026-12-18T16:51:10"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/predict/ref_500/params.yaml": {
+   "sha256": "f7894ff8d6fa1f2a6f67b919798e80d0ea7b44bcab5efe50f184592122e17bdb",
+   "bytes": 1652,
+   "mtime": "2026-12-18T11:13:10"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_500/score_params.yaml": {
+   "sha256": "f7c60cfb9fad0769e1b2d74e8ea416f44c526c3d5dba1fe073d6925553c2419e",
+   "bytes": 771,
+   "mtime": "2026-12-18T14:09:43"
+  },
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_500/score_trace.txt": {
+   "sha256": "6f08ed4b2a02c95af43d66a257fc3690d1310e9e0f97b8789362ddf531e2f34d",
+   "bytes": 831251,
+   "mtime": "2026-12-18T16:51:10"
+  }
+ },
+ "outputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/README.md": {
+   "sha256": "ee508b33eb193f702fffbaabc29ab25b3b50ae75410778d49975566c2dbf4b93",
+   "bytes": 1241,
+   "mtime": "2026-12-19T13:52:57"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/REPORT.md": {
+   "sha256": "3b846d66b57f1c8b3723b729e2e2ffca2511b6858eace145763d4ebc7520e8c4",
+   "bytes": 7702,
+   "mtime": "2026-12-19T14:01:57"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/compare_f1.py": {
+   "sha256": "1d6b9d87917227463d365828b8a232489247053092d51cadc3ad735991240e51",
+   "bytes": 4707,
+   "mtime": "2026-12-18T13:02:01"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/eval_summary_figures/config_ranking_subclass_cutoff0_size100.png": {
+   "sha256": "f9a651d6ef93ee7ee64d3c8c6a5aedbe05baa37f1ec9b00533a7cbe7abb8ed3b",
+   "bytes": 783188,
+   "mtime": "2026-12-18T19:26:18"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/eval_summary_figures/config_ranking_subclass_cutoff0_size100.tsv": {
+   "sha256": "124a9714f5079fc3ac1f3c66199cac87f1cf0d6691e59a2789de9006a2d384f8",
+   "bytes": 5412,
+   "mtime": "2026-12-18T19:26:18"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels.py": {
+   "sha256": "4104f901990bd74e30a10924ec91f379640bd631d51cd67406c9be6efe8c383f",
+   "bytes": 4806,
+   "mtime": "2026-12-19T13:46:22"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels_by_size.py": {
+   "sha256": "06ba4456c00bc637057cc447d45d423dd5faba4569009ea4dd99a7c0a0ecbb23",
+   "bytes": 4525,
+   "mtime": "2026-12-19T13:51:24"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels_by_size_per_study.tsv": {
+   "sha256": "1ae6ab0547969e6ffddb9a670d6f474eeeeba1ae973ac81cb34e008b327eb71c",
+   "bytes": 20123,
+   "mtime": "2026-12-19T13:51:53"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels_by_size_summary.tsv": {
+   "sha256": "e25a920d202ebfc5517b8e28217d25767e27254ca13b7c8507d87f19465390d5",
+   "bytes": 4893,
+   "mtime": "2026-12-19T13:51:53"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels_per_sample.tsv": {
+   "sha256": "1ecb258427650d646793287b5c80a879459bf056c0c36a8245766f8c7d7586c0",
+   "bytes": 63531,
+   "mtime": "2026-12-18T19:25:27"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels_per_study.tsv": {
+   "sha256": "9091dd473648cd808841d7b810433dcd2a8013a64b7baac3a4fd5bb442c4821c",
+   "bytes": 7829,
+   "mtime": "2026-12-18T19:25:27"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_common_labels_summary.tsv": {
+   "sha256": "89def6286169899e05114258c277826cfd07be8e15fdbd35bbb1cec4363b2ff7",
+   "bytes": 2191,
+   "mtime": "2026-12-18T19:25:27"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_per_sample.tsv": {
+   "sha256": "3f800d9a9f224de7716cd615457e3e8557e53b861a4437c237edd97bffe45316",
+   "bytes": 310081,
+   "mtime": "2026-12-18T19:23:59"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_per_study.tsv": {
+   "sha256": "123d21b75c774031498c0686676b2cfb6bbe5d10650051556a158a6fb3011d0c",
+   "bytes": 29804,
+   "mtime": "2026-12-18T19:23:59"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_samples_without_region_reference.tsv": {
+   "sha256": "22f1d23f2cc60bb4b529f44963999cf14034f66b9d4584172aa9d7aa08637fab",
+   "bytes": 248,
+   "mtime": "2026-12-18T19:23:59"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/f1_summary.tsv": {
+   "sha256": "52f0b2563230062ab09ecd996789383f9adbfebe896f226ca97eb886115f439a",
+   "bytes": 5894,
+   "mtime": "2026-12-18T19:23:59"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/hippocampal_confusion.log": {
+   "sha256": "926a9eb4a060cd7e21a119ad1e50674d5de75dd064b488dc45373d38930e59e9",
+   "bytes": 8793,
+   "mtime": "2026-12-18T17:23:35"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/hippocampal_confusion.py": {
+   "sha256": "e9f9edeebda27545afa9331bc63fa28651c9103adbdbed10aed04803201d98f2",
+   "bytes": 5347,
+   "mtime": "2026-12-19T13:46:17"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/hippocampal_confusion_missing_files.tsv": {
+   "sha256": "a000f5efa71a16d5014f1364575db233dbb22d89f43e974d6f6d1bce32fad6f7",
+   "bytes": 13,
+   "mtime": "2026-12-18T17:23:35"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/hippocampal_confusion_per_sample.tsv.gz": {
+   "sha256": "4f6e177e4bac072744049e97de118d8eabdde9830abb25d31961e7a4361e4706",
+   "bytes": 54313,
+   "mtime": "2026-12-19T13:46:22"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/hippocampal_confusion_per_study.tsv": {
+   "sha256": "3bf28e4820e543389691dbeee2b03a6553b5ac770fc68ac384a19bdb3a39b185",
+   "bytes": 45263,
+   "mtime": "2026-12-19T13:46:22"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/hippocampal_confusion_summary.tsv": {
+   "sha256": "7a8e19ca516b260756b17e8c1ab2a909ba6c61b02a4b256ecfa29f139b1815f5",
+   "bytes": 4000,
+   "mtime": "2026-12-18T17:23:35"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/labels_not_scored_by_region_reference.tsv": {
+   "sha256": "0d5cd193f70c368bec77a5a682cd6ba6e2508ed4d15cd2fba53911b8a00f0850",
+   "bytes": 935,
+   "mtime": "2026-12-18T19:25:27"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/make_manifest.py": {
+   "sha256": "64ca71f300efa53a37a2e5cbea45a7ad01a38bdb13731ee29cde447520e41d93",
+   "bytes": 2421,
+   "mtime": "2026-12-19T13:52:57"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/note10_draft.md": {
+   "sha256": "6c17d4cdcdf73ea20405c57fec7df1193a35c731ae78367d90c92727a20469ed",
+   "bytes": 3555,
+   "mtime": "2026-12-18T19:35:34"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/reference_cell_totals.tsv": {
+   "sha256": "8925fab5eca34a596100f64c4a3eda4dc90672c53f482ab4acbb547142210d52",
+   "bytes": 799,
+   "mtime": "2026-12-19T13:51:53"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/subclass_confusion_per_study_size500_cutoff0.tsv.gz": {
+   "sha256": "74652e1a45142d9937e513e41c19797ef97d6b8720aa6a5490f9b59d4f704d16",
+   "bytes": 59586,
+   "mtime": "2026-12-19T13:46:23"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/README.md": {
+   "sha256": "8a2c4d533456800a4b48b561b71f2312f9d1aba8668394bd8ac4e7ba51d3d6d3",
+   "bytes": 3253,
+   "mtime": "2026-12-19T13:46:22"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/assign_regions.py": {
+   "sha256": "82a9dfb8422325af0dfc12a96d7b89e0d502f06bd45b97edfca60b528d59b702",
+   "bytes": 2769,
+   "mtime": "2026-12-18T12:22:38"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/confusion_labels_not_in_census_map.tsv": {
+   "sha256": "e0f4b18e416fcb4f1229bcdfd77e2ab1e2bf727ded0339cadfb2dcd825a1e464",
+   "bytes": 24,
+   "mtime": "2026-12-18T17:23:35"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/layout_diff_vs_baseline.tsv": {
+   "sha256": "dc964ba56dfba48d557baad64922cc094a3af4df750cdd7180e60d54022545f9",
+   "bytes": 11333,
+   "mtime": "2026-12-18T16:52:10"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/missing_outputs.tsv": {
+   "sha256": "40c539171df4076f9f1e2984420b2cd30398648919c30662979987e45f5d5994",
+   "bytes": 47,
+   "mtime": "2026-12-18T15:23:42"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/presence_predict_score.tsv": {
+   "sha256": "5571c5fde3695300f6a9231cbbdec7e96a835f94a5922462f87ee4b113adaccd",
+   "bytes": 8288,
+   "mtime": "2026-12-18T15:23:42"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/query_cells_vs_previous.tsv": {
+   "sha256": "f59d2fb68728a4009477c08b9b68811ebe037ae9c43d6fbac6ff5b1ac6c8401b",
+   "bytes": 156824,
+   "mtime": "2026-12-18T15:23:42"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/reference_absent_or_tiny_types.tsv": {
+   "sha256": "ae803de62899f590c972b32d4801ce1facf39ddb5d4fb860c4b3609452c2977c",
+   "bytes": 6000,
+   "mtime": "2026-12-18T12:42:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/reference_draw_overlap_vs_previous.tsv": {
+   "sha256": "a3d7945a9e5406cbb9bbb272794b02c9e76124624b86a4c0cb91a0679273774b",
+   "bytes": 25101,
+   "mtime": "2026-12-18T12:42:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/reference_label_source.tsv": {
+   "sha256": "ff3d614a98974cc82b4863b661805dd023acbf38ec823532e13ff4c3ef01019b",
+   "bytes": 10921,
+   "mtime": "2026-12-18T12:42:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/reference_subclass_counts.tsv": {
+   "sha256": "53e302bc5447a86910c5519483875c7ed79af0caccd8c943799e4bd7f7b2b395",
+   "bytes": 5665,
+   "mtime": "2026-12-18T12:42:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/reference_unmapped_author_labels.tsv": {
+   "sha256": "db367dff4127d3e385886594cb329cc0f829ddcf00b8588cb730157096fd6c6c",
+   "bytes": 240,
+   "mtime": "2026-12-18T12:42:05"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/region_overrides.tsv": {
+   "sha256": "de252eaf88fad42beab60d57c3516c001f2453d4b8c352cdf47363d1b00551c5",
+   "bytes": 925,
+   "mtime": "2026-12-18T12:22:38"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/sample_region_assignment.tsv": {
+   "sha256": "4a759e1c38feea37920e9940f0b7ff266f54f4845b66a7863ffa65bc2f3c661f",
+   "bytes": 26791,
+   "mtime": "2026-12-18T12:22:39"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/sample_region_by_study.tsv": {
+   "sha256": "ad6694decc367aa9a1281b71353f41a06e9d9b356e4d1e4754c0c14c46209e61",
+   "bytes": 391,
+   "mtime": "2026-12-18T12:22:39"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/unassignable_samples.tsv": {
+   "sha256": "21e1b6a09207e5b313be26e511e1daef462cf2f3ce1fe4dc3b009e0defcf0dc1",
+   "bytes": 770,
+   "mtime": "2026-12-18T12:22:39"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/validate_refs.log": {
+   "sha256": "bf40743b08addfb146dcb158954ebcfc6ac31f93cc9564a201eac9ee79c2cb64",
+   "bytes": 23122,
+   "mtime": "2026-12-18T12:42:05"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/validate_refs.py": {
+   "sha256": "dc1644fdd3e50e283d292a6bdea3ef5b6ee8704dcbcc5d76f3d24502cf939c42",
+   "bytes": 4876,
+   "mtime": "2026-12-18T11:34:11"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/validate_run.py": {
+   "sha256": "018a6b418f54ee1e6adde38d04f9aa49b6d6c623a81a5ecc80f34a901671f145",
+   "bytes": 5848,
+   "mtime": "2026-12-18T16:52:08"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/validate_run_predict.log": {
+   "sha256": "add79003f744cd67d9913217940ccac2a13a59a685f6be3acb618594b6166ac6",
+   "bytes": 3071,
+   "mtime": "2026-12-18T15:23:42"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "absent_type_assignments": {
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/absent_type_assignments.py",
+  "script_sha256": "78c1d9337d3604b228f4f64b0c896327503dae3dcd9769167f5cea7f185059e3",
+  "command": "absent_type_assignments.py --ref_size 500 --out_dir /space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ref500 --threads 16",
+  "timestamp": "2026-11-19T10:52:41-07:00",
+  "data_version": "census 2024-07-01; per-cell predictions ref_500 cutoff_0 from knn-and-ma-et-al (human) and census-map-fixes (mouse); final studies of the evaluation_summary runs",
+  "inputs": {
+   "/cosmos/data/nextflow-eval-pipeline/results/census-map-fixes/2024-07-01/mus_musculus/100/dataset_id/SCT/gap_false/ref_500/cutoff_0 (585 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
+    "sha256": "e359e9a66fb73312a5b3860b998c4382e84736579f821bcda4d7effa479847df"
+   },
+   "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0 (27330 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
+    "sha256": "7c7d2228c10fef3d80623331793a84ed830b2047446f1e4fb934acb58cc45ebf"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+    "sha256": "d5064453b25a18d1cfa2b9442d848989996b14eabfbe3f044b1d9a2d5d1d997a"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+    "sha256": "2a0a43da50bc9371904a871b9d1dacb2aafd1ec438bc582bf7a64d584044dd0f"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+    "sha256": "8571eb13886b00cfb483aac45bd131b0907cbeb17dbe85b4945ef0b0eddb73a6"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_census_map_fixes/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+    "sha256": "a2d8b5116d4aeb8c8830fc3b5ee6b8f6986b472642dbb5e817806f3b916f4259"
+   }
+  }
+ }
+}

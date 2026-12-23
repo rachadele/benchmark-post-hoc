@@ -1,0 +1,7 @@
+variable	n	n_control	n_case
+pH, plausible only	89	48	41
+pH, all values	91	49	42
+PMI	94	48	46
+pH + PMI, plausible pH	88	47	41
+pH + PMI, all pH	88	47	41
+pH outside 5-8 (excluded)	2	1	1

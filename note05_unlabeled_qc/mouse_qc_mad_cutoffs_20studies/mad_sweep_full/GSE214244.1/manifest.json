@@ -1,0 +1,68 @@
+{
+ "timestamp": "2026-12-22T11:00:42",
+ "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
+ "nmads": "full grid, 335 values: -inf, -1.65 to 10 step 0.05, 100 log-spaced 10 to 52.9, +inf",
+ "defaults": {
+  "umi": 5,
+  "genes": 5,
+  "mito": 20,
+  "resid": 5
+ },
+ "fpr_ref": 0.27,
+ "skipped_samples": [
+  "GSE214244.1/1161367: empty matrix"
+ ],
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/assets/mito_genes_mm.tsv": "927aa13b717fb2dfe355ca9ab595c5aaa74dda4ee2bfc1a854bc7a03b92e276b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE214244.1.celltypes.tsv": "631eebe75b97e6f13b2ab4a3f92a8a3649ac6472cbff26cdaa039dd54746caf7",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE214244.1_cell_flags.tsv.gz": "55881a025bdf6787b8b2e1a0e0498f44191a37e57491b3a95fc4490f450caa6f",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/matrix.mtx.gz": "7a76d401413b040b3cc57962498df49381f699f44d6d6a85d79c71eab4e61749",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/barcodes.tsv.gz": "3128e332aa4d419a3395dd4e474c741a17b1b2efe7b9c834525ec822d5d6b425",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161364_EC.APP.1/features.tsv.gz": "aa69d758836d22b842259ee1fd9d57d249c57b321e69834ef2b02ca083b8acd6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161365_EC.WT.1/matrix.mtx.gz": "7e9df59f2a7853fe1b4a5baf9a71f92d9c1583b235bd9258b5fb54cf5e767a60",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161365_EC.WT.1/barcodes.tsv.gz": "958942c664d4ea41013cab8a99edbf639247c7968421b48845173d9e2ff4c0b2",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161365_EC.WT.1/features.tsv.gz": "aa69d758836d22b842259ee1fd9d57d249c57b321e69834ef2b02ca083b8acd6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/matrix.mtx.gz": "7453121284088febe65a8eec842e414bbc3d90f5e40561825a146f0283e85212",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/barcodes.tsv.gz": "9b0c147012f1e11ce148221c4c665f331d8f9b0e00ee20c2f1b48272e87c411e",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE214244.1/1161366_EC.WT.2/features.tsv.gz": "aa69d758836d22b842259ee1fd9d57d249c57b321e69834ef2b02ca083b8acd6"
+ },
+ "mito_genes_present_by_study": {
+  "GSE214244.1": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ]
+ },
+ "samples_without_mito_genes": [],
+ "pipeline_mask_unmatched_cells": 0,
+ "resid_validation": {
+  "cells_compared": 45247,
+  "agree": 45247,
+  "disagree": 0,
+  "flagged_recomputed": 36,
+  "flagged_saved": 36
+ },
+ "largest_finite_distance": 52.417691581732626,
+ "smallest_finite_distance": -1.5842945357101246,
+ "infinite_distance_cells": {
+  "d_umi": 0,
+  "d_genes": 0,
+  "d_mito": 0,
+  "d_resid": 0,
+  "d_combined": 0
+ },
+ "git_commit": "93e9e59c5d5af57ad0ed000fe3a7a88bba72418b",
+ "script_uncommitted_changes": false,
+ "data_version": "study_names_mouse.txt_author_true_process_samples_true"
+}

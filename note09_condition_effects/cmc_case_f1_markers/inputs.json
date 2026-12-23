@@ -1,0 +1,5 @@
+{
+ "/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/ref_500/refs/scvi_integrated/whole_cortex.h5ad": "467215e709f100e0bb302d8cac2e6c670c5338b2736539b36b2fb067e073be47",
+ "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1/cells.parquet": "ade2cfc9ffe67d88c963402967dec6eb828e1a8baeb76cbdcaa1c85d33634223",
+ "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/CMC (100 CMC h5ads; sha256 of concatenated sha256s in sample order)": "c724726bcf18faca9c3a0f464b0add9e9f1fff1c1e896a8bba0aa77f4ee0ad2c"
+}

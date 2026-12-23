@@ -1,0 +1,41 @@
+{
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.05_f1_results.tsv.gz": "34f931ea2934ddcd2e3517262680b8ddb9a72533ecb5a0a7e6d8adc7f3cb4aa3",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.15_f1_results.tsv.gz": "3669140819b41664da303f0798af4e2814e92c24502081d6ef7d20f3bf680686",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.1_f1_results.tsv.gz": "d053e67eb1423fd9c836f10f4bf0c15522fec1f47d03076c1e88e66e55bd6fa1",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.25_f1_results.tsv.gz": "3ee85402111afef37dadc2a67880844d5e0a048fa459424d3207cbae2d78535f",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.2_f1_results.tsv.gz": "0e75083ebcfddfd0cfb12f90fef33d617ca60df4b24949658e9ab15193ded742",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.5_f1_results.tsv.gz": "162793325cd066f2c0a86b8464524fd6f672705116ff729a93147a39c7c9619e",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0.75_f1_results.tsv.gz": "1a2ec177e3ea47a31e189707faba5517beae14ee5f6b30ff8c31dd7fe624cea5",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "be6060cc92541d804c6d5321d83652004a95325e3b7c6e691d68f8111205f1d2",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.05_f1_results.tsv.gz": "7f5e47bf44d61e0a84aff6bd2ab0534b4e68ca004d45c4a0ed7d26c27577b869",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.15_f1_results.tsv.gz": "4daf27172b1819b7190c6813f9ffb76082661c3b1dda5a3aed403a1f8360a6f0",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.1_f1_results.tsv.gz": "af8fbb6106e51ee908005887223f9692fb4f0c831d5805ed7726c9488e944efc",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.25_f1_results.tsv.gz": "0a282af9d61678878f902abed797cd20ad362d86bebb72b46187820c942c5bab",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.2_f1_results.tsv.gz": "038ae5d4c5e72d0ef133b3ea102356675791bc6d1160fd3355d0d1e8610271db",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.5_f1_results.tsv.gz": "10592c2d3586483baa22813651147ec6b7fd8282f906eb13f7b2e2603d332f93",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0.75_f1_results.tsv.gz": "23cc91b0f7ac9e438b7490be9f49a8493248ee02cf24381a741f06993fa9b682",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": "2a0a43da50bc9371904a871b9d1dacb2aafd1ec438bc582bf7a64d584044dd0f",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.05_f1_results.tsv.gz": "01381fb409fa5a210584a115dd1a32ef490b569177b10b0863054b0162d47220",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.15_f1_results.tsv.gz": "23058cdd09bc829985ea6b0930c60a5a502b24561a5d727df4a91310a166268e",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.1_f1_results.tsv.gz": "b45699e356b6276a7aa9406a120bdd088824b1a445b800240ab5713a2e52b66f",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.25_f1_results.tsv.gz": "0bbe48d0e80780dd511f14c82a20062736514be8962b7644815535ba49dbf6d8",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.2_f1_results.tsv.gz": "d7751e22bef914c24dd5e31dbbf5241ad90db5636951ed02f1ac60e5fa0b0f39",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.5_f1_results.tsv.gz": "56d398e713db4fe32299df35d1fdd6efc7a07add403caa264c0a9d31cfdbe0b2",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0.75_f1_results.tsv.gz": "47a3054143c0ceb3aaefe6e8e977a84eca8c9e4d4a6fd744c678160f04385197",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0_f1_results.tsv.gz": "4129e0b747741dff389e29c5a62b6b55a1e60e2a5060303f9bbb91fd8948ebb7"
+ },
+ "data_version": "evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only",
+ "studies": [
+  "CMC",
+  "GSE144136",
+  "GSE157827",
+  "GSE174332",
+  "GSE180928.1",
+  "GSE211870",
+  "GSE237718",
+  "Ling-2024",
+  "Mathys-2023"
+ ],
+ "run_at": "2026-11-09T22:09:02.105213+00:00"
+}

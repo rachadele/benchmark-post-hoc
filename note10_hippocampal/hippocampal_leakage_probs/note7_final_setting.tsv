@@ -1,0 +1,20 @@
+measure	ref_n	study	group	n	value
+pct_called_hippocampal	100	GSE124952	all	1500	6.933333333333333
+pct_called_hippocampal	100	GSE124952	excitatory	870	9.310344827586208
+pct_called_hippocampal	100	GSE181021.2	all	400	3.5000000000000004
+pct_called_hippocampal	100	GSE181021.2	excitatory	129	10.077519379844961
+pct_called_hippocampal	100	GSE199460.2	all	500	0.0
+pct_called_hippocampal	100	GSE247339.2	all	1779	2.5857223159078133
+pct_called_hippocampal	500	GSE124952	all	1500	5.6000000000000005
+pct_called_hippocampal	500	GSE124952	excitatory	870	8.045977011494253
+pct_called_hippocampal	500	GSE181021.2	all	400	2.0
+pct_called_hippocampal	500	GSE181021.2	excitatory	129	4.651162790697675
+pct_called_hippocampal	500	GSE199460.2	all	500	0.0
+pct_called_hippocampal	500	GSE247339.2	all	1779	1.3490725126475547
+mean_pct_called_hippocampal_per_study	100	mean of 4	all	4	3.2547639123102865
+mean_pct_called_hippocampal_per_study	500	mean of 4	all	4	2.237268128161889
+mean_pct_called_hippocampal_per_study	100	mean of studies with excitatory labels	excitatory	2	9.693932103715586
+mean_pct_called_hippocampal_per_study	500	mean of studies with excitatory labels	excitatory	2	6.3485699010959635
+pct_hippocampal_called_cortical	50	GSE185454	excitatory	272	5.88235294117647
+pct_hippocampal_called_cortical	100	GSE185454	excitatory	272	4.41176470588235
+pct_hippocampal_called_cortical	500	GSE185454	excitatory	272	4.77941176470588

@@ -1,0 +1,148 @@
+organism	method	reference	absent_type	n_cells	n_studies	top1	top2	top3	pct_related	median_conf_absent	median_conf_correct	frac_unknown_025_absent	frac_unknown_050_absent	frac_unknown_025_correct	frac_unknown_050_correct
+homo_sapiens	scvi_knn	DACCA	Immune	37	1	Microglia (94.6%)	OPC (2.7%)	GABAergic (2.7%)	94.59	1	1	0	0.02703	3.647e-05	0.00851
+homo_sapiens	scvi_rf	DACCA	Immune	37	1	Microglia (94.6%)	OPC (2.7%)	Vascular (2.7%)	94.59	0.74	0.88	0.08108	0.1351	0.003291	0.06852
+homo_sapiens	seurat	DACCA	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0.02703	5.774e-05	0.00552
+homo_sapiens	scvi_knn	DACCA	Pericyte	144	2	VLMC (97.2%)	Endothelial (2.8%)		100	1	1	0	0	3.647e-05	0.00851
+homo_sapiens	scvi_rf	DACCA	Pericyte	144	2	VLMC (97.9%)	Endothelial (2.1%)		100	0.84	0.88	0	0.02083	0.003291	0.06852
+homo_sapiens	seurat	DACCA	Pericyte	144	2	VLMC (97.2%)	Endothelial (2.8%)		100	0.8876	1	0	0	5.774e-05	0.00552
+homo_sapiens	scvi_knn	DACCA	SMC	42	2	VLMC (81.0%)	Endothelial (16.7%)	Oligodendrocyte (2.4%)	97.62	0.9071	1	0	0	3.647e-05	0.00851
+homo_sapiens	scvi_rf	DACCA	SMC	42	2	VLMC (83.3%)	Endothelial (14.3%)	Astrocyte (2.4%)	97.62	0.585	0.88	0.02381	0.4048	0.003291	0.06852
+homo_sapiens	seurat	DACCA	SMC	42	2	VLMC (97.6%)	Oligodendrocyte (2.4%)		97.62	0.7768	1	0	0.07143	5.774e-05	0.00552
+homo_sapiens	scvi_knn	DACCA	T Cell	63	2	Microglia (39.7%)	Oligodendrocyte (36.5%)	LAMP5 (14.3%)	39.68	0.6695	1	0	0.2222	3.647e-05	0.00851
+homo_sapiens	scvi_rf	DACCA	T Cell	63	2	Microglia (47.6%)	VLMC (30.2%)	Oligodendrocyte (17.5%)	47.62	0.23	0.88	0.6667	0.9683	0.003291	0.06852
+homo_sapiens	seurat	DACCA	T Cell	63	2	Microglia (84.1%)	Endothelial (6.3%)	Oligodendrocyte (4.8%)	84.13	0.7711	1	0	0.1111	5.774e-05	0.00552
+homo_sapiens	scvi_knn	DAGA	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0.02703	3.487e-05	0.007335
+homo_sapiens	scvi_rf	DAGA	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.77	0.9	0.08108	0.1351	0.002115	0.03961
+homo_sapiens	seurat	DAGA	Immune	37	1	Microglia (94.6%)	Vascular (2.7%)	OPC (2.7%)	94.59	1	1	0	0.02703	1.152e-05	0.004366
+homo_sapiens	scvi_knn	DAGA	Pericyte	144	2	VLMC (97.9%)	Endothelial (2.1%)		100	1	1	0	0	3.487e-05	0.007335
+homo_sapiens	scvi_rf	DAGA	Pericyte	144	2	VLMC (96.5%)	Endothelial (3.5%)		100	0.84	0.9	0	0.02083	0.002115	0.03961
+homo_sapiens	seurat	DAGA	Pericyte	144	2	VLMC (95.8%)	Endothelial (3.5%)	L2/3-6 IT (0.7%)	99.31	0.8748	1	0	0.01389	1.152e-05	0.004366
+homo_sapiens	scvi_knn	DAGA	SMC	42	2	VLMC (78.6%)	Endothelial (19.0%)	Oligodendrocyte (2.4%)	97.62	0.9386	1	0	0	3.487e-05	0.007335
+homo_sapiens	scvi_rf	DAGA	SMC	42	2	VLMC (78.6%)	Endothelial (16.7%)	L2/3-6 IT (4.8%)	95.24	0.545	0.9	0.04762	0.4762	0.002115	0.03961
+homo_sapiens	seurat	DAGA	SMC	42	2	VLMC (40.5%)	Endothelial (28.6%)	L2/3-6 IT (11.9%)	69.05	0.5467	1	0	0.3571	1.152e-05	0.004366
+homo_sapiens	scvi_knn	DAGA	T Cell	63	2	Microglia (61.9%)	Oligodendrocyte (22.2%)	L2/3-6 IT (7.9%)	61.9	0.6679	1	0	0.1746	3.487e-05	0.007335
+homo_sapiens	scvi_rf	DAGA	T Cell	63	2	Microglia (63.5%)	Oligodendrocyte (30.2%)	VLMC (3.2%)	63.49	0.24	0.9	0.6032	0.9683	0.002115	0.03961
+homo_sapiens	seurat	DAGA	T Cell	63	2	Microglia (84.1%)	L2/3-6 IT (7.9%)	Endothelial (4.8%)	84.13	0.8138	1	0	0.09524	1.152e-05	0.004366
+homo_sapiens	scvi_knn	DDPCD	Immune	37	1	Microglia (94.6%)	GABAergic (2.7%)	Oligodendrocyte (2.7%)	94.59	0.6218	0.9378	0	0.08108	6.175e-05	0.02551
+homo_sapiens	scvi_rf	DDPCD	Immune	37	1	Microglia (91.9%)	Glutamatergic (2.7%)	GABAergic (2.7%)	91.89	0.45	0.76	0.08108	0.6216	0.003814	0.1325
+homo_sapiens	seurat	DDPCD	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.7751	1	0	0	0.0001012	0.03127
+homo_sapiens	scvi_knn	DDPCD	Pericyte	144	2	Astrocyte (55.6%)	LAMP5 (22.9%)	VLMC (9.7%)	9.722	0.4712	0.9378	0	0.5972	6.175e-05	0.02551
+homo_sapiens	scvi_rf	DDPCD	Pericyte	144	2	VLMC (33.3%)	Chandelier (31.2%)	L2/3-6 IT (16.0%)	35.42	0.22	0.76	0.8125	1	0.003814	0.1325
+homo_sapiens	seurat	DDPCD	Pericyte	144	2	Astrocyte (47.9%)	Microglia (42.4%)	Endothelial (5.6%)	9.722	0.4215	1	0	0.6806	0.0001012	0.03127
+homo_sapiens	scvi_knn	DDPCD	SMC	42	2	L2/3-6 IT (57.1%)	Chandelier (31.0%)	Oligodendrocyte (2.4%)	2.381	0.5621	0.9378	0	0.3333	6.175e-05	0.02551
+homo_sapiens	scvi_rf	DDPCD	SMC	42	2	L2/3-6 IT (57.1%)	Chandelier (21.4%)	VLMC (11.9%)	16.67	0.31	0.76	0.2381	0.9524	0.003814	0.1325
+homo_sapiens	seurat	DDPCD	SMC	42	2	Microglia (73.8%)	Astrocyte (11.9%)	VLMC (7.1%)	7.143	0.5661	1	0	0.4048	0.0001012	0.03127
+homo_sapiens	scvi_knn	DDPCD	T Cell	63	2	L2/3-6 IT (34.9%)	Microglia (20.6%)	LAMP5 (20.6%)	20.63	0.5916	0.9378	0	0.3968	6.175e-05	0.02551
+homo_sapiens	scvi_rf	DDPCD	T Cell	63	2	Microglia (52.4%)	L2/3-6 IT (31.7%)	LAMP5 (12.7%)	52.38	0.26	0.76	0.4286	1	0.003814	0.1325
+homo_sapiens	seurat	DDPCD	T Cell	63	2	Microglia (96.8%)	L2/3-6 IT (1.6%)	Endothelial (1.6%)	96.83	0.7555	1	0	0.06349	0.0001012	0.03127
+homo_sapiens	scvi_knn	DPAC	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0.02703	5.821e-05	0.005751
+homo_sapiens	scvi_rf	DPAC	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.76	0.91	0.02703	0.1622	0.002505	0.04577
+homo_sapiens	seurat	DPAC	Immune	37	1	Microglia (94.6%)	Vascular (2.7%)	OPC (2.7%)	94.59	1	1	0	0.02703	1.155e-05	0.005358
+homo_sapiens	scvi_knn	DPAC	Pericyte	144	2	VLMC (97.9%)	Endothelial (2.1%)		100	1	1	0	0	5.821e-05	0.005751
+homo_sapiens	scvi_rf	DPAC	Pericyte	144	2	VLMC (98.6%)	Endothelial (1.4%)		100	0.845	0.91	0	0.02778	0.002505	0.04577
+homo_sapiens	seurat	DPAC	Pericyte	144	2	VLMC (97.9%)	Endothelial (0.7%)	Microglia (0.7%)	98.61	0.8825	1	0	0.02083	1.155e-05	0.005358
+homo_sapiens	scvi_knn	DPAC	SMC	42	2	VLMC (83.3%)	Endothelial (14.3%)	Oligodendrocyte (2.4%)	97.62	0.969	1	0	0	5.821e-05	0.005751
+homo_sapiens	scvi_rf	DPAC	SMC	42	2	VLMC (90.5%)	Endothelial (9.5%)		100	0.6	0.91	0.02381	0.3333	0.002505	0.04577
+homo_sapiens	seurat	DPAC	SMC	42	2	VLMC (66.7%)	Endothelial (11.9%)	Oligodendrocyte (7.1%)	78.57	0.6335	1	0	0.119	1.155e-05	0.005358
+homo_sapiens	scvi_knn	DPAC	T Cell	63	2	Microglia (63.5%)	Oligodendrocyte (19.0%)	LAMP5 (6.3%)	63.49	0.6116	1	0	0.3016	5.821e-05	0.005751
+homo_sapiens	scvi_rf	DPAC	T Cell	63	2	Microglia (93.7%)	VLMC (3.2%)	Oligodendrocyte (1.6%)	93.65	0.25	0.91	0.5238	0.9683	0.002505	0.04577
+homo_sapiens	seurat	DPAC	T Cell	63	2	Microglia (82.5%)	Endothelial (9.5%)	Oligodendrocyte (4.8%)	82.54	0.6472	1	0	0.1429	1.155e-05	0.005358
+homo_sapiens	scvi_knn	DPSCS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0.02703	3.476e-05	0.00671
+homo_sapiens	scvi_rf	DPSCS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.75	0.91	0.05405	0.1622	0.002407	0.04508
+homo_sapiens	seurat	DPSCS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0	3.459e-05	0.00483
+homo_sapiens	scvi_knn	DPSCS	Pericyte	144	2	VLMC (97.9%)	Endothelial (2.1%)		100	1	1	0	0	3.476e-05	0.00671
+homo_sapiens	scvi_rf	DPSCS	Pericyte	144	2	VLMC (98.6%)	Endothelial (1.4%)		100	0.84	0.91	0	0.01389	0.002407	0.04508
+homo_sapiens	seurat	DPSCS	Pericyte	144	2	VLMC (99.3%)	Endothelial (0.7%)		100	0.8818	1	0	0.02083	3.459e-05	0.00483
+homo_sapiens	scvi_knn	DPSCS	SMC	42	2	VLMC (85.7%)	Endothelial (11.9%)	Oligodendrocyte (2.4%)	97.62	0.9684	1	0	0.02381	3.476e-05	0.00671
+homo_sapiens	scvi_rf	DPSCS	SMC	42	2	VLMC (85.7%)	Endothelial (9.5%)	L2/3-6 IT (2.4%)	95.24	0.545	0.91	0.02381	0.381	0.002407	0.04508
+homo_sapiens	seurat	DPSCS	SMC	42	2	VLMC (66.7%)	Endothelial (11.9%)	L2/3-6 IT (9.5%)	78.57	0.5971	1	0	0.1905	3.459e-05	0.00483
+homo_sapiens	scvi_knn	DPSCS	T Cell	63	2	Microglia (73.0%)	Oligodendrocyte (11.1%)	L2/3-6 IT (9.5%)	73.02	0.6713	1	0	0.2381	3.476e-05	0.00671
+homo_sapiens	scvi_rf	DPSCS	T Cell	63	2	Microglia (71.4%)	VLMC (20.6%)	Oligodendrocyte (7.9%)	71.43	0.24	0.91	0.5714	0.9524	0.002407	0.04508
+homo_sapiens	seurat	DPSCS	T Cell	63	2	Microglia (79.4%)	Endothelial (7.9%)	Oligodendrocyte (4.8%)	79.37	0.7041	1	0	0.1429	3.459e-05	0.00483
+homo_sapiens	scvi_knn	DPVC	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0.02703	2.338e-05	0.007809
+homo_sapiens	scvi_rf	DPVC	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.75	0.87	0.08108	0.1622	0.002866	0.05298
+homo_sapiens	seurat	DPVC	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0.02703	0	0.003866
+homo_sapiens	scvi_knn	DPVC	Pericyte	144	2	VLMC (97.2%)	Endothelial (2.8%)		100	1	1	0	0	2.338e-05	0.007809
+homo_sapiens	scvi_rf	DPVC	Pericyte	144	2	VLMC (96.5%)	Endothelial (3.5%)		100	0.81	0.87	0	0.03472	0.002866	0.05298
+homo_sapiens	seurat	DPVC	Pericyte	144	2	VLMC (97.9%)	Endothelial (1.4%)	L2/3-6 IT (0.7%)	99.31	0.9173	1	0	0.006944	0	0.003866
+homo_sapiens	scvi_knn	DPVC	SMC	42	2	VLMC (81.0%)	Endothelial (16.7%)	Oligodendrocyte (2.4%)	97.62	0.938	1	0	0	2.338e-05	0.007809
+homo_sapiens	scvi_rf	DPVC	SMC	42	2	VLMC (76.2%)	Endothelial (14.3%)	L2/3-6 IT (9.5%)	90.48	0.425	0.87	0.02381	0.5952	0.002866	0.05298
+homo_sapiens	seurat	DPVC	SMC	42	2	VLMC (59.5%)	Endothelial (21.4%)	L2/3-6 IT (9.5%)	80.95	0.72	1	0	0.1429	0	0.003866
+homo_sapiens	scvi_knn	DPVC	T Cell	63	2	Microglia (57.1%)	Oligodendrocyte (28.6%)	LAMP5 (9.5%)	57.14	0.6669	1	0	0.2222	2.338e-05	0.007809
+homo_sapiens	scvi_rf	DPVC	T Cell	63	2	Microglia (73.0%)	VLMC (19.0%)	LAMP5 (3.2%)	73.02	0.22	0.87	0.6825	0.9683	0.002866	0.05298
+homo_sapiens	seurat	DPVC	T Cell	63	2	Microglia (87.3%)	L2/3-6 IT (6.3%)	Endothelial (4.8%)	87.3	0.8959	1	0	0.03175	0	0.003866
+homo_sapiens	scvi_knn	HMCAS	Chandelier	343	3	PVALB (99.1%)	SST (0.9%)		100	0.9451	1	0	0	0.0003701	0.02674
+homo_sapiens	scvi_rf	HMCAS	Chandelier	343	3	PVALB (98.3%)	SST (0.9%)	LAMP5 (0.9%)	100	0.83	0.8	0	0.06122	0.01279	0.1476
+homo_sapiens	seurat	HMCAS	Chandelier	343	3	PVALB (99.4%)	deep layer non-IT (0.3%)	VIP (0.3%)	99.71	1	1	0	0	0	0.01592
+homo_sapiens	scvi_knn	HMCAS	Immune	37	1	Microglia (86.5%)	GABAergic (5.4%)	Oligodendrocyte (5.4%)	86.49	1	1	0	0.02703	0.0003701	0.02674
+homo_sapiens	scvi_rf	HMCAS	Immune	37	1	Microglia (89.2%)	Oligodendrocyte (5.4%)	GABAergic (2.7%)	89.19	0.77	0.8	0.08108	0.2162	0.01279	0.1476
+homo_sapiens	seurat	HMCAS	Immune	37	1	Microglia (91.9%)	Glutamatergic (2.7%)	Oligodendrocyte (2.7%)	91.89	1	1	0	0.02703	0	0.01592
+homo_sapiens	scvi_knn	HMCAS	SMC	42	2	Pericyte (35.7%)	L2/3-6 IT (35.7%)	Oligodendrocyte (9.5%)	40.48	0.4882	1	0	0.5238	0.0003701	0.02674
+homo_sapiens	scvi_rf	HMCAS	SMC	42	2	Pericyte (42.9%)	Oligodendrocyte (23.8%)	Endothelial (11.9%)	54.76	0.275	0.8	0.4048	1	0.01279	0.1476
+homo_sapiens	seurat	HMCAS	SMC	42	2	Pericyte (42.9%)	L2/3-6 IT (28.6%)	Endothelial (16.7%)	59.52	0.6557	1	0	0.1667	0	0.01592
+homo_sapiens	scvi_knn	HMCAS	SNCG	406	2	VIP (75.9%)	PAX6 (19.0%)	LAMP5 (4.4%)	100	0.9324	1	0	0.03448	0.0003701	0.02674
+homo_sapiens	scvi_rf	HMCAS	SNCG	406	2	VIP (83.5%)	PAX6 (13.5%)	LAMP5 (3.0%)	100	0.81	0.8	0	0.1034	0.01279	0.1476
+homo_sapiens	seurat	HMCAS	SNCG	406	2	VIP (78.6%)	PAX6 (14.8%)	LAMP5 (6.4%)	100	0.9532	1	0	0.02217	0	0.01592
+homo_sapiens	scvi_knn	HMCAS	T Cell	63	2	Oligodendrocyte (57.1%)	LAMP5 (19.0%)	SST (9.5%)	7.937	0.7332	1	0	0.2381	0.0003701	0.02674
+homo_sapiens	scvi_rf	HMCAS	T Cell	63	2	Oligodendrocyte (60.3%)	LAMP5 (20.6%)	Microglia (9.5%)	9.524	0.24	0.8	0.5397	0.9841	0.01279	0.1476
+homo_sapiens	seurat	HMCAS	T Cell	63	2	L2/3-6 IT (44.4%)	Microglia (44.4%)	Oligodendrocyte (4.8%)	44.44	0.7111	1	0.01587	0.1746	0	0.01592
+homo_sapiens	scvi_knn	STDFTD	PAX6	161	2	SNCG (95.0%)	LAMP5 (1.9%)	VIP (1.9%)	100	1	1	0	0.006211	0.0002485	0.008755
+homo_sapiens	scvi_rf	STDFTD	PAX6	161	2	SNCG (97.5%)	VIP (1.2%)	SST (0.6%)	100	0.9	0.87	0	0.07453	0.004044	0.05548
+homo_sapiens	seurat	STDFTD	PAX6	161	2	SNCG (97.5%)	VIP (1.2%)	LAMP5 (1.2%)	100	0.9142	1	0	0	1.195e-05	0.004588
+homo_sapiens	scvi_knn	WT-DSADAS	Immune	37	1	Microglia (91.9%)	Oligodendrocyte (2.7%)	GABAergic (2.7%)	91.89	1	1	0	0.05405	7.089e-05	0.01251
+homo_sapiens	scvi_rf	WT-DSADAS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.83	0.94	0	0.1351	0.002201	0.02917
+homo_sapiens	seurat	WT-DSADAS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0	0.0002313	0.01207
+homo_sapiens	scvi_knn	WT-DSADAS	Pericyte	144	2	VLMC (97.2%)	Endothelial (2.8%)		100	1	1	0	0	7.089e-05	0.01251
+homo_sapiens	scvi_rf	WT-DSADAS	Pericyte	144	2	VLMC (96.5%)	Endothelial (3.5%)		100	0.895	0.94	0	0.01389	0.002201	0.02917
+homo_sapiens	seurat	WT-DSADAS	Pericyte	144	2	VLMC (96.5%)	Endothelial (3.5%)		100	0.8569	1	0	0.03472	0.0002313	0.01207
+homo_sapiens	scvi_knn	WT-DSADAS	SMC	42	2	VLMC (76.2%)	Endothelial (21.4%)	Oligodendrocyte (2.4%)	97.62	1	1	0	0	7.089e-05	0.01251
+homo_sapiens	scvi_rf	WT-DSADAS	SMC	42	2	VLMC (71.4%)	Endothelial (23.8%)	Astrocyte (2.4%)	95.24	0.62	0.94	0.02381	0.2619	0.002201	0.02917
+homo_sapiens	seurat	WT-DSADAS	SMC	42	2	VLMC (57.1%)	Endothelial (19.0%)	Oligodendrocyte (7.1%)	76.19	0.6116	1	0	0.2857	0.0002313	0.01207
+homo_sapiens	scvi_knn	WT-DSADAS	T Cell	63	2	Microglia (41.3%)	Oligodendrocyte (33.3%)	L2/3-6 IT (7.9%)	41.27	0.5815	1	0	0.2857	7.089e-05	0.01251
+homo_sapiens	scvi_rf	WT-DSADAS	T Cell	63	2	Microglia (100.0%)			100	0.44	0.94	0	0.7778	0.002201	0.02917
+homo_sapiens	seurat	WT-DSADAS	T Cell	63	2	Microglia (98.4%)	Astrocyte (1.6%)		98.41	0.814	1	0	0.04762	0.0002313	0.01207
+homo_sapiens	scvi_knn	WT-MSADAS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0	0.0001522	0.01357
+homo_sapiens	scvi_rf	WT-MSADAS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	0.82	0.94	0	0.1081	0.002342	0.03016
+homo_sapiens	seurat	WT-MSADAS	Immune	37	1	Microglia (97.3%)	OPC (2.7%)		97.3	1	1	0	0	0.0003015	0.008397
+homo_sapiens	scvi_knn	WT-MSADAS	Pericyte	144	2	VLMC (97.9%)	Endothelial (2.1%)		100	1	1	0	0	0.0001522	0.01357
+homo_sapiens	scvi_rf	WT-MSADAS	Pericyte	144	2	VLMC (97.9%)	Endothelial (2.1%)		100	0.92	0.94	0	0.01389	0.002342	0.03016
+homo_sapiens	seurat	WT-MSADAS	Pericyte	144	2	VLMC (95.8%)	Endothelial (4.2%)		100	0.8894	1	0	0.01389	0.0003015	0.008397
+homo_sapiens	scvi_knn	WT-MSADAS	SMC	42	2	VLMC (78.6%)	Endothelial (19.0%)	Oligodendrocyte (2.4%)	97.62	1	1	0	0	0.0001522	0.01357
+homo_sapiens	scvi_rf	WT-MSADAS	SMC	42	2	VLMC (76.2%)	Endothelial (21.4%)	Oligodendrocyte (2.4%)	97.62	0.625	0.94	0	0.1905	0.002342	0.03016
+homo_sapiens	seurat	WT-MSADAS	SMC	42	2	VLMC (52.4%)	Endothelial (21.4%)	L2/3-6 IT (14.3%)	73.81	0.6216	1	0	0.2143	0.0003015	0.008397
+homo_sapiens	scvi_knn	WT-MSADAS	T Cell	63	2	Microglia (85.7%)	Oligodendrocyte (11.1%)	PVALB (1.6%)	85.71	0.6956	1	0	0.04762	0.0001522	0.01357
+homo_sapiens	scvi_rf	WT-MSADAS	T Cell	63	2	Microglia (100.0%)			100	0.51	0.94	0	0.4921	0.002342	0.03016
+homo_sapiens	seurat	WT-MSADAS	T Cell	63	2	Microglia (95.2%)	L2/3-6 IT (1.6%)	Astrocyte (1.6%)	95.24	0.9023	1	0	0.01587	0.0003015	0.008397
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA1-ProS	78	1	L5 ET (92.3%)	L2/3-6 IT (6.4%)	PVALB (1.3%)	98.72	0.9354	1	0	0.01282	0	0.02212
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA1-ProS	78	1	L5 ET (48.7%)	L2/3-6 IT (48.7%)	PVALB (2.6%)	97.44	0.395	0.66	0.07692	0.7692	0.05317	0.2871
+mus_musculus	seurat	AITAEAOMPMCCT	CA1-ProS	78	1	L5 ET (100.0%)			100	1	1	0	0	0	0.04839
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	46	1	L5 ET (37.0%)	L2/3-6 IT (30.4%)	L6b (13.0%)	97.83	0.567	1	0.02174	0.3261	0	0.02212
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	46	1	L2/3-6 IT (65.2%)	L6b (21.7%)	Cajal-Retzius cell (13.0%)	100	0.25	0.66	0.5435	1	0.05317	0.2871
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	46	1	L2/3-6 IT (52.2%)	L5 ET (26.1%)	L6b (13.0%)	97.83	0.6489	1	0	0.1957	0	0.04839
+mus_musculus	scvi_knn	AITAEAOMPMCCT	DG	138	1	L2/3-6 IT (98.6%)	Neural stem cell (1.4%)		98.55	1	1	0	0	0	0.02212
+mus_musculus	scvi_rf	AITAEAOMPMCCT	DG	138	1	L2/3-6 IT (98.6%)	Cajal-Retzius cell (0.7%)	Neural stem cell (0.7%)	99.28	0.71	0.66	0	0.2101	0.05317	0.2871
+mus_musculus	seurat	AITAEAOMPMCCT	DG	138	1	L2/3-6 IT (82.6%)	SST (15.9%)	Neural stem cell (0.7%)	83.33	0.9651	1	0	0.007246	0	0.04839
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	67	2	Microglia (83.6%)	L2/3-6 IT (7.5%)	Oligodendrocyte (4.5%)	83.58	1	1	0	0.08955	0.0007414	0.09082
+mus_musculus	scvi_rf	SRFACHR1	Macrophage	67	2	Microglia (92.5%)	L2/3-6 IT (4.5%)	Oligodendrocyte (1.5%)	92.54	0.71	0.58	0.04478	0.2687	0.06094	0.4103
+mus_musculus	seurat	SRFACHR1	Macrophage	67	2	Microglia (86.6%)	deep layer non-IT (6.0%)	Hippocampal neuron (3.0%)	86.57	1	1	0	0.0597	0	0.01396
+mus_musculus	scvi_knn	SRFACHR1	Neural stem cell	96	2	Neuron (100.0%)			0	0.55	1	0.01042	0.375	0.0007414	0.09082
+mus_musculus	scvi_rf	SRFACHR1	Neural stem cell	96	2	Neuron (100.0%)			0	0.29	0.58	0.4062	0.9375	0.06094	0.4103
+mus_musculus	seurat	SRFACHR1	Neural stem cell	96	2	Neuron (99.0%)	Non-neuron (1.0%)		0	0.4533	1	0.02083	0.5729	0	0.01396
+mus_musculus	scvi_knn	SRFACHR1	OPC	556	6	Oligodendrocyte (79.7%)	Glutamatergic (14.0%)	GABAergic (4.3%)	79.68	1	1	0.001799	0.09892	0.0007414	0.09082
+mus_musculus	scvi_rf	SRFACHR1	OPC	556	6	Oligodendrocyte (78.4%)	Glutamatergic (14.4%)	GABAergic (5.0%)	78.42	0.38	0.58	0.205	0.7014	0.06094	0.4103
+mus_musculus	seurat	SRFACHR1	OPC	556	6	Oligodendrocyte (89.2%)	Glutamatergic (9.5%)	Astrocyte (0.7%)	89.21	1	1	0	0.05755	0	0.01396
+mus_musculus	scvi_knn	SRFACHR1	Pericyte	6	1	SMC (100.0%)			100	1	1	0	0	0.0007414	0.09082
+mus_musculus	scvi_rf	SRFACHR1	Pericyte	6	1	SMC (100.0%)			100	0.56	0.58	0	0.3333	0.06094	0.4103
+mus_musculus	seurat	SRFACHR1	Pericyte	6	1	SMC (100.0%)			100	0.9489	1	0	0	0	0.01396
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	67	2	Microglia (74.6%)	L2/3-6 IT (7.5%)	deep layer non-IT (7.5%)	74.63	1	0.9382	0	0.1343	0.0009638	0.0931
+mus_musculus	scvi_rf	SRFACHRSV	Macrophage	67	2	Microglia (97.0%)	Vascular (1.5%)	deep layer non-IT (1.5%)	97.01	0.65	0.46	0.02985	0.3134	0.1289	0.5845
+mus_musculus	seurat	SRFACHRSV	Macrophage	67	2	deep layer non-IT (77.6%)	Microglia (20.9%)	Vascular (1.5%)	20.9	0.877	1	0	0.01493	0	0.02181
+mus_musculus	scvi_knn	SRFACHRSV	Neural stem cell	96	2	Neuron (100.0%)			0	0.5969	0.9382	0.03125	0.3958	0.0009638	0.0931
+mus_musculus	scvi_rf	SRFACHRSV	Neural stem cell	96	2	Neuron (100.0%)			0	0.27	0.46	0.4271	1	0.1289	0.5845
+mus_musculus	seurat	SRFACHRSV	Neural stem cell	96	2	Neuron (100.0%)			0	0.7024	1	0	0.1875	0	0.02181
+mus_musculus	scvi_knn	SRFACHRSV	OPC	556	6	Oligodendrocyte (74.6%)	GABAergic (16.7%)	Glutamatergic (8.3%)	74.64	0.8054	0.9382	0.005396	0.2572	0.0009638	0.0931
+mus_musculus	scvi_rf	SRFACHRSV	OPC	556	6	Oligodendrocyte (64.7%)	GABAergic (21.6%)	Glutamatergic (11.7%)	64.75	0.29	0.46	0.3903	0.9029	0.1289	0.5845
+mus_musculus	seurat	SRFACHRSV	OPC	556	6	Glutamatergic (68.2%)	Oligodendrocyte (31.3%)	Vascular (0.4%)	31.29	0.8887	1	0	0.05216	0	0.02181
+mus_musculus	scvi_knn	SRFACHRSV	Pericyte	6	1	SMC (83.3%)	PVALB (16.7%)		83.33	0.8216	0.9382	0	0	0.0009638	0.0931
+mus_musculus	scvi_rf	SRFACHRSV	Pericyte	6	1	SMC (100.0%)			100	0.435	0.46	0.3333	0.8333	0.1289	0.5845
+mus_musculus	seurat	SRFACHRSV	Pericyte	6	1	SUB-ProS (33.3%)	NP (33.3%)	L5 ET (16.7%)	0	0.4865	1	0	0.5	0	0.02181

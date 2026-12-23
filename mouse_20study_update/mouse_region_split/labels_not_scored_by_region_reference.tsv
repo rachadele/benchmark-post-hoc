@@ -1,0 +1,19 @@
+method	query_region	label	n_samples	n_studies	n_cells	mean_f1_new_unsplit
+scvi_knn	cortex	CA1-ProS	2	2	2.0	0.0
+scvi_knn	cortex	CA3	1	1	1.0	0.6666667
+scvi_knn	hippocampus	Macrophage	26	2	75.0	0.0410256423076923
+scvi_knn	hippocampus	Neural stem cell	32	5	111.0	0.5342669325
+scvi_knn	hippocampus	OPC	55	8	519.0	0.8094882065454545
+scvi_knn	hippocampus	Pericyte	20	3	50.0	0.591349212
+scvi_rf	cortex	CA1-ProS	2	2	2.0	0.0
+scvi_rf	cortex	CA3	1	1	1.0	0.0
+scvi_rf	hippocampus	Macrophage	26	2	75.0	0.0
+scvi_rf	hippocampus	Neural stem cell	32	5	111.0	0.4497770003125
+scvi_rf	hippocampus	OPC	55	8	519.0	0.6714812534545455
+scvi_rf	hippocampus	Pericyte	20	3	50.0	0.34750000000000003
+seurat	cortex	CA1-ProS	2	2	2.0	0.0
+seurat	cortex	CA3	1	1	1.0	0.0
+seurat	hippocampus	Macrophage	26	2	75.0	0.0
+seurat	hippocampus	Neural stem cell	32	5	111.0	0.101041668125
+seurat	hippocampus	OPC	55	8	519.0	0.8622308401818182
+seurat	hippocampus	Pericyte	20	3	50.0	0.08

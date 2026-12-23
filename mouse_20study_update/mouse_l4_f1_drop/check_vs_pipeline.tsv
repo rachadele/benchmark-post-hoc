@@ -1,0 +1,29 @@
+reference	study	absdiff_old	absdiff_new
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE124952	7.100903420820259e-09	7.100903420820259e-09
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE181021.2	1.8184946104504718e-08	1.8184946104504718e-08
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE185454	1.2350172440278584e-08	1.2350172440278584e-08
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE199460.2	1.0738434474966141e-08	1.0738434474966141e-08
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE214244.1	1.3517158614639868e-08	1.3517158614639868e-08
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE247339.1	1.09877251741608e-08	1.3952820898666118e-08
+An integrated transcriptomic and epigenomic atlas of mouse primary motor cortex cell types	GSE247339.2	8.414982377580316e-09	9.396318612076016e-09
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE124952	7.54918405565519e-09	1.2381299097086185e-08
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE181021.2	2.8535769525106502e-08	1.719940034838885e-08
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE185454	3.0089569724722764e-08	1.5510492334946946e-08
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE199460.2	7.728541584484105e-09	7.500634446877541e-09
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE214244.1	2.5510114465276956e-08	1.4737438380763024e-08
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE247339.1	8.391943806529412e-09	8.53534620759433e-09
+Single-cell RNA-seq for all cortical  hippocampal regions 10x	GSE247339.2	9.952529800294485e-09	5.547533987737552e-09
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE124952	1.4428044647907257e-08	1.4242935941766177e-08
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE181021.2	1.4350335919566248e-08	2.133490861755405e-08
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE185454	1.3433413381669368e-08	1.3135072696179861e-08
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE199460.2	9.595183980692923e-09	6.0103626520202624e-09
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE214244.1	2.78059213432158e-08	1.8319660899379642e-08
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE247339.1	1.3072621762866277e-08	5.381684653471552e-09
+Single-cell RNA-seq for all cortical  hippocampal regions SMART-Seq v4	GSE247339.2	4.5692466477120774e-09	1.368823387970508e-09
+whole cortex	GSE124952	1.2836444462926977e-08	7.456332995481318e-09
+whole cortex	GSE181021.2	3.0185121291381733e-08	2.5335007314275515e-08
+whole cortex	GSE185454	1.9191289890585495e-08	1.3238908969093188e-08
+whole cortex	GSE199460.2	9.595183980692923e-09	9.748743812210137e-09
+whole cortex	GSE214244.1	1.3246282071222026e-08	1.5461162572449894e-08
+whole cortex	GSE247339.1	5.1138827616981075e-09	9.42725020269819e-09
+whole cortex	GSE247339.2	8.076132651524404e-09	1.0720889509485687e-08

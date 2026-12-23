@@ -1,0 +1,9 @@
+organism	study	metric	auc_unlabeled_higher	auc_sample_mean	n_samples_auc	auc_trapezoid	in_fig_s4
+mus_musculus	GSE216146	umi			0		True
+mus_musculus	GSE216146	genes			0		True
+mus_musculus	GSE216146	resid			0		True
+mus_musculus	GSE216146	combined			0		True
+mus_musculus	pooled_fig_s4	umi			0		True
+mus_musculus	pooled_fig_s4	genes			0		True
+mus_musculus	pooled_fig_s4	resid			0		True
+mus_musculus	pooled_fig_s4	combined			0		True

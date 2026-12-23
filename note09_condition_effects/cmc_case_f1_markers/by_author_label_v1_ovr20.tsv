@@ -1,0 +1,25 @@
+author	mean_cls_support	n_samples	group
+Endothelial	1	1	case
+L2/3-6 IT	1	10	control
+L2/3-6 IT	1	18	case
+L5 ET	1	2	control
+L5 ET	0.33333	3	case
+L5/6 NP	0.5	1	control
+L5/6 NP	0.5	2	case
+L6 CT	0.3125	8	control
+L6 CT	0.41964	16	case
+L6b	1	4	control
+L6b	1	6	case
+LAMP5	1	3	control
+LAMP5	1	1	case
+PAX6	1	1	case
+PVALB	0.91667	6	control
+PVALB	0.96154	13	case
+Pericyte	1	1	control
+Pericyte	0	1	case
+SNCG	0.6	10	control
+SNCG	0.83333	6	case
+SST	0.66667	3	control
+SST	1	4	case
+VIP	0.78571	14	control
+VIP	0.77778	15	case

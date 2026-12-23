@@ -1,0 +1,10 @@
+path	sha256	mtime
+/space/grp/rschwartz/rschwartz/benchmark-post-hoc/taxonomy_hierarchy_no_global/generate_taxonomy_figure.R	832b8e50b257c1e8f04e2385ad94ccd408c4bf6a50c30a54d665bb3751e27088	2026-12-21T11:49:23-07:00
+/space/grp/rschwartz/rschwartz/benchmark-post-hoc/taxonomy_hierarchy_no_global/taxonomy_hierarchy.png	e51556351cb518d6f0d6f933abfe2a767e7135304d39094dea9cc12b60c59703	2026-12-21T11:49:34-07:00
+/space/grp/rschwartz/rschwartz/benchmark-post-hoc/taxonomy_hierarchy_no_global/taxonomy_hierarchy.json	713ed0fdb7dbb51d663a5af9e2fa5ea763f1976b77019d0368b5d6ff712ef00f	2026-12-21T11:49:34-07:00
+/space/grp/rschwartz/rschwartz/sc-manuscript/assets/images/taxonomy_hierarchy.png	e51556351cb518d6f0d6f933abfe2a767e7135304d39094dea9cc12b60c59703	2026-12-21T11:49:42-07:00
+/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/figs2_drop_global_20261221T1148/taxonomy_hierarchy_before.png	1f1ecdb852d0aaa87c6e39eb3342d7f383c7b42a831b50d29f6a0af4440314fd	2026-12-15T21:08:19-07:00
+/space/grp/rschwartz/rschwartz/sc-manuscript/documents/taxonomy/census_map_human.tsv	dfb07b6acdfdc7129a8ca438af835aaaf0f29e423fd4617b04cd0cf5f9b322bf	2026-12-15T21:08:19-07:00
+/space/grp/rschwartz/rschwartz/sc-manuscript/documents/taxonomy/census_map_mouse_author.tsv	a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0	2026-12-15T21:08:19-07:00
+/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv	315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1	2026-10-29T12:19:17-07:00
+# data_version: census maps identical to annotation-benchmark meta/ at 60df24c (sha256 match); subclass labels per sc-annotation-pipeline subclassmerged-default f1ef076; generated 2026-12-21T11:49:42-07:00

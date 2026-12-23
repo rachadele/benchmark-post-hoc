@@ -1,0 +1,325 @@
+study	group	method	flag	n_hippocampal	n_other	pct_hippocampal	pct_other	diff_pct
+GSE124952	excitatory	scvi_knn	predicted_doublet	388	482	5.412371134020619	3.941908713692946	1.4704624203276728
+GSE124952	excitatory	scvi_knn	umi_outlier	388	482	0.0	1.0373443983402488	-1.0373443983402488
+GSE124952	excitatory	scvi_knn	genes_outlier	388	482	0.0	0.0	0.0
+GSE124952	excitatory	scvi_knn	mito_outlier	388	482	1.0309278350515463	0.4149377593360996	0.6159900757154468
+GSE124952	excitatory	scvi_knn	ribo_outlier	388	482	1.5463917525773196	0.4149377593360996	1.1314539932412202
+GSE124952	excitatory	scvi_knn	hb_outlier	388	482	1.0309278350515463	0.4149377593360996	0.6159900757154468
+GSE124952	excitatory	scvi_knn	counts_outlier	388	482	0.0	0.0	0.0
+GSE124952	excitatory	scvi_knn	total_outlier	388	482	9.02061855670103	6.224066390041494	2.796552166659537
+GSE124952	excitatory	scvi_knn	non_outlier	388	482	90.97938144329896	93.7759336099585	-2.7965521666595383
+GSE124952	excitatory	scvi_rf	predicted_doublet	70	800	4.285714285714286	4.625	-0.3392857142857142
+GSE124952	excitatory	scvi_rf	umi_outlier	70	800	0.0	0.625	-0.625
+GSE124952	excitatory	scvi_rf	genes_outlier	70	800	0.0	0.0	0.0
+GSE124952	excitatory	scvi_rf	mito_outlier	70	800	2.857142857142857	0.5	2.3571428571428568
+GSE124952	excitatory	scvi_rf	ribo_outlier	70	800	2.857142857142857	0.75	2.107142857142857
+GSE124952	excitatory	scvi_rf	hb_outlier	70	800	1.4285714285714286	0.625	0.8035714285714285
+GSE124952	excitatory	scvi_rf	counts_outlier	70	800	0.0	0.0	0.0
+GSE124952	excitatory	scvi_rf	total_outlier	70	800	11.428571428571429	7.124999999999999	4.303571428571429
+GSE124952	excitatory	scvi_rf	non_outlier	70	800	88.57142857142857	92.875	-4.303571428571429
+GSE124952	excitatory	seurat	predicted_doublet	1	869	0.0	4.602991944764097	-4.602991944764097
+GSE124952	excitatory	seurat	umi_outlier	1	869	0.0	0.5753739930955121	-0.5753739930955121
+GSE124952	excitatory	seurat	genes_outlier	1	869	0.0	0.0	0.0
+GSE124952	excitatory	seurat	mito_outlier	1	869	100.0	0.5753739930955121	99.42462600690449
+GSE124952	excitatory	seurat	ribo_outlier	1	869	0.0	0.9205983889528193	-0.9205983889528193
+GSE124952	excitatory	seurat	hb_outlier	1	869	0.0	0.6904487917146145	-0.6904487917146145
+GSE124952	excitatory	seurat	counts_outlier	1	869	0.0	0.0	0.0
+GSE124952	excitatory	seurat	total_outlier	1	869	100.0	7.3647871116225545	92.63521288837745
+GSE124952	excitatory	seurat	non_outlier	1	869	0.0	92.63521288837745	-92.63521288837745
+GSE124952	inhibitory	scvi_knn	predicted_doublet	12	83	8.333333333333332	9.63855421686747	-1.3052208835341375
+GSE124952	inhibitory	scvi_knn	umi_outlier	12	83	0.0	0.0	0.0
+GSE124952	inhibitory	scvi_knn	genes_outlier	12	83	0.0	0.0	0.0
+GSE124952	inhibitory	scvi_knn	mito_outlier	12	83	8.333333333333332	1.2048192771084338	7.128514056224899
+GSE124952	inhibitory	scvi_knn	ribo_outlier	12	83	0.0	2.4096385542168677	-2.4096385542168677
+GSE124952	inhibitory	scvi_knn	hb_outlier	12	83	8.333333333333332	1.2048192771084338	7.128514056224899
+GSE124952	inhibitory	scvi_knn	counts_outlier	12	83	0.0	0.0	0.0
+GSE124952	inhibitory	scvi_knn	total_outlier	12	83	25.0	14.457831325301203	10.542168674698797
+GSE124952	inhibitory	scvi_knn	non_outlier	12	83	75.0	85.54216867469879	-10.542168674698793
+GSE124952	inhibitory	scvi_rf	predicted_doublet	5	90	0.0	10.0	-10.0
+GSE124952	inhibitory	scvi_rf	umi_outlier	5	90	0.0	0.0	0.0
+GSE124952	inhibitory	scvi_rf	genes_outlier	5	90	0.0	0.0	0.0
+GSE124952	inhibitory	scvi_rf	mito_outlier	5	90	20.0	1.1111111111111112	18.888888888888893
+GSE124952	inhibitory	scvi_rf	ribo_outlier	5	90	0.0	2.2222222222222223	-2.2222222222222223
+GSE124952	inhibitory	scvi_rf	hb_outlier	5	90	0.0	2.2222222222222223	-2.2222222222222223
+GSE124952	inhibitory	scvi_rf	counts_outlier	5	90	0.0	0.0	0.0
+GSE124952	inhibitory	scvi_rf	total_outlier	5	90	20.0	15.555555555555555	4.4444444444444455
+GSE124952	inhibitory	scvi_rf	non_outlier	5	90	80.0	84.44444444444444	-4.444444444444439
+GSE124952	inhibitory	seurat	predicted_doublet	0	95		9.473684210526317	
+GSE124952	inhibitory	seurat	umi_outlier	0	95		0.0	
+GSE124952	inhibitory	seurat	genes_outlier	0	95		0.0	
+GSE124952	inhibitory	seurat	mito_outlier	0	95		2.1052631578947367	
+GSE124952	inhibitory	seurat	ribo_outlier	0	95		2.1052631578947367	
+GSE124952	inhibitory	seurat	hb_outlier	0	95		2.1052631578947367	
+GSE124952	inhibitory	seurat	counts_outlier	0	95		0.0	
+GSE124952	inhibitory	seurat	total_outlier	0	95		15.789473684210526	
+GSE124952	inhibitory	seurat	non_outlier	0	95		84.21052631578947	
+GSE124952	non-neuronal	scvi_knn	predicted_doublet	18	517	22.22222222222222	14.506769825918761	7.71545239630346
+GSE124952	non-neuronal	scvi_knn	umi_outlier	18	517	0.0	0.0	0.0
+GSE124952	non-neuronal	scvi_knn	genes_outlier	18	517	22.22222222222222	0.3868471953578337	21.835375026864387
+GSE124952	non-neuronal	scvi_knn	mito_outlier	18	517	22.22222222222222	14.313346228239846	7.908875993982376
+GSE124952	non-neuronal	scvi_knn	ribo_outlier	18	517	11.11111111111111	31.721470019342355	-20.610358908231248
+GSE124952	non-neuronal	scvi_knn	hb_outlier	18	517	94.44444444444444	15.860735009671178	78.58370943477327
+GSE124952	non-neuronal	scvi_knn	counts_outlier	18	517	44.44444444444444	0.9671179883945842	43.47732645604986
+GSE124952	non-neuronal	scvi_knn	total_outlier	18	517	94.44444444444444	59.381044487427474	35.06339995701697
+GSE124952	non-neuronal	scvi_knn	non_outlier	18	517	5.555555555555555	40.61895551257253	-35.06339995701698
+GSE124952	non-neuronal	scvi_rf	predicted_doublet	9	526	22.22222222222222	14.638783269961978	7.583438952260243
+GSE124952	non-neuronal	scvi_rf	umi_outlier	9	526	0.0	0.0	0.0
+GSE124952	non-neuronal	scvi_rf	genes_outlier	9	526	22.22222222222222	0.7604562737642585	21.461765948457963
+GSE124952	non-neuronal	scvi_rf	mito_outlier	9	526	44.44444444444444	14.068441064638785	30.37600337980566
+GSE124952	non-neuronal	scvi_rf	ribo_outlier	9	526	22.22222222222222	31.1787072243346	-8.95648500211238
+GSE124952	non-neuronal	scvi_rf	hb_outlier	9	526	77.77777777777779	17.490494296577946	60.28728348119983
+GSE124952	non-neuronal	scvi_rf	counts_outlier	9	526	33.33333333333333	1.9011406844106464	31.432192648922687
+GSE124952	non-neuronal	scvi_rf	total_outlier	9	526	88.88888888888889	60.07604562737643	28.812843261512455
+GSE124952	non-neuronal	scvi_rf	non_outlier	9	526	11.11111111111111	39.92395437262358	-28.812843261512466
+GSE124952	non-neuronal	seurat	predicted_doublet	0	535		14.766355140186915	
+GSE124952	non-neuronal	seurat	umi_outlier	0	535		0.0	
+GSE124952	non-neuronal	seurat	genes_outlier	0	535		1.1214953271028036	
+GSE124952	non-neuronal	seurat	mito_outlier	0	535		14.57943925233645	
+GSE124952	non-neuronal	seurat	ribo_outlier	0	535		31.02803738317757	
+GSE124952	non-neuronal	seurat	hb_outlier	0	535		18.50467289719626	
+GSE124952	non-neuronal	seurat	counts_outlier	0	535		2.4299065420560746	
+GSE124952	non-neuronal	seurat	total_outlier	0	535		60.5607476635514	
+GSE124952	non-neuronal	seurat	non_outlier	0	535		39.4392523364486	
+GSE181021.2	excitatory	scvi_knn	predicted_doublet	38	91	2.631578947368421	6.593406593406594	-3.9618276460381727
+GSE181021.2	excitatory	scvi_knn	umi_outlier	38	91	5.263157894736842	6.593406593406594	-1.3302486986697517
+GSE181021.2	excitatory	scvi_knn	genes_outlier	38	91	0.0	1.098901098901099	-1.098901098901099
+GSE181021.2	excitatory	scvi_knn	mito_outlier	38	91	0.0	0.0	0.0
+GSE181021.2	excitatory	scvi_knn	ribo_outlier	38	91	0.0	0.0	0.0
+GSE181021.2	excitatory	scvi_knn	hb_outlier	38	91	34.21052631578947	32.967032967032964	1.243493348756508
+GSE181021.2	excitatory	scvi_knn	counts_outlier	38	91	0.0	0.0	0.0
+GSE181021.2	excitatory	scvi_knn	total_outlier	38	91	42.10526315789473	42.857142857142854	-0.7518796992481203
+GSE181021.2	excitatory	scvi_knn	non_outlier	38	91	57.89473684210527	57.14285714285714	0.7518796992481258
+GSE181021.2	excitatory	scvi_rf	predicted_doublet	6	123	0.0	5.691056910569105	-5.691056910569105
+GSE181021.2	excitatory	scvi_rf	umi_outlier	6	123	0.0	6.504065040650407	-6.504065040650407
+GSE181021.2	excitatory	scvi_rf	genes_outlier	6	123	0.0	0.8130081300813009	-0.8130081300813009
+GSE181021.2	excitatory	scvi_rf	mito_outlier	6	123	0.0	0.0	0.0
+GSE181021.2	excitatory	scvi_rf	ribo_outlier	6	123	0.0	0.0	0.0
+GSE181021.2	excitatory	scvi_rf	hb_outlier	6	123	50.0	32.52032520325203	17.479674796747968
+GSE181021.2	excitatory	scvi_rf	counts_outlier	6	123	0.0	0.0	0.0
+GSE181021.2	excitatory	scvi_rf	total_outlier	6	123	50.0	42.27642276422765	7.723577235772355
+GSE181021.2	excitatory	scvi_rf	non_outlier	6	123	50.0	57.72357723577236	-7.72357723577236
+GSE181021.2	excitatory	seurat	predicted_doublet	0	129		5.426356589147287	
+GSE181021.2	excitatory	seurat	umi_outlier	0	129		6.2015503875969	
+GSE181021.2	excitatory	seurat	genes_outlier	0	129		0.7751937984496124	
+GSE181021.2	excitatory	seurat	mito_outlier	0	129		0.0	
+GSE181021.2	excitatory	seurat	ribo_outlier	0	129		0.0	
+GSE181021.2	excitatory	seurat	hb_outlier	0	129		33.33333333333333	
+GSE181021.2	excitatory	seurat	counts_outlier	0	129		0.0	
+GSE181021.2	excitatory	seurat	total_outlier	0	129		42.63565891472868	
+GSE181021.2	excitatory	seurat	non_outlier	0	129		57.36434108527132	
+GSE181021.2	inhibitory	scvi_knn	predicted_doublet	1	12	0.0	8.333333333333332	-8.333333333333332
+GSE181021.2	inhibitory	scvi_knn	umi_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_knn	genes_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_knn	mito_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_knn	ribo_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_knn	hb_outlier	1	12	100.0	41.66666666666667	58.33333333333333
+GSE181021.2	inhibitory	scvi_knn	counts_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_knn	total_outlier	1	12	100.0	41.66666666666667	58.33333333333333
+GSE181021.2	inhibitory	scvi_knn	non_outlier	1	12	0.0	58.333333333333336	-58.333333333333336
+GSE181021.2	inhibitory	scvi_rf	predicted_doublet	1	12	0.0	8.333333333333332	-8.333333333333332
+GSE181021.2	inhibitory	scvi_rf	umi_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_rf	genes_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_rf	mito_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_rf	ribo_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_rf	hb_outlier	1	12	100.0	41.66666666666667	58.33333333333333
+GSE181021.2	inhibitory	scvi_rf	counts_outlier	1	12	0.0	0.0	0.0
+GSE181021.2	inhibitory	scvi_rf	total_outlier	1	12	100.0	41.66666666666667	58.33333333333333
+GSE181021.2	inhibitory	scvi_rf	non_outlier	1	12	0.0	58.333333333333336	-58.333333333333336
+GSE181021.2	inhibitory	seurat	predicted_doublet	0	13		7.6923076923076925	
+GSE181021.2	inhibitory	seurat	umi_outlier	0	13		0.0	
+GSE181021.2	inhibitory	seurat	genes_outlier	0	13		0.0	
+GSE181021.2	inhibitory	seurat	mito_outlier	0	13		0.0	
+GSE181021.2	inhibitory	seurat	ribo_outlier	0	13		0.0	
+GSE181021.2	inhibitory	seurat	hb_outlier	0	13		46.15384615384615	
+GSE181021.2	inhibitory	seurat	counts_outlier	0	13		0.0	
+GSE181021.2	inhibitory	seurat	total_outlier	0	13		46.15384615384615	
+GSE181021.2	inhibitory	seurat	non_outlier	0	13		53.84615384615385	
+GSE181021.2	non-neuronal	scvi_knn	predicted_doublet	0	258		7.3643410852713185	
+GSE181021.2	non-neuronal	scvi_knn	umi_outlier	0	258		0.3875968992248062	
+GSE181021.2	non-neuronal	scvi_knn	genes_outlier	0	258		0.0	
+GSE181021.2	non-neuronal	scvi_knn	mito_outlier	0	258		8.914728682170542	
+GSE181021.2	non-neuronal	scvi_knn	ribo_outlier	0	258		7.751937984496124	
+GSE181021.2	non-neuronal	scvi_knn	hb_outlier	0	258		30.23255813953488	
+GSE181021.2	non-neuronal	scvi_knn	counts_outlier	0	258		0.0	
+GSE181021.2	non-neuronal	scvi_knn	total_outlier	0	258		44.96124031007752	
+GSE181021.2	non-neuronal	scvi_knn	non_outlier	0	258		55.03875968992248	
+GSE181021.2	non-neuronal	scvi_rf	predicted_doublet	1	257	100.0	7.003891050583658	92.99610894941634
+GSE181021.2	non-neuronal	scvi_rf	umi_outlier	1	257	0.0	0.38910505836575876	-0.38910505836575876
+GSE181021.2	non-neuronal	scvi_rf	genes_outlier	1	257	0.0	0.0	0.0
+GSE181021.2	non-neuronal	scvi_rf	mito_outlier	1	257	0.0	8.949416342412452	-8.949416342412452
+GSE181021.2	non-neuronal	scvi_rf	ribo_outlier	1	257	0.0	7.782101167315175	-7.782101167315175
+GSE181021.2	non-neuronal	scvi_rf	hb_outlier	1	257	100.0	29.961089494163424	70.03891050583657
+GSE181021.2	non-neuronal	scvi_rf	counts_outlier	1	257	0.0	0.0	0.0
+GSE181021.2	non-neuronal	scvi_rf	total_outlier	1	257	100.0	44.74708171206226	55.252918287937746
+GSE181021.2	non-neuronal	scvi_rf	non_outlier	1	257	0.0	55.252918287937746	-55.252918287937746
+GSE181021.2	non-neuronal	seurat	predicted_doublet	0	258		7.3643410852713185	
+GSE181021.2	non-neuronal	seurat	umi_outlier	0	258		0.3875968992248062	
+GSE181021.2	non-neuronal	seurat	genes_outlier	0	258		0.0	
+GSE181021.2	non-neuronal	seurat	mito_outlier	0	258		8.914728682170542	
+GSE181021.2	non-neuronal	seurat	ribo_outlier	0	258		7.751937984496124	
+GSE181021.2	non-neuronal	seurat	hb_outlier	0	258		30.23255813953488	
+GSE181021.2	non-neuronal	seurat	counts_outlier	0	258		0.0	
+GSE181021.2	non-neuronal	seurat	total_outlier	0	258		44.96124031007752	
+GSE181021.2	non-neuronal	seurat	non_outlier	0	258		55.03875968992248	
+GSE199460.2	non-neuronal	scvi_knn	predicted_doublet	0	500		8.6	
+GSE199460.2	non-neuronal	scvi_knn	umi_outlier	0	500		2.4	
+GSE199460.2	non-neuronal	scvi_knn	genes_outlier	0	500		0.4	
+GSE199460.2	non-neuronal	scvi_knn	mito_outlier	0	500		1.7999999999999998	
+GSE199460.2	non-neuronal	scvi_knn	ribo_outlier	0	500		0.4	
+GSE199460.2	non-neuronal	scvi_knn	hb_outlier	0	500		20.0	
+GSE199460.2	non-neuronal	scvi_knn	counts_outlier	0	500		0.2	
+GSE199460.2	non-neuronal	scvi_knn	total_outlier	0	500		27.800000000000004	
+GSE199460.2	non-neuronal	scvi_knn	non_outlier	0	500		72.2	
+GSE199460.2	non-neuronal	scvi_rf	predicted_doublet	0	500		8.6	
+GSE199460.2	non-neuronal	scvi_rf	umi_outlier	0	500		2.4	
+GSE199460.2	non-neuronal	scvi_rf	genes_outlier	0	500		0.4	
+GSE199460.2	non-neuronal	scvi_rf	mito_outlier	0	500		1.7999999999999998	
+GSE199460.2	non-neuronal	scvi_rf	ribo_outlier	0	500		0.4	
+GSE199460.2	non-neuronal	scvi_rf	hb_outlier	0	500		20.0	
+GSE199460.2	non-neuronal	scvi_rf	counts_outlier	0	500		0.2	
+GSE199460.2	non-neuronal	scvi_rf	total_outlier	0	500		27.800000000000004	
+GSE199460.2	non-neuronal	scvi_rf	non_outlier	0	500		72.2	
+GSE199460.2	non-neuronal	seurat	predicted_doublet	0	500		8.6	
+GSE199460.2	non-neuronal	seurat	umi_outlier	0	500		2.4	
+GSE199460.2	non-neuronal	seurat	genes_outlier	0	500		0.4	
+GSE199460.2	non-neuronal	seurat	mito_outlier	0	500		1.7999999999999998	
+GSE199460.2	non-neuronal	seurat	ribo_outlier	0	500		0.4	
+GSE199460.2	non-neuronal	seurat	hb_outlier	0	500		20.0	
+GSE199460.2	non-neuronal	seurat	counts_outlier	0	500		0.2	
+GSE199460.2	non-neuronal	seurat	total_outlier	0	500		27.800000000000004	
+GSE199460.2	non-neuronal	seurat	non_outlier	0	500		72.2	
+GSE214244.1	excitatory	scvi_knn	predicted_doublet	33	104	3.0303030303030303	13.461538461538462	-10.43123543123543
+GSE214244.1	excitatory	scvi_knn	umi_outlier	33	104	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_knn	genes_outlier	33	104	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_knn	mito_outlier	33	104	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_knn	ribo_outlier	33	104	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_knn	hb_outlier	33	104	36.36363636363637	32.69230769230769	3.6713286713286717
+GSE214244.1	excitatory	scvi_knn	counts_outlier	33	104	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_knn	total_outlier	33	104	36.36363636363637	39.42307692307692	-3.0594405594405574
+GSE214244.1	excitatory	scvi_knn	non_outlier	33	104	63.63636363636363	60.57692307692307	3.0594405594405627
+GSE214244.1	excitatory	scvi_rf	predicted_doublet	5	132	0.0	11.363636363636363	-11.363636363636363
+GSE214244.1	excitatory	scvi_rf	umi_outlier	5	132	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_rf	genes_outlier	5	132	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_rf	mito_outlier	5	132	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_rf	ribo_outlier	5	132	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_rf	hb_outlier	5	132	60.0	32.57575757575758	27.424242424242422
+GSE214244.1	excitatory	scvi_rf	counts_outlier	5	132	0.0	0.0	0.0
+GSE214244.1	excitatory	scvi_rf	total_outlier	5	132	60.0	37.878787878787875	22.121212121212118
+GSE214244.1	excitatory	scvi_rf	non_outlier	5	132	40.0	62.121212121212125	-22.121212121212118
+GSE214244.1	excitatory	seurat	predicted_doublet	0	137		10.948905109489052	
+GSE214244.1	excitatory	seurat	umi_outlier	0	137		0.0	
+GSE214244.1	excitatory	seurat	genes_outlier	0	137		0.0	
+GSE214244.1	excitatory	seurat	mito_outlier	0	137		0.0	
+GSE214244.1	excitatory	seurat	ribo_outlier	0	137		0.0	
+GSE214244.1	excitatory	seurat	hb_outlier	0	137		33.57664233576642	
+GSE214244.1	excitatory	seurat	counts_outlier	0	137		0.0	
+GSE214244.1	excitatory	seurat	total_outlier	0	137		38.68613138686132	
+GSE214244.1	excitatory	seurat	non_outlier	0	137		61.31386861313869	
+GSE214244.1	inhibitory	scvi_knn	predicted_doublet	0	28		0.0	
+GSE214244.1	inhibitory	scvi_knn	umi_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_knn	genes_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_knn	mito_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_knn	ribo_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_knn	hb_outlier	0	28		32.142857142857146	
+GSE214244.1	inhibitory	scvi_knn	counts_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_knn	total_outlier	0	28		32.142857142857146	
+GSE214244.1	inhibitory	scvi_knn	non_outlier	0	28		67.85714285714286	
+GSE214244.1	inhibitory	scvi_rf	predicted_doublet	0	28		0.0	
+GSE214244.1	inhibitory	scvi_rf	umi_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_rf	genes_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_rf	mito_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_rf	ribo_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_rf	hb_outlier	0	28		32.142857142857146	
+GSE214244.1	inhibitory	scvi_rf	counts_outlier	0	28		0.0	
+GSE214244.1	inhibitory	scvi_rf	total_outlier	0	28		32.142857142857146	
+GSE214244.1	inhibitory	scvi_rf	non_outlier	0	28		67.85714285714286	
+GSE214244.1	inhibitory	seurat	predicted_doublet	0	28		0.0	
+GSE214244.1	inhibitory	seurat	umi_outlier	0	28		0.0	
+GSE214244.1	inhibitory	seurat	genes_outlier	0	28		0.0	
+GSE214244.1	inhibitory	seurat	mito_outlier	0	28		0.0	
+GSE214244.1	inhibitory	seurat	ribo_outlier	0	28		0.0	
+GSE214244.1	inhibitory	seurat	hb_outlier	0	28		32.142857142857146	
+GSE214244.1	inhibitory	seurat	counts_outlier	0	28		0.0	
+GSE214244.1	inhibitory	seurat	total_outlier	0	28		32.142857142857146	
+GSE214244.1	inhibitory	seurat	non_outlier	0	28		67.85714285714286	
+GSE214244.1	non-neuronal	scvi_knn	predicted_doublet	0	135		3.7037037037037033	
+GSE214244.1	non-neuronal	scvi_knn	umi_outlier	0	135		0.0	
+GSE214244.1	non-neuronal	scvi_knn	genes_outlier	0	135		1.4814814814814816	
+GSE214244.1	non-neuronal	scvi_knn	mito_outlier	0	135		5.185185185185185	
+GSE214244.1	non-neuronal	scvi_knn	ribo_outlier	0	135		6.666666666666667	
+GSE214244.1	non-neuronal	scvi_knn	hb_outlier	0	135		28.888888888888886	
+GSE214244.1	non-neuronal	scvi_knn	counts_outlier	0	135		0.0	
+GSE214244.1	non-neuronal	scvi_knn	total_outlier	0	135		37.77777777777778	
+GSE214244.1	non-neuronal	scvi_knn	non_outlier	0	135		62.22222222222222	
+GSE214244.1	non-neuronal	scvi_rf	predicted_doublet	0	135		3.7037037037037033	
+GSE214244.1	non-neuronal	scvi_rf	umi_outlier	0	135		0.0	
+GSE214244.1	non-neuronal	scvi_rf	genes_outlier	0	135		1.4814814814814816	
+GSE214244.1	non-neuronal	scvi_rf	mito_outlier	0	135		5.185185185185185	
+GSE214244.1	non-neuronal	scvi_rf	ribo_outlier	0	135		6.666666666666667	
+GSE214244.1	non-neuronal	scvi_rf	hb_outlier	0	135		28.888888888888886	
+GSE214244.1	non-neuronal	scvi_rf	counts_outlier	0	135		0.0	
+GSE214244.1	non-neuronal	scvi_rf	total_outlier	0	135		37.77777777777778	
+GSE214244.1	non-neuronal	scvi_rf	non_outlier	0	135		62.22222222222222	
+GSE214244.1	non-neuronal	seurat	predicted_doublet	0	135		3.7037037037037033	
+GSE214244.1	non-neuronal	seurat	umi_outlier	0	135		0.0	
+GSE214244.1	non-neuronal	seurat	genes_outlier	0	135		1.4814814814814816	
+GSE214244.1	non-neuronal	seurat	mito_outlier	0	135		5.185185185185185	
+GSE214244.1	non-neuronal	seurat	ribo_outlier	0	135		6.666666666666667	
+GSE214244.1	non-neuronal	seurat	hb_outlier	0	135		28.888888888888886	
+GSE214244.1	non-neuronal	seurat	counts_outlier	0	135		0.0	
+GSE214244.1	non-neuronal	seurat	total_outlier	0	135		37.77777777777778	
+GSE214244.1	non-neuronal	seurat	non_outlier	0	135		62.22222222222222	
+GSE247339.2	neuron (unspecified)	scvi_knn	predicted_doublet	41	40	31.70731707317073	17.5	14.207317073170733
+GSE247339.2	neuron (unspecified)	scvi_knn	umi_outlier	41	40	0.0	2.5	-2.5
+GSE247339.2	neuron (unspecified)	scvi_knn	genes_outlier	41	40	0.0	2.5	-2.5
+GSE247339.2	neuron (unspecified)	scvi_knn	mito_outlier	41	40	4.878048780487805	0.0	4.878048780487805
+GSE247339.2	neuron (unspecified)	scvi_knn	ribo_outlier	41	40	0.0	0.0	0.0
+GSE247339.2	neuron (unspecified)	scvi_knn	hb_outlier	41	40	29.268292682926827	22.5	6.768292682926827
+GSE247339.2	neuron (unspecified)	scvi_knn	counts_outlier	41	40	0.0	7.5	-7.5
+GSE247339.2	neuron (unspecified)	scvi_knn	total_outlier	41	40	56.09756097560976	42.5	13.597560975609763
+GSE247339.2	neuron (unspecified)	scvi_knn	non_outlier	41	40	43.90243902439025	57.49999999999999	-13.59756097560975
+GSE247339.2	neuron (unspecified)	scvi_rf	predicted_doublet	16	65	43.75	20.0	23.75
+GSE247339.2	neuron (unspecified)	scvi_rf	umi_outlier	16	65	0.0	1.5384615384615385	-1.5384615384615385
+GSE247339.2	neuron (unspecified)	scvi_rf	genes_outlier	16	65	0.0	1.5384615384615385	-1.5384615384615385
+GSE247339.2	neuron (unspecified)	scvi_rf	mito_outlier	16	65	6.25	1.5384615384615385	4.711538461538462
+GSE247339.2	neuron (unspecified)	scvi_rf	ribo_outlier	16	65	0.0	0.0	0.0
+GSE247339.2	neuron (unspecified)	scvi_rf	hb_outlier	16	65	25.0	26.153846153846157	-1.1538461538461553
+GSE247339.2	neuron (unspecified)	scvi_rf	counts_outlier	16	65	0.0	4.615384615384616	-4.615384615384616
+GSE247339.2	neuron (unspecified)	scvi_rf	total_outlier	16	65	62.5	46.15384615384615	16.346153846153843
+GSE247339.2	neuron (unspecified)	scvi_rf	non_outlier	16	65	37.5	53.84615384615385	-16.346153846153843
+GSE247339.2	neuron (unspecified)	seurat	predicted_doublet	11	70	18.181818181818183	25.71428571428571	-7.532467532467529
+GSE247339.2	neuron (unspecified)	seurat	umi_outlier	11	70	0.0	1.4285714285714286	-1.4285714285714286
+GSE247339.2	neuron (unspecified)	seurat	genes_outlier	11	70	0.0	1.4285714285714286	-1.4285714285714286
+GSE247339.2	neuron (unspecified)	seurat	mito_outlier	11	70	0.0	2.857142857142857	-2.857142857142857
+GSE247339.2	neuron (unspecified)	seurat	ribo_outlier	11	70	0.0	0.0	0.0
+GSE247339.2	neuron (unspecified)	seurat	hb_outlier	11	70	27.27272727272727	25.71428571428571	1.558441558441559
+GSE247339.2	neuron (unspecified)	seurat	counts_outlier	11	70	18.181818181818183	1.4285714285714286	16.753246753246753
+GSE247339.2	neuron (unspecified)	seurat	total_outlier	11	70	45.45454545454545	50.0	-4.545454545454547
+GSE247339.2	neuron (unspecified)	seurat	non_outlier	11	70	54.54545454545454	50.0	4.545454545454541
+GSE247339.2	non-neuronal	scvi_knn	predicted_doublet	16	1682	6.25	5.410225921521997	0.8397740784780027
+GSE247339.2	non-neuronal	scvi_knn	umi_outlier	16	1682	0.0	0.0	0.0
+GSE247339.2	non-neuronal	scvi_knn	genes_outlier	16	1682	0.0	0.0	0.0
+GSE247339.2	non-neuronal	scvi_knn	mito_outlier	16	1682	6.25	3.2699167657550534	2.9800832342449466
+GSE247339.2	non-neuronal	scvi_knn	ribo_outlier	16	1682	0.0	2.853745541022592	-2.853745541022592
+GSE247339.2	non-neuronal	scvi_knn	hb_outlier	16	1682	25.0	21.46254458977408	3.5374554102259204
+GSE247339.2	non-neuronal	scvi_knn	counts_outlier	16	1682	0.0	0.05945303210463733	-0.05945303210463733
+GSE247339.2	non-neuronal	scvi_knn	total_outlier	16	1682	31.25	30.202140309155766	1.0478596908442328
+GSE247339.2	non-neuronal	scvi_knn	non_outlier	16	1682	68.75	69.79785969084423	-1.0478596908442328
+GSE247339.2	non-neuronal	scvi_rf	predicted_doublet	8	1690	0.0	5.44378698224852	-5.44378698224852
+GSE247339.2	non-neuronal	scvi_rf	umi_outlier	8	1690	0.0	0.0	0.0
+GSE247339.2	non-neuronal	scvi_rf	genes_outlier	8	1690	0.0	0.0	0.0
+GSE247339.2	non-neuronal	scvi_rf	mito_outlier	8	1690	37.5	3.1360946745562135	34.36390532544379
+GSE247339.2	non-neuronal	scvi_rf	ribo_outlier	8	1690	0.0	2.8402366863905324	-2.8402366863905324
+GSE247339.2	non-neuronal	scvi_rf	hb_outlier	8	1690	37.5	21.420118343195266	16.079881656804734
+GSE247339.2	non-neuronal	scvi_rf	counts_outlier	8	1690	0.0	0.0591715976331361	-0.0591715976331361
+GSE247339.2	non-neuronal	scvi_rf	total_outlier	8	1690	62.5	30.05917159763314	32.44082840236686
+GSE247339.2	non-neuronal	scvi_rf	non_outlier	8	1690	37.5	69.94082840236686	-32.44082840236686
+GSE247339.2	non-neuronal	seurat	predicted_doublet	33	1665	21.21212121212121	5.105105105105105	16.107016107016108
+GSE247339.2	non-neuronal	seurat	umi_outlier	33	1665	0.0	0.0	0.0
+GSE247339.2	non-neuronal	seurat	genes_outlier	33	1665	0.0	0.0	0.0
+GSE247339.2	non-neuronal	seurat	mito_outlier	33	1665	0.0	3.3633633633633635	-3.3633633633633635
+GSE247339.2	non-neuronal	seurat	ribo_outlier	33	1665	3.0303030303030303	2.8228228228228227	0.20748020748020748
+GSE247339.2	non-neuronal	seurat	hb_outlier	33	1665	3.0303030303030303	21.86186186186186	-18.83155883155883
+GSE247339.2	non-neuronal	seurat	counts_outlier	33	1665	0.0	0.06006006006006006	-0.06006006006006006
+GSE247339.2	non-neuronal	seurat	total_outlier	33	1665	27.27272727272727	30.270270270270274	-2.9975429975430012
+GSE247339.2	non-neuronal	seurat	non_outlier	33	1665	72.72727272727273	69.72972972972973	2.9975429975430012

@@ -1,0 +1,72 @@
+{
+ "timestamp": "2026-12-22T11:00:41",
+ "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
+ "nmads": "full grid, 384 values: -inf, -4.10 to 10 step 0.05, 100 log-spaced 10 to 181.0, +inf",
+ "defaults": {
+  "umi": 5,
+  "genes": 5,
+  "mito": 20,
+  "resid": 5
+ },
+ "fpr_ref": 0.27,
+ "skipped_samples": [],
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/assets/mito_genes_mm.tsv": "927aa13b717fb2dfe355ca9ab595c5aaa74dda4ee2bfc1a854bc7a03b92e276b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/cell_type_assignments/GSE199460.2.celltypes.tsv": "5d4319755da6d52053cdf1acf69f9b7dae2471bc0d81601adb2af56a1b4952d2",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/qc_mask_overlap/results/mus_musculus/qc_counts/GSE199460.2_cell_flags.tsv.gz": "e5f8a814e23f957047be01ac7ad7a54650fca7a96a28084436a7841c11488f3c",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161378_EAE1_CD31/matrix.mtx.gz": "3cd51aac9d19a5bf1e9dc3a2d2ca8ed01eadb430fc7621f520bdcbc960da3514",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161378_EAE1_CD31/barcodes.tsv.gz": "8599cb681e6da0131eabf5c825bed3e5cadca9c15612f47067bc9647a34558ca",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161378_EAE1_CD31/features.tsv.gz": "824bd1f4d7c89be7d271ab6bb0a5424fab4d7af0a22dd94416146d394bf938c5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161379_CTL2_CD31/matrix.mtx.gz": "771213fdc3a12910259b5f6b21d62ecd9c6a74b08e650279fcb60baf0676ebbc",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161379_CTL2_CD31/barcodes.tsv.gz": "7b84ee760de16bd400f124677a859e411cd85c5f9225bfb1ce537fbffd5636fa",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161379_CTL2_CD31/features.tsv.gz": "824bd1f4d7c89be7d271ab6bb0a5424fab4d7af0a22dd94416146d394bf938c5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161380_EAE2_CD31/matrix.mtx.gz": "9280c335eaed54eba434f2a0b068214a53c5592bacdbf53b97366f539d011ef8",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161380_EAE2_CD31/barcodes.tsv.gz": "2329e900e37f849d3dc181ffe9a6a74e1799ea8ca482c05fc9cc25aeeaa831e8",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161380_EAE2_CD31/features.tsv.gz": "824bd1f4d7c89be7d271ab6bb0a5424fab4d7af0a22dd94416146d394bf938c5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161381_CTL3_CD31/matrix.mtx.gz": "7c77fbafdb3d47122d40a710acca617b7f5a2743a8ef2a44a32232aae236d837",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161381_CTL3_CD31/barcodes.tsv.gz": "c5fd3bd34c7957a25fd6357f266c7255f04fc4069b51f0d716cac0d449a2cbd9",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161381_CTL3_CD31/features.tsv.gz": "824bd1f4d7c89be7d271ab6bb0a5424fab4d7af0a22dd94416146d394bf938c5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/matrix.mtx.gz": "2bdf5e5cbae3f2c71ae7915e141eafd6bfa15a7b615e1fe2ba17bccb243ad7ed",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/barcodes.tsv.gz": "5651c111d126891a2c13145ec15e7827385940b1ff1dd69b4aac02bc7bd2a17c",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE199460.2/1161382_CTL1_CD31/features.tsv.gz": "824bd1f4d7c89be7d271ab6bb0a5424fab4d7af0a22dd94416146d394bf938c5"
+ },
+ "mito_genes_present_by_study": {
+  "GSE199460.2": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ]
+ },
+ "samples_without_mito_genes": [],
+ "pipeline_mask_unmatched_cells": 0,
+ "resid_validation": {
+  "cells_compared": 40969,
+  "agree": 40969,
+  "disagree": 0,
+  "flagged_recomputed": 640,
+  "flagged_saved": 640
+ },
+ "largest_finite_distance": 179.15983467404428,
+ "smallest_finite_distance": -4.016663900072849,
+ "infinite_distance_cells": {
+  "d_umi": 0,
+  "d_genes": 0,
+  "d_mito": 0,
+  "d_resid": 0,
+  "d_combined": 0
+ },
+ "git_commit": "93e9e59c5d5af57ad0ed000fe3a7a88bba72418b",
+ "script_uncommitted_changes": false,
+ "data_version": "study_names_mouse.txt_author_true_process_samples_true"
+}

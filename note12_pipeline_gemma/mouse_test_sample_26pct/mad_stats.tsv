@@ -1,0 +1,13 @@
+set	metric	metric_column	n_cells	median	mad	mad_units	q01	q99
+A_h5ad_labeled_only	umi	log1p_total_counts	3217	8.7273	0.4456	MAD (unscaled)	7.0831	9.8364
+A_h5ad_labeled_only	genes	log1p_n_genes_by_counts	3217	7.9204	0.279	MAD (unscaled)	6.736	8.535
+A_h5ad_labeled_only	mito	pct_counts_mito	3217	0.3171	0.2746	MAD (unscaled)	0.0	2.8282
+A_h5ad_labeled_only	counts	residual log1p genes ~ log1p UMI	3217	0.0111	0.0647	MAD x1.4826 of residual	-0.1928	0.1309
+B_full_sample_all_cells	umi	log1p_total_counts	4147	8.6503	0.5283	MAD (unscaled)	6.386	9.9068
+B_full_sample_all_cells	genes	log1p_n_genes_by_counts	4147	7.8778	0.3323	MAD (unscaled)	6.0764	8.5811
+B_full_sample_all_cells	mito	pct_counts_mito	4147	0.4988	0.4482	MAD (unscaled)	0.0	14.6428
+B_full_sample_all_cells	counts	residual log1p genes ~ log1p UMI	4147	0.0119	0.0705	MAD x1.4826 of residual	-0.2721	0.1419
+C_mex_labeled_only	umi	log1p_total_counts	3217	8.7273	0.4456	MAD (unscaled)	7.0831	9.8364
+C_mex_labeled_only	genes	log1p_n_genes_by_counts	3217	7.9204	0.279	MAD (unscaled)	6.736	8.535
+C_mex_labeled_only	mito	pct_counts_mito	3217	0.3171	0.2746	MAD (unscaled)	0.0	2.8282
+C_mex_labeled_only	counts	residual log1p genes ~ log1p UMI	3217	0.0111	0.0647	MAD x1.4826 of residual	-0.1928	0.1309

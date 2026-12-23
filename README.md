@@ -1,39 +1,41 @@
 # Benchmark post-hoc analyses
 
-This repository holds post-hoc analyses of the cell type annotation benchmark. Each folder contains one analysis with its script, small aggregate outputs, a figure and a manifest of input hashes. The annotation pipeline itself is a separate repository, PavlidisLab/sc-annotation-pipeline (Apache-2.0, release v2.2.0).
+Each analysis folder holds one analysis of the annotation benchmark results, with its script, outputs, figure and a manifest of input hashes. On 2026-12-22 we grouped the folders under the manuscript item they feed; `MOVED.tsv` lists every old and new path. Manifests written before that date record the old paths. Folders that other repositories read have a relative symlink at their old path.
 
-## Manuscript figures
+## Layout
 
-We produced the following figures with the scripts below (run from the folder named; `$PY` is `$CONDA_ENVS/scanpyenv/bin/python`). sc-manuscript `scripts/make_figures.sh` records the exact calls and input hashes.
-
-| Figure | Folder | Command |
+| Folder | Feeds | Status |
 |---|---|---|
-| 3, S3 | `celltype_study_variance/` | `$PY plot_figures.py fig3`, `$PY plot_figures.py figS3` (S3 also uses `f1_vs_prevalence/f1_vs_prevalence.py`) |
-| S4 | `unlabeled_cells/cutoff_eval/` | `$PY bin/fig_s4_v4.py --mad_full --tag v4` (manuscript version: `unlabeled_cells/rerun_ling_na_2026-12-07/`) |
-| S5 | `note6_combined_figure/` | `$PY fig_note6_combined.py --ref_size 500` |
-| S6 | `pipeline_modes_compute/` | `$PY compute_summary.py && $PY fig_compute_v4.py` |
-| S7 | `pipeline_modes_compute/` | `$PY fig_modes_accuracy.py` |
-| S8 | `condition_effects_per_study/` | `bash run.sh` |
-| S9 | `hippocampal_leakage_probs/` | `$PY fig_s5_leakage.py` |
-| S10 (null) | `de_permutation_null/` | `$PY de_permutation_null.py && $PY matched_effect_adjusted.py` (with `PSY_R`, `PSY_PADE`, `PSY_PIPE_TAG` set to the ten-cohort run) |
+| `fig2_glmm/` (glmm_refit) | Figure 2 | supporting |
+| `fig3_celltype_f1/` (celltype_study_variance, f1_vs_support, f1_vs_prevalence) | Figure 3, Note 4, Figure S3 | producers |
+| `fig3_author_labels/` (gse144136_labels, gse270951_low_f1, relabel_*, deep_nonit_mislabel) | Results and Discussion on author labels | supporting |
+| `fig4_de_agreement/` (de_permutation_null) | Figure 4 null, read by psychENCODE-reanalysis | producer |
+| `methods_query_selection/` (psychencode_cohort_correlation, final_study_correlation) | Methods, query datasets | supporting |
+| `note02_taxonomy/` (entorhinal_nomenclature, taxonomy_hierarchy_no_global) | Note 2, Figure S2 | supporting |
+| `results_de_merge_level/` (merge_rule, merge_rule_mouse) | Results, Gemma DE merge level | supporting |
+| `note05_unlabeled_qc/` (unlabeled_cells, unlabeled_plus_unknown, mouse_qc_mad_cutoffs_20studies) | Note 5, Figure S4, Note 12 MAD defaults | producer |
+| `note06_references/` (reference_coverage, absent_type_destinations, bootstrap_rank_summaries, note6_combined_figure, vascular_immune_confusion) | Note 6, Figure S5 | producers |
+| `note07_08_compute_modes/` (pipeline_modes_compute) | Notes 7 and 8, Figures S6 and S7 | producer |
+| `note09_condition_effects/` (condition_effects_per_study, condition_effects_all_configs, cmc_case_f1*) | Note 9, Figure S8; CMC case-control F1 investigation | producers; CMC folders exploratory |
+| `note10_hippocampal/` (hippocampal_leakage_probs, knn_hippocampal_*) | Note 10, Figure S9 | producer |
+| `note12_pipeline_gemma/` (marker checks, leukocyte_markers, naming audits, filtered-input detection) | Note 12; Results on the pipeline in Gemma | supporting |
+| `results_opc_confusion/` (opc_*, hippo_opc_progenitor, npc_markers) | Results and Discussion on OPC recall | supporting |
+| `mouse_20study_update/` | pending mouse 20-study rerun (Figures 1 to 3, S2, S3, S5, S8, S9) | in progress |
+| `qa/` (study_level_audit) | preflight averaging audit | supporting |
+| `archive/` (hippocampal_leakage, seurat_persample_vs_study, qc_annotation_survey) | superseded; Figure S1 now builds from the sc-manuscript copy | superseded |
 
-`figstyle.py` holds the shared figure style and `manuscript_palette.tsv` the colour palette used by every manuscript figure. Other folders hold supporting analyses cited in the Supplementary Notes; `seurat_persample_vs_study/` was superseded.
+## Shared figure style and palette
 
-## Software environment
+`figstyle.py` holds the manuscript figure style. `manuscript_palette.tsv` (level, label, hex) is the one colour palette for every sc-manuscript figure; Python producers read it through `figstyle`, R producers with `read.delim(path, comment.char = "")`. `palette_cvd_check.py` checked it for colour-vision deficiency (`palette_cvd_check.json`).
 
-We created the Python environment with `conda env create -f envs/scanpyenv.yml` and the R environment with `CONDA_CHANNEL_PRIORITY=strict conda env create -f envs/r-manuscript.yml` (exact rebuild: `envs/r-manuscript.lock.txt`).
+## Software environment and paths
 
-## Paths
+Create the R env from `envs/r-manuscript.yml` (or exactly from `envs/r-manuscript.lock.txt`) and the Python env from `envs/scanpyenv.yml`. Absolute paths live in `config/paths.env`; an environment variable with the same name overrides the file. Python scripts read it through `lib/bph_paths.py`, shell scripts through `config/load_paths.sh`. Paths inside this repository resolve from the repository root, which every script finds by its own depth.
 
-The scripts read absolute locations from `config/paths.env` (WORKSPACE, MANUSCRIPT_DIR, NF_RESULTS, NF_WORK, CONDA_ENVS and two external inputs). An environment variable of the same name overrides the file. Python scripts read it through `lib/bph_paths.py` and shell scripts through `config/load_paths.sh`. The defaults point to the Pavlidis lab server as of December 2026. To run elsewhere, export the keys, for example `WORKSPACE=/data/repos MANUSCRIPT_DIR=/tmp/ms $PY plot_figures.py fig3`. Some older scripts still contain absolute paths and need editing before use elsewhere.
+## Manuscript outputs, license and citation
 
-## Data not included
+sc-manuscript `scripts/make_figures.sh` lists the script behind each figure. The code is released under the Apache License 2.0 (`LICENSE`); cite it with `CITATION.cff`.
 
-Sample metadata (per-sample disease, sex, age and other donor attributes) and per-sample or per-cell result tables are not in this repository or its history. Fetch the metadata following METADATA.md at METADATA.md in the Zenodo data record (https://doi.org/10.5281/zenodo.25254640), then rerun the upstream steps that write those tables. Large intermediate results are archived separately with the manuscript data.
+## Sample metadata not in git
 
-## License and citation
-
-The code is released under the MIT License (`LICENSE`). Cite it with `CITATION.cff`.
-
-## Citation
-Each GitHub release of this repository is archived on Zenodo with a DOI (see the Zenodo badge or search Zenodo for the repository name); cite the release you used and the manuscript "Large-scale reference-guided cell type re-annotation of single-cell brain data" (Schwartz, Poirier-Morency and Pavlidis). The tables behind the figures and the sample metadata are in the Zenodo data record https://doi.org/10.5281/zenodo.25254640.
+Per-sample tables with sample attributes (`split_sample_composition.tsv`, `match_per_sample.tsv` under `note05_unlabeled_qc/unlabeled_cells/`) are not tracked. `note05_unlabeled_qc/unlabeled_cells/qc_mask_overlap/bin/split_composition.py` writes them from Gemma sample metadata; run it before `compare_paper_counts.py`.

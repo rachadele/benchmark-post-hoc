@@ -1,0 +1,59 @@
+scope	run	study	subclass	scvi_knn	scvi_rf	seurat
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE124952	Astrocyte	9	7	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE124952	Cortical glutamatergic	1310	233	3
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE124952	Endothelial	63	40	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE124952	GABAergic	26	15	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE124952	Microglia	4	3	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE124952	Oligodendrocyte	1	2	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE181021.2	Cortical glutamatergic	127	18	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE181021.2	Endothelial	3	3	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE181021.2	GABAergic	2	3	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE181021.2	Microglia	1	0	0
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Astrocyte	38	40	1
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Endothelial	3	1	7
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Macrophage	2	0	1
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Microglia	1	0	1
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Neural stem cell	83	22	73
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Neuron	113	51	20
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	OPC	18	6	27
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Oligodendrocyte	0	2	195
+Note 7 as computed (no GSE214244.1)	new (full resolution)	GSE247339.2	Vascular	3	3	11
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE124952	Endothelial	63	40	0
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE124952	Microglia	4	3	0
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE181021.2	Endothelial	3	3	0
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE181021.2	Microglia	1	0	0
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE199460.2	Endothelial	9	4	0
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE247339.2	Endothelial	3	1	7
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE247339.2	Macrophage	2	0	1
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	GSE247339.2	Microglia	1	0	1
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE124952	Astrocyte	9	7	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE124952	Cortical glutamatergic	1310	233	3
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE124952	Endothelial	63	40	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE124952	GABAergic	26	15	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE124952	Microglia	4	3	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE124952	Oligodendrocyte	1	2	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE181021.2	Cortical glutamatergic	127	18	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE181021.2	Endothelial	3	3	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE181021.2	GABAergic	2	3	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE181021.2	Microglia	1	0	0
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE214244.1	Cortical glutamatergic	91	16	2
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE214244.1	Oligodendrocyte	0	0	18
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE214244.1	Pericyte	0	0	3
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Astrocyte	38	40	1
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Endothelial	3	1	7
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Macrophage	2	0	1
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Microglia	1	0	1
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Neural stem cell	83	22	73
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Neuron	113	51	20
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	OPC	18	6	27
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Oligodendrocyte	0	2	195
+Note 7 as stated (with GSE214244.1)	new (full resolution)	GSE247339.2	Vascular	3	3	11
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE124952	Endothelial	63	40	0
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE124952	Microglia	4	3	0
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE181021.2	Endothelial	3	3	0
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE181021.2	Microglia	1	0	0
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE199460.2	Endothelial	9	4	0
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE214244.1	Pericyte	0	0	3
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE247339.2	Endothelial	3	1	7
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE247339.2	Macrophage	2	0	1
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	GSE247339.2	Microglia	1	0	1

@@ -1,0 +1,3 @@
+# Mouse QC check sample at 26% flagged
+
+We ran the draft pipeline's qc_utils (commit 2157b15) on GSE185454 sample 1010394 (GSM5615602) three ways: the labeled-only h5ad used by the draft check (3217 cells), the full MEX sample (4147 cells) and its labeled cells. We compared these with the audit per-cell distances for all 68 mouse samples. `mouse_test_sample_26pct.py` writes every TSV here; inputs and sha256 are in `manifest.json`. The 26.3% came from computing MADs on labeled cells only; on the full sample the pipeline matched the audit (27.49% MAD OR, `per_metric.tsv`, `audit_sample_1010394.tsv`).

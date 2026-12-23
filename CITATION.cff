@@ -9,5 +9,5 @@ authors:
   - family-names: Pavlidis
     given-names: Paul
     affiliation: University of British Columbia
-license: MIT
+license: Apache-2.0
 repository-code: "https://github.com/rachadele/benchmark-post-hoc"

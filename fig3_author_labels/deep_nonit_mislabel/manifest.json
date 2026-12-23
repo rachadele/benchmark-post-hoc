@@ -1,0 +1,51 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/deep_nonit_mislabel/deep_nonit_mislabel.py",
+ "script_sha256": "05b95f7e637ce17ad87559bc8e4c9661b64435968ba8b3a3918340c3813ff876",
+ "data_version": "census 2024-07-01; homo_sapiens_three_classifier_cmc_only; predictions knn-and-ma-et-al ref_500 cutoff_0",
+ "timestamp": "2026-11-09T15:06:39-07:00",
+ "deep_nonit_subclasses": [
+  "L5 ET",
+  "L5/6 NP",
+  "L6 CT",
+  "L6b"
+ ],
+ "pooled_references": [
+  "Dissection_Angular_gyrus_AnG",
+  "Dissection_Anterior_cingulate_cortex_ACC",
+  "Dissection_Dorsolateral_prefrontal_cortex_DFC",
+  "Dissection_Primary_auditory_cortexA1",
+  "Dissection_Primary_somatosensory_cortex_S1",
+  "Dissection_Primary_visual_cortexV1",
+  "Human_Multiple_Cortical_Areas_SMART-seq",
+  "Single-nucleus_transcriptome_data_from_the_dlPFC",
+  "Whole_Taxonomy_-_DLPFC_Seattle_Alzheimers_Disease_Atlas_SEA-AD",
+  "Whole_Taxonomy_-_MTG_Seattle_Alzheimers_Disease_Atlas_SEA-AD",
+  "whole_cortex"
+ ],
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/census_map_human.HEAD_852f62e5.tsv": "03126129aeb1cacb1b631c05207934097b9473bdc2ac2e3f4f2c4af8aac4e5fc",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": "2a0a43da50bc9371904a871b9d1dacb2aafd1ec438bc582bf7a64d584044dd0f",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/CMC_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/DevBrain_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE144136_relabel.tsv": "a6cc7be3883963c08cc53c988a6dbb299e8dce9728d4c31dd9398419f03b6c93",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE157827_relabel.tsv": "a192124fbb0834e9cc9ef5426f6c0d7cb06c7f60dc49daad1cc90bdfebb27340",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE174332_relabel.tsv": "715ee71b3a5f331673d1fd195e853a053875a53292847fb0a053dc4f9aec1089",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE180670_relabel.tsv": "b79d9682f969de42ead8efced943dc5edbec85da56d95a15f19cf635c9a3fa24",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE180928.1_relabel.tsv": "4e5f112dcfc336f6794e3943d2b70446c6176d95a952ea73f506cc179a6f8782",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE211870_relabel.tsv": "82e7784f9698c9496cbb4ad167f42c7f2ff4b7cd8e89cc1cccded67515a1f048",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/GSE237718_relabel.tsv": "53b69853689345f4e6fd35756c5ba22655c5d416b2ad920cb4d4b358d1e89bea",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/Ling-2024_relabel.tsv": "c1fad8a6b7f04f9a1c462373878b474449dc7eca5f59ba1598840ae86eef88aa",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/Mathys-2023_relabel.tsv": "6878b5bc9b64b6cc7383b1d004b551ea068b0d477a69e75f18e45534a1779538",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/MultiomeBrain_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/PTSDBrainomics_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/SZBDMulti-Seq_relabel.tsv": "dd03e0e311b1f0afaad1728fa29ed08abea14b7211b0d727a2549e8a0c8b37a1",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/UCLA-ASD_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/Velmeshev-2019.1_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/relabel_homo_sapiens/Velmeshev-2019.2_relabel.tsv": "ee340ad87d508a228bce303fadda97334aff729d377ec43e62d613e945742066",
+  "/cosmos/data/nextflow-eval-pipeline/results/knn-and-ma-et-al/2024-07-01/homo_sapiens/100/dataset_id/SCT/gap_false/ref_500/cutoff_0 (30921 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": "d3d69ed4a6dca44e5f1b81bd3fa6a9f1c7fe6de33808a3a6dc9c291819f9da1c"
+ },
+ "outputs_sha256": {
+  "label_predictions.tsv": "7a72ae809c7ea6e08a8555f8fca527972c5bf6a2fe6d2ed02413c6a2a29d9431",
+  "relabel_deep_nonit.tsv": "0fb6d4c6894721b61c5f4efed1d2d187b47653f2196765832434a50acfe182d2"
+ }
+}

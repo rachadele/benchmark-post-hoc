@@ -1,0 +1,17 @@
+setting	label	whole_cortex_ref_cells_sub500	recall_mean	precision_skip_mean	pct_correct_cells	purity_pct_studies_labelling_type	top3_destinations	within_lineage_pct_of_errors	n_author_cells
+deployed_scvi_rf_aggregated_500	Endothelial	500	0.68	1.0	62.43	99.29	Pericyte 16.8%; SMC 6.1%; Erythroid 4.8%	86.45	668
+deployed_scvi_rf_aggregated_500	Pericyte	500	0.45	1.0	47.22	95.77	VLMC 50.7%; SMC 1.4%; Endothelial 0.7%	100.0	144
+deployed_scvi_rf_aggregated_500	SMC	500	0.83	1.0	83.33	92.11	VLMC 4.8%; Pericyte 4.8%; Endothelial 4.8%	85.71	42
+deployed_scvi_rf_aggregated_500	VLMC	500	1.0	0.89	100.0	62.86			44
+deployed_scvi_rf_aggregated_500	Vascular	2239	0.89	0.99	85.14		Astrocyte 12.0%; Oligodendrocyte 1.1%; Glutamatergic 1.1%	0.0	175
+deployed_scvi_rf_aggregated_500	Microglia	500	0.74	0.99	75.69	98.58	Immune 23.6%; Glutamatergic 0.4%; Oligodendrocyte 0.2%	96.96	3114
+deployed_scvi_rf_aggregated_500	T Cell	500	0.92	1.0	92.06	100.0	Myeloid 4.8%; Microglia 1.6%; B Cell 1.6%	100.0	63
+deployed_scvi_rf_aggregated_500	Immune	1134	0.43	0.71	43.24		Microglia 54.1%; OPC 2.7%	95.24	37
+pooled_refs_with_type	Endothelial	500	0.72	0.99	67.76	97.06	VLMC 13.8%; Pericyte 5.3%; Oligodendrocyte 3.6%	67.26	66132
+pooled_refs_with_type	Pericyte	500	0.76	0.99	76.98	90.42	VLMC 14.9%; Astrocyte 3.0%; SMC 1.9%	81.34	3888
+pooled_refs_with_type	SMC	500	0.77	0.99	77.51	84.32	Pericyte 5.8%; Endothelial 4.4%; Erythroid 4.4%	76.47	756
+pooled_refs_with_type	VLMC	500	0.78	0.8	77.92	49.15	Astrocyte 12.0%; Microglia 3.9%; L2/3-6 IT 3.8%	6.34	4356
+pooled_refs_with_type	Vascular	2239	0.72	0.97	70.56		Astrocyte 18.5%; Glutamatergic 5.1%; Microglia 2.9%	0.0	17325
+pooled_refs_with_type	Microglia	500	0.91	0.97	91.78	95.16	Immune 6.6%; Glutamatergic 0.7%; Oligodendrocyte 0.4%	79.85	308286
+pooled_refs_with_type	T Cell	500	0.8	1.0	79.89	98.69	Microglia 10.7%; Myeloid 4.4%; B Cell 2.5%	91.67	1134
+pooled_refs_with_type	Immune	1134	0.55	0.69	54.5		Microglia 42.8%; OPC 2.7%	94.06	666

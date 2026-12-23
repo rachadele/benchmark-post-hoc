@@ -1,0 +1,33 @@
+{
+  "data_version": "annotation-benchmark-mm-probs-2026-10-28 predict/ref_500 (stage 1 commit 7f62bc6); score code annotation-benchmark 60df24c3a325e90f4e650054e3362b3c3782fe2f",
+  "generated": "2026-12-18T10:50:43-07:00",
+  "outputs": {
+    "compare_map_isolation.py": "5a80d90c896e00e8ddbf534c91041f273fe1c08a3a00e6ff8f3d42fe3bfe1776",
+    "laneB_make_split_failure.log": "0b8f66dc0f07c605ce46b3fa40e9f0fe7272d86ca846e2cb425e3332b860e37a",
+    "per_sample_macro_f1.tsv": "3f24ba2f8cab090bb1ef97a1e30bead10c6ec73fa08b8041c8f1edc5d44fd59f",
+    "per_study_macro_f1.tsv": "238e1faa41fa24762037ceeaf5e947474acba56957332885f5e2939365ab9d1b",
+    "per_study_macro_f1_wide.tsv": "bd18c0aa0604d6999af86cc9b740110a68e5338a77ece2740a9ddbdd0f5557d6",
+    "run_map_isolation.sh": "9635816b8da31bf441e8ce9177a17589fe0de0cfdc6fe012324142ea1c733cfe",
+    "study_mean_macro_f1.tsv": "53d5f993a76194e78755e564e9c637ee577bb9af5e185ddaf3032f898e4b3173",
+    "study_mean_macro_f1_wide.tsv": "3364bbb143422974a4ea8aa16100130352da16cc8551df5cc1acdf0aaf722765",
+    "REPORT.md": "b621b00af30a173e02a11e54a306e86d696a663caed8f5f0ae71190799a05445"
+  },
+  "inputs": {
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/census_map_mouse_author.tsv": "ab4eab7f3b6657c570c9713421e30c83caf712971cee924d912f8f141aa27a9d",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_rebuild_refs_and_rerun_20261217T1947/meta_e18b729/meta/census_map_mouse_author.tsv": "cf9d7ebffe3c85f50f8c8b5657ab060db98c2d1ca0e081c33bd76e5bf457ee61",
+    "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/predict/ref_500/params.yaml": "984d73471dd15aa7f68f165e58d85fee957dc431133e7875fd8e8ae29d17c2bf",
+    "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_500/score_params.yaml": "6f42ece0ff98e723627f37e27326f299118117dd33b7320040b934f89505713f",
+    "/cosmos/data/nextflow-eval-pipeline/results/map_isolation_old_map_7f62bc6_2026-12-18/score/ref_500/score_params.yaml": "77350fd27f11675b66eb73e77544dcb29eabfad70b2e466a2ee523f723ca1739",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE124952_relabel.tsv": "9449aef9eaf781ee17e62355799ea912603cc5ee74582f08a0d789f658950e7e",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE181021.2_relabel.tsv": "4fad951ac847c4283f7f0a0dc727043f68333c4ed3bdff7c26892739ec07e1db",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE185454_relabel.tsv": "45e615ed260a38b818bd6850d2ae2556ab7776bb35edf689fe2e71393fba2fd5",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE199460.2_relabel.tsv": "9052b6475e50966d5261f84c7f5dc0156f0db98d2ada20ed6c7202d85e580d4f",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE214244.1_relabel.tsv": "a63ba779610f08c8d696860bbfe6bd584d74c930e1a43d518355e9ca4daaebdb",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE247339.1_relabel.tsv": "866642866501e80faaf9ff270f93a6f747d95b31030553993ae6886da659c4a3",
+    "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_map_isolation_20261218T1034/meta_7f62bc6/relabel_mus_musculus/GSE247339.2_relabel.tsv": "866642866501e80faaf9ff270f93a6f747d95b31030553993ae6886da659c4a3"
+  },
+  "score_dirs": {
+    "A": "/cosmos/data/nextflow-eval-pipeline/results/map_isolation_old_map_7f62bc6_2026-12-18/score/ref_500",
+    "B_incomplete_split_only": "/cosmos/data/nextflow-eval-pipeline/results/map_isolation_new_map_e18b729_2026-12-18/predict_split/ref_500"
+  }
+}

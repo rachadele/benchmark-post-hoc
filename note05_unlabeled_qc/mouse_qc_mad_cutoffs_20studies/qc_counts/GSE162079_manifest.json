@@ -1,0 +1,31 @@
+{
+  "study": "GSE162079",
+  "doublet_status": "ok",
+  "skipped_samples": [],
+  "inputs_sha256": {
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615140_Normoxia2/matrix.mtx.gz": "ee6a1c021ada1523324a5a49ab5ca7da509ddb36c46007a7199f8732bde9a526",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615140_Normoxia2/features.tsv.gz": "6cff579ab42b2dd182ee9eaf13abfb4c88751c0e58706bbe1f809dc121982545",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615140_Normoxia2/barcodes.tsv.gz": "bf6b0f0c0b03da60d1ca52b7b5127570f0efe0302e2e9a28efc8bd527720e736",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615141_Normoxia1/matrix.mtx.gz": "0a59219515a444786d30fedc20438d83741e2e683f6138bd4b96b7e71dda16d2",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615141_Normoxia1/features.tsv.gz": "6cff579ab42b2dd182ee9eaf13abfb4c88751c0e58706bbe1f809dc121982545",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615141_Normoxia1/barcodes.tsv.gz": "ca041192424262a219b4840eabea1a25b968c883bb2be83a0b72cd9ff26acf7d",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615142_Hypoxia2/matrix.mtx.gz": "da2583f4a57fc6453cf25b928c899d3abec6e3308db0c4ae332882ebfcd3f32e",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615142_Hypoxia2/features.tsv.gz": "6cff579ab42b2dd182ee9eaf13abfb4c88751c0e58706bbe1f809dc121982545",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615142_Hypoxia2/barcodes.tsv.gz": "7dac5d2a4447693f765ee8f2c4e14e7b80c25aba27fd8dc7a3dfc34f9630af89",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615143_Hypoxia1/matrix.mtx.gz": "3e99d4d5f91a0242309256337bfc90a76664c7d6dbea5242c9cd179174998136",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615143_Hypoxia1/features.tsv.gz": "6cff579ab42b2dd182ee9eaf13abfb4c88751c0e58706bbe1f809dc121982545",
+    "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE162079/1615143_Hypoxia1/barcodes.tsv.gz": "dc2f2e22410208f736b575fced9565dd9697a86d68db7d65c19ee02ce54f4099"
+  },
+  "generated_at_utc": "2026-12-22T18:21:31.429541+00:00",
+  "nmads": {
+    "mito": 20,
+    "umi": 5,
+    "genes": 5,
+    "counts": 5
+  },
+  "qc_utils_path": "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/bin/qc_utils.py",
+  "qc_utils_sha256": "fad778685a30a3b9cda0ea9d9717223c19212d71b2b05d8fed6cd27ce7583a85",
+  "mito_rule": "ensembl_id",
+  "gene_mapping_sha256": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "script_sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3"
+}

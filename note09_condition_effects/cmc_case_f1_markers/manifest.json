@@ -1,0 +1,177 @@
+{
+ "created": "2026-12-22T17:17:08",
+ "data_version": "CELLxGENE Census 2024-07-01 whole_cortex ref_500 reference; Gemma CMC h5ads (get_gemma_data.nf/all_homo_sapiens_samples); predictions relabel-author-markers-2026-11-20 via ../cmc_case_f1/cells.parquet",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/eval-references/2024-07-01/homo_sapiens/dataset_id/SCT/gap_false/ref_500/refs/scvi_integrated/whole_cortex.h5ad": "467215e709f100e0bb302d8cac2e6c670c5338b2736539b36b2fb067e073be47",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1/cells.parquet": "ade2cfc9ffe67d88c963402967dec6eb828e1a8baeb76cbdcaa1c85d33634223",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples/h5ad/CMC (100 CMC h5ads; sha256 of concatenated sha256s in sample order)": "c724726bcf18faca9c3a0f464b0add9e9f1fff1c1e896a8bba0aa77f4ee0ad2c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/figstyle.py": "8904357d249b9cca94ca93051613d67b42d1a68f14d2f2f9a9946ff02f70ae8f"
+ },
+ "files": {
+  ".gitignore": {
+   "sha256": "3e21443992f1958ad14a3aa9031c9a75d64519faf23cb69a4e8bd05a759c677d",
+   "bytes": 32,
+   "modified": "2026-12-22T17:16:09"
+  },
+  "README.md": {
+   "sha256": "61f56301cdfd69b53e67938ad2ee0c188381fc444b8e5b8ea1dae9af0b7d6cdc",
+   "bytes": 3296,
+   "modified": "2026-12-22T17:17:08"
+  },
+  "analyze.py": {
+   "sha256": "1a6584c023b9a694f7e11d9cf6c8852b84c9c83ace5385841e82474d2b578c9d",
+   "bytes": 10381,
+   "modified": "2026-12-22T17:15:17"
+  },
+  "by_author_label_v1_ovr20.tsv": {
+   "sha256": "d5a5e331c968aa2e9235f171a26becb8d60ad5411935a8961bf7749466e6c188",
+   "bytes": 508,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "by_label_v2_ovr20.tsv": {
+   "sha256": "6ebfdcd4c5eb0741f450c8c992e4b8fd883b5f6febe753b7958d394f7fa5e64e",
+   "bytes": 975,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "by_pair_v2.tsv": {
+   "sha256": "bacfb0b0ae96ab6cdcfc22f1975bf636ec833e235c7c3f6cf38ac8cf22d46f0e",
+   "bytes": 787,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "cell_scores.parquet": {
+   "sha256": "dd386ca81ee10bb8b7c4d9c836b5b640ee0aeabd64987ebb5af6ad492a97d583",
+   "bytes": 11740544,
+   "modified": "2026-12-22T17:13:54"
+  },
+  "classifier_support_tests.tsv": {
+   "sha256": "e17970af7c5e63e6f6917b34a2df789e121a7e17b50b418768c13f3d2fba1fc4",
+   "bytes": 3011,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "cmc_case_f1_markers.png": {
+   "sha256": "b8c8e7900e32983cb6caaa74974525fb49b0d04c40560b22f29e8f1bb21a14d9",
+   "bytes": 316570,
+   "modified": "2026-12-22T17:15:55"
+  },
+  "disagreement_cells.parquet": {
+   "sha256": "fbc765343041a7df53c06dd0b955e24c2640d1599b05a4382ac2cc9b4cb7429d",
+   "bytes": 26582,
+   "modified": "2026-12-22T17:15:22"
+  },
+  "disagreement_counts.tsv": {
+   "sha256": "b07b3646e661014705d22c7c39a26a8f20b8ce054128c8ab7310eacbc5e83864",
+   "bytes": 518,
+   "modified": "2026-12-22T17:15:22"
+  },
+  "fig.py": {
+   "sha256": "f7f9d5528c8d91c19a674c15592862b7ce4b24052ebcfa4bc334e514f885748d",
+   "bytes": 1673,
+   "modified": "2026-12-22T17:15:53"
+  },
+  "fig_layout_qa.json": {
+   "sha256": "34ef5b1eaf98162a586385bfa6b0557a7f0dc7ff415d70464401c58c0bec49b4",
+   "bytes": 78,
+   "modified": "2026-12-22T17:15:54"
+  },
+  "inputs.json": {
+   "sha256": "eeda9bd71d4839fdab2b71bd858e90c6bc3bb052ba9aadaa3d1006cdbadc0e02",
+   "bytes": 584,
+   "modified": "2026-12-22T17:13:55"
+  },
+  "manifest.py": {
+   "sha256": "c2fd550634db4481f48a8bf9e12f0464a5868f97f59896cb1ac20a973834eecc",
+   "bytes": 1208,
+   "modified": "2026-12-22T17:16:09"
+  },
+  "marker_shift_tests.tsv": {
+   "sha256": "c040640da9e6026121333ef895801c69782f9ed6ab3103360d3d02c3b9fe13e0",
+   "bytes": 2390,
+   "modified": "2026-12-22T17:15:22"
+  },
+  "markers.tsv": {
+   "sha256": "7e159f1ba2eb4405cfca2774ada699241d67b5f425df29611c97e7a2047cb8d1",
+   "bytes": 53136,
+   "modified": "2026-12-22T17:03:34"
+  },
+  "pairwise_markers.tsv": {
+   "sha256": "21a1a60ea3457af168812f49e0f0ce36d3804a4c58c7ea31ac12ec9c88a185c0",
+   "bytes": 67878,
+   "modified": "2026-12-22T17:04:31"
+  },
+  "per_sample_v1_ovr20.tsv": {
+   "sha256": "f296fbdd47d05cc6844f5d1c1262c594c46b5b9378fb54b625469ed6a19d3d4c",
+   "bytes": 3633,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v1_ovr50.tsv": {
+   "sha256": "94241390551705d8937fc6aaed6d6d1e5a8660ec93dd13f361fdab7506764840",
+   "bytes": 3645,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v1_pw.tsv": {
+   "sha256": "5367fcb200e6deeb9693c8015eb9b7a778bc9fb82d0f2e1cb28ce611cf7d5048",
+   "bytes": 3196,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v1_subclass_pairs_ovr20.tsv": {
+   "sha256": "ab9dc5da8023658313fce2817bb3cff1ac1d331367ff4e67c59b535db7dc09e0",
+   "bytes": 3270,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v1_subclass_pairs_ovr50.tsv": {
+   "sha256": "1e87c24a67b517933b588306bdf7118241e221c4abd2dd5202f5caa125407c51",
+   "bytes": 3243,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v1_subclass_pairs_pw.tsv": {
+   "sha256": "b0f48d58ed5bb7a14b2bf63710b68ded25f57af64b203634e626e53d7bab1f89",
+   "bytes": 3001,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v2_ovr20.tsv": {
+   "sha256": "b3101604c0f3ab958b1e890220ada28d8e955cd282562c4ff9481954641fa3c9",
+   "bytes": 3471,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v2_ovr50.tsv": {
+   "sha256": "583458628d65e0f0685d6f7dc7189282987e8a16449435ac00334b89f6a897f5",
+   "bytes": 3377,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v2_pw.tsv": {
+   "sha256": "0343bb79298886c9d26d526cdc011ab2e4a5a11620d545c850af0ac8efd75a3c",
+   "bytes": 3011,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v2_subclass_pairs_ovr20.tsv": {
+   "sha256": "c6a541d7d77803407d956a1a15bb35c752a3a39a439cf1c859d9c52d3df64736",
+   "bytes": 3002,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v2_subclass_pairs_ovr50.tsv": {
+   "sha256": "40e5d8bd3fad9ddf024f8f9e9e1b8e2197a29246fd6f6b3e55b1ba4aaaf74a12",
+   "bytes": 2941,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "per_sample_v2_subclass_pairs_pw.tsv": {
+   "sha256": "3f0b86ae8b4713dde83e402ee29c476ec77d798a5e29641d282fa7c4822a26bc",
+   "bytes": 2800,
+   "modified": "2026-12-22T17:15:21"
+  },
+  "report_numbers.json": {
+   "sha256": "01916dea95b6b69ded4ad340f9d491e4d148d9c8b2207616dd900b7167b314fa",
+   "bytes": 12513,
+   "modified": "2026-12-22T17:15:22"
+  },
+  "run.sh": {
+   "sha256": "68cba0d8a835270521a94bfa705328017604aa312922cb43a064f7128cf4db24",
+   "bytes": 305,
+   "modified": "2026-12-22T17:16:09"
+  },
+  "score.py": {
+   "sha256": "2f0acddfaad4afb6f2234fa0197373580b96a27b7d9d1933fff9e15d7d30e67c",
+   "bytes": 6876,
+   "modified": "2026-12-22T17:02:30"
+  }
+ }
+}

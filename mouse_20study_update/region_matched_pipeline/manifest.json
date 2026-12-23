@@ -1,0 +1,117 @@
+{
+ "created": "2026-12-18T18:08:07",
+ "data_version": "CELLxGENE Census 2024-07-01; Gemma metadata_standardized (20 mouse studies)",
+ "branches": {
+  "annotation-benchmark region-matched-references": [
+   "aa7e1ce",
+   "075863d"
+  ],
+  "evaluation_summary.nf region-matched-references": [
+   "3c0c1ea0"
+  ]
+ },
+ "validated_reference_cache": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_region_split_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_50/refs",
+ "validated_assignment": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/sample_region_assignment.tsv",
+ "files": {
+  "regression/refs_sub50_vs_validated.tsv": {
+   "sha256": "5dddac06837dea731fa5bb52ee135e2902689469c8b02999cd0ee08eb4a33e1b",
+   "mtime": "2026-12-18T18:04:39"
+  },
+  "regression/assignment/assignment_vs_validated.tsv": {
+   "sha256": "f38e3f0d57900b454f0f49b882e2f209e4fc22029556c1b9af36ed4437f5b156",
+   "mtime": "2026-12-18T17:40:43"
+  },
+  "regression/assignment/assign_out/sample_region_assignment.tsv": {
+   "sha256": "9502edc58922b45341954f88c94850af016b526a90c6dbd3c17798071fccaca9",
+   "mtime": "2026-12-18T17:40:43"
+  },
+  "regression/assignment/assign_out/unassignable_samples.tsv": {
+   "sha256": "8a53479295d1112a2dc564b97771cedc4e80b3b2a20bb96957b3b710471ba207",
+   "mtime": "2026-12-18T17:40:43"
+  },
+  "regression/score_test/results/ref_50/sample_region_assignment.tsv": {
+   "sha256": "4b62bdda95da5bcab52bd9f7773ed9e7b03b422f1ae62d0936ee463569e6267e",
+   "mtime": "2026-12-18T18:04:46"
+  },
+  "regression/inputs/census_map_mouse_author_4918778.tsv": {
+   "sha256": "cf9d7ebffe3c85f50f8c8b5657ab060db98c2d1ca0e081c33bd76e5bf457ee61",
+   "mtime": "2026-12-18T17:40:12"
+  },
+  "logs/pytest.log": {
+   "sha256": "c0a7afd2c2573122f1ac1ea5c3f6226d86f991ef99848a6afc488a2b013ca380",
+   "mtime": "2026-12-18T18:07:48"
+  },
+  "logs/compare_refs.log": {
+   "sha256": "487c462e174c3fcaa001e56ff21c535f78d28d2a5e340d94184d50905ac0f084",
+   "mtime": "2026-12-18T18:04:39"
+  },
+  "logs/check_assignment.log": {
+   "sha256": "7d2f658d1ace38f4686ab63312426ce72ecf51c11fa0611cd3992d825febf1ab",
+   "mtime": "2026-12-18T17:40:43"
+  },
+  "logs/check_deployed_rule.log": {
+   "sha256": "38a574c3ba571ead4cdb35510c6dd2370b8b00da3e979c87d8906dd68b1f6b34",
+   "mtime": "2026-12-18T18:07:32"
+  },
+  "regression/run_refs_sub50.sh": {
+   "sha256": "cec957e0a86d03dfbb57905cd38a47a45f32c28d24a80070a865824578efa623",
+   "mtime": "2026-12-18T17:40:12"
+  },
+  "regression/run_score_filter_test.sh": {
+   "sha256": "d5df0dae69b956bd1465f134f1820d9fdd41026f755122c1eb8c80f929518530",
+   "mtime": "2026-12-18T17:44:05"
+  },
+  "regression/compare_refs.py": {
+   "sha256": "59adc779b87287d9b306795c5a6ebdb67f67101c3b8c85bb4146d0b7f7354302",
+   "mtime": "2026-12-18T18:04:37"
+  },
+  "regression/check_assignment.py": {
+   "sha256": "070dff7cf5b50a1dc9995d6d25bb7c284b29f7a0c7aaed1aadf61a1424ccdea8",
+   "mtime": "2026-12-18T17:40:42"
+  },
+  "regression/check_deployed_rule.py": {
+   "sha256": "50bd5b7c5ea438b68d40ed76670b372da1025ea26a3a2b959e7dbfd7a9216863",
+   "mtime": "2026-12-18T18:07:27"
+  },
+  "regression/refs_sub50/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.obs.tsv": {
+   "sha256": "7816cafb9f554b865c6068310b4fa100a05d936b726ed456c2332a1399df0ac4",
+   "mtime": "2026-12-18T18:03:24"
+  },
+  "regression/refs_sub50/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x.obs.tsv": {
+   "sha256": "aa594d9969a41fbed6c1cbc6f49a2a7e7956d8f9d1e47ce644076815a6574295",
+   "mtime": "2026-12-18T18:03:24"
+  },
+  "regression/refs_sub50/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex.obs.tsv": {
+   "sha256": "b574ea880c66f1c506a8bc914bdc16fca0e16f525e0866b99c8564e8866f5680",
+   "mtime": "2026-12-18T18:03:26"
+  },
+  "regression/refs_sub50/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_hippocampus.obs.tsv": {
+   "sha256": "0df884400b83f434b281b635aac7285748be3f65165a6039a6b46667952fe805",
+   "mtime": "2026-12-18T18:03:26"
+  },
+  "regression/refs_sub50/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4.obs.tsv": {
+   "sha256": "161063e002dad730ff02ac9833ac680b3937ebc9a03cd246fb6f688800cdd29e",
+   "mtime": "2026-12-18T18:03:23"
+  },
+  "regression/refs_sub50/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex.obs.tsv": {
+   "sha256": "40928b818b604c5495910fe748e38a50420a8daaa812bf209337e909b21ae7de",
+   "mtime": "2026-12-18T18:03:25"
+  },
+  "regression/refs_sub50/refs/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus.obs.tsv": {
+   "sha256": "7923cc876db90df237a0d68969e69da1863a27dc6839aa45e76f8602d48dc4a8",
+   "mtime": "2026-12-18T18:03:26"
+  },
+  "regression/refs_sub50/refs/whole_cortex.obs.tsv": {
+   "sha256": "f585331a70631fe49a8bda9aa09ed61b264f101c0ebc46c21cbbdc2fff7211f1",
+   "mtime": "2026-12-18T18:03:24"
+  },
+  "regression/refs_sub50/refs/whole_cortex_region_cortex.obs.tsv": {
+   "sha256": "8006047e8500fe9cd4e7bdbfced81a6c3984e3274cb60319ac9e026d091cf46c",
+   "mtime": "2026-12-18T18:03:25"
+  },
+  "regression/refs_sub50/refs/whole_cortex_region_hippocampus.obs.tsv": {
+   "sha256": "8f94b70612ec16f274565d70717b8e5892a40e4132ad59b87fcd6283958dd326",
+   "mtime": "2026-12-18T18:03:25"
+  }
+ }
+}

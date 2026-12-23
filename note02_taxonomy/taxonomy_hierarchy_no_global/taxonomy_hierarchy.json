@@ -1,0 +1,43 @@
+{
+  "figure": "taxonomy_hierarchy",
+  "generated_at": "2026-12-21T11:49:34-0700",
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/taxonomy_hierarchy_no_global/generate_taxonomy_figure.R",
+  "script_sha256": "832b8e50b257c1e8f04e2385ad94ccd408c4bf6a50c30a54d665bb3751e27088",
+  "sc_manuscript_git_head": "7df1944fb3e7a5746b57c95729ecf4e907e60300",
+  "change": "Global level (Neuron, Non-neuron, Neural progenitor) removed; rows, x positions, colours and labels otherwise as the 2026-12-14 four-level figure",
+  "data_version": "census maps annotation-benchmark 11904b5 meta/; subclass labels match sc-annotation-pipeline-rachel-dev subclassmerged-default f1ef076 rename tables",
+  "palette": {
+    "path": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/manuscript_palette.tsv",
+    "sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1"
+  },
+  "inputs": {
+    "human": {
+      "path": "documents/taxonomy/census_map_human.tsv",
+      "sha256": "dfb07b6acdfdc7129a8ca438af835aaaf0f29e423fd4617b04cd0cf5f9b322bf",
+      "mtime": "2026-12-15T21:08:19-0700"
+    },
+    "mouse": {
+      "path": "documents/taxonomy/census_map_mouse_author.tsv",
+      "sha256": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+      "mtime": "2026-12-15T21:08:19-0700"
+    }
+  },
+  "counts": {
+    "subclasses": 35,
+    "human_only": 9,
+    "mouse_only": 10
+  },
+  "cross_species_conflicts": [
+    {
+      "level": "family",
+      "names": ["Glutamatergic", "Cortical glutamatergic"],
+      "subclasses": ["CT", "L2/3-6 IT", "L5 ET", "L5/6 NP", "L6 CT", "L6b", "NP"]
+    },
+    {
+      "level": "family",
+      "names": ["Microglia", "CNS macrophage"],
+      "subclasses": ["CNS macrophage", "Microglia"]
+    }
+  ],
+  "size_mm": [183, 211.68]
+}

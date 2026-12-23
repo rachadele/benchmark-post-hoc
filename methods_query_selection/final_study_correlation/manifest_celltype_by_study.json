@@ -1,0 +1,20 @@
+{
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_100_cutoff_0_f1_results.tsv.gz": "be6060cc92541d804c6d5321d83652004a95325e3b7c6e691d68f8111205f1d2",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": "2a0a43da50bc9371904a871b9d1dacb2aafd1ec438bc582bf7a64d584044dd0f",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added/ref_50_cutoff_0_f1_results.tsv.gz": "4129e0b747741dff389e29c5a62b6b55a1e60e2a5060303f9bbb91fd8948ebb7"
+ },
+ "data_version": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only/100/dataset_id/SCT/gap_false/params_added",
+ "studies": [
+  "CMC",
+  "GSE144136",
+  "GSE157827",
+  "GSE174332",
+  "GSE180928.1",
+  "GSE211870",
+  "GSE237718",
+  "Ling-2024",
+  "Mathys-2023"
+ ],
+ "run_at": "2026-11-09T22:09:21.094599+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "scvi_rf": {
+  "within_type_pct": 81.93328788583598,
+  "presence_pct": 18.066500203078135,
+  "pct_gap_removed_depth": 13.834148922100253,
+  "pct_gap_removed_PMI": 21.475333950535646,
+  "pct_gap_removed_depth_PMI": 29.356235947625976,
+  "pct_gap_removed_depth_donor": 39.564872371379444,
+  "pct_gap_removed_all": 53.86522946700172
+ },
+ "scvi_knn": {
+  "within_type_pct": 88.76271056280358,
+  "presence_pct": 11.237004844621023,
+  "pct_gap_removed_depth": 13.316347753743763,
+  "pct_gap_removed_PMI": 9.198211314475868,
+  "pct_gap_removed_depth_PMI": 17.093905990016633,
+  "pct_gap_removed_depth_donor": 17.450083194675525,
+  "pct_gap_removed_all": 27.395746672212972
+ },
+ "seurat": {
+  "within_type_pct": 79.48288205339416,
+  "presence_pct": 20.517538225125012,
+  "pct_gap_removed_depth": 20.02596773838604,
+  "pct_gap_removed_PMI": 13.29416166017474,
+  "pct_gap_removed_depth_PMI": 25.184304922867017,
+  "pct_gap_removed_depth_donor": 17.473207015690683,
+  "pct_gap_removed_all": 40.734138773354466
+ }
+}

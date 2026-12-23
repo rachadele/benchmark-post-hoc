@@ -1,0 +1,5 @@
+configuration	group	study	sample_id	umi	genes	resid	mito	mad_or	full_mask	n_cells
+old_5_5_5_20	all_cells	GSE185454	1010394	0.0	1.76	0.55	2.6	3.86	7.11	4147
+old_5_5_5_20	labeled	GSE185454	1010394	0.0	0.03	0.03	0.0	0.06	1.24	3217
+new_mouse_2.5_2.5_2_6	all_cells	GSE185454	1010394	9.55	14.83	4.63	12.83	27.49	30.17	4147
+new_mouse_2.5_2.5_2_6	labeled	GSE185454	1010394	4.69	9.88	3.17	0.0	12.84	13.96	3217

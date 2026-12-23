@@ -1,0 +1,81 @@
+{
+ "timestamp": "2026-12-22T11:08:39",
+ "mito_rule": "ensembl_id, every chrM gene in assets/mito_genes_{hs,mm}.tsv present in the sample",
+ "nmads": "full grid, 332 values: -inf, -1.50 to 10 step 0.05, 100 log-spaced 10 to 774.8, +inf",
+ "defaults": {
+  "umi": 5,
+  "genes": 5,
+  "mito": 20,
+  "resid": 5
+ },
+ "fpr_ref": 0.27,
+ "skipped_samples": [],
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/assets/mito_genes_hs.tsv": "c55080988fb80e7884da8d1323fd049495a6de9a5605ced48318611b631a810e",
+  "/space/grp/rschwartz/rschwartz/sc-manuscript/documents/qc_audit/data_driven_thresholds/all_human/pipeline_v2.2.0/assets/mito_genes_mm.tsv": "927aa13b717fb2dfe355ca9ab595c5aaa74dda4ee2bfc1a854bc7a03b92e276b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/cell_type_assignments/GSE204770.1.celltypes.tsv": "64482305c8e4e2ed8f996e235503e326bebf7417b584c2c867c42af395f453a3",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_qc_mad_cutoffs_20studies/qc_counts/GSE204770.1_cell_flags.tsv.gz": "cdf8fed06decc509b9bee8928b0510a1b381c5fb3b9de3e8e697641cac365c33",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641012_cortex_and_corpus_callosum_WT2/matrix.mtx.gz": "33e1010380f1d584f77faffdb721b06f2a629941f9b987f5548e8e6ca0f544f4",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641012_cortex_and_corpus_callosum_WT2/barcodes.tsv.gz": "cc5c9db551a4421079608e34a39b9ede916f9485ba57185de3ea51f49fc824f6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641012_cortex_and_corpus_callosum_WT2/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641013_cortex_and_corpus_callosum_Demye2/matrix.mtx.gz": "4bb319eb7c5f529b4cedebeb8f6db1c9565ff6ed9307e74a59a0a624c0ac2ee1",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641013_cortex_and_corpus_callosum_Demye2/barcodes.tsv.gz": "ecf8993e050f3704ddc6e55226e4d2dbcd350c0d3fd07563af9aa6f68686997a",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641013_cortex_and_corpus_callosum_Demye2/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641014_cortex_and_corpus_callosum_WT1/matrix.mtx.gz": "95472c89d915a0a17c8a8cda4599bba0494e28c67820f11c636e13d27e4e9106",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641014_cortex_and_corpus_callosum_WT1/barcodes.tsv.gz": "f07cad336456e6a5893fa31078eafde250d495e0996284d78de5945d245eda9e",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641014_cortex_and_corpus_callosum_WT1/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641015_cortex_and_corpus_callosum_Demye1/matrix.mtx.gz": "abf347cedf6bb8492ee61f92653af500865acff7055432be648736b761951c95",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641015_cortex_and_corpus_callosum_Demye1/barcodes.tsv.gz": "955c64d9da662b5bb162846dc4496e83269a99eafb33ed1ab53da953fbf884e6",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641015_cortex_and_corpus_callosum_Demye1/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641016_cortex_and_corpus_callosum_Demye3/matrix.mtx.gz": "150c0459484da0fea2ffb079a6fe0fee27710abfe01d28ee6d940ae4d9be0dc2",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641016_cortex_and_corpus_callosum_Demye3/barcodes.tsv.gz": "64dd42985ae58b09e81d9311d72ccd6930cecb2e1dceaa9e9aa7e2b9f1ed8d67",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641016_cortex_and_corpus_callosum_Demye3/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641017_cortex_and_corpus_callosum_Remye2/matrix.mtx.gz": "77c26444d18c877c92ce256534b1a85dc7118a2f899686799457fff2bb63cfc5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641017_cortex_and_corpus_callosum_Remye2/barcodes.tsv.gz": "12f0355cfc542342379482f004333db002c4c2a7c02eb951a66bd01e4fed8753",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641017_cortex_and_corpus_callosum_Remye2/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641018_cortex_and_corpus_callosum_Remye1/matrix.mtx.gz": "a12d56cac5455962472211621bf17027d72936a6210ff28d10493b8b5f892db2",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641018_cortex_and_corpus_callosum_Remye1/barcodes.tsv.gz": "6a31ea9f47e6a226b10404c16569437686dff5f828a5da6d526e0e597085bf01",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641018_cortex_and_corpus_callosum_Remye1/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641019_cortex_and_corpus_callosum_Remye3/matrix.mtx.gz": "f2e6a5a4997cb8a4bfb54451249f53c074b08b87d96690ceefbb55e1f841e78b",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641019_cortex_and_corpus_callosum_Remye3/barcodes.tsv.gz": "f85a4b539c92fa8a05a8e5f9a0eb992224a09248961f17dcc776bcb42da6e9d5",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/mex/GSE204770.1/1641019_cortex_and_corpus_callosum_Remye3/features.tsv.gz": "9a8097c58216d1d5d4b4134e2b53c80d3148369b2a8ce3f639d24ab2d2874840"
+ },
+ "mito_genes_present_by_study": {
+  "GSE204770.1": [
+   "mt-Atp6",
+   "mt-Atp8",
+   "mt-Co1",
+   "mt-Co2",
+   "mt-Co3",
+   "mt-Cytb",
+   "mt-Nd1",
+   "mt-Nd2",
+   "mt-Nd3",
+   "mt-Nd4",
+   "mt-Nd4l",
+   "mt-Nd5",
+   "mt-Nd6"
+  ]
+ },
+ "samples_without_mito_genes": [],
+ "pipeline_mask_unmatched_cells": 0,
+ "resid_validation": {
+  "cells_compared": 66708,
+  "agree": 66708,
+  "disagree": 0,
+  "flagged_recomputed": 74,
+  "flagged_saved": 74
+ },
+ "largest_finite_distance": 767.1265188168833,
+ "smallest_finite_distance": -1.405253956084856,
+ "infinite_distance_cells": {
+  "d_umi": 0,
+  "d_genes": 0,
+  "d_mito": 0,
+  "d_resid": 0,
+  "d_combined": 0
+ },
+ "git_commit": "93e9e59c5d5af57ad0ed000fe3a7a88bba72418b",
+ "script_uncommitted_changes": false,
+ "data_version": "mouse_extra_studies_2026-12-17_author_true_process_samples_true"
+}

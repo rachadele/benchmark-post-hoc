@@ -1,0 +1,3 @@
+nf/
+__pycache__/
+*.tsv.gz

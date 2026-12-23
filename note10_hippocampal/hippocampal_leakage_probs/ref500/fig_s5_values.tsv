@@ -1,0 +1,895 @@
+panel	key	value	group	method	reference	n	n_hippocampal	study	n_other	n_samples_zero	cells_per_sample	subsample	cutoff	p	f1_range	studies	n_samples	subclass	n_called	called	n_cells_pooled
+groups	pct_hippocampal	51.651651651651655	Excitatory	scvi_knn	Isocortex-HPF 10x	999.0	516.0														
+groups	pct_hippocampal	49.549549549549546	Excitatory	scvi_knn	Isocortex-HPF Smart-seq	999.0	495.0														
+groups	pct_hippocampal	42.64264264264264	Excitatory	scvi_knn	Aggregated	999.0	426.0														
+groups	pct_hippocampal	6.706706706706707	Excitatory	scvi_rf	Isocortex-HPF 10x	999.0	67.0														
+groups	pct_hippocampal	10.81081081081081	Excitatory	scvi_rf	Isocortex-HPF Smart-seq	999.0	108.0														
+groups	pct_hippocampal	7.607607607607608	Excitatory	scvi_rf	Aggregated	999.0	76.0														
+groups	pct_hippocampal	0.1001001001001001	Excitatory	seurat	Isocortex-HPF 10x	999.0	1.0														
+groups	pct_hippocampal	0.1001001001001001	Excitatory	seurat	Isocortex-HPF Smart-seq	999.0	1.0														
+groups	pct_hippocampal	0.1001001001001001	Excitatory	seurat	Aggregated	999.0	1.0														
+groups	pct_hippocampal	0.5586592178770949	Glia	scvi_knn	Isocortex-HPF 10x	1611.0	9.0														
+groups	pct_hippocampal	3.6002482929857234	Glia	scvi_knn	Isocortex-HPF Smart-seq	1611.0	58.0														
+groups	pct_hippocampal	0.4345127250155183	Glia	scvi_knn	Aggregated	1611.0	7.0														
+groups	pct_hippocampal	0.74487895716946	Glia	scvi_rf	Isocortex-HPF 10x	1611.0	12.0														
+groups	pct_hippocampal	2.2967101179391682	Glia	scvi_rf	Isocortex-HPF Smart-seq	1611.0	37.0														
+groups	pct_hippocampal	0.6828057107386716	Glia	scvi_rf	Aggregated	1611.0	11.0														
+groups	pct_hippocampal	0.5586592178770949	Glia	seurat	Isocortex-HPF 10x	1611.0	9.0														
+groups	pct_hippocampal	13.221601489757914	Glia	seurat	Isocortex-HPF Smart-seq	1611.0	213.0														
+groups	pct_hippocampal	0.186219739292365	Glia	seurat	Aggregated	1611.0	3.0														
+groups	pct_hippocampal	12.037037037037036	Inhibitory	scvi_knn	Isocortex-HPF 10x	108.0	13.0														
+groups	pct_hippocampal	1.8518518518518519	Inhibitory	scvi_knn	Isocortex-HPF Smart-seq	108.0	2.0														
+groups	pct_hippocampal	12.037037037037036	Inhibitory	scvi_knn	Aggregated	108.0	13.0														
+groups	pct_hippocampal	8.333333333333334	Inhibitory	scvi_rf	Isocortex-HPF 10x	108.0	9.0														
+groups	pct_hippocampal	2.7777777777777777	Inhibitory	scvi_rf	Isocortex-HPF Smart-seq	108.0	3.0														
+groups	pct_hippocampal	5.555555555555555	Inhibitory	scvi_rf	Aggregated	108.0	6.0														
+groups	pct_hippocampal	0.0	Inhibitory	seurat	Isocortex-HPF 10x	108.0	0.0														
+groups	pct_hippocampal	0.0	Inhibitory	seurat	Isocortex-HPF Smart-seq	108.0	0.0														
+groups	pct_hippocampal	0.0	Inhibitory	seurat	Aggregated	108.0	0.0														
+groups	pct_hippocampal	29.62962962962963	Neural stem cell	scvi_knn	Isocortex-HPF 10x	81.0	24.0														
+groups	pct_hippocampal	59.25925925925926	Neural stem cell	scvi_knn	Isocortex-HPF Smart-seq	81.0	48.0														
+groups	pct_hippocampal	13.580246913580247	Neural stem cell	scvi_knn	Aggregated	81.0	11.0														
+groups	pct_hippocampal	14.814814814814815	Neural stem cell	scvi_rf	Isocortex-HPF 10x	81.0	12.0														
+groups	pct_hippocampal	12.345679012345679	Neural stem cell	scvi_rf	Isocortex-HPF Smart-seq	81.0	10.0														
+groups	pct_hippocampal	0.0	Neural stem cell	scvi_rf	Aggregated	81.0	0.0														
+groups	pct_hippocampal	41.97530864197531	Neural stem cell	seurat	Isocortex-HPF 10x	81.0	34.0														
+groups	pct_hippocampal	11.11111111111111	Neural stem cell	seurat	Isocortex-HPF Smart-seq	81.0	9.0														
+groups	pct_hippocampal	37.03703703703704	Neural stem cell	seurat	Aggregated	81.0	30.0														
+groups	pct_hippocampal	50.617283950617285	Neuron (unspecified)	scvi_knn	Isocortex-HPF 10x	81.0	41.0														
+groups	pct_hippocampal	38.27160493827161	Neuron (unspecified)	scvi_knn	Isocortex-HPF Smart-seq	81.0	31.0														
+groups	pct_hippocampal	50.617283950617285	Neuron (unspecified)	scvi_knn	Aggregated	81.0	41.0														
+groups	pct_hippocampal	29.62962962962963	Neuron (unspecified)	scvi_rf	Isocortex-HPF 10x	81.0	24.0														
+groups	pct_hippocampal	13.580246913580247	Neuron (unspecified)	scvi_rf	Isocortex-HPF Smart-seq	81.0	11.0														
+groups	pct_hippocampal	19.753086419753085	Neuron (unspecified)	scvi_rf	Aggregated	81.0	16.0														
+groups	pct_hippocampal	9.876543209876543	Neuron (unspecified)	seurat	Isocortex-HPF 10x	81.0	8.0														
+groups	pct_hippocampal	1.2345679012345678	Neuron (unspecified)	seurat	Isocortex-HPF Smart-seq	81.0	1.0														
+groups	pct_hippocampal	13.580246913580247	Neuron (unspecified)	seurat	Aggregated	81.0	11.0														
+groups	pct_hippocampal	2.2324865280985375	Vascular	scvi_knn	Isocortex-HPF 10x	1299.0	29.0														
+groups	pct_hippocampal	2.0785219399538106	Vascular	scvi_knn	Isocortex-HPF Smart-seq	1299.0	27.0														
+groups	pct_hippocampal	1.2317167051578137	Vascular	scvi_knn	Aggregated	1299.0	16.0														
+groups	pct_hippocampal	2.0785219399538106	Vascular	scvi_rf	Isocortex-HPF 10x	1299.0	27.0														
+groups	pct_hippocampal	1.0007698229407236	Vascular	scvi_rf	Isocortex-HPF Smart-seq	1299.0	13.0														
+groups	pct_hippocampal	0.5388760585065435	Vascular	scvi_rf	Aggregated	1299.0	7.0														
+groups	pct_hippocampal	0.07698229407236336	Vascular	seurat	Isocortex-HPF 10x	1299.0	1.0														
+groups	pct_hippocampal	1.308698999230177	Vascular	seurat	Isocortex-HPF Smart-seq	1299.0	17.0														
+groups	pct_hippocampal	0.0	Vascular	seurat	Aggregated	1299.0	0.0														
+groups	n_cells	999	Excitatory																		
+groups	n_hippocampal_all	1691	Excitatory			8991.0															
+groups	pct_range_over_references	42.6-51.7	Excitatory	scvi_knn																	
+groups	pct_range_over_references	6.7-10.8	Excitatory	scvi_rf																	
+groups	pct_range_over_references	0.1-0.1	Excitatory	seurat																	
+groups	n_cells	108	Inhibitory																		
+groups	n_hippocampal_all	46	Inhibitory			972.0															
+groups	pct_range_over_references	1.9-12.0	Inhibitory	scvi_knn																	
+groups	pct_range_over_references	2.8-8.3	Inhibitory	scvi_rf																	
+groups	pct_range_over_references	0.0-0.0	Inhibitory	seurat																	
+groups	n_cells	81	Neuron (unspecified)																		
+groups	n_hippocampal_all	184	Neuron (unspecified)			729.0															
+groups	pct_range_over_references	38.3-50.6	Neuron (unspecified)	scvi_knn																	
+groups	pct_range_over_references	13.6-29.6	Neuron (unspecified)	scvi_rf																	
+groups	pct_range_over_references	1.2-13.6	Neuron (unspecified)	seurat																	
+groups	n_cells	1299	Vascular																		
+groups	n_hippocampal_all	137	Vascular			11691.0															
+groups	pct_range_over_references	1.2-2.2	Vascular	scvi_knn																	
+groups	pct_range_over_references	0.5-2.1	Vascular	scvi_rf																	
+groups	pct_range_over_references	0.0-1.3	Vascular	seurat																	
+groups	n_cells	1611	Glia																		
+groups	n_hippocampal_all	359	Glia			14499.0															
+groups	pct_range_over_references	0.4-3.6	Glia	scvi_knn																	
+groups	pct_range_over_references	0.7-2.3	Glia	scvi_rf																	
+groups	pct_range_over_references	0.2-13.2	Glia	seurat																	
+groups	n_cells	81	Neural stem cell																		
+groups	n_hippocampal_all	178	Neural stem cell			729.0															
+groups	pct_range_over_references	13.6-59.3	Neural stem cell	scvi_knn																	
+groups	pct_range_over_references	0.0-14.8	Neural stem cell	scvi_rf																	
+groups	pct_range_over_references	11.1-42.0	Neural stem cell	seurat																	
+groups	summary_pct	15.123235223737735		scvi_knn	Isocortex-HPF 10x	4179.0	632.0														
+groups	summary_pct	15.81718114381431		scvi_knn	Isocortex-HPF Smart-seq	4179.0	661.0														
+groups	summary_pct	12.299593204115816		scvi_knn	Aggregated	4179.0	514.0														
+groups	summary_pct	3.613304618329744		scvi_rf	Isocortex-HPF 10x	4179.0	151.0														
+groups	summary_pct	4.355108877721943		scvi_rf	Isocortex-HPF Smart-seq	4179.0	182.0														
+groups	summary_pct	2.775783680306293		scvi_rf	Aggregated	4179.0	116.0														
+groups	summary_pct	1.2682459918640825		seurat	Isocortex-HPF 10x	4179.0	53.0														
+groups	summary_pct	5.766929887532903		seurat	Isocortex-HPF Smart-seq	4179.0	241.0														
+groups	summary_pct	1.0768126346015794		seurat	Aggregated	4179.0	45.0														
+groups	summary_pct	6.899577251336045		all	all	37611.0	2595.0														
+qc	n_hippocampal_cells	388	excitatory	scvi_knn				GSE124952	482.0												
+qc	pct_pass_qc_hippocampal	90.97938144329896	excitatory	scvi_knn				GSE124952													
+qc	pct_pass_qc_other	93.7759336099585	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:total_counts	-0.1128566539761304	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:total_counts	0.9063536124604828	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:n_genes_by_counts	-0.0793835821533986	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:n_genes_by_counts	0.9878618113912232	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_mito	0.1284702913119733	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_mito	1.0510154809535652	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_ribo	-0.0176241604996364	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_ribo	0.9954516903127952	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_hb	0.0203725884416305	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_hb	1.043072984015489	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_in_top_20_genes	0.1105306497839757	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	1.0212589795032123	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:doublet_score	-0.027591222141421	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:doublet_score	1.0	excitatory	scvi_knn				GSE124952													
+qc	rank_biserial:top_prob	-0.305717157890234	excitatory	scvi_knn				GSE124952													
+qc	ratio_of_medians:top_prob	0.8483434698436385	excitatory	scvi_knn				GSE124952													
+qc	n_hippocampal_cells	70	excitatory	scvi_rf				GSE124952	800.0												
+qc	pct_pass_qc_hippocampal	88.57142857142857	excitatory	scvi_rf				GSE124952													
+qc	pct_pass_qc_other	92.875	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:total_counts	-0.0818928571428571	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:total_counts	0.8565713142628526	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:n_genes_by_counts	-0.0582857142857142	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:n_genes_by_counts	0.959731543624161	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:pct_counts_mito	0.1085357142857141	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:pct_counts_mito	1.0645895745091267	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:pct_counts_ribo	-0.0073214285714285	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:pct_counts_ribo	1.0081796753686445	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:pct_counts_hb	0.0069285714285713	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:pct_counts_hb	0.9267479707925242	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:pct_counts_in_top_20_genes	0.0363392857142856	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	0.9876236049571144	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:doublet_score	-0.0988392857142856	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:doublet_score	1.0	excitatory	scvi_rf				GSE124952													
+qc	rank_biserial:top_prob	-0.6426964285714285	excitatory	scvi_rf				GSE124952													
+qc	ratio_of_medians:top_prob	0.7333333333333334	excitatory	scvi_rf				GSE124952													
+qc	n_hippocampal_cells	38	excitatory	scvi_knn				GSE181021.2	91.0												
+qc	pct_pass_qc_hippocampal	57.89473684210527	excitatory	scvi_knn				GSE181021.2													
+qc	pct_pass_qc_other	57.14285714285714	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:total_counts	-0.0746096009253903	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:total_counts	0.9780669144981412	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:n_genes_by_counts	-0.0844418739155581	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:n_genes_by_counts	0.9537169406719084	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:pct_counts_mito	0.3418160786581838	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:pct_counts_mito	1.2368151897492088	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:pct_counts_ribo	0.0289184499710815	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:pct_counts_ribo	1.04777831312066	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:pct_counts_hb	-0.0656448814343551	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:pct_counts_hb		excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:pct_counts_in_top_20_genes	0.1214574898785425	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	1.0578060103317293	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:doublet_score	-0.125216888374783	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:doublet_score	1.0	excitatory	scvi_knn				GSE181021.2													
+qc	rank_biserial:top_prob	-0.6055523423944477	excitatory	scvi_knn				GSE181021.2													
+qc	ratio_of_medians:top_prob	0.6224608195061004	excitatory	scvi_knn				GSE181021.2													
+qc	n_hippocampal_cells	12	inhibitory	scvi_knn				GSE124952	83.0												
+qc	pct_pass_qc_hippocampal	75.0	inhibitory	scvi_knn				GSE124952													
+qc	pct_pass_qc_other	85.54216867469879	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:total_counts	-0.0481927710843373	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:total_counts	0.7841854124062713	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:n_genes_by_counts	-0.072289156626506	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:n_genes_by_counts	0.8108156665468919	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_mito	0.2188755020080321	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_mito	1.1128712550358777	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_ribo	0.2329317269076305	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_ribo	1.1161526579428356	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_hb	0.1385542168674698	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_hb	1.392014969943164	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_in_top_20_genes	0.1586345381526104	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	1.0916696854861756	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:doublet_score	0.1174698795180722	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:doublet_score	1.0	inhibitory	scvi_knn				GSE124952													
+qc	rank_biserial:top_prob	-0.4036144578313253	inhibitory	scvi_knn				GSE124952													
+qc	ratio_of_medians:top_prob	0.7509663044526376	inhibitory	scvi_knn				GSE124952													
+qc	n_hippocampal_cells	41	neuron (unspecified)	scvi_knn				GSE247339.2	40.0												
+qc	pct_pass_qc_hippocampal	43.90243902439025	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	pct_pass_qc_other	57.49999999999999	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:total_counts	-0.0457317073170732	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:total_counts	0.895152198421646	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:n_genes_by_counts	0.0506097560975609	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:n_genes_by_counts	1.04	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_mito	0.0317073170731707	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_mito	1.1507867866317272	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_ribo	-0.2664634146341463	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_ribo	0.6939243729924669	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_hb	0.0652439024390243	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_hb		neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_in_top_20_genes	-0.2097560975609755	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	0.8158411455951402	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:doublet_score	0.2548780487804878	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:doublet_score	1.326262626262625	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	rank_biserial:top_prob	0.1036585365853659	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:top_prob	1.0331797840436137	neuron (unspecified)	scvi_knn				GSE247339.2													
+qc	n_hippocampal_cells	16	neuron (unspecified)	scvi_rf				GSE247339.2	65.0												
+qc	pct_pass_qc_hippocampal	37.5	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	pct_pass_qc_other	53.84615384615385	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:total_counts	0.0894230769230768	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:total_counts	1.256050955414013	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:n_genes_by_counts	0.1423076923076922	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:n_genes_by_counts	1.157627118644068	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:pct_counts_mito	0.0423076923076923	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:pct_counts_mito	1.0738314484658673	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:pct_counts_ribo	-0.1134615384615385	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:pct_counts_ribo	0.8666031805554871	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:pct_counts_hb	0.0788461538461537	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:pct_counts_hb		neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:pct_counts_in_top_20_genes	-0.2134615384615384	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	0.8799885420269802	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:doublet_score	0.2913461538461539	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:doublet_score	1.326262626262625	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	rank_biserial:top_prob	-0.0490384615384615	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	ratio_of_medians:top_prob	0.9833333333333336	neuron (unspecified)	scvi_rf				GSE247339.2													
+qc	n_hippocampal_cells	11	neuron (unspecified)	seurat				GSE247339.2	70.0												
+qc	pct_pass_qc_hippocampal	54.54545454545454	neuron (unspecified)	seurat				GSE247339.2													
+qc	pct_pass_qc_other	50.0	neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:total_counts	0.0038961038961038	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:total_counts	0.8533178114086146	neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:n_genes_by_counts		neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:n_genes_by_counts		neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_mito	0.1168831168831168	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_mito	1.4263953867914272	neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_ribo	0.1987012987012986	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_ribo	1.3028377126046542	neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_hb	0.0168831168831169	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_hb		neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_in_top_20_genes	0.2623376623376623	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	1.34112187131814	neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:doublet_score	-0.2805194805194805	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:doublet_score	0.7539984767707539	neuron (unspecified)	seurat				GSE247339.2													
+qc	rank_biserial:top_prob	-0.5324675324675325	neuron (unspecified)	seurat				GSE247339.2													
+qc	ratio_of_medians:top_prob	0.6345644817382012	neuron (unspecified)	seurat				GSE247339.2													
+qc	n_hippocampal_cells	18	non-neuronal	scvi_knn				GSE124952	517.0												
+qc	pct_pass_qc_hippocampal	5.555555555555555	non-neuronal	scvi_knn				GSE124952													
+qc	pct_pass_qc_other	40.61895551257253	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:total_counts	0.4961315280464216	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:total_counts	1.4770605494798612	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:n_genes_by_counts	-0.3588007736943907	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:n_genes_by_counts	0.7167682926829269	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_mito	-0.4281108961960026	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_mito	0.5112550105731729	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_ribo	-0.5652267354395014	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_ribo	0.5958720954049187	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_hb	0.857618740597464	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_hb	1744.7594233109874	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:pct_counts_in_top_20_genes	0.7597249086610789	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	2.444674830219027	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:doublet_score	0.2496238985600687	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:doublet_score	1.1631313131313123	non-neuronal	scvi_knn				GSE124952													
+qc	rank_biserial:top_prob	-0.9643240919836664	non-neuronal	scvi_knn				GSE124952													
+qc	ratio_of_medians:top_prob	0.4228157101220489	non-neuronal	scvi_knn				GSE124952													
+qc	n_hippocampal_cells	16	non-neuronal	scvi_knn				GSE247339.2	1682.0												
+qc	pct_pass_qc_hippocampal	68.75	non-neuronal	scvi_knn				GSE247339.2													
+qc	pct_pass_qc_other	69.79785969084423	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:total_counts	-0.3374331153388823	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:total_counts	0.6375198728139905	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:n_genes_by_counts	-0.196269322235434	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:n_genes_by_counts	0.7569767441860465	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_mito	-0.3942850772889417	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_mito	0.6350329618831386	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_ribo	0.179845422116528	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_ribo	1.2309963339763497	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_hb	-0.0107015457788347	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_hb		non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:pct_counts_in_top_20_genes	-0.5856495243757431	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	0.7477676100862461	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:doublet_score	0.6667285969084424	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:doublet_score	1.6396039603960402	non-neuronal	scvi_knn				GSE247339.2													
+qc	rank_biserial:top_prob	-0.7874182520808561	non-neuronal	scvi_knn				GSE247339.2													
+qc	ratio_of_medians:top_prob	0.5400947668601075	non-neuronal	scvi_knn				GSE247339.2													
+qc	n_hippocampal_cells	33	non-neuronal	seurat				GSE247339.2	1665.0												
+qc	pct_pass_qc_hippocampal	72.72727272727273	non-neuronal	seurat				GSE247339.2													
+qc	pct_pass_qc_other	69.72972972972973	non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:total_counts	-0.1732095732095732	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:total_counts	0.7996820349761526	non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:n_genes_by_counts		non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:n_genes_by_counts		non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_mito	-0.2842478842478843	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_mito	0.6493542729591835	non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_ribo	0.5273091273091273	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_ribo	1.7495322106388669	non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_hb	-0.1721357721357721	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_hb		non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:pct_counts_in_top_20_genes	-0.5696969696969697	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:pct_counts_in_top_20_genes	0.7193867731110706	non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:doublet_score	0.707889707889708	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:doublet_score	1.6396039603960402	non-neuronal	seurat				GSE247339.2													
+qc	rank_biserial:top_prob	-0.7662389662389663	non-neuronal	seurat				GSE247339.2													
+qc	ratio_of_medians:top_prob	0.515903048908149	non-neuronal	seurat				GSE247339.2													
+samples	pct_per_sample_range	36.4-61.8		scvi_knn		15.0		GSE124952		0.0	31-77										
+samples	pct_per_sample_range	4.5-17.0		scvi_rf		15.0		GSE124952		0.0	31-77										
+samples	pct_per_sample_range	0.0-2.2		seurat		15.0		GSE124952		14.0	31-77										
+samples	pct_per_sample_range	4.0-40.0		scvi_knn		4.0		GSE181021.2		0.0	17-50										
+samples	pct_per_sample_range	0.0-8.1		scvi_rf		4.0		GSE181021.2		2.0	17-50										
+samples	pct_per_sample_range	0.0-0.0		seurat		4.0		GSE181021.2		4.0	17-50										
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_knn	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	80.28028028028028		scvi_knn	Isocortex-HPF 10x	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	34.134134134134136		scvi_knn	Isocortex-HPF 10x	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	68.16816816816817		scvi_knn	Isocortex-HPF 10x	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	26.826826826826828		scvi_knn	Isocortex-HPF 10x	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	51.651651651651655		scvi_knn	Isocortex-HPF 10x	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	29.42942942942943		scvi_knn	Isocortex-HPF 10x	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	58.75875875875876		scvi_knn	Isocortex-HPF Smart-seq	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	35.03503503503504		scvi_knn	Isocortex-HPF Smart-seq	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	61.66166166166166		scvi_knn	Isocortex-HPF Smart-seq	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	40.44044044044044		scvi_knn	Isocortex-HPF Smart-seq	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	49.549549549549546		scvi_knn	Isocortex-HPF Smart-seq	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	42.04204204204204		scvi_knn	Isocortex-HPF Smart-seq	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	81.08108108108108		scvi_knn	Aggregated	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	14.414414414414415		scvi_knn	Aggregated	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	68.16816816816817		scvi_knn	Aggregated	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	19.91991991991992		scvi_knn	Aggregated	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	42.64264264264264		scvi_knn	Aggregated	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	18.01801801801802		scvi_knn	Aggregated	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	23.723723723723722		scvi_rf	Isocortex-HPF 10x	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	Isocortex-HPF 10x	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	7.307307307307307		scvi_rf	Isocortex-HPF 10x	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	Isocortex-HPF 10x	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	6.706706706706707		scvi_rf	Isocortex-HPF 10x	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		scvi_rf	Isocortex-HPF 10x	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	21.12112112112112		scvi_rf	Isocortex-HPF Smart-seq	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	1.5015015015015014		scvi_rf	Isocortex-HPF Smart-seq	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	24.024024024024023		scvi_rf	Isocortex-HPF Smart-seq	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	2.8028028028028027		scvi_rf	Isocortex-HPF Smart-seq	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	10.81081081081081		scvi_rf	Isocortex-HPF Smart-seq	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	3.803803803803804		scvi_rf	Isocortex-HPF Smart-seq	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	22.822822822822822		scvi_rf	Aggregated	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.2002002002002002		scvi_rf	Aggregated	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	9.40940940940941		scvi_rf	Aggregated	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		scvi_rf	Aggregated	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	7.607607607607608		scvi_rf	Aggregated	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.2002002002002002		scvi_rf	Aggregated	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.0		seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.0		seurat	An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.2002002002002002		seurat	Isocortex-HPF 10x	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF 10x	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF 10x	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF 10x	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF 10x	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF 10x	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.6006006006006006		seurat	Isocortex-HPF Smart-seq	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.2002002002002002		seurat	Isocortex-HPF Smart-seq	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.3003003003003003		seurat	Isocortex-HPF Smart-seq	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF Smart-seq	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF Smart-seq	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Isocortex-HPF Smart-seq	999.0						500.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Aggregated	999.0						50.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Aggregated	999.0						50.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Aggregated	999.0						100.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Aggregated	999.0						100.0	0.5								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Aggregated	999.0						500.0	0.0								
+text	pct_excitatory_hippocampal_pooled	0.1001001001001001		seurat	Aggregated	999.0						500.0	0.5								
+text	spearman_rho_leak_vs_cortical_f1	-0.9135733413654815				72.0								4.6042453562111087e-29	0.268-1.000						
+D	spearman_rho_leak_vs_f1	-0.530138301521238				144.0							all	8.298320806087813e-12		GSE124952,GSE181021.2					
+D	spearman_rho_leak_vs_f1	-0.9135733413654815				72.0							0.0	4.6042453562111087e-29							
+D	spearman_rho_leak_vs_f1	-0.4361797909525654				72.0							0.5	0.00012813369136090836							
+D	partial_spearman_rho_leak_vs_f1_given_frac_unknown	-0.7620009608728576				144.0							all	2.1598468468967745e-28							
+E	spearman_rho_leak_vs_f1	-0.07239529636530591				54.0							all	0.6029032646926764		GSE185454					
+E	spearman_rho_leak_vs_f1	-0.9560223427860084				27.0							0.0	7.929248690504944e-15							
+E	spearman_rho_leak_vs_f1	0.23354988810788457				27.0							0.5	0.2410211783690056							
+E	partial_spearman_rho_leak_vs_f1_given_frac_unknown	-0.6528762072081505				54.0							all	1.1701685678794042e-07							
+A	pct_hippocampal_pooled	44.59770114942529	Cortical glutamatergic	scvi_knn		870.0	388.0	GSE124952													
+A	pct_per_sample_range	36.4-61.8	Cortical glutamatergic	scvi_knn				GSE124952									15.0				
+B	pct_called_subclass	5.057471264367816	Cortical glutamatergic	scvi_knn		870.0		GSE124952										CA1-ProS	44.0		
+B	pct_of_hippocampal_calls_pooled	11.34020618556701	Cortical glutamatergic	scvi_knn		388.0		GSE124952										CA1-ProS	44.0		
+B	pct_of_hippocampal_calls_mean_over_samples	11.150942311769251	Cortical glutamatergic	scvi_knn				GSE124952									15.0	CA1-ProS			
+B	pct_called_subclass	24.367816091954023	Cortical glutamatergic	scvi_knn		870.0		GSE124952										CA2-IG-FC	212.0		
+B	pct_of_hippocampal_calls_pooled	54.63917525773196	Cortical glutamatergic	scvi_knn		388.0		GSE124952										CA2-IG-FC	212.0		
+B	pct_of_hippocampal_calls_mean_over_samples	55.33253197104433	Cortical glutamatergic	scvi_knn				GSE124952									15.0	CA2-IG-FC			
+B	pct_called_subclass	12.183908045977011	Cortical glutamatergic	scvi_knn		870.0		GSE124952										CA3	106.0		
+B	pct_of_hippocampal_calls_pooled	27.31958762886598	Cortical glutamatergic	scvi_knn		388.0		GSE124952										CA3	106.0		
+B	pct_of_hippocampal_calls_mean_over_samples	26.93892782803695	Cortical glutamatergic	scvi_knn				GSE124952									15.0	CA3			
+B	pct_called_subclass	2.6436781609195403	Cortical glutamatergic	scvi_knn		870.0		GSE124952										DG	23.0		
+B	pct_of_hippocampal_calls_pooled	5.927835051546392	Cortical glutamatergic	scvi_knn		388.0		GSE124952										DG	23.0		
+B	pct_of_hippocampal_calls_mean_over_samples	5.834740746292323	Cortical glutamatergic	scvi_knn				GSE124952									15.0	DG			
+B	pct_called_subclass	0.3448275862068966	Cortical glutamatergic	scvi_knn		870.0		GSE124952										SUB-ProS	3.0		
+B	pct_of_hippocampal_calls_pooled	0.7731958762886598	Cortical glutamatergic	scvi_knn		388.0		GSE124952										SUB-ProS	3.0		
+B	pct_of_hippocampal_calls_mean_over_samples	0.7428571428571428	Cortical glutamatergic	scvi_knn				GSE124952									15.0	SUB-ProS			
+C	median_top_prob	0.4686765146232126	Cortical glutamatergic	scvi_knn		388.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.4723442194015065	Cortical glutamatergic	scvi_knn				GSE124952									15.0			hippocampal	
+C	median_top_prob	0.5524608030631699	Cortical glutamatergic	scvi_knn		482.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.5652575524584139	Cortical glutamatergic	scvi_knn				GSE124952									15.0			other	
+A	pct_hippocampal_pooled	8.045977011494253	Cortical glutamatergic	scvi_rf		870.0	70.0	GSE124952													
+A	pct_per_sample_range	4.5-17.0	Cortical glutamatergic	scvi_rf				GSE124952									15.0				
+B	pct_called_subclass	2.528735632183908	Cortical glutamatergic	scvi_rf		870.0		GSE124952										CA1-ProS	22.0		
+B	pct_of_hippocampal_calls_pooled	31.428571428571427	Cortical glutamatergic	scvi_rf		70.0		GSE124952										CA1-ProS	22.0		
+B	pct_of_hippocampal_calls_mean_over_samples	27.055555555555554	Cortical glutamatergic	scvi_rf				GSE124952									15.0	CA1-ProS			
+B	pct_called_subclass	2.8735632183908044	Cortical glutamatergic	scvi_rf		870.0		GSE124952										CA2-IG-FC	25.0		
+B	pct_of_hippocampal_calls_pooled	35.714285714285715	Cortical glutamatergic	scvi_rf		70.0		GSE124952										CA2-IG-FC	25.0		
+B	pct_of_hippocampal_calls_mean_over_samples	38.46825396825397	Cortical glutamatergic	scvi_rf				GSE124952									15.0	CA2-IG-FC			
+B	pct_called_subclass	2.6436781609195403	Cortical glutamatergic	scvi_rf		870.0		GSE124952										CA3	23.0		
+B	pct_of_hippocampal_calls_pooled	32.857142857142854	Cortical glutamatergic	scvi_rf		70.0		GSE124952										CA3	23.0		
+B	pct_of_hippocampal_calls_mean_over_samples	34.476190476190474	Cortical glutamatergic	scvi_rf				GSE124952									15.0	CA3			
+C	median_top_prob	0.33	Cortical glutamatergic	scvi_rf		70.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.32266666666666666	Cortical glutamatergic	scvi_rf				GSE124952									15.0			hippocampal	
+C	median_top_prob	0.45	Cortical glutamatergic	scvi_rf		800.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.4583333333333333	Cortical glutamatergic	scvi_rf				GSE124952									15.0			other	
+A	pct_hippocampal_pooled	0.11494252873563218	Cortical glutamatergic	seurat		870.0	1.0	GSE124952													
+A	pct_per_sample_range	0.0-2.2	Cortical glutamatergic	seurat				GSE124952									15.0				
+B	pct_called_subclass	0.11494252873563218	Cortical glutamatergic	seurat		870.0		GSE124952										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Cortical glutamatergic	seurat		1.0		GSE124952										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Cortical glutamatergic	seurat				GSE124952									1.0	CA2-IG-FC			
+C	median_top_prob	0.767870674430696	Cortical glutamatergic	seurat		1.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.767870674430696	Cortical glutamatergic	seurat				GSE124952									1.0			hippocampal	
+C	median_top_prob	1.0	Cortical glutamatergic	seurat		869.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	1.0	Cortical glutamatergic	seurat				GSE124952									15.0			other	
+rows	mean_cells_per_sample	58.0	Cortical glutamatergic					GSE124952									15.0				870.0
+A	pct_hippocampal_pooled	12.631578947368421	GABAergic	scvi_knn		95.0	12.0	GSE124952													
+A	pct_per_sample_range	0.0-50.0	GABAergic	scvi_knn				GSE124952									11.0				
+B	pct_called_subclass	12.631578947368421	GABAergic	scvi_knn		95.0		GSE124952										CA2-IG-FC	12.0		
+B	pct_of_hippocampal_calls_pooled	100.0	GABAergic	scvi_knn		12.0		GSE124952										CA2-IG-FC	12.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	GABAergic	scvi_knn				GSE124952									7.0	CA2-IG-FC			
+C	median_top_prob	0.698040638279525	GABAergic	scvi_knn		12.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.700123193544839	GABAergic	scvi_knn				GSE124952									7.0			hippocampal	
+C	median_top_prob	0.9295232477685016	GABAergic	scvi_knn		83.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.8677643524777447	GABAergic	scvi_knn				GSE124952									15.0			other	
+A	pct_hippocampal_pooled	5.2631578947368425	GABAergic	scvi_rf		95.0	5.0	GSE124952													
+A	pct_per_sample_range	0.0-37.5	GABAergic	scvi_rf				GSE124952									11.0				
+B	pct_called_subclass	5.2631578947368425	GABAergic	scvi_rf		95.0		GSE124952										CA2-IG-FC	5.0		
+B	pct_of_hippocampal_calls_pooled	100.0	GABAergic	scvi_rf		5.0		GSE124952										CA2-IG-FC	5.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	GABAergic	scvi_rf				GSE124952									2.0	CA2-IG-FC			
+C	median_top_prob	0.3	GABAergic	scvi_rf		5.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.265	GABAergic	scvi_rf				GSE124952									2.0			hippocampal	
+C	median_top_prob	0.43	GABAergic	scvi_rf		90.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.4296666666666667	GABAergic	scvi_rf				GSE124952									15.0			other	
+A	pct_hippocampal_pooled	0.0	GABAergic	seurat		95.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	GABAergic	seurat				GSE124952									11.0				
+C	median_top_prob	0.952714237616842	GABAergic	seurat		95.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.8946709793041319	GABAergic	seurat				GSE124952									15.0			other	
+rows	mean_cells_per_sample	6.333333333333333	GABAergic					GSE124952									15.0				95.0
+A	pct_hippocampal_pooled	2.985074626865672	Astrocyte	scvi_knn		67.0	2.0	GSE124952													
+A	pct_per_sample_range	0.0-25.0	Astrocyte	scvi_knn				GSE124952									10.0				
+B	pct_called_subclass	2.985074626865672	Astrocyte	scvi_knn		67.0		GSE124952										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Astrocyte	scvi_knn		2.0		GSE124952										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Astrocyte	scvi_knn				GSE124952									2.0	CA2-IG-FC			
+C	median_top_prob	0.6010295328040773	Astrocyte	scvi_knn		2.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.6010295328040773	Astrocyte	scvi_knn				GSE124952									2.0			hippocampal	
+C	median_top_prob	1.0	Astrocyte	scvi_knn		65.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.9433945182738317	Astrocyte	scvi_knn				GSE124952									14.0			other	
+A	pct_hippocampal_pooled	2.985074626865672	Astrocyte	scvi_rf		67.0	2.0	GSE124952													
+A	pct_per_sample_range	0.0-20.0	Astrocyte	scvi_rf				GSE124952									10.0				
+B	pct_called_subclass	1.492537313432836	Astrocyte	scvi_rf		67.0		GSE124952										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	50.0	Astrocyte	scvi_rf		2.0		GSE124952										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	50.0	Astrocyte	scvi_rf				GSE124952									2.0	CA2-IG-FC			
+B	pct_called_subclass	1.492537313432836	Astrocyte	scvi_rf		67.0		GSE124952										CA3	1.0		
+B	pct_of_hippocampal_calls_pooled	50.0	Astrocyte	scvi_rf		2.0		GSE124952										CA3	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	50.0	Astrocyte	scvi_rf				GSE124952									2.0	CA3			
+C	median_top_prob	0.22499999999999998	Astrocyte	scvi_rf		2.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.22499999999999998	Astrocyte	scvi_rf				GSE124952									2.0			hippocampal	
+C	median_top_prob	0.72	Astrocyte	scvi_rf		65.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.6646428571428571	Astrocyte	scvi_rf				GSE124952									14.0			other	
+A	pct_hippocampal_pooled	0.0	Astrocyte	seurat		67.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	Astrocyte	seurat				GSE124952									10.0				
+C	median_top_prob	1.0	Astrocyte	seurat		67.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.9477351405135093	Astrocyte	seurat				GSE124952									14.0			other	
+rows	mean_cells_per_sample	4.785714285714286	Astrocyte					GSE124952									14.0				67.0
+A	pct_hippocampal_pooled	0.0	OPC	scvi_knn		32.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	OPC	scvi_knn				GSE124952									5.0				
+C	median_top_prob	0.8934438582008245	OPC	scvi_knn		32.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.8459345121157392	OPC	scvi_knn				GSE124952									10.0			other	
+A	pct_hippocampal_pooled	0.0	OPC	scvi_rf		32.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	OPC	scvi_rf				GSE124952									5.0				
+C	median_top_prob	0.255	OPC	scvi_rf		32.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.2655	OPC	scvi_rf				GSE124952									10.0			other	
+A	pct_hippocampal_pooled	0.0	OPC	seurat		32.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	OPC	seurat				GSE124952									5.0				
+C	median_top_prob	0.556702798062611	OPC	seurat		32.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.5653935542633349	OPC	seurat				GSE124952									10.0			other	
+rows	mean_cells_per_sample	3.2	OPC					GSE124952									10.0				32.0
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	scvi_knn		112.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	scvi_knn				GSE124952									11.0				
+C	median_top_prob	1.0	Oligodendrocyte	scvi_knn		112.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.9324931078998239	Oligodendrocyte	scvi_knn				GSE124952									14.0			other	
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	scvi_rf		112.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	scvi_rf				GSE124952									11.0				
+C	median_top_prob	0.505	Oligodendrocyte	scvi_rf		112.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.5207142857142857	Oligodendrocyte	scvi_rf				GSE124952									14.0			other	
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	seurat		112.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	seurat				GSE124952									11.0				
+C	median_top_prob	1.0	Oligodendrocyte	seurat		112.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.9625574447019865	Oligodendrocyte	seurat				GSE124952									14.0			other	
+rows	mean_cells_per_sample	8.0	Oligodendrocyte					GSE124952									14.0				112.0
+A	pct_hippocampal_pooled	2.6315789473684212	Microglia	scvi_knn		76.0	2.0	GSE124952													
+A	pct_per_sample_range	0.0-33.3	Microglia	scvi_knn				GSE124952									9.0				
+B	pct_called_subclass	2.6315789473684212	Microglia	scvi_knn		76.0		GSE124952										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Microglia	scvi_knn		2.0		GSE124952										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Microglia	scvi_knn				GSE124952									2.0	CA2-IG-FC			
+C	median_top_prob	0.5279284668052093	Microglia	scvi_knn		2.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.5279284668052093	Microglia	scvi_knn				GSE124952									2.0			hippocampal	
+C	median_top_prob	1.0	Microglia	scvi_knn		74.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.9768162686869012	Microglia	scvi_knn				GSE124952									11.0			other	
+A	pct_hippocampal_pooled	2.6315789473684212	Microglia	scvi_rf		76.0	2.0	GSE124952													
+A	pct_per_sample_range	0.0-16.7	Microglia	scvi_rf				GSE124952									9.0				
+B	pct_called_subclass	1.3157894736842106	Microglia	scvi_rf		76.0		GSE124952										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	50.0	Microglia	scvi_rf		2.0		GSE124952										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	50.0	Microglia	scvi_rf				GSE124952									2.0	CA2-IG-FC			
+B	pct_called_subclass	1.3157894736842106	Microglia	scvi_rf		76.0		GSE124952										CA3	1.0		
+B	pct_of_hippocampal_calls_pooled	50.0	Microglia	scvi_rf		2.0		GSE124952										CA3	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	50.0	Microglia	scvi_rf				GSE124952									2.0	CA3			
+C	median_top_prob	0.20500000000000002	Microglia	scvi_rf		2.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.20500000000000002	Microglia	scvi_rf				GSE124952									2.0			hippocampal	
+C	median_top_prob	0.55	Microglia	scvi_rf		74.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.5268181818181819	Microglia	scvi_rf				GSE124952									11.0			other	
+A	pct_hippocampal_pooled	0.0	Microglia	seurat		76.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	Microglia	seurat				GSE124952									9.0				
+C	median_top_prob	0.8081361564231735	Microglia	seurat		76.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.7662662424396636	Microglia	seurat				GSE124952									11.0			other	
+rows	mean_cells_per_sample	6.909090909090909	Microglia					GSE124952									11.0				76.0
+A	pct_hippocampal_pooled	5.645161290322581	Endothelial	scvi_knn		248.0	14.0	GSE124952													
+A	pct_per_sample_range	0.0-20.0	Endothelial	scvi_knn				GSE124952									15.0				
+B	pct_called_subclass	3.225806451612903	Endothelial	scvi_knn		248.0		GSE124952										CA2-IG-FC	8.0		
+B	pct_of_hippocampal_calls_pooled	57.142857142857146	Endothelial	scvi_knn		14.0		GSE124952										CA2-IG-FC	8.0		
+B	pct_of_hippocampal_calls_mean_over_samples	53.7037037037037	Endothelial	scvi_knn				GSE124952									9.0	CA2-IG-FC			
+B	pct_called_subclass	2.4193548387096775	Endothelial	scvi_knn		248.0		GSE124952										CA3	6.0		
+B	pct_of_hippocampal_calls_pooled	42.857142857142854	Endothelial	scvi_knn		14.0		GSE124952										CA3	6.0		
+B	pct_of_hippocampal_calls_mean_over_samples	46.29629629629629	Endothelial	scvi_knn				GSE124952									9.0	CA3			
+C	median_top_prob	0.3888775669211082	Endothelial	scvi_knn		14.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.38398401953370465	Endothelial	scvi_knn				GSE124952									9.0			hippocampal	
+C	median_top_prob	1.0	Endothelial	scvi_knn		234.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	scvi_knn				GSE124952									15.0			other	
+A	pct_hippocampal_pooled	2.0161290322580645	Endothelial	scvi_rf		248.0	5.0	GSE124952													
+A	pct_per_sample_range	0.0-13.3	Endothelial	scvi_rf				GSE124952									15.0				
+B	pct_called_subclass	2.0161290322580645	Endothelial	scvi_rf		248.0		GSE124952										CA3	5.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Endothelial	scvi_rf		5.0		GSE124952										CA3	5.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Endothelial	scvi_rf				GSE124952									4.0	CA3			
+C	median_top_prob	0.17	Endothelial	scvi_rf		5.0		GSE124952												hippocampal	
+C	median_top_prob_mean_over_samples	0.22125	Endothelial	scvi_rf				GSE124952									4.0			hippocampal	
+C	median_top_prob	0.8	Endothelial	scvi_rf		243.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	0.7859999999999999	Endothelial	scvi_rf				GSE124952									15.0			other	
+A	pct_hippocampal_pooled	0.0	Endothelial	seurat		248.0	0.0	GSE124952													
+A	pct_per_sample_range	0.0-0.0	Endothelial	seurat				GSE124952									15.0				
+C	median_top_prob	1.0	Endothelial	seurat		248.0		GSE124952												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	seurat				GSE124952									15.0			other	
+rows	mean_cells_per_sample	16.533333333333335	Endothelial					GSE124952									15.0				248.0
+A	pct_hippocampal_pooled	29.45736434108527	Cortical glutamatergic	scvi_knn		129.0	38.0	GSE181021.2													
+A	pct_per_sample_range	4.0-40.0	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0				
+B	pct_called_subclass	10.077519379844961	Cortical glutamatergic	scvi_knn		129.0		GSE181021.2										CA1-ProS	13.0		
+B	pct_of_hippocampal_calls_pooled	34.21052631578947	Cortical glutamatergic	scvi_knn		38.0		GSE181021.2										CA1-ProS	13.0		
+B	pct_of_hippocampal_calls_mean_over_samples	30.28846153846154	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0	CA1-ProS			
+B	pct_called_subclass	10.852713178294573	Cortical glutamatergic	scvi_knn		129.0		GSE181021.2										CA2-IG-FC	14.0		
+B	pct_of_hippocampal_calls_pooled	36.8421052631579	Cortical glutamatergic	scvi_knn		38.0		GSE181021.2										CA2-IG-FC	14.0		
+B	pct_of_hippocampal_calls_mean_over_samples	25.192307692307693	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0	CA2-IG-FC			
+B	pct_called_subclass	7.751937984496124	Cortical glutamatergic	scvi_knn		129.0		GSE181021.2										CA3	10.0		
+B	pct_of_hippocampal_calls_pooled	26.31578947368421	Cortical glutamatergic	scvi_knn		38.0		GSE181021.2										CA3	10.0		
+B	pct_of_hippocampal_calls_mean_over_samples	42.59615384615385	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0	CA3			
+B	pct_called_subclass	0.7751937984496124	Cortical glutamatergic	scvi_knn		129.0		GSE181021.2										DG	1.0		
+B	pct_of_hippocampal_calls_pooled	2.6315789473684212	Cortical glutamatergic	scvi_knn		38.0		GSE181021.2										DG	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	1.9230769230769231	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0	DG			
+C	median_top_prob	0.48381332364698837	Cortical glutamatergic	scvi_knn		38.0		GSE181021.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.4598822833564427	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0			hippocampal	
+C	median_top_prob	0.7772590795849228	Cortical glutamatergic	scvi_knn		91.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.747187128974781	Cortical glutamatergic	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	4.651162790697675	Cortical glutamatergic	scvi_rf		129.0	6.0	GSE181021.2													
+A	pct_per_sample_range	0.0-8.1	Cortical glutamatergic	scvi_rf				GSE181021.2									4.0				
+B	pct_called_subclass	1.550387596899225	Cortical glutamatergic	scvi_rf		129.0		GSE181021.2										CA1-ProS	2.0		
+B	pct_of_hippocampal_calls_pooled	33.333333333333336	Cortical glutamatergic	scvi_rf		6.0		GSE181021.2										CA1-ProS	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	33.33333333333333	Cortical glutamatergic	scvi_rf				GSE181021.2									2.0	CA1-ProS			
+B	pct_called_subclass	3.10077519379845	Cortical glutamatergic	scvi_rf		129.0		GSE181021.2										CA2-IG-FC	4.0		
+B	pct_of_hippocampal_calls_pooled	66.66666666666667	Cortical glutamatergic	scvi_rf		6.0		GSE181021.2										CA2-IG-FC	4.0		
+B	pct_of_hippocampal_calls_mean_over_samples	66.66666666666666	Cortical glutamatergic	scvi_rf				GSE181021.2									2.0	CA2-IG-FC			
+C	median_top_prob	0.35	Cortical glutamatergic	scvi_rf		6.0		GSE181021.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.35	Cortical glutamatergic	scvi_rf				GSE181021.2									2.0			hippocampal	
+C	median_top_prob	0.51	Cortical glutamatergic	scvi_rf		123.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.52125	Cortical glutamatergic	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Cortical glutamatergic	seurat		129.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Cortical glutamatergic	seurat				GSE181021.2									4.0				
+C	median_top_prob	1.0	Cortical glutamatergic	seurat		129.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Cortical glutamatergic	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	32.25	Cortical glutamatergic					GSE181021.2									4.0				129.0
+A	pct_hippocampal_pooled	7.6923076923076925	GABAergic	scvi_knn		13.0	1.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	GABAergic	scvi_knn				GSE181021.2									2.0				
+B	pct_called_subclass	7.6923076923076925	GABAergic	scvi_knn		13.0		GSE181021.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	GABAergic	scvi_knn		1.0		GSE181021.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	GABAergic	scvi_knn				GSE181021.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.5393313245403606	GABAergic	scvi_knn		1.0		GSE181021.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.5393313245403606	GABAergic	scvi_knn				GSE181021.2									1.0			hippocampal	
+C	median_top_prob	0.9317641323394823	GABAergic	scvi_knn		12.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.8757899721731539	GABAergic	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	7.6923076923076925	GABAergic	scvi_rf		13.0	1.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	GABAergic	scvi_rf				GSE181021.2									2.0				
+B	pct_called_subclass	7.6923076923076925	GABAergic	scvi_rf		13.0		GSE181021.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	GABAergic	scvi_rf		1.0		GSE181021.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	GABAergic	scvi_rf				GSE181021.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.16	GABAergic	scvi_rf		1.0		GSE181021.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.16	GABAergic	scvi_rf				GSE181021.2									1.0			hippocampal	
+C	median_top_prob	0.555	GABAergic	scvi_rf		12.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.61375	GABAergic	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	GABAergic	seurat		13.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	GABAergic	seurat				GSE181021.2									2.0				
+C	median_top_prob	0.765037122984879	GABAergic	seurat		13.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.7181246164103653	GABAergic	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	3.25	GABAergic					GSE181021.2									4.0				13.0
+A	pct_hippocampal_pooled	0.0	Astrocyte	scvi_knn		24.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Astrocyte	scvi_knn				GSE181021.2									4.0				
+C	median_top_prob	1.0	Astrocyte	scvi_knn		24.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Astrocyte	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Astrocyte	scvi_rf		24.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Astrocyte	scvi_rf				GSE181021.2									4.0				
+C	median_top_prob	0.755	Astrocyte	scvi_rf		24.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.7575	Astrocyte	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Astrocyte	seurat		24.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Astrocyte	seurat				GSE181021.2									4.0				
+C	median_top_prob	1.0	Astrocyte	seurat		24.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Astrocyte	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	6.0	Astrocyte					GSE181021.2									4.0				24.0
+A	pct_hippocampal_pooled	0.0	OPC	scvi_knn		57.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	OPC	scvi_knn				GSE181021.2									4.0				
+C	median_top_prob	0.8778891504245112	OPC	scvi_knn		57.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.8865141228264033	OPC	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	OPC	scvi_rf		57.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	OPC	scvi_rf				GSE181021.2									4.0				
+C	median_top_prob	0.25	OPC	scvi_rf		57.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.255	OPC	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	OPC	seurat		57.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	OPC	seurat				GSE181021.2									4.0				
+C	median_top_prob	0.603434617657422	OPC	seurat		57.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.6101685134248809	OPC	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	14.25	OPC					GSE181021.2									4.0				57.0
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	scvi_knn		87.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	scvi_knn				GSE181021.2									4.0				
+C	median_top_prob	1.0	Oligodendrocyte	scvi_knn		87.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Oligodendrocyte	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	scvi_rf		87.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	scvi_rf				GSE181021.2									4.0				
+C	median_top_prob	0.5	Oligodendrocyte	scvi_rf		87.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.5325	Oligodendrocyte	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	seurat		87.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	seurat				GSE181021.2									4.0				
+C	median_top_prob	1.0	Oligodendrocyte	seurat		87.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Oligodendrocyte	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	21.75	Oligodendrocyte					GSE181021.2									4.0				87.0
+A	pct_hippocampal_pooled	0.0	Microglia	scvi_knn		21.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Microglia	scvi_knn				GSE181021.2									2.0				
+C	median_top_prob	0.662100228939679	Microglia	scvi_knn		21.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.7354547959429627	Microglia	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Microglia	scvi_rf		21.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Microglia	scvi_rf				GSE181021.2									2.0				
+C	median_top_prob	0.48	Microglia	scvi_rf		21.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.47125	Microglia	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Microglia	seurat		21.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Microglia	seurat				GSE181021.2									2.0				
+C	median_top_prob	1.0	Microglia	seurat		21.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.97227425798334	Microglia	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	5.25	Microglia					GSE181021.2									4.0				21.0
+A	pct_hippocampal_pooled	0.0	Endothelial	scvi_knn		69.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	scvi_knn				GSE181021.2									4.0				
+C	median_top_prob	1.0	Endothelial	scvi_knn		69.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	scvi_knn				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	1.4492753623188406	Endothelial	scvi_rf		69.0	1.0	GSE181021.2													
+A	pct_per_sample_range	0.0-3.8	Endothelial	scvi_rf				GSE181021.2									4.0				
+B	pct_called_subclass	1.4492753623188406	Endothelial	scvi_rf		69.0		GSE181021.2										CA3	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Endothelial	scvi_rf		1.0		GSE181021.2										CA3	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Endothelial	scvi_rf				GSE181021.2									1.0	CA3			
+C	median_top_prob	0.22	Endothelial	scvi_rf		1.0		GSE181021.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.22	Endothelial	scvi_rf				GSE181021.2									1.0			hippocampal	
+C	median_top_prob	0.915	Endothelial	scvi_rf		68.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	0.8825000000000001	Endothelial	scvi_rf				GSE181021.2									4.0			other	
+A	pct_hippocampal_pooled	0.0	Endothelial	seurat		69.0	0.0	GSE181021.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	seurat				GSE181021.2									4.0				
+C	median_top_prob	1.0	Endothelial	seurat		69.0		GSE181021.2												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	seurat				GSE181021.2									4.0			other	
+rows	mean_cells_per_sample	17.25	Endothelial					GSE181021.2									4.0				69.0
+A	pct_hippocampal_pooled	0.0	Endothelial	scvi_knn		500.0	0.0	GSE199460.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	scvi_knn				GSE199460.2									5.0				
+C	median_top_prob	1.0	Endothelial	scvi_knn		500.0		GSE199460.2												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	scvi_knn				GSE199460.2									5.0			other	
+A	pct_hippocampal_pooled	0.0	Endothelial	scvi_rf		500.0	0.0	GSE199460.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	scvi_rf				GSE199460.2									5.0				
+C	median_top_prob	0.99	Endothelial	scvi_rf		500.0		GSE199460.2												other	
+C	median_top_prob_mean_over_samples	0.968	Endothelial	scvi_rf				GSE199460.2									5.0			other	
+A	pct_hippocampal_pooled	0.0	Endothelial	seurat		500.0	0.0	GSE199460.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	seurat				GSE199460.2									5.0				
+C	median_top_prob	1.0	Endothelial	seurat		500.0		GSE199460.2												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	seurat				GSE199460.2									5.0			other	
+rows	mean_cells_per_sample	100.0	Endothelial					GSE199460.2									5.0				500.0
+A	pct_hippocampal_pooled	50.617283950617285	Neuron	scvi_knn		81.0	41.0	GSE247339.2													
+A	pct_per_sample_range	25.0-80.0	Neuron	scvi_knn				GSE247339.2									16.0				
+B	pct_called_subclass	37.03703703703704	Neuron	scvi_knn		81.0		GSE247339.2										CA2-IG-FC	30.0		
+B	pct_of_hippocampal_calls_pooled	73.17073170731707	Neuron	scvi_knn		41.0		GSE247339.2										CA2-IG-FC	30.0		
+B	pct_of_hippocampal_calls_mean_over_samples	75.49019607843137	Neuron	scvi_knn				GSE247339.2									17.0	CA2-IG-FC			
+B	pct_called_subclass	6.172839506172839	Neuron	scvi_knn		81.0		GSE247339.2										CA3	5.0		
+B	pct_of_hippocampal_calls_pooled	12.195121951219512	Neuron	scvi_knn		41.0		GSE247339.2										CA3	5.0		
+B	pct_of_hippocampal_calls_mean_over_samples	8.823529411764707	Neuron	scvi_knn				GSE247339.2									17.0	CA3			
+B	pct_called_subclass	7.407407407407407	Neuron	scvi_knn		81.0		GSE247339.2										DG	6.0		
+B	pct_of_hippocampal_calls_pooled	14.634146341463415	Neuron	scvi_knn		41.0		GSE247339.2										DG	6.0		
+B	pct_of_hippocampal_calls_mean_over_samples	15.68627450980392	Neuron	scvi_knn				GSE247339.2									17.0	DG			
+C	median_top_prob	0.6129574881704759	Neuron	scvi_knn		41.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.6623494363070332	Neuron	scvi_knn				GSE247339.2									17.0			hippocampal	
+C	median_top_prob	0.5932728239914934	Neuron	scvi_knn		40.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.6384792925780934	Neuron	scvi_knn				GSE247339.2									16.0			other	
+A	pct_hippocampal_pooled	19.753086419753085	Neuron	scvi_rf		81.0	16.0	GSE247339.2													
+A	pct_per_sample_range	0.0-66.7	Neuron	scvi_rf				GSE247339.2									16.0				
+B	pct_called_subclass	13.580246913580247	Neuron	scvi_rf		81.0		GSE247339.2										CA2-IG-FC	11.0		
+B	pct_of_hippocampal_calls_pooled	68.75	Neuron	scvi_rf		16.0		GSE247339.2										CA2-IG-FC	11.0		
+B	pct_of_hippocampal_calls_mean_over_samples	68.33333333333334	Neuron	scvi_rf				GSE247339.2									10.0	CA2-IG-FC			
+B	pct_called_subclass	3.7037037037037037	Neuron	scvi_rf		81.0		GSE247339.2										CA3	3.0		
+B	pct_of_hippocampal_calls_pooled	18.75	Neuron	scvi_rf		16.0		GSE247339.2										CA3	3.0		
+B	pct_of_hippocampal_calls_mean_over_samples	23.333333333333332	Neuron	scvi_rf				GSE247339.2									10.0	CA3			
+B	pct_called_subclass	2.4691358024691357	Neuron	scvi_rf		81.0		GSE247339.2										DG	2.0		
+B	pct_of_hippocampal_calls_pooled	12.5	Neuron	scvi_rf		16.0		GSE247339.2										DG	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	8.333333333333332	Neuron	scvi_rf				GSE247339.2									10.0	DG			
+C	median_top_prob	0.29500000000000004	Neuron	scvi_rf		16.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.324	Neuron	scvi_rf				GSE247339.2									10.0			hippocampal	
+C	median_top_prob	0.3	Neuron	scvi_rf		65.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.3317647058823529	Neuron	scvi_rf				GSE247339.2									17.0			other	
+A	pct_hippocampal_pooled	13.580246913580247	Neuron	seurat		81.0	11.0	GSE247339.2													
+A	pct_per_sample_range	0.0-50.0	Neuron	seurat				GSE247339.2									16.0				
+B	pct_called_subclass	2.4691358024691357	Neuron	seurat		81.0		GSE247339.2										CA1-ProS	2.0		
+B	pct_of_hippocampal_calls_pooled	18.181818181818183	Neuron	seurat		11.0		GSE247339.2										CA1-ProS	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	14.285714285714286	Neuron	seurat				GSE247339.2									7.0	CA1-ProS			
+B	pct_called_subclass	6.172839506172839	Neuron	seurat		81.0		GSE247339.2										CA2-IG-FC	5.0		
+B	pct_of_hippocampal_calls_pooled	45.45454545454545	Neuron	seurat		11.0		GSE247339.2										CA2-IG-FC	5.0		
+B	pct_of_hippocampal_calls_mean_over_samples	50.0	Neuron	seurat				GSE247339.2									7.0	CA2-IG-FC			
+B	pct_called_subclass	4.938271604938271	Neuron	seurat		81.0		GSE247339.2										CA3	4.0		
+B	pct_of_hippocampal_calls_pooled	36.36363636363637	Neuron	seurat		11.0		GSE247339.2										CA3	4.0		
+B	pct_of_hippocampal_calls_mean_over_samples	35.714285714285715	Neuron	seurat				GSE247339.2									7.0	CA3			
+C	median_top_prob	0.473737876984611	Neuron	seurat		11.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.529332306128117	Neuron	seurat				GSE247339.2									7.0			hippocampal	
+C	median_top_prob	0.746555930276694	Neuron	seurat		70.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.7597526905941144	Neuron	seurat				GSE247339.2									17.0			other	
+rows	mean_cells_per_sample	4.764705882352941	Neuron					GSE247339.2									17.0				81.0
+A	pct_hippocampal_pooled	13.580246913580247	Neural stem cell	scvi_knn		81.0	11.0	GSE247339.2													
+A	pct_per_sample_range	0.0-40.0	Neural stem cell	scvi_knn				GSE247339.2									13.0				
+B	pct_called_subclass	1.2345679012345678	Neural stem cell	scvi_knn		81.0		GSE247339.2										CA1-ProS	1.0		
+B	pct_of_hippocampal_calls_pooled	9.090909090909092	Neural stem cell	scvi_knn		11.0		GSE247339.2										CA1-ProS	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	16.666666666666668	Neural stem cell	scvi_knn				GSE247339.2									6.0	CA1-ProS			
+B	pct_called_subclass	12.345679012345679	Neural stem cell	scvi_knn		81.0		GSE247339.2										CA2-IG-FC	10.0		
+B	pct_of_hippocampal_calls_pooled	90.9090909090909	Neural stem cell	scvi_knn		11.0		GSE247339.2										CA2-IG-FC	10.0		
+B	pct_of_hippocampal_calls_mean_over_samples	83.33333333333333	Neural stem cell	scvi_knn				GSE247339.2									6.0	CA2-IG-FC			
+C	median_top_prob	0.5401025849265123	Neural stem cell	scvi_knn		11.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.6535261672264435	Neural stem cell	scvi_knn				GSE247339.2									6.0			hippocampal	
+C	median_top_prob	0.8033093756310095	Neural stem cell	scvi_knn		70.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.8144927709858236	Neural stem cell	scvi_knn				GSE247339.2									15.0			other	
+A	pct_hippocampal_pooled	0.0	Neural stem cell	scvi_rf		81.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Neural stem cell	scvi_rf				GSE247339.2									13.0				
+C	median_top_prob	0.43	Neural stem cell	scvi_rf		81.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.4459375	Neural stem cell	scvi_rf				GSE247339.2									16.0			other	
+A	pct_hippocampal_pooled	37.03703703703704	Neural stem cell	seurat		81.0	30.0	GSE247339.2													
+A	pct_per_sample_range	0.0-100.0	Neural stem cell	seurat				GSE247339.2									13.0				
+B	pct_called_subclass	23.45679012345679	Neural stem cell	seurat		81.0		GSE247339.2										CA2-IG-FC	19.0		
+B	pct_of_hippocampal_calls_pooled	63.333333333333336	Neural stem cell	seurat		30.0		GSE247339.2										CA2-IG-FC	19.0		
+B	pct_of_hippocampal_calls_mean_over_samples	57.5	Neural stem cell	seurat				GSE247339.2									10.0	CA2-IG-FC			
+B	pct_called_subclass	13.580246913580247	Neural stem cell	seurat		81.0		GSE247339.2										CA3	11.0		
+B	pct_of_hippocampal_calls_pooled	36.666666666666664	Neural stem cell	seurat		30.0		GSE247339.2										CA3	11.0		
+B	pct_of_hippocampal_calls_mean_over_samples	42.5	Neural stem cell	seurat				GSE247339.2									10.0	CA3			
+C	median_top_prob	0.505852953755392	Neural stem cell	seurat		30.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.5729224034741727	Neural stem cell	seurat				GSE247339.2									10.0			hippocampal	
+C	median_top_prob	0.486183792864896	Neural stem cell	seurat		51.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.5065903813370402	Neural stem cell	seurat				GSE247339.2									14.0			other	
+rows	mean_cells_per_sample	5.0625	Neural stem cell					GSE247339.2									16.0				81.0
+A	pct_hippocampal_pooled	0.45871559633027525	Astrocyte	scvi_knn		218.0	1.0	GSE247339.2													
+A	pct_per_sample_range	0.0-7.7	Astrocyte	scvi_knn				GSE247339.2									18.0				
+B	pct_called_subclass	0.45871559633027525	Astrocyte	scvi_knn		218.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Astrocyte	scvi_knn		1.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Astrocyte	scvi_knn				GSE247339.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.5400869487937026	Astrocyte	scvi_knn		1.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.5400869487937026	Astrocyte	scvi_knn				GSE247339.2									1.0			hippocampal	
+C	median_top_prob	1.0	Astrocyte	scvi_knn		217.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.9947427241369754	Astrocyte	scvi_knn				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	3.2110091743119265	Astrocyte	scvi_rf		218.0	7.0	GSE247339.2													
+A	pct_per_sample_range	0.0-15.4	Astrocyte	scvi_rf				GSE247339.2									18.0				
+B	pct_called_subclass	0.45871559633027525	Astrocyte	scvi_rf		218.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	14.285714285714286	Astrocyte	scvi_rf		7.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	10.0	Astrocyte	scvi_rf				GSE247339.2									5.0	CA2-IG-FC			
+B	pct_called_subclass	2.7522935779816513	Astrocyte	scvi_rf		218.0		GSE247339.2										DG	6.0		
+B	pct_of_hippocampal_calls_pooled	85.71428571428571	Astrocyte	scvi_rf		7.0		GSE247339.2										DG	6.0		
+B	pct_of_hippocampal_calls_mean_over_samples	90.0	Astrocyte	scvi_rf				GSE247339.2									5.0	DG			
+C	median_top_prob	0.19	Astrocyte	scvi_rf		7.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.213	Astrocyte	scvi_rf				GSE247339.2									5.0			hippocampal	
+C	median_top_prob	0.57	Astrocyte	scvi_rf		211.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.5544444444444445	Astrocyte	scvi_rf				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Astrocyte	seurat		218.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Astrocyte	seurat				GSE247339.2									18.0				
+C	median_top_prob	1.0	Astrocyte	seurat		218.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	1.0	Astrocyte	seurat				GSE247339.2									18.0			other	
+rows	mean_cells_per_sample	12.11111111111111	Astrocyte					GSE247339.2									18.0				218.0
+A	pct_hippocampal_pooled	0.9090909090909091	OPC	scvi_knn		220.0	2.0	GSE247339.2													
+A	pct_per_sample_range	0.0-9.1	OPC	scvi_knn				GSE247339.2									18.0				
+B	pct_called_subclass	0.9090909090909091	OPC	scvi_knn		220.0		GSE247339.2										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_pooled	100.0	OPC	scvi_knn		2.0		GSE247339.2										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	OPC	scvi_knn				GSE247339.2									2.0	CA2-IG-FC			
+C	median_top_prob	0.5990886022209615	OPC	scvi_knn		2.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.5990886022209615	OPC	scvi_knn				GSE247339.2									2.0			hippocampal	
+C	median_top_prob	0.9157061817205299	OPC	scvi_knn		218.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.8801517689630889	OPC	scvi_knn				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	OPC	scvi_rf		220.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	OPC	scvi_rf				GSE247339.2									18.0				
+C	median_top_prob	0.27	OPC	scvi_rf		220.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.2808333333333333	OPC	scvi_rf				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.9090909090909091	OPC	seurat		220.0	2.0	GSE247339.2													
+A	pct_per_sample_range	0.0-22.2	OPC	seurat				GSE247339.2									18.0				
+B	pct_called_subclass	0.9090909090909091	OPC	seurat		220.0		GSE247339.2										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_pooled	100.0	OPC	seurat		2.0		GSE247339.2										CA2-IG-FC	2.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	OPC	seurat				GSE247339.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.554256132001606	OPC	seurat		2.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.554256132001606	OPC	seurat				GSE247339.2									1.0			hippocampal	
+C	median_top_prob	0.693665719837991	OPC	seurat		218.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.7013638579657877	OPC	seurat				GSE247339.2									18.0			other	
+rows	mean_cells_per_sample	12.222222222222221	OPC					GSE247339.2									18.0				220.0
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	scvi_knn		376.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	scvi_knn				GSE247339.2									18.0				
+C	median_top_prob	1.0	Oligodendrocyte	scvi_knn		376.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	1.0	Oligodendrocyte	scvi_knn				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	scvi_rf		376.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	scvi_rf				GSE247339.2									18.0				
+C	median_top_prob	0.45	Oligodendrocyte	scvi_rf		376.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.49388888888888893	Oligodendrocyte	scvi_rf				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Oligodendrocyte	seurat		376.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Oligodendrocyte	seurat				GSE247339.2									18.0				
+C	median_top_prob	1.0	Oligodendrocyte	seurat		376.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	1.0	Oligodendrocyte	seurat				GSE247339.2									18.0			other	
+rows	mean_cells_per_sample	20.88888888888889	Oligodendrocyte					GSE247339.2									18.0				376.0
+A	pct_hippocampal_pooled	0.0	Microglia	scvi_knn		289.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Microglia	scvi_knn				GSE247339.2									18.0				
+C	median_top_prob	1.0	Microglia	scvi_knn		289.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.969280320833777	Microglia	scvi_knn				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Microglia	scvi_rf		289.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Microglia	scvi_rf				GSE247339.2									18.0				
+C	median_top_prob	0.63	Microglia	scvi_rf		289.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.635	Microglia	scvi_rf				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Microglia	seurat		289.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Microglia	seurat				GSE247339.2									18.0				
+C	median_top_prob	0.75356471228961	Microglia	seurat		289.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.7644252491565982	Microglia	seurat				GSE247339.2									18.0			other	
+rows	mean_cells_per_sample	16.055555555555557	Microglia					GSE247339.2									18.0				289.0
+A	pct_hippocampal_pooled	0.0	Macrophage	scvi_knn		32.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Macrophage	scvi_knn				GSE247339.2									4.0				
+C	median_top_prob	0.9349379462759235	Macrophage	scvi_knn		32.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.8504581730463313	Macrophage	scvi_knn				GSE247339.2									16.0			other	
+A	pct_hippocampal_pooled	0.0	Macrophage	scvi_rf		32.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Macrophage	scvi_rf				GSE247339.2									4.0				
+C	median_top_prob	0.585	Macrophage	scvi_rf		32.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.5253125	Macrophage	scvi_rf				GSE247339.2									16.0			other	
+A	pct_hippocampal_pooled	3.125	Macrophage	seurat		32.0	1.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Macrophage	seurat				GSE247339.2									4.0				
+B	pct_called_subclass	3.125	Macrophage	seurat		32.0		GSE247339.2										CA3	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Macrophage	seurat		1.0		GSE247339.2										CA3	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Macrophage	seurat				GSE247339.2									1.0	CA3			
+C	median_top_prob	0.383007653347632	Macrophage	seurat		1.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.383007653347632	Macrophage	seurat				GSE247339.2									1.0			hippocampal	
+C	median_top_prob	0.927763618317727	Macrophage	seurat		31.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.8920857482953347	Macrophage	seurat				GSE247339.2									15.0			other	
+rows	mean_cells_per_sample	2.0	Macrophage					GSE247339.2									16.0				32.0
+A	pct_hippocampal_pooled	0.31746031746031744	Endothelial	scvi_knn		315.0	1.0	GSE247339.2													
+A	pct_per_sample_range	0.0-4.2	Endothelial	scvi_knn				GSE247339.2									18.0				
+B	pct_called_subclass	0.31746031746031744	Endothelial	scvi_knn		315.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Endothelial	scvi_knn		1.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Endothelial	scvi_knn				GSE247339.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.4664490988574485	Endothelial	scvi_knn		1.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.4664490988574485	Endothelial	scvi_knn				GSE247339.2									1.0			hippocampal	
+C	median_top_prob	1.0	Endothelial	scvi_knn		314.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	scvi_knn				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Endothelial	scvi_rf		315.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	scvi_rf				GSE247339.2									18.0				
+C	median_top_prob	0.77	Endothelial	scvi_rf		315.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.7530555555555556	Endothelial	scvi_rf				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Endothelial	seurat		315.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Endothelial	seurat				GSE247339.2									18.0				
+C	median_top_prob	1.0	Endothelial	seurat		315.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	1.0	Endothelial	seurat				GSE247339.2									18.0			other	
+rows	mean_cells_per_sample	17.5	Endothelial					GSE247339.2									18.0				315.0
+A	pct_hippocampal_pooled	0.5988023952095808	Vascular	scvi_knn		167.0	1.0	GSE247339.2													
+A	pct_per_sample_range	0.0-10.0	Vascular	scvi_knn				GSE247339.2									18.0				
+B	pct_called_subclass	0.5988023952095808	Vascular	scvi_knn		167.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Vascular	scvi_knn		1.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Vascular	scvi_knn				GSE247339.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.6735481130797497	Vascular	scvi_knn		1.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.6735481130797497	Vascular	scvi_knn				GSE247339.2									1.0			hippocampal	
+C	median_top_prob	0.9372587489911044	Vascular	scvi_knn		166.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.9364645881934093	Vascular	scvi_knn				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.5988023952095808	Vascular	scvi_rf		167.0	1.0	GSE247339.2													
+A	pct_per_sample_range	0.0-10.0	Vascular	scvi_rf				GSE247339.2									18.0				
+B	pct_called_subclass	0.5988023952095808	Vascular	scvi_rf		167.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_pooled	100.0	Vascular	scvi_rf		1.0		GSE247339.2										CA2-IG-FC	1.0		
+B	pct_of_hippocampal_calls_mean_over_samples	100.0	Vascular	scvi_rf				GSE247339.2									1.0	CA2-IG-FC			
+C	median_top_prob	0.1	Vascular	scvi_rf		1.0		GSE247339.2												hippocampal	
+C	median_top_prob_mean_over_samples	0.1	Vascular	scvi_rf				GSE247339.2									1.0			hippocampal	
+C	median_top_prob	0.53	Vascular	scvi_rf		166.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.5163888888888889	Vascular	scvi_rf				GSE247339.2									18.0			other	
+A	pct_hippocampal_pooled	0.0	Vascular	seurat		167.0	0.0	GSE247339.2													
+A	pct_per_sample_range	0.0-0.0	Vascular	seurat				GSE247339.2									18.0				
+C	median_top_prob	0.858195393699413	Vascular	seurat		167.0		GSE247339.2												other	
+C	median_top_prob_mean_over_samples	0.8084315121037129	Vascular	seurat				GSE247339.2									18.0			other	
+rows	mean_cells_per_sample	9.277777777777779	Vascular					GSE247339.2									18.0				167.0

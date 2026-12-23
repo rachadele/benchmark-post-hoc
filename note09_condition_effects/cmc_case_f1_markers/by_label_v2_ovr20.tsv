@@ -1,0 +1,39 @@
+author	classifier	mean_cls_support	n_samples	group
+L2/3-6 IT	Chandelier	1	1	case
+L2/3-6 IT	LAMP5	1	1	control
+L2/3-6 IT	deep layer non-IT	1	9	control
+L2/3-6 IT	deep layer non-IT	1	17	case
+L5 ET	L2/3-6 IT	1	2	control
+L5 ET	L2/3-6 IT	0.33333	3	case
+L5/6 NP	L2/3-6 IT	0.5	1	control
+L5/6 NP	L2/3-6 IT	0	1	case
+L6 CT	L6b	0.35714	7	control
+L6 CT	L6b	0.48095	15	case
+L6b	L6 CT	1	4	control
+L6b	L6 CT	1	5	case
+LAMP5	SNCG	1	3	control
+LAMP5	SNCG	1	1	case
+PAX6	LAMP5	1	1	case
+PVALB	Chandelier	1	1	control
+PVALB	Chandelier	1	4	case
+PVALB	SST	0.9	5	control
+PVALB	SST	1	5	case
+PVALB	VIP	1	3	case
+Pericyte	VLMC	1	1	control
+SNCG	LAMP5	0.5	6	control
+SNCG	LAMP5	0.875	4	case
+SNCG	PAX6	0.8	5	control
+SNCG	PAX6	0.83333	3	case
+SST	LAMP5	1	1	case
+SST	PAX6	1	1	control
+SST	PVALB	0.5	2	control
+SST	PVALB	1	3	case
+VIP	LAMP5	1	4	control
+VIP	LAMP5	0.85714	7	case
+VIP	PAX6	1	1	control
+VIP	PAX6	1	3	case
+VIP	PVALB	1	1	control
+VIP	PVALB	1	1	case
+VIP	SNCG	0.5	2	control
+VIP	SNCG	1	3	case
+VIP	SST	1	1	control

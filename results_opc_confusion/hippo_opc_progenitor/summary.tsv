@@ -1,0 +1,7 @@
+method	reference	region	group	cp10k_Mki67	cp10k_Top2a	cp10k_Sox11	cp10k_Dcx	cp10k_Eomes	cp10k_Pdgfra	cp10k_Cspg4	cp10k_Olig2	det_Mki67	det_Top2a	det_Sox11	det_Dcx	det_Eomes	det_Pdgfra	det_Cspg4	det_Olig2	cp10k_progenitor	cp10k_opc	total_counts	confidence	n_studies	n_samples	n_cells
+scvi_rf	Aggregated	cortex	author OPC, called OPC	0.2501	0.4923	0.5317	0.6493	0.0	11.8396	4.9084	3.0812	0.0403	0.0436	0.1707	0.2007	0.0	0.8475	0.6645	0.5041	0.3847	6.6097	4240.9667	0.5826	10	117	404
+scvi_rf	Aggregated	cortex	author OPC, called progenitor	1.2508	3.4375	1.7792	0.0477	0.0	8.8019	3.3855	3.8692	0.3444	0.3444	0.3382	0.0045	0.0	0.7362	0.4953	0.4825	1.3031	5.3522	3784.7154	0.2585	4	22	74
+scvi_rf	Aggregated	cortex	author progenitor	0.956	2.0634	0.7698	3.3262	0.0	0.0	0.0	0.0957	0.0365	0.0745	0.1487	0.3798	0.0	0.0	0.0	0.0062	1.4231	0.0319	2422.7041	0.5988	2	20	85
+scvi_rf	Aggregated	hippocampus	author OPC, called OPC	0.1534	0.9051	0.8879	0.5895	0.0	13.7047	6.2126	5.4676	0.0198	0.0614	0.3004	0.2236	0.0	0.8036	0.7112	0.663	0.5072	8.4617	4441.0909	0.5177	7	48	314
+scvi_rf	Aggregated	hippocampus	author OPC, called progenitor	0.631	3.8077	0.9723	1.9749	0.0	10.9172	7.9214	4.8859	0.1167	0.1667	0.1639	0.1144	0.0	0.6398	0.3197	0.4351	1.4772	7.9082	1166.723	0.2598	3	22	56
+scvi_rf	Aggregated	hippocampus	author progenitor	0.631	2.2881	10.9955	3.0426	0.8295	0.0345	0.0009	0.0399	0.082	0.3011	0.5349	0.2952	0.1269	0.0022	0.0013	0.0132	3.5573	0.0251	2920.4812	0.4169	5	32	111

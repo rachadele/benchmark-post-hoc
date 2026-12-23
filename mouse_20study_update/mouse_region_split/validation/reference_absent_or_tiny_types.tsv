@@ -1,0 +1,64 @@
+size	reference	subclass	n_region	n_unsplit	issue
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	CA1-ProS	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	CA3	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	DG	1	50	fewer than 10 cells
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA1-ProS	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA2-IG-FC	0	19	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA3	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	DG	1	50	fewer than 10 cells
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	SUB-ProS	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Cajal-Retzius cell	0	38	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Endothelial	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	L4 RSP-ACA	4	50	fewer than 10 cells
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Oligodendrocyte	1	50	fewer than 10 cells
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	SMC	0	50	absent
+50	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	VLMC	0	50	absent
+50	whole_cortex_region_cortex	CA1-ProS	0	50	absent
+50	whole_cortex_region_cortex	CA3	0	50	absent
+50	whole_cortex_region_cortex	DG	2	50	fewer than 10 cells
+50	whole_cortex_region_hippocampus	Macrophage	0	50	absent
+50	whole_cortex_region_hippocampus	Neural stem cell	0	50	absent
+50	whole_cortex_region_hippocampus	OPC	0	50	absent
+50	whole_cortex_region_hippocampus	Pericyte	0	50	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	CA1-ProS	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	CA3	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	DG	1	100	fewer than 10 cells
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA1-ProS	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA2-IG-FC	0	19	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA3	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	DG	1	100	fewer than 10 cells
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	SUB-ProS	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Cajal-Retzius cell	0	38	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Endothelial	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	L4 RSP-ACA	4	100	fewer than 10 cells
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Oligodendrocyte	1	100	fewer than 10 cells
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	SMC	0	100	absent
+100	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	VLMC	0	100	absent
+100	whole_cortex_region_cortex	CA1-ProS	0	100	absent
+100	whole_cortex_region_cortex	CA3	0	100	absent
+100	whole_cortex_region_cortex	DG	2	100	fewer than 10 cells
+100	whole_cortex_region_hippocampus	Macrophage	0	100	absent
+100	whole_cortex_region_hippocampus	Neural stem cell	0	100	absent
+100	whole_cortex_region_hippocampus	OPC	0	100	absent
+100	whole_cortex_region_hippocampus	Pericyte	0	100	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	CA1-ProS	0	500	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	CA3	0	500	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x_region_cortex	DG	1	500	fewer than 10 cells
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA1-ProS	0	500	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA2-IG-FC	0	19	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	CA3	0	322	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	DG	1	500	fewer than 10 cells
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_cortex	SUB-ProS	0	471	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Cajal-Retzius cell	0	38	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Endothelial	0	193	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	L4 RSP-ACA	4	256	fewer than 10 cells
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	Oligodendrocyte	1	229	fewer than 10 cells
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	SMC	0	121	absent
+500	Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4_region_hippocampus	VLMC	0	116	absent
+500	whole_cortex_region_cortex	CA1-ProS	0	500	absent
+500	whole_cortex_region_cortex	CA3	0	500	absent
+500	whole_cortex_region_cortex	DG	2	500	fewer than 10 cells
+500	whole_cortex_region_hippocampus	Macrophage	0	500	absent
+500	whole_cortex_region_hippocampus	Neural stem cell	0	246	absent
+500	whole_cortex_region_hippocampus	OPC	0	500	absent
+500	whole_cortex_region_hippocampus	Pericyte	0	500	absent

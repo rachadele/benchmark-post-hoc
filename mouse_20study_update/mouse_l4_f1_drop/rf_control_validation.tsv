@@ -1,0 +1,9 @@
+check	run	method	mean	min	size
+refit_vs_stored_argmax	new	scvi_knn	1.0	1.0	68
+refit_vs_stored_argmax	new	scvi_rf	1.0	1.0	68
+refit_vs_stored_argmax	old	scvi_knn	1.0	1.0	68
+refit_vs_stored_argmax	old	scvi_rf	1.0	1.0	68
+stored_probs_vs_predicted_meta	new	scvi_knn	1.0	1.0	68
+stored_probs_vs_predicted_meta	new	scvi_rf	1.0	1.0	68
+stored_probs_vs_predicted_meta	old	scvi_knn	1.0	1.0	68
+stored_probs_vs_predicted_meta	old	scvi_rf	1.0	1.0	68

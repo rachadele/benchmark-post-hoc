@@ -1,0 +1,21 @@
+unit	labels	mean_within_type_contribution	labels_shared_with_other_units
+Astro	Astrocyte	0.0010222	
+L2.3_IT	L2/3-6 IT	0.00065801	L4_IT,L5_IT,L6_IT,L6_IT_Car3
+L4_IT	L2/3-6 IT	0.00065801	L2.3_IT,L5_IT,L6_IT,L6_IT_Car3
+L5.6_NP	L5/6 NP	0.0030664	class deep layer non-IT
+L5_IT	L2/3-6 IT	0.00065801	L2.3_IT,L4_IT,L6_IT,L6_IT_Car3
+L6_CT	L6 CT	0.0080863	class deep layer non-IT
+L6_IT	L2/3-6 IT	0.00065801	L2.3_IT,L4_IT,L5_IT,L6_IT_Car3
+L6_IT_Car3	L2/3-6 IT	0.00065801	L2.3_IT,L4_IT,L5_IT,L6_IT
+L6b	L6b	0.0047553	class deep layer non-IT
+Lamp5	LAMP5	0.00063337	Lamp5_Lhx6
+Lamp5_Lhx6	LAMP5	0.00063337	Lamp5
+OPC	OPC	-0.0017397	
+Oligo	Oligodendrocyte	0.00090147	
+Pvalb	PVALB	0.0021814	
+Sncg	SNCG	-0.00062517	
+Sst	SST	0.0053125	
+Vip	VIP	0.0054694	
+sparse GABAergic	Chandelier+PAX6	0.0054643	
+class deep layer non-IT	L5 ET+L5/6 NP+L6 CT+L6b	0.017571	L5.6_NP,L6_CT,L6b
+sparse non-neuron	Endothelial+Immune+Microglia+Pericyte+SMC+VLMC	0.0075637	

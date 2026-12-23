@@ -1,0 +1,24 @@
+author	classifier	n_cells	n_samples	cls_support	baseline_author_type	baseline_classifier_type	cls_support_pw
+L2/3-6 IT	deep layer non-IT	45	26	1	0.62667		
+L6 CT	L6b	34	22	0.44118	0	0.43039	0.97059
+PVALB	SST	11	10	0.90909	0.018182	0.98182	1
+SNCG	LAMP5	11	10	0.63636	0	1	1
+SNCG	PAX6	11	8	0.81818	0	1	0.90909
+VIP	LAMP5	11	11	0.90909	0.018182	1	1
+L6b	L6 CT	10	9	1	0.5	1	1
+PVALB	Chandelier	6	5	1	0	1	1
+SST	PVALB	5	5	0.8	0	1	0.4
+L5 ET	L2/3-6 IT	5	5	0.6	0	0.72	1
+L5/6 NP	L2/3-6 IT	5	2	0.4	0	0.96	0.6
+VIP	SNCG	5	5	0.8	0.08	1	1
+LAMP5	SNCG	4	4	1	0	1	0.75
+VIP	PAX6	4	4	1	0	1	1
+PVALB	VIP	3	3	1	0	1	1
+VIP	PVALB	2	2	1	0	1	1
+L2/3-6 IT	Chandelier	1	1	1	0.2	1	1
+SST	PAX6	1	1	1	0	1	1
+SST	LAMP5	1	1	1	0	1	1
+Pericyte	VLMC	1	1	1	1	1	1
+L2/3-6 IT	LAMP5	1	1	1	0.2	1	1
+PAX6	LAMP5	1	1	1	0	1	1
+VIP	SST	1	1	1	0	1	1

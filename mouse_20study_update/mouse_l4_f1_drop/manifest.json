@@ -1,0 +1,51 @@
+{
+ "generated": "2026-12-18T10:00:21",
+ "data_version": {
+  "runs": {
+   "old": "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28",
+   "new": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17"
+  },
+  "ref_caches": {
+   "old": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/census-map-fixes/mus_musculus/2024-07-01/brain/dataset_id",
+   "new": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_l4rspaca_2026-12-17/mus_musculus/2024-07-01/brain/dataset_id"
+  },
+  "census_version": "2024-07-01"
+ },
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_rebuild_refs_and_rerun_20261217T1947/comparison/per_study_macro_f1_all_settings.tsv": "17e22fc3fc1cce6e14dfe7da68d517fe8acfbebb7214a8ae09740d9cff92c5f9"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/README.md": "9e4982a6d77a3a5ecaaa74e1707131d481eaa81620e865d7e097276649b7fe4a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/analyze.py": "94e85825e74808b7af8ab282d9728d4fecd214a9d5a7893d90307d8fafe2c3c3",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/changed_calls_deployed_ref500_counts.tsv": "6a749c293a175af18d9f03029b02163e91ae346a7313e89fd5ab50e682f9dd96",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/changed_calls_per_sample.tsv.gz": "68363dd0aca6ea3cd3ff7a49b78eeee0fc254a7e2cb14bdefafaea69597cacb3",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/check_vs_pipeline.tsv": "95ada28d3f84966cdc4061130e99d6f01c3f639ec968dc31ce78813067c7c3b2",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/noise_vs_replacement.tsv": "01a5a5c9010d483425c2ba36147972085c30c5a8e96438751f12e539f9b58546",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/per_sample_macro_f1.tsv": "815fd6a0fc3d4307cc95776293d78637b256ffa6dedfc427edaeef3ea31a6925",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/query_identity.tsv": "ea1c0f5620af5f54d8e6cd0bfb5e606dcfff387e4547a5670265ca1eb76f267c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/ref_overlap_by_subclass.tsv": "96c843bf9549590b6ed290c0a76719daa485afb67e9eb7727ce3d44f1cd3a59a",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control.log": "0e2b975f641d9ebab7928130568479832213bd7c1ec7b29208af46ae6aa79a09",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control.py": "6ef26b7a201168abe4f4f8e259d002deac90ba36695ca760bbd98826603f1e23",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control_per_sample.tsv": "34ba95e893b6bc887ec1ea7ce6a72598a77c319d9e442f61d5bb3103088a301c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control_study.tsv": "ae1c31e582f727ecfe71f6e4b072bcd904eecb07fb7eda0d8db5bdd9f07bb3c5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control_subclass.tsv": "6b34edfa8d419742cbc6f1ce42dce5c093cf29ec00e7d910c1eab7ddde540cf8",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control_summary.tsv": "c5f110a7d413a8ca976851335d33196471ce362174b29b263b2cbc7619a1a800",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_control_validation.tsv": "176a5213b9d07490fb2f416f4f01a81038ddd4cf2501f171b8ef18771471ac45",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_seed_noise.log": "585332965bdaff69e89e386a3a3a8ca35364598c04447c40da7eafe57d1b1b76",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_seed_noise.py": "e710f86d7dd5b0d5fe6420781a49dc215789ce47222b256f8d879b2ef9829b73",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_seed_noise_opc.tsv": "f8c3b9ab74e7f0f28cbe5f758f26ea5170661366a1c2fc1aa6505310cd81c88e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_seed_noise_per_sample.tsv": "b63e5a0592fe4deb37b8ec04b02b666994542c7cd0052c78fde8f9505872844f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/rf_seed_noise_summary.tsv": "29442fa946ed82de032a55aacb25ec183eb41b6555bd793866178c5c9d12a759",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/run.log": "dcb3dd00476991bf465f4add7e6fa7822a463e389a9c8175c7d2f8e185776681",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/setting_summary.tsv": "e042f9a5707e498feba664d3315944bb1162fc240d0d74a35a1091f6c0c1452f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/study_macro_f1.tsv": "09ed1010029fcee92511851f0b93ab38b1053c7f0733536a8d616d24fa5e8fb8",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/subclass_f1.tsv": "198f9a98655c4bcab817b7c9fae955c9d106c0f8cebad45089c111a747a86193",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_l4_f1_drop/subclass_f1_by_study.tsv": "2ec9ce658d9490c2469426f0ecb19fbc4694eb416128fcf01a8b421cc3a08229"
+ },
+ "scripts": [
+  "analyze.py",
+  "rf_control.py",
+  "rf_seed_noise.py"
+ ],
+ "python": "/home/rschwartz/anaconda3/envs/scanpyenv/bin/python"
+}

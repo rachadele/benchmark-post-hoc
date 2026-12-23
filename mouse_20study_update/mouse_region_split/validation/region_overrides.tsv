@@ -1,0 +1,5 @@
+study	sample_id	query_region	reason	source
+GSE267545.1	1699015	cortex	region column is swapped against sample name, tissue and BioSource; tissue and sample name used	Rachel, relayed by the mouse-extra-studies agent session on 2026-12-18 (not received directly)
+GSE267545.1	1699017	cortex	region column is swapped against sample name, tissue and BioSource; tissue and sample name used	Rachel, relayed by the mouse-extra-studies agent session on 2026-12-18 (not received directly)
+GSE267545.1	1699016	hippocampus	region column is swapped against sample name, tissue and BioSource; tissue and sample name used	Rachel, relayed by the mouse-extra-studies agent session on 2026-12-18 (not received directly)
+GSE267545.1	1699018	hippocampus	region column is swapped against sample name, tissue and BioSource; tissue and sample name used	Rachel, relayed by the mouse-extra-studies agent session on 2026-12-18 (not received directly)

@@ -1,0 +1,107 @@
+{
+ "timestamp_start": "2026-12-22T16:00:02",
+ "inputs": {
+  "/space/gemmaData/download/singleCellData/GEO/GSE181021/GSM5482103/matrix.mtx.gz": {
+   "bytes": 55933180,
+   "mtime": "2024-04-09T18:20:30"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE181021/GSM5482105/matrix.mtx.gz": {
+   "bytes": 34590036,
+   "mtime": "2024-04-09T18:22:22"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE181021/GSM5482104/matrix.mtx.gz": {
+   "bytes": 36602190,
+   "mtime": "2024-04-09T18:18:58"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE181021/GSM5482102/matrix.mtx.gz": {
+   "bytes": 36937736,
+   "mtime": "2024-04-09T18:20:35"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316329/matrix.mtx.gz": {
+   "bytes": 149409743,
+   "mtime": "2025-04-02T10:39:01"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316319/matrix.mtx.gz": {
+   "bytes": 95350486,
+   "mtime": "2025-04-01T13:44:47"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316328/matrix.mtx.gz": {
+   "bytes": 114878363,
+   "mtime": "2025-04-02T10:39:03"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316320/matrix.mtx.gz": {
+   "bytes": 74746925,
+   "mtime": "2025-04-01T13:44:59"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316327/matrix.mtx.gz": {
+   "bytes": 104736538,
+   "mtime": "2025-04-02T10:34:26"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316324/matrix.mtx.gz": {
+   "bytes": 83169363,
+   "mtime": "2025-04-02T10:21:45"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316318/matrix.mtx.gz": {
+   "bytes": 98257835,
+   "mtime": "2025-04-02T10:33:03"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316325/matrix.mtx.gz": {
+   "bytes": 124091658,
+   "mtime": "2025-04-02T10:21:53"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316326/matrix.mtx.gz": {
+   "bytes": 110388209,
+   "mtime": "2025-04-02T10:34:09"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316315/matrix.mtx.gz": {
+   "bytes": 129776999,
+   "mtime": "2025-04-02T09:40:02"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316316/matrix.mtx.gz": {
+   "bytes": 128682996,
+   "mtime": "2025-04-02T10:35:18"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316317/matrix.mtx.gz": {
+   "bytes": 110117582,
+   "mtime": "2025-04-02T10:33:08"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316313/matrix.mtx.gz": {
+   "bytes": 127438178,
+   "mtime": "2025-04-01T13:41:58"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316312/matrix.mtx.gz": {
+   "bytes": 137500722,
+   "mtime": "2025-04-01T13:40:48"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316314/matrix.mtx.gz": {
+   "bytes": 85827204,
+   "mtime": "2025-04-01T13:41:45"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316309/matrix.mtx.gz": {
+   "bytes": 64862875,
+   "mtime": "2025-04-02T10:32:36"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316322/matrix.mtx.gz": {
+   "bytes": 186872099,
+   "mtime": "2025-04-02T10:07:15"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316321/matrix.mtx.gz": {
+   "bytes": 108876056,
+   "mtime": "2025-04-02T10:04:12"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316311/matrix.mtx.gz": {
+   "bytes": 95670839,
+   "mtime": "2025-04-01T13:40:13"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316310/matrix.mtx.gz": {
+   "bytes": 166813558,
+   "mtime": "2025-04-02T10:06:51"
+  },
+  "/space/gemmaData/download/singleCellData/GEO/GSE269482/GSM8316323/matrix.mtx.gz": {
+   "bytes": 167544392,
+   "mtime": "2025-04-02T10:05:19"
+  }
+ },
+ "timestamp_end": "2026-12-22T16:06:44",
+ "output_sha256": "14da3e29279dab53282ad6ecf5614ad423d7d854f32c5f27b28307a51c24369d"
+}

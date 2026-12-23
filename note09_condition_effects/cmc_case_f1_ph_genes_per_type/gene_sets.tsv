@@ -1,0 +1,41 @@
+unit	members	axis	expressed	matched	samples_scored	median_library_size	min_library_size
+Astro	Astro	ph_lowph	11884	9928	75	7.9348e+05	1.0087e+05
+Astro	Astro	agonal_slow	11884	10038	75	7.9348e+05	1.0087e+05
+L2.3_IT	L2.3_IT	ph_lowph	13141	10661	95	4.1227e+06	1.8697e+05
+L2.3_IT	L2.3_IT	agonal_slow	13141	10574	95	4.1227e+06	1.8697e+05
+L4_IT	L4_IT	ph_lowph	12890	10542	90	1.1493e+06	1.0715e+05
+L4_IT	L4_IT	agonal_slow	12890	10498	90	1.1493e+06	1.0715e+05
+L5.6_NP	L5.6_NP	ph_lowph	11299	9549	64	3.0966e+05	1.0414e+05
+L5.6_NP	L5.6_NP	agonal_slow	11299	9640	64	3.0966e+05	1.0414e+05
+L5_IT	L5_IT	ph_lowph	12964	10571	93	1.5882e+06	1.4018e+05
+L5_IT	L5_IT	agonal_slow	12964	10549	93	1.5882e+06	1.4018e+05
+L6_CT	L6_CT	ph_lowph	11166	9450	66	3.6713e+05	1.0267e+05
+L6_CT	L6_CT	agonal_slow	11166	9560	66	3.6713e+05	1.0267e+05
+L6_IT	L6_IT	ph_lowph	12812	10495	94	1.3359e+06	1.2935e+05
+L6_IT	L6_IT	agonal_slow	12812	10480	94	1.3359e+06	1.2935e+05
+L6_IT_Car3	L6_IT_Car3	ph_lowph	10742	9191	60	2.6798e+05	1.0124e+05
+L6_IT_Car3	L6_IT_Car3	agonal_slow	10742	9312	60	2.6798e+05	1.0124e+05
+L6b	L6b	ph_lowph	11882	9912	66	5.0945e+05	1.1409e+05
+L6b	L6b	agonal_slow	11882	9969	66	5.0945e+05	1.1409e+05
+Lamp5	Lamp5	ph_lowph	11630	9847	75	4.5169e+05	1.0771e+05
+Lamp5	Lamp5	agonal_slow	11630	9994	75	4.5169e+05	1.0771e+05
+Lamp5_Lhx6	Lamp5_Lhx6	ph_lowph	11023	9427	62	2.9625e+05	1.0957e+05
+Lamp5_Lhx6	Lamp5_Lhx6	agonal_slow	11023	9596	62	2.9625e+05	1.0957e+05
+OPC	OPC	ph_lowph	11369	9662	63	3.798e+05	1.0352e+05
+OPC	OPC	agonal_slow	11369	9831	63	3.798e+05	1.0352e+05
+Oligo	Oligo	ph_lowph	10870	9075	81	9.994e+05	1.0569e+05
+Oligo	Oligo	agonal_slow	10870	9174	81	9.994e+05	1.0569e+05
+Pvalb	Pvalb	ph_lowph	12107	10094	89	8.3589e+05	1.1605e+05
+Pvalb	Pvalb	agonal_slow	12107	10148	89	8.3589e+05	1.1605e+05
+Sncg	Sncg	ph_lowph	11611	9872	52	3.3279e+05	1.0602e+05
+Sncg	Sncg	agonal_slow	11611	9982	52	3.3279e+05	1.0602e+05
+Sst	Sst	ph_lowph	11383	9690	67	3.4607e+05	1.0105e+05
+Sst	Sst	agonal_slow	11383	9817	67	3.4607e+05	1.0105e+05
+Vip	Vip	ph_lowph	12398	10348	81	6.3133e+05	1.0856e+05
+Vip	Vip	agonal_slow	12398	10379	81	6.3133e+05	1.0856e+05
+sparse GABAergic	Chandelier+Pax6+Sst_Chodl	ph_lowph	11361	9700	55	3.0748e+05	1.1015e+05
+sparse GABAergic	Chandelier+Pax6+Sst_Chodl	agonal_slow	11361	9818	55	3.0748e+05	1.1015e+05
+class deep layer non-IT	L5.6_NP+L5_ET+L6_CT+L6b	ph_lowph	12633	10409	88	9.1744e+05	1.1315e+05
+class deep layer non-IT	L5.6_NP+L5_ET+L6_CT+L6b	agonal_slow	12633	10374	88	9.1744e+05	1.1315e+05
+sparse non-neuron	Endo+Immune+Micro+PC+SMC+VLMC	ph_lowph	11272	9797	50	2.1255e+05	1.0046e+05
+sparse non-neuron	Endo+Immune+Micro+PC+SMC+VLMC	agonal_slow	11272	9732	50	2.1255e+05	1.0046e+05

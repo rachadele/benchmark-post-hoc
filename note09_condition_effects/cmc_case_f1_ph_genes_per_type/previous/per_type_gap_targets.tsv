@@ -1,0 +1,9 @@
+label	author_type	testable	mean_within_type_contribution
+L6 CT	L6_CT	True	0.0080863
+Microglia	Micro	False	0.0058811
+PAX6	Pax6	False	0.0057379
+VIP	Vip	True	0.0054694
+SST	Sst	True	0.0053125
+L6b	L6b	True	0.0047553
+L5/6 NP	L5.6_NP	True	0.0030664
+Immune	Immune	False	0.0029643

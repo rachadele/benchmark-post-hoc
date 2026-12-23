@@ -1,0 +1,14 @@
+rule	floor	study_req	n_groups	n_de_types	groups	f1_merged
+no merge			0	21	none	
+today (subclassvasc)			1	18	Endothelial + Pericyte + SMC + VLMC	0.821
+s > p90 and >= 1 studies exceed it	0.0	1.0	5	6	Endothelial + Pericyte + SMC + VLMC + Erythroid; L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Microglia + Myeloid + B Cell + T Cell; Astrocyte + Oligodendrocyte + OPC	0.843; 0.992; 0.938; 0.740; 0.969
+s > p90 and >= 2 studies exceed it	0.0	2.0	4	6	Endothelial + Pericyte + SMC + VLMC + Erythroid; L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Astrocyte + Oligodendrocyte + OPC	0.843; 0.992; 0.938; 0.969
+s > p90 and >= 3 studies exceed it	0.0	3.0	4	9	L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Endothelial + SMC; Astrocyte + Oligodendrocyte	0.992; 0.938; 0.687; 0.968
+s > p95 and >= 1 studies exceed it	0.0015	1.0	5	6	Endothelial + Pericyte + SMC + VLMC + Erythroid; L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Microglia + Myeloid + B Cell + T Cell; Astrocyte + Oligodendrocyte + OPC	0.843; 0.992; 0.938; 0.740; 0.969
+s > p95 and >= 2 studies exceed it	0.0015	2.0	4	6	Endothelial + Pericyte + SMC + VLMC + Erythroid; L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Astrocyte + Oligodendrocyte + OPC	0.843; 0.992; 0.938; 0.969
+s > p95 and >= 3 studies exceed it	0.0015	3.0	4	9	L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Endothelial + SMC; Astrocyte + Oligodendrocyte	0.992; 0.938; 0.687; 0.968
+s > p99 and >= 1 studies exceed it	0.0491	1.0	4	12	Endothelial + Pericyte + SMC + VLMC; L2/3-6 IT + L5 ET + L6 CT + L6b; LAMP5 + SNCG + PAX6; PVALB + Chandelier	0.821; 0.991; 0.959; 0.833
+s > p99 and >= 2 studies exceed it	0.0491	2.0	5	15	Pericyte + VLMC; L2/3-6 IT + L5 ET; L6 CT + L6b; LAMP5 + SNCG + PAX6; PVALB + Chandelier	0.979; 0.987; 0.825; 0.959; 0.833
+s > p99 and >= 3 studies exceed it	0.0491	3.0	0	21	none	
+CI lower bound > p99	0.0491		5	14	Endothelial + Pericyte + VLMC; L2/3-6 IT + L5 ET; L6 CT + L6b; LAMP5 + SNCG + PAX6; PVALB + Chandelier	0.784; 0.987; 0.825; 0.959; 0.833
+CI lower bound > p95	0.0015		4	7	Endothelial + Pericyte + SMC + VLMC + Erythroid; L2/3-6 IT + L5 ET + L5/6 NP + L6 CT + L6b; LAMP5 + VIP + SNCG + PAX6 + PVALB + SST + Chandelier; Oligodendrocyte + OPC	0.843; 0.992; 0.938; 0.964

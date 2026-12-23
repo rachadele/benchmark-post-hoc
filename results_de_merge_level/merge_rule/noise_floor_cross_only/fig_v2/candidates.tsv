@@ -1,0 +1,51 @@
+A	B	kind	lineage_A	lineage_B	A_to_B	B_to_A	s	ci_lo	ci_hi	studies_with_data	max_study	f1_A	f1_B	f1_merged	f1_gain	assumed_distinct	f1_gain_below_0.02	studies_reach_p90	studies_reach_p95	studies_reach_p99	ci_class	pass_rule	named
+Pericyte	VLMC	sibling	vascular	vascular	0.5333	0.0	0.5333	0.434	0.6285	2	0.5527	0.4673	0.9245	0.9786	0.0541	False	False	2	2	2	clearly above	True	True
+SMC	VLMC	sibling	vascular	vascular	0.1806	0.0	0.1806	0.0	0.5218	2	0.3333	0.6065	0.9245	0.8971	-0.0274	False	True	2	2	1	inside (CI spans X)	False	True
+L2/3-6 IT	L5 ET	sibling	excitatory	excitatory	0.0	0.1351	0.1351	0.0595	0.2202	6	0.4333	0.9892	0.8702	0.9872	-0.002	False	True	3	3	2	clearly above	True	False
+L6 CT	L6b	sibling	excitatory	excitatory	0.1158	0.1288	0.1288	0.1099	0.1575	5	0.4439	0.8673	0.6999	0.8249	-0.0424	False	True	4	4	2	clearly above	True	True
+SNCG	PAX6	sibling	inhibitory	inhibitory	0.1108	0.0208	0.1108	0.0789	0.1444	3	0.1642	0.7826	0.8675	0.8125	-0.055	False	True	3	3	2	clearly above	True	False
+L2/3-6 IT	L6b	sibling	excitatory	excitatory	0.0	0.1075	0.1075	0.0048	0.2099	6	0.5	0.9892	0.6999	0.9796	-0.0096	False	True	4	4	1	inside (CI spans X)	False	False
+PVALB	Chandelier	sibling	inhibitory	inhibitory	0.1017	0.0116	0.1017	0.0767	0.1268	6	0.4236	0.7422	0.9806	0.8333	-0.1472	False	True	4	4	2	clearly above	True	True
+Endothelial	VLMC	sibling	vascular	vascular	0.0844	0.0	0.0844	0.0575	0.112	7	0.5585	0.6574	0.9245	0.7186	-0.206	False	True	2	2	1	clearly above	False	True
+L5 ET	L6b	sibling	excitatory	excitatory	0.0	0.075	0.075	0.0	0.2	5	0.375	0.8702	0.6999	0.778	-0.0922	False	True	1	1	1	inside (CI spans X)	False	False
+LAMP5	SNCG	sibling	inhibitory	inhibitory	0.0611	0.048	0.0611	0.0518	0.0778	3	0.1396	0.9058	0.7826	0.9282	0.0224	False	False	3	3	2	clearly above	True	False
+Endothelial	Pericyte	sibling	vascular	vascular	0.0519	0.0064	0.0519	0.0431	0.0601	7	0.3601	0.6574	0.4673	0.646	-0.0115	False	True	2	2	1	inside (CI spans X)	False	True
+VIP	SNCG	sibling	inhibitory	inhibitory	0.044	0.0279	0.044	0.0339	0.057	5	0.1087	0.9377	0.7826	0.9384	0.0006	False	True	4	4	2	inside (CI spans X)	False	False
+LAMP5	PAX6	sibling	inhibitory	inhibitory	0.0427	0.0409	0.0427	0.0349	0.0898	3	0.1122	0.9058	0.8675	0.9151	0.0093	False	True	3	3	2	inside (CI spans X)	False	False
+Endothelial	SMC	sibling	vascular	vascular	0.0401	0.0278	0.0401	0.0233	0.0769	7	0.1096	0.6574	0.6065	0.6873	0.0298	False	False	5	5	3	inside (CI spans X)	False	False
+PAX6	SST	sibling	inhibitory	inhibitory	0.0136	0.0341	0.0341	0.0206	0.0517	6	0.1219	0.8675	0.8841	0.8913	0.0072	False	True	3	3	2	inside (CI spans X)	False	False
+PVALB	SST	sibling	inhibitory	inhibitory	0.0328	0.0209	0.0328	0.0217	0.0476	6	0.095	0.7422	0.8841	0.8621	-0.022	False	True	5	5	2	clearly below	False	False
+L2/3-6 IT	L5/6 NP	sibling	excitatory	excitatory	0.0	0.0307	0.0307	0.0128	0.0514	6	0.0538	0.9892	0.9595	0.9894	0.0002	False	True	3	3	1	inside (CI spans X)	False	False
+LAMP5	SST	sibling	inhibitory	inhibitory	0.0059	0.029	0.029	0.0167	0.0437	6	0.1608	0.9058	0.8841	0.9069	0.0011	False	True	3	3	1	clearly below	False	False
+Endothelial	Erythroid	sibling	vascular	vascular	0.0257		0.0257	0.0097	0.0542	7	0.0964	0.6574		0.6829	0.0255	False	False	2	2	2	inside (CI spans X)	False	False
+Myeloid	T Cell	sibling	immune	immune		0.0238	0.0238	0.0	0.0571	2	0.0476		0.9571	0.9796	0.0224	False	False	1	1	0	inside (CI spans X)	False	False
+Pericyte	SMC	sibling	vascular	vascular	0.0128	0.0208	0.0208	0.0057	0.0606	2	0.0417	0.4673	0.6065	0.5496	-0.0569	False	True	1	1	0	inside (CI spans X)	False	False
+VIP	PAX6	sibling	inhibitory	inhibitory	0.0112	0.0204	0.0204	0.0049	0.0588	5	0.0392	0.9377	0.8675	0.9235	-0.0142	False	True	4	3	0	inside (CI spans X)	False	False
+L2/3-6 IT	L6 CT	sibling	excitatory	excitatory	0.0	0.0176	0.0176	0.0067	0.0318	6	0.0287	0.9892	0.8673	0.9795	-0.0097	False	True	2	2	0	clearly below	False	False
+SNCG	SST	sibling	inhibitory	inhibitory	0.0	0.0126	0.0126	0.0057	0.0212	6	0.0511	0.7826	0.8841	0.8499	-0.0343	False	True	2	2	1	clearly below	False	False
+VIP	SST	sibling	inhibitory	inhibitory	0.0106	0.0013	0.0106	0.0046	0.018	6	0.0264	0.9377	0.8841	0.9281	-0.0096	False	True	4	4	0	clearly below	False	False
+Microglia	T Cell	sibling	immune	immune	0.0	0.0102	0.0102	0.0	0.0349	9	0.0204	0.7394	0.9571	0.7399	-0.2172	False	True	1	1	0	clearly below	False	True
+B Cell	T Cell	sibling	immune	immune		0.0102	0.0102	0.0	0.0349	2	0.0204		0.9571	0.9673	0.0102	False	True	1	1	0	clearly below	False	False
+Oligodendrocyte	OPC	sibling	glia	glia	0.0092	0.0042	0.0092	0.0032	0.0195	9	0.0729	0.9626	0.9439	0.9644	0.0018	False	True	2	2	1	clearly below	False	False
+LAMP5	VIP	sibling	inhibitory	inhibitory	0.0027	0.0069	0.0069	0.0035	0.011	5	0.0304	0.9058	0.9377	0.9287	-0.009	False	True	3	3	0	clearly below	False	False
+Astrocyte	OPC	sibling	glia	glia	0.0006	0.0062	0.0062	0.0	0.0188	9	0.05	0.9602	0.9439	0.9575	-0.0027	False	True	2	2	1	clearly below	False	False
+SNCG	PVALB	sibling	inhibitory	inhibitory	0.0	0.0061	0.0061	0.0	0.0191	6	0.0345	0.7826	0.7422	0.7166	-0.066	False	True	2	2	0	clearly below	False	False
+L5/6 NP	L6b	sibling	excitatory	excitatory	0.0051	0.0	0.0051	0.0	0.0175	5	0.0154	0.9595	0.6999	0.7163	-0.2432	False	True	1	1	0	clearly below	False	False
+Astrocyte	Oligodendrocyte	sibling	glia	glia	0.004	0.0014	0.004	0.0014	0.0077	9	0.0278	0.9602	0.9626	0.968	0.0054	False	True	5	4	0	clearly below	False	False
+VIP	PVALB	sibling	inhibitory	inhibitory	0.0028	0.0017	0.0028	0.0009	0.0065	6	0.0138	0.9377	0.7422	0.8077	-0.13	False	True	1	1	0	clearly below	False	False
+SST	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0027	0.0027	0.0	0.0071	6	0.0081	0.8841	0.9806	0.8584	-0.1222	False	True	1	1	0	clearly below	False	False
+L5 ET	L6 CT	sibling	excitatory	excitatory	0.0	0.0026	0.0026	0.0	0.0085	4	0.0077	0.8702	0.8673	0.8373	-0.0329	False	True	1	1	0	clearly below	False	False
+L5/6 NP	L6 CT	sibling	excitatory	excitatory	0.0023	0.0007	0.0023	0.0	0.0062	3	0.0069	0.9595	0.8673	0.9064	-0.0531	False	True	1	1	0	clearly below	False	False
+LAMP5	PVALB	sibling	inhibitory	inhibitory	0.002	0.0	0.002	0.0004	0.0041	6	0.004	0.9058	0.7422	0.7343	-0.1715	False	True	2	2	0	clearly below	False	False
+L5 ET	L5/6 NP	sibling	excitatory	excitatory	0.0	0.0005	0.0005	0.0	0.0016	4	0.0015	0.8702	0.9595	0.9607	0.0012	False	True	1	1	0	clearly below	False	False
+PAX6	PVALB	sibling	inhibitory	inhibitory	0.0	0.0005	0.0005	0.0	0.0012	6	0.0027	0.8675	0.7422	0.7156	-0.152	False	True	1	1	0	clearly below	False	False
+Pericyte	Erythroid	sibling	vascular	vascular	0.0		0.0	0.0	0.0	2	0.0	0.4673		0.4673	0.0	False	True	0	0	0	clearly below	False	False
+SNCG	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.7826	0.9806	0.8335	-0.147	False	True	0	0	0	clearly below	False	False
+SMC	Erythroid	sibling	vascular	vascular	0.0		0.0	0.0	0.0	2	0.0	0.6065		0.6065	0.0	False	True	0	0	0	clearly below	False	False
+Microglia	Macrophage	sibling	immune	immune	0.0		0.0	0.0	0.0	9	0.0	0.7394		0.7384	-0.001	False	True	0	0	0	clearly below	False	False
+Microglia	Myeloid	sibling	immune	immune	0.0		0.0	0.0	0.0	9	0.0	0.7394		0.7394	-0.0	False	True	0	0	0	clearly below	False	False
+Microglia	B Cell	sibling	immune	immune	0.0		0.0	0.0	0.0	9	0.0	0.7394		0.7394	-0.0001	False	True	0	0	0	clearly below	False	False
+LAMP5	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	4	0.0	0.9058	0.9806	0.9041	-0.0764	False	True	0	0	0	clearly below	False	False
+Macrophage	T Cell	sibling	immune	immune		0.0	0.0	0.0	0.0	2	0.0		0.9571	0.9571	0.0	False	True	0	0	0	clearly below	False	False
+VIP	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	5	0.0	0.9377	0.9806	0.91	-0.0705	False	True	0	0	0	clearly below	False	False
+PAX6	Chandelier	sibling	inhibitory	inhibitory	0.0	0.0	0.0	0.0	0.0	3	0.0	0.8675	0.9806	0.9393	-0.0413	False	True	0	0	0	clearly below	False	False

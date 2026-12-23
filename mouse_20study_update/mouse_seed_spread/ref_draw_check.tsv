@@ -1,0 +1,184 @@
+run	subclass	n_ref	n_missing_author_label	shared_with_old_stored	shared_with_seed1
+old_stored	Astrocyte	500	0	500	13
+old_stored	CA1-ProS	500	0	500	7
+old_stored	CA2-IG-FC	347	0	347	347
+old_stored	CA3	500	0	500	106
+old_stored	CT	500	0	500	0
+old_stored	Cajal-Retzius cell	331	0	331	331
+old_stored	DG	500	0	500	3
+old_stored	Endothelial	500	0	500	47
+old_stored	L2/3-6 IT	500	0	500	0
+old_stored	L5 ET	500	0	500	12
+old_stored	L6b	500	0	500	3
+old_stored	LAMP5	500	0	500	7
+old_stored	Macrophage	500	0	500	34
+old_stored	Microglia	500	0	500	209
+old_stored	NP	500	0	500	4
+old_stored	Neural stem cell	246	0	246	246
+old_stored	OPC	500	0	500	56
+old_stored	Oligodendrocyte	500	0	500	6
+old_stored	PVALB	500	0	500	8
+old_stored	Pericyte	500	0	500	180
+old_stored	SMC	456	0	456	456
+old_stored	SNCG	500	0	500	13
+old_stored	SST	500	0	500	1
+old_stored	SUB-ProS	500	0	500	43
+old_stored	VIP	500	0	500	3
+old_stored	VLMC	500	0	500	100
+new_l4rspaca	Astrocyte	500	0	500	13
+new_l4rspaca	CA1-ProS	500	0	500	7
+new_l4rspaca	CA2-IG-FC	347	0	347	347
+new_l4rspaca	CA3	500	0	500	106
+new_l4rspaca	CT	500	0	500	0
+new_l4rspaca	Cajal-Retzius cell	331	0	331	331
+new_l4rspaca	DG	500	0	500	3
+new_l4rspaca	Endothelial	500	0	500	47
+new_l4rspaca	L2/3-6 IT	500	0	500	0
+new_l4rspaca	L4 RSP-ACA	500	0	0	0
+new_l4rspaca	L5 ET	500	0	500	12
+new_l4rspaca	L6b	500	0	500	3
+new_l4rspaca	LAMP5	500	0	500	7
+new_l4rspaca	Macrophage	500	0	81	38
+new_l4rspaca	Microglia	500	0	500	209
+new_l4rspaca	NP	500	0	500	4
+new_l4rspaca	Neural stem cell	246	0	246	246
+new_l4rspaca	OPC	500	0	48	46
+new_l4rspaca	Oligodendrocyte	500	0	500	6
+new_l4rspaca	PVALB	500	0	500	8
+new_l4rspaca	Pericyte	500	0	179	170
+new_l4rspaca	SMC	456	0	456	456
+new_l4rspaca	SNCG	500	0	500	13
+new_l4rspaca	SST	500	0	500	1
+new_l4rspaca	SUB-ProS	500	0	500	43
+new_l4rspaca	VIP	500	0	500	3
+new_l4rspaca	VLMC	500	0	91	94
+seed1	Astrocyte	500	0	13	500
+seed1	CA1-ProS	500	0	7	500
+seed1	CA2-IG-FC	347	0	347	347
+seed1	CA3	500	0	106	500
+seed1	CT	500	0	0	500
+seed1	Cajal-Retzius cell	331	0	331	331
+seed1	DG	500	0	3	500
+seed1	Endothelial	500	0	47	500
+seed1	L2/3-6 IT	500	0	0	500
+seed1	L5 ET	500	0	12	500
+seed1	L6b	500	0	3	500
+seed1	LAMP5	500	0	7	500
+seed1	Macrophage	500	0	34	500
+seed1	Microglia	500	0	209	500
+seed1	NP	500	0	4	500
+seed1	Neural stem cell	246	0	246	246
+seed1	OPC	500	0	56	500
+seed1	Oligodendrocyte	500	0	6	500
+seed1	PVALB	500	0	8	500
+seed1	Pericyte	500	0	180	500
+seed1	SMC	456	0	456	456
+seed1	SNCG	500	0	13	500
+seed1	SST	500	0	1	500
+seed1	SUB-ProS	500	0	43	500
+seed1	VIP	500	0	3	500
+seed1	VLMC	500	0	100	500
+seed2	Astrocyte	500	0	10	10
+seed2	CA1-ProS	500	0	15	18
+seed2	CA2-IG-FC	347	0	347	347
+seed2	CA3	500	0	131	127
+seed2	CT	500	0	0	0
+seed2	Cajal-Retzius cell	331	0	331	331
+seed2	DG	500	0	3	4
+seed2	Endothelial	500	0	57	58
+seed2	L2/3-6 IT	500	0	0	0
+seed2	L5 ET	500	0	10	12
+seed2	L6b	500	0	4	6
+seed2	LAMP5	500	0	2	6
+seed2	Macrophage	500	0	28	33
+seed2	Microglia	500	0	213	205
+seed2	NP	500	0	5	8
+seed2	Neural stem cell	246	0	246	246
+seed2	OPC	500	0	44	48
+seed2	Oligodendrocyte	500	0	9	8
+seed2	PVALB	500	0	4	4
+seed2	Pericyte	500	0	184	159
+seed2	SMC	456	0	456	456
+seed2	SNCG	500	0	11	18
+seed2	SST	500	0	2	1
+seed2	SUB-ProS	500	0	60	58
+seed2	VIP	500	0	4	10
+seed2	VLMC	500	0	92	90
+seed3	Astrocyte	500	0	10	12
+seed3	CA1-ProS	500	0	12	13
+seed3	CA2-IG-FC	347	0	347	347
+seed3	CA3	500	0	119	126
+seed3	CT	500	0	1	0
+seed3	Cajal-Retzius cell	331	0	331	331
+seed3	DG	500	0	7	0
+seed3	Endothelial	500	0	56	50
+seed3	L2/3-6 IT	500	0	0	0
+seed3	L5 ET	500	0	16	10
+seed3	L6b	500	0	9	6
+seed3	LAMP5	500	0	2	4
+seed3	Macrophage	500	0	35	26
+seed3	Microglia	500	0	209	199
+seed3	NP	500	0	4	7
+seed3	Neural stem cell	246	0	246	246
+seed3	OPC	500	0	53	53
+seed3	Oligodendrocyte	500	0	6	9
+seed3	PVALB	500	0	4	5
+seed3	Pericyte	500	0	169	170
+seed3	SMC	456	0	456	456
+seed3	SNCG	500	0	15	8
+seed3	SST	500	0	2	2
+seed3	SUB-ProS	500	0	51	61
+seed3	VIP	500	0	2	6
+seed3	VLMC	500	0	108	100
+seed4	Astrocyte	500	0	6	11
+seed4	CA1-ProS	500	0	13	11
+seed4	CA2-IG-FC	347	0	347	347
+seed4	CA3	500	0	134	125
+seed4	CT	500	0	1	0
+seed4	Cajal-Retzius cell	331	0	331	331
+seed4	DG	500	0	2	7
+seed4	Endothelial	500	0	56	48
+seed4	L2/3-6 IT	500	0	2	2
+seed4	L5 ET	500	0	13	9
+seed4	L6b	500	0	7	11
+seed4	LAMP5	500	0	4	5
+seed4	Macrophage	500	0	36	20
+seed4	Microglia	500	0	214	215
+seed4	NP	500	0	7	2
+seed4	Neural stem cell	246	0	246	246
+seed4	OPC	500	0	42	48
+seed4	Oligodendrocyte	500	0	10	9
+seed4	PVALB	500	0	6	5
+seed4	Pericyte	500	0	174	182
+seed4	SMC	456	0	456	456
+seed4	SNCG	500	0	9	12
+seed4	SST	500	0	3	5
+seed4	SUB-ProS	500	0	53	60
+seed4	VIP	500	0	4	3
+seed4	VLMC	500	0	93	103
+seed5	Astrocyte	500	0	9	7
+seed5	CA1-ProS	500	0	16	11
+seed5	CA2-IG-FC	347	0	347	347
+seed5	CA3	500	0	135	118
+seed5	CT	500	0	1	2
+seed5	Cajal-Retzius cell	331	0	331	331
+seed5	DG	500	0	3	1
+seed5	Endothelial	500	0	65	49
+seed5	L2/3-6 IT	500	0	0	0
+seed5	L5 ET	500	0	6	8
+seed5	L6b	500	0	10	1
+seed5	LAMP5	500	0	5	6
+seed5	Macrophage	500	0	30	31
+seed5	Microglia	500	0	215	216
+seed5	NP	500	0	10	4
+seed5	Neural stem cell	246	0	246	246
+seed5	OPC	500	0	52	42
+seed5	Oligodendrocyte	500	0	7	5
+seed5	PVALB	500	0	3	5
+seed5	Pericyte	500	0	172	181
+seed5	SMC	456	0	456	456
+seed5	SNCG	500	0	22	17
+seed5	SST	500	0	1	2
+seed5	SUB-ProS	500	0	56	48
+seed5	VIP	500	0	5	4
+seed5	VLMC	500	0	76	101

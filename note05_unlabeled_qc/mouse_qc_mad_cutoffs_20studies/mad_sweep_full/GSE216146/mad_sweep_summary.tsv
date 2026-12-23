@@ -1,0 +1,7 @@
+organism	metric	n_studies	median_tpr_default	median_fpr_default	median_tpr_at_fpr_0.27	studies_reaching_fpr_0.27	median_auc	min_auc	max_auc
+mus_musculus	umi	1		0.016335585358475346		0			
+mus_musculus	genes	1		0.025461329030956943		0			
+mus_musculus	mito	0				0			
+mus_musculus	resid	1		0.0007058586266007865		0			
+mus_musculus	combined	1		0.026923464757487144		0			
+mus_musculus	pipeline_mask	1		0.028990622163960877		0			

@@ -1,0 +1,156 @@
+{
+ "data_version": "mouse_seed_spread_2026-12-18",
+ "generated": "2026-12-18T13:30:21-07:00",
+ "code": {
+  "annotation-benchmark worktree": "mouse-extra-studies 4918778",
+  "meta": "annotation-benchmark c7422c6 (census map, relabel tables)"
+ },
+ "settings": {
+  "reference_seeds": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "predict_seed": 42,
+  "subsample_ref": 500,
+  "subsample_query": 100,
+  "cutoff": 0,
+  "reference": "whole_cortex",
+  "seurat_only_refs": "whole_cortex"
+ },
+ "inputs": {
+  "old_stored_score": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_500/score_params.yaml",
+   "sha256": "6f42ece0ff98e723627f37e27326f299118117dd33b7320040b934f89505713f",
+   "mtime": "2026-10-29T09:22:46-07:00"
+  },
+  "new_l4rspaca_score_params": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/score_split_allcutoffs/ref_500/cutoff_0/params.yaml",
+   "sha256": "136156c0e0b852e9f2319f2ea396651c32fa571cf7a50ff260b5caff67ab0789",
+   "mtime": "2026-12-18T02:18:18-07:00"
+  },
+  "census_map_old_labelset": {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_seed_spread_20261218T1056/meta_c7422c6/meta/census_map_mouse_author.tsv",
+   "sha256": "a40d84a7090d285584be4f0996d5f799e76df2e306fb31bff6f222c8ba28b8c0",
+   "mtime": "2026-10-29T09:21:06-07:00"
+  },
+  "seed1_predict_params": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_old_labelset_seed1_ref500_2026-12-18/predict/ref_500/params.yaml",
+   "sha256": "58d2e6b42f16ee7b4d7e6cd3e7276cf0b2632254e730960ccbf0f62056afee1d",
+   "mtime": "2026-12-18T11:42:08-07:00"
+  },
+  "seed1_ref_whole_cortex_obs": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_old_labelset_seed1_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.obs.tsv",
+   "sha256": "806ddaf0719d69901e0de3c8a979264c3d2026f5af5d3e88197aa1cd1ff4ff91",
+   "mtime": "2026-12-18T11:28:47-07:00"
+  },
+  "seed2_predict_params": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_old_labelset_seed2_ref500_2026-12-18/predict/ref_500/params.yaml",
+   "sha256": "447d723a07b5c4aff53dbee2c25ede9f657e17b90c7ace9db7390c99cad34f31",
+   "mtime": "2026-12-18T11:45:58-07:00"
+  },
+  "seed2_ref_whole_cortex_obs": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_old_labelset_seed2_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.obs.tsv",
+   "sha256": "3e0a40b8dc1c8feafa68bed00c8bb7653306d56a84c9078971ab1e4fecce7b48",
+   "mtime": "2026-12-18T11:35:13-07:00"
+  },
+  "seed3_predict_params": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_old_labelset_seed3_ref500_2026-12-18/predict/ref_500/params.yaml",
+   "sha256": "5f4dda712cd37e1b857e933f3893bb10d7c14fb81b2486a75ca8a369c96c1799",
+   "mtime": "2026-12-18T11:59:30-07:00"
+  },
+  "seed3_ref_whole_cortex_obs": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_old_labelset_seed3_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.obs.tsv",
+   "sha256": "3f1664e10824e7d4fa7b07910952263f801f0dec4ca53f93e29e51c8f9664eda",
+   "mtime": "2026-12-18T11:42:20-07:00"
+  },
+  "seed4_predict_params": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_old_labelset_seed4_ref500_2026-12-18/predict/ref_500/params.yaml",
+   "sha256": "6c75caa1d17650c9c53c314879a01c6df407c976328b9da218705e767ba27038",
+   "mtime": "2026-12-18T12:03:45-07:00"
+  },
+  "seed4_ref_whole_cortex_obs": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_old_labelset_seed4_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.obs.tsv",
+   "sha256": "8a73193c0184a52d5a2b83e05b55c27e11dcf0a68286cb2928f78a175787b32a",
+   "mtime": "2026-12-18T11:47:20-07:00"
+  },
+  "seed5_predict_params": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_old_labelset_seed5_ref500_2026-12-18/predict/ref_500/params.yaml",
+   "sha256": "f004f3f6705f837fe2e0f3b89dd398fc8a87d38adee71322469a7031e9c51152",
+   "mtime": "2026-12-18T12:05:30-07:00"
+  },
+  "seed5_ref_whole_cortex_obs": {
+   "path": "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_old_labelset_seed5_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/whole_cortex.obs.tsv",
+   "sha256": "05350dfa729fd10c68f78f33b16bcbe45c1db876507da9a7c1024d0d1dd4b8c5",
+   "mtime": "2026-12-18T11:51:50-07:00"
+  }
+ },
+ "files": {
+  "README.md": {
+   "sha256": "b61eab92ec76526582668b63645c1c0dd828f1c9d6b011d1e45e74bc2a07070a",
+   "mtime": "2026-12-18T13:30:21-07:00"
+  },
+  "REPORT.md": {
+   "sha256": "70b3993724a74c436788182a697a3ffa438e3ae11970a3fe3672e0c9f8c3db66",
+   "mtime": "2026-12-18T13:30:38-07:00"
+  },
+  "chain_steps.tsv": {
+   "sha256": "b008fd4331fb6c2042011ada83bde5d55c948cf674f31cd9f62558d6cdc5fcd6",
+   "mtime": "2026-12-18T13:30:21-07:00"
+  },
+  "old7_label_f1_seed_spread.tsv": {
+   "sha256": "cf3f64d18536eba81c716b07184ec7bd302e6f2c7b155c30e800606dc1b92641",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "old7_macro_f1_seed_spread.tsv": {
+   "sha256": "15d71bed859a85880dedc7bd8f3fdd4b6ff8979cb2ea1b9af71a9ad39eff596a",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "per_sample_macro_f1.tsv": {
+   "sha256": "93e843e3c09ea0bbbbde5d439048a458262ac868ef96bddb16896b191aee8908",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "per_study_label_f1.tsv": {
+   "sha256": "cc4698055f045c25827c1a56c70ccdf098a9469eeaa2af235e777c1a8df578c5",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "per_study_macro_f1.tsv": {
+   "sha256": "5761536be2996e105a8f06afb46cca3d97a474a826bd304f88aa35fb1112cbdf",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "per_study_macro_f1_seed_spread.tsv": {
+   "sha256": "29080c6aa9f22f6208ae2895b37ec85174bb87183f74034286ceacf8ba89ef56",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "query_identity_check.tsv": {
+   "sha256": "139eaee61014faf7780d6d94a02004a8ce47f10fee3e5f7e04743e383712a79a",
+   "mtime": "2026-12-18T13:29:43-07:00"
+  },
+  "ref_draw_check.tsv": {
+   "sha256": "7562c000f0e24d55935c4bd54961c7e71ec26eda23b3c4efad4161a33ef972fe",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "ref_draw_totals.tsv": {
+   "sha256": "4461c83cb65a19042ce5ea0a5f84d82abdb81a537a40915ef9ff31ce012ceb7e",
+   "mtime": "2026-12-18T13:29:43-07:00"
+  },
+  "run_counts.tsv": {
+   "sha256": "f94b5b4d4eccd6e954de202e0be9fda2cbfe1ef1365dcf68ad61201e235c3dd7",
+   "mtime": "2026-12-18T13:29:41-07:00"
+  },
+  "run_seed_chain.sh": {
+   "sha256": "b03f339aa778aee08f6f4dd986270a4337b991aadeaa37f20f17a4895d53e4ac",
+   "mtime": "2026-12-18T13:30:21-07:00"
+  },
+  "summarize.log": {
+   "sha256": "e50d32c6b3ee50d3346d91b81ba80b8474b0f47e81cc26510f97647312de92ee",
+   "mtime": "2026-12-18T13:29:43-07:00"
+  },
+  "summarize_seed_spread.py": {
+   "sha256": "f2fc7424ec8db839b735f82247569d434fd1b7972ad826ad337cd76b5a4ecaf9",
+   "mtime": "2026-12-18T13:29:36-07:00"
+  }
+ }
+}

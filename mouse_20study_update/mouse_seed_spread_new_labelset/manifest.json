@@ -1,0 +1,42 @@
+{
+ "data_version": "census 2024-07-01; annotation-benchmark 4918778; meta e18b729; author annotations 2024-07-01",
+ "created": "2026-12-19T16:45:27-07:00",
+ "runs": [
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_new_labelset_seed1_ref500_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_new_labelset_seed2_ref500_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_new_labelset_seed3_ref500_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_new_labelset_seed4_ref500_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_new_labelset_seed5_ref500_2026-12-19"
+ ],
+ "ref_caches": [
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_new_labelset_seed1_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_new_labelset_seed2_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_new_labelset_seed3_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_new_labelset_seed4_2026-12-19",
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_new_labelset_seed5_2026-12-19"
+ ],
+ "inputs": {
+  "census_map_new": {
+   "path": "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_rebuild_refs_and_rerun_20261217T1947/meta_e18b729/meta/census_map_mouse_author.tsv",
+   "sha256": "cf9d7ebffe3c85f50f8c8b5657ab060db98c2d1ca0e081c33bd76e5bf457ee61"
+  }
+ },
+ "files": {
+  "README.md": "6d07487346eeb6d45f411b774ade9bc6559f900bc630ce0e33f90d916039c625",
+  "REPORT.md": "37e31e6391570c3906a8ff6fbc84fa344c41b5c8ee938c652b74e0725f4c32fb",
+  "chain_steps.tsv": "3fbe328620ddc2d1497ae7292b6a98a3313fc0c1034c98d914d3c4031c99f072",
+  "old7_label_f1_seed_spread.tsv": "2239495a36f359ea6cc89523465c6c25fa7bd1ad8d32cb9fec8feb211417b9f7",
+  "old7_macro_f1_seed_spread.tsv": "28bc5c089268657316ad14230efb0e0d9de432a9c4b4acbb59cbebfd486071f2",
+  "per_sample_macro_f1.tsv": "c42b2b0dd1d04a499c626f92cb8509e5eed413d056434d0f9cada732ab041f86",
+  "per_study_label_f1.tsv": "dafbc66b697845c5f9d1e0c8acfbe5252ea68dd3ed4edd0966e5e05534266cd9",
+  "per_study_macro_f1.tsv": "154ea9acddcb8f0c445f0dff28eafd5bce81428616218236514efbc04971c0c2",
+  "per_study_macro_f1_seed_spread.tsv": "403dfef8191a75a480554be46a6a4297c9e87aa687926331e7ffb7463e374a82",
+  "query_identity_check.tsv": "77c94988f78241ed4ddd45db05ca82de168f579bedde12d0f967a85839d8a9e7",
+  "ref_draw_check.tsv": "0239b8aef021bfa9c8a1b0e62905f31bcfc13e1f81ac0c6f9ca5517ddbc7707c",
+  "ref_draw_totals.tsv": "73c81b4f6a3c5986552346544bd1fc156a35456a15d2b64e1ce47b3c68da6a88",
+  "run_counts.tsv": "f94b5b4d4eccd6e954de202e0be9fda2cbfe1ef1365dcf68ad61201e235c3dd7",
+  "run_seed_chain.sh": "ecb9d4794f67cad9dc7b112e4b37c2e8a55a746ff4e2f5d0fb76046fdb355c94",
+  "summarize.log": "1da2d93aaec50d03eaa5a57d74afac6c93102b4764d7feee0adcb4928d1d6093",
+  "summarize_seed_spread.py": "3aa584049331a315c7a0d3ad33cca29af07697ce5f36cc93589c3b230ef4b838"
+ }
+}

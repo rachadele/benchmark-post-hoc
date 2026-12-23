@@ -1,0 +1,205 @@
+{
+ "timestamp": "2026-12-21T23:51:06-07:00",
+ "data_version": {
+  "annotation-benchmark": "60df24c3a325e90f4e650054e3362b3c3782fe2f",
+  "annotation-benchmark_uncommitted_tracked_files": [],
+  "benchmark-post-hoc": "93e9e59c5d5af57ad0ed000fe3a7a88bba72418b",
+  "census": "2024-07-01",
+  "queries": {
+   "homo_sapiens": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/all_homo_sapiens_samples",
+   "mus_musculus": "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true"
+  },
+  "reference_caches": {
+   "human": "knn-and-ma-et-al",
+   "mouse": "census-map-fixes"
+  }
+ },
+ "input_manifests": [
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/confidence_manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/f1_manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/homo_sapiens/qc_manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/mus_musculus/qc_manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/results/rho_manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/nf/queries/GSE144136/manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/nf/queries/GSE180928.1/manifest.json",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_plus_unknown/nf/queries/GSE247339.2/manifest.json"
+ ],
+ "outputs": {
+  "bin/build_queries_plus_unknown.py": {
+   "sha256": "60d25f514ececb0acf5477e219862ae236b263f05f86760cbd877fc8570059bb",
+   "modified": "2026-12-21T20:43:18-07:00"
+  },
+  "bin/cache_old_confidence.py": {
+   "sha256": "2de7266bb99bf4e673dd7a40b7c4a3eaee70cb7f4cc9e16982e4cd61c8176f1d",
+   "modified": "2026-12-21T21:08:46-07:00"
+  },
+  "bin/common.py": {
+   "sha256": "20083e39f2113cfbfa99123f4493422cdfbd8be1e2c986e0a27a4a3dd3a4de9f",
+   "modified": "2026-12-21T20:42:51-07:00"
+  },
+  "bin/confidence_old_vs_new.py": {
+   "sha256": "a49875e67cc0e2fcd61d1a7dd3f5e943d2a5c8091615fbf3a305fa38f9ee48d8",
+   "modified": "2026-12-21T20:48:51-07:00"
+  },
+  "bin/count_unknown.py": {
+   "sha256": "3d787036b6ccaf49b74b4b8ba13b6a9aa2b380c49baeac35ce56ac88995e037a",
+   "modified": "2026-12-21T20:42:52-07:00"
+  },
+  "bin/f1_old_vs_new.py": {
+   "sha256": "f1a8a5b1f67950933ca3798c2294204a6bd928333734fe2c124caa3ac89ebe70",
+   "modified": "2026-12-21T22:26:01-07:00"
+  },
+  "bin/fig_variant.py": {
+   "sha256": "48549265774b3acc85219e7b7b547a5abcf9ad4eaa21f6d22ebd9d7515998ded",
+   "modified": "2026-12-21T23:00:24-07:00"
+  },
+  "bin/note5_old_vs_new.py": {
+   "sha256": "cdb3a15a299a1bdfb4af3e826c6d0fe4c08ac406d04e98b462d0fc8dd6870bb7",
+   "modified": "2026-12-21T21:41:41-07:00"
+  },
+  "bin/qc_old_vs_new.py": {
+   "sha256": "279c8509ddee89e90458df3da46e9793cc6fad34eba966f8025a599d0afab1c1",
+   "modified": "2026-12-21T20:45:00-07:00"
+  },
+  "bin/rho_old_vs_new.py": {
+   "sha256": "a6337164088a38543a722269618865575c837600599a076b9d4e60508b6586fc",
+   "modified": "2026-12-21T20:54:37-07:00"
+  },
+  "bin/write_docs.py": {
+   "sha256": "7f20a3c76b9befd35ec9646f0766502677b7dd6c6156f606da0e9a824e73445c",
+   "modified": "2026-12-21T23:51:05-07:00"
+  },
+  "figures/manifest.json": {
+   "sha256": "4146eab148ae028c9b1cc112b73fe68ca318afa26003372671cc9b9ad4a65a8c",
+   "modified": "2026-12-21T23:50:29-07:00"
+  },
+  "figures/unlabeled_plus_unknown_human.png": {
+   "sha256": "840517a85e5079278db83971da9befd0d74f0ace14ce3ce631ada8d50c27b66a",
+   "modified": "2026-12-21T23:50:29-07:00"
+  },
+  "results/confidence_manifest.json": {
+   "sha256": "9f8c8883460a23b91f69e23b865755d9c01541717d6041c23bb14dd6dca6f465",
+   "modified": "2026-12-21T23:49:39-07:00"
+  },
+  "results/confidence_per_study.tsv": {
+   "sha256": "f94b329fd9116391bb9e577f7e2ce17e34f67fb147884a39426d13ce05256d59",
+   "modified": "2026-12-21T23:49:38-07:00"
+  },
+  "results/confidence_summary.tsv": {
+   "sha256": "b054ab1b1e43e0a62574fc653021a756a47d247234eb5eed87aa63c2766e99c1",
+   "modified": "2026-12-21T23:49:39-07:00"
+  },
+  "results/counts.tsv": {
+   "sha256": "4161527ac27b9cd0aea320cb4ab017dcb86cb8810f83eac051d2fd59f0bdb822",
+   "modified": "2026-12-21T20:43:00-07:00"
+  },
+  "results/counts_per_sample_label.tsv": {
+   "sha256": "17017be9f54c5fc9e4718e9c93b0ed957d1b3f57ba415a62ba82a75424b5a49e",
+   "modified": "2026-12-21T20:43:00-07:00"
+  },
+  "results/f1_at_optimum.tsv": {
+   "sha256": "6ed855c83f94882dd536bf48553be2ef7b724d67fcbf4956b954cf29c9bdf2bb",
+   "modified": "2026-12-21T23:50:17-07:00"
+  },
+  "results/f1_manifest.json": {
+   "sha256": "466fd43e12e0abd7ec3db32f3e102ba74d9ca2eb51c9d446b61f09c037365046",
+   "modified": "2026-12-21T23:50:17-07:00"
+  },
+  "results/homo_sapiens/configuration_flags_per_study.tsv": {
+   "sha256": "9cedcf45a1d5839bbe46f3cf676732af35988303ee5c72166156f0066cfad216",
+   "modified": "2026-12-21T20:53:59-07:00"
+  },
+  "results/homo_sapiens/labeled_1pct_cutoffs.tsv": {
+   "sha256": "e0f5b41a45b87793a21180298ccdb0db92802dfefbd131b99c56b3e1076c0c28",
+   "modified": "2026-12-21T20:53:59-07:00"
+  },
+  "results/homo_sapiens/mad_per_study.tsv": {
+   "sha256": "fdfb8cbfb5ffc25a115e6b30bb2752e74d891d48bb03d2e6ccf8e2129b091fb0",
+   "modified": "2026-12-21T20:53:59-07:00"
+  },
+  "results/homo_sapiens/qc_manifest.json": {
+   "sha256": "0d0d0c8fa03730fcaa46133ba75a47eeb020ee5d66a366273e2323962b395786",
+   "modified": "2026-12-21T20:53:59-07:00"
+  },
+  "results/mus_musculus/configuration_flags_per_study.tsv": {
+   "sha256": "e0eb819f5a60e44ba5337c776400d4b5b943a8aa500c3e1f52af2a43125fea6e",
+   "modified": "2026-12-21T20:45:44-07:00"
+  },
+  "results/mus_musculus/labeled_1pct_cutoffs.tsv": {
+   "sha256": "301837105b034548a0d106abe6c4df1c984056e1218f116cd323d04f5d3bf7fb",
+   "modified": "2026-12-21T20:45:44-07:00"
+  },
+  "results/mus_musculus/mad_per_study.tsv": {
+   "sha256": "2b3cf41062aee458d9d045a71988362b3f2b6e80229e611bea26335e33568367",
+   "modified": "2026-12-21T20:45:44-07:00"
+  },
+  "results/mus_musculus/qc_manifest.json": {
+   "sha256": "85cd622edcfccebf3c9a6a00c4161c4352e0ce30faa58d54cd13eefb8bb11dfa",
+   "modified": "2026-12-21T20:45:44-07:00"
+  },
+  "results/note5_old_vs_new.tsv": {
+   "sha256": "d82d5fcecbb443e999b7ed04f97ea162eba04a01123e7d29617bfc60c8fde6e2",
+   "modified": "2026-12-21T23:50:18-07:00"
+  },
+  "results/rho_manifest.json": {
+   "sha256": "42e148af2474b282b5633ef692e2cdcfafbd13ea9c791af1614e5fc141065677",
+   "modified": "2026-12-21T23:24:13-07:00"
+  },
+  "results/rho_old_vs_new.tsv": {
+   "sha256": "bf32b075d495887049bfb388df4d0f8662957a9d32bd85ef372fa7d10aac2a41",
+   "modified": "2026-12-21T23:24:13-07:00"
+  },
+  "results/rho_rerun_studies.tsv": {
+   "sha256": "4c0714b6864e792e80706086c56233ecc7c5394ad26ec890d345f8a3607591bc",
+   "modified": "2026-12-21T23:24:13-07:00"
+  },
+  "results/unknown_mapped_confidence.tsv": {
+   "sha256": "85e763d3b72b4b224c3a7817c01978e7c46bc2801691b8b6a38c44237cced117",
+   "modified": "2026-12-21T23:49:39-07:00"
+  },
+  "scrublet/bin/qc_counts_local.py": {
+   "sha256": "3a223a131241ed0d291666eec723bd459c3b107e936957a592666088d5642ef3",
+   "modified": "2026-12-21T20:45:00-07:00"
+  },
+  "scrublet/bin/scrublet_scores.py": {
+   "sha256": "9a72cd9d1efa4a4e97e9dbc6ad34eed71316ad825c2ecfd91f5db381543bd6f5",
+   "modified": "2026-12-21T20:45:00-07:00"
+  },
+  "scrublet/bin/studies.py": {
+   "sha256": "e0fe0dd01250517ead746d3fb92b2649fb8fb9f8845353d2ba825180ea20547a",
+   "modified": "2026-12-21T20:45:00-07:00"
+  },
+  "run_1_build_queries.sh": {
+   "sha256": "728d61e9605797576cbf63555572e97d477e229df9935e0d0a10d8e4085922f3",
+   "modified": "2026-12-21T20:43:18-07:00"
+  },
+  "run_2_scrublet.sh": {
+   "sha256": "69de0597379733f9eca9924c823ba0b0473f411ae24e0621fa1bb09d6d322618",
+   "modified": "2026-12-21T20:45:31-07:00"
+  },
+  "run_2b_copy_refs.sh": {
+   "sha256": "f4248666addd9e40533cb07ee2fb3da9dadd4a20846e338b6c262815cb89c3d7",
+   "modified": "2026-12-21T21:00:52-07:00"
+  },
+  "run_3_predict.sh": {
+   "sha256": "37b430ec1a9623861fb1f1b3abd7efa704e729ceabee1fac2ea33fb29a9b4705",
+   "modified": "2026-12-21T21:27:19-07:00"
+  },
+  "run_4_score.sh": {
+   "sha256": "7cd36b229e2b16ab1bcf2d2121308dc393c8fcaac3ef773fa3d99671b2210d71",
+   "modified": "2026-12-21T21:00:52-07:00"
+  },
+  "run_all_after_copy.sh": {
+   "sha256": "bd71ad3c3e82db0416ed3025cdb53b86977377cbff059e39568911044c456c06",
+   "modified": "2026-12-21T21:19:12-07:00"
+  },
+  "local.config": {
+   "sha256": "c886a2ca8dcb08a731ce6baefb25a21de5b5b5d0abfa6d37a8a75bd5c4e0c1e8",
+   "modified": "2026-12-21T20:49:15-07:00"
+  },
+  "README.md": {
+   "sha256": "c82f7edf412d96a637032740a449a08fa83ccabcec24fa9f64023288c7b35113",
+   "modified": "2026-12-21T23:51:06-07:00"
+  }
+ }
+}

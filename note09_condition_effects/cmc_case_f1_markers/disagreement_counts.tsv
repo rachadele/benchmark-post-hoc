@@ -1,0 +1,8 @@
+version	variable	n_control	n_case	mean_control	mean_case	diff_case_minus_control	p
+counts per 100 cells	v1	53	47	1.434	3.0638	1.6299	0.00086127
+counts per 100 cells	v2	53	47	1.3208	2.5957	1.275	0.0023695
+counts per 100 cells	v1_ok	53	47	1.3585	2.8085	1.45	0.0019763
+counts per 100 cells	v2_ok	53	47	1.2453	2.4043	1.159	0.0037814
+counts per 100 cells	v1_nested	53	47	0	0	0	1
+counts per 100 cells	v1_nomark	53	47	0.075472	0.25532	0.17985	0.041381
+counts per 100 cells	v1_three_distinct	53	47	0	0.042553	0.042553	0.13487

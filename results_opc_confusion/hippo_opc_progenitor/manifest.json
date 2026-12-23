@@ -1,0 +1,32 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/hippo_opc_progenitor.py",
+ "script_sha256": "f3e073d6261a081be331e527e9a5152d9857d50384e572f12ece716cbc913576",
+ "data_version": "census 2024-07-01; mus_musculus_region_split_refs_20studies_cap100_2026-12-18; cutoff 0; ref_500; 100 cells per query sample",
+ "timestamp": "2026-12-21T19:02:03-07:00",
+ "ingest_timestamps": {
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/predict/ref_500/queries": "2026-12-18T11:17:55-07:00",
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_region_split_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.obs.tsv": "2026-12-18T12:26:14-07:00",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/author_cell_annotations/2024-07-01/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.h5ad": "2025-03-31T20:15:54-07:00",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/sample_region_assignment.tsv": "2026-12-18T12:22:39-07:00"
+ },
+ "inputs_sha256": {
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/predict/ref_500/queries and /cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs/ref_500/cutoff_0 (1442 files; sha256 of their sha256s)": "64e6d3836bc24d497b83698b7be60c83c9bc95cc23ed2c6d1aa10a712df83218",
+  "/cosmos/data/nextflow-eval-pipeline/results/cache/refs/mouse_refs_region_split_2026-12-18/mus_musculus/2024-07-01/brain/dataset_id/sub_500/refs/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.obs.tsv": "b257f1c254e0dae3f8968821d748fb86c8debdf5b8b7ed043e72bb527b1d45cd",
+  "/space/grp/rschwartz/rschwartz/annotation-benchmark/meta/author_cell_annotations/2024-07-01/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.h5ad": "173ad0be2c0bae99380acaa7fadaa01023091d5c352becd6c25fdc23ff09259e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/sample_region_assignment.tsv": "4a759e1c38feea37920e9940f0b7ff266f54f4845b66a7863ffa65bc2f3c661f"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/progenitor_calls_by_author_label.tsv": "71b1766deb7276d88c1435cc25b7995c1a8ae7b831105021cda43c324214abaf",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/per_sample.tsv": "e5265066d74834a37222532ae1cc7f60eb678b9fe34b24d9e49751de0ccfd4ef",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/per_study.tsv": "00de2f70a8ec0ae7da8f298e6dd71a61d355779008a6e143500d112fe494b7a4",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/summary.tsv": "a8a8f2b35034a78eca4f4a1618807c8751357d0dfdbff22cfc16f1ea6b258afc",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/sensitivity.tsv": "9d99eee7eaeee411eaa42b73686bb4ed101a752f8665554721932cfa9bc7b3ae",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/paired_within_sample.tsv": "fcc414242cb69c78808fc25331bff7baccecb3bf6980189be8480406b437bf53",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/reference_per_donor.tsv": "37e2526382d081216fae1ec679818a156cdb70d2c38764004ae88fbf67b72966",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/reference_summary.tsv": "405dba9f36e44524daa4429b7ae61c8c6565302035e9ecd39cae0161084c453e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/hippo_opc_progenitor.png": "6e78c654bd2e3340e0d0930c4d41b8cd5a3f45e6a2f77e3db5db91ecfb600fd3"
+ },
+ "plot_script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippo_opc_progenitor/plot_hippo_opc_progenitor.py",
+ "plot_script_sha256": "b0397cda7e461874ace7f642b8783d2362a49d81a984d3e0193f2c3dc220caab",
+ "figure_timestamp": "2026-12-21T19:02:44-07:00"
+}

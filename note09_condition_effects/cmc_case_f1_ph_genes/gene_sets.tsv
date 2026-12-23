@@ -1,0 +1,7 @@
+pseudobulk	axis	genes_in_pseudobulk	expressed	axis_genes	matched	samples_scored	samples_below_min_library	pos_weight	neg_weight	median_library_size	min_library_size
+all	ph_lowph	20888	14380	15337	11538	100	0	5405	6133	1.4179e+07	1.2281e+05
+all	agonal_slow	20888	14380	15356	11326	100	0	6597	4729	1.4179e+07	1.2281e+05
+neurons	ph_lowph	20888	13837	15337	11119	99	1	5025	6094	1.2311e+07	1.6678e+05
+neurons	agonal_slow	20888	13837	15356	10947	99	1	6280	4667	1.2311e+07	1.6678e+05
+glia	ph_lowph	20888	13204	15337	10841	90	10	5247	5594	1.7935e+06	1.0831e+05
+glia	agonal_slow	20888	13204	15356	10788	90	10	6584	4204	1.7935e+06	1.0831e+05

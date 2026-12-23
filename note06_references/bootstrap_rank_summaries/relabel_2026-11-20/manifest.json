@@ -1,0 +1,89 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/bootstrap_rank_summaries.py",
+ "script_sha256": "cb4f9148a23829bd555ac338640d82c1568e0b277b840c726c4cc508f8b57015",
+ "command": "bootstrap_rank_summaries.py --out_dir relabel_2026-11-20 --organisms homo_sapiens --human_summary /space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false --data_version census 2024-07-01; subclass, 500 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20 (GSE144136, GSE174332, GSE180928.1 relabelled)",
+ "timestamp": "2026-11-24T10:55:17-07:00",
+ "data_version": "census 2024-07-01; subclass, 500 reference cells per type, threshold 0; human homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20 (GSE144136, GSE174332, GSE180928.1 relabelled)",
+ "settings": {
+  "subsample_ref": 500,
+  "key": "subclass",
+  "cutoff": 0,
+  "n_resamples": 2000,
+  "seed": 42,
+  "schemes": [
+   "baseline",
+   "penalized"
+  ],
+  "numpy": "2.0.2",
+  "pandas": "2.2.3"
+ },
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "39985418ef62a45bb75f2df5989ee79463189838ca1699dfac0ddacb3102365f",
+   "ingested": "2026-11-23T22:26:23-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+   "sha256": "6ac99ae251bc9ad5f5c48da1c9ec453f59cd0654537eb319a014db61ebc336ed",
+   "ingested": "2026-11-23T21:50:42-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/reference_coverage.py": {
+   "sha256": "a6c798b061ef8b654e8d6726f648d01be08993441333ba4a63a154f78ed5761c",
+   "ingested": "2026-11-03T13:28:17-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/bin/plot_config_ranking.py": {
+   "sha256": "c3c4a7d78030336d794762bad1ac980a038b53cf0fdea6247f868c245fa049c4",
+   "ingested": "2026-10-14T14:04:37-07:00"
+  }
+ },
+ "reproduction_checks": {
+  "homo_sapiens/baseline": {
+   "reproduces_ranking_tsv": null,
+   "n_configs": 33,
+   "n_studies": 9,
+   "studies": [
+    "CMC",
+    "GSE144136",
+    "GSE157827",
+    "GSE174332",
+    "GSE180928.1",
+    "GSE211870",
+    "GSE237718",
+    "Ling-2024",
+    "Mathys-2023"
+   ],
+   "n_indistinguishable_from_best": 15
+  },
+  "homo_sapiens/penalized": {
+   "reproduces_ranking_tsv": null,
+   "n_configs": 33,
+   "n_studies": 9,
+   "studies": [
+    "CMC",
+    "GSE144136",
+    "GSE157827",
+    "GSE174332",
+    "GSE180928.1",
+    "GSE211870",
+    "GSE237718",
+    "Ling-2024",
+    "Mathys-2023"
+   ],
+   "n_indistinguishable_from_best": 15
+  }
+ },
+ "outputs": {
+  "relabel_2026-11-20/config_rank_summary.tsv": "a2d07f06100138ddddba4e9aabd589173ec05a6fb3b8d2f7ae02447e0f456a9b",
+  "relabel_2026-11-20/classifier_rank_summary.tsv": "6f4528919a97599048615f9ad9e55ab118f419051f7eddeb9504d15b9e236c19",
+  "relabel_2026-11-20/classifier_best_reference.tsv": "9bd84bebd820aed58f65e92c906579233a6908ca80713f99fad58f93c8a84dfc",
+  "relabel_2026-11-20/reference_rank_summary.tsv": "fb1aac705315fc76e16a7fed099949658930b735866618cc6ae48891bb7ab81d",
+  "relabel_2026-11-20/per_study_top_configs.tsv": "b9f1a276b9a28eb61cf20f4fa433d5e23511f6dc03ee2fbab5172963bc15fd20",
+  "relabel_2026-11-20/missing_type_coverage.tsv": "bc17ef5b1580307d2cb7fc240f85253dec85fcf6837b85aaca184018ddd354ec",
+  "relabel_2026-11-20/per_species_study_consistency.tsv": "f93122637314bab0fcdcfbbd00f367b4bf50999f096d8b235ea2edb344342647",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/relabel_2026-11-20/NOTE6_CHANGES.md": "75cd19d52855e86a7ce6f7bf078f6c1ae6331519401d8f91bb33a4cfb9e6ce17",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/relabel_2026-11-20/destinations.tsv": "31e8176c30da2a7b295fac1105fa171d8e48426a110783a4909e075fb36410e5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/relabel_2026-11-20/manifest_destinations.json": "8c0468d76c2364d2ae3032c5489347a1f76d77a6abbdb03951e0c28ec63464ef",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/relabel_2026-11-20/run_destinations_relabel.py": "256029f8510499d280d925bbef9381a99d07b4adc42bd99d28b422c36a7b0151"
+ },
+ "pipeline_ranker_crosscheck": "evaluation_summary.nf/bin/plot_config_ranking.py on the relabel sample_results (subclass, ref 500, cutoff 0) matched config_rank_summary.tsv baseline means, CIs and indistinguishable flags (15 of 33)",
+ "compared_with": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries (pre-relabel outputs) and /space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/ref500/destinations.tsv"
+}

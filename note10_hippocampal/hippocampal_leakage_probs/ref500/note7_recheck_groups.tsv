@@ -1,0 +1,17 @@
+scope	run	author_group	n_predictions	n_hippocampal	pct_hippocampal	n_cells	n_cells_hippocampal	median_pct_hb_hippocampal_cells	pct_hb_outlier_hippocampal_cells	pct_pass_qc_hippocampal_cells	median_top_prob_hippocampal	studies
+Note 7 as computed (no GSE214244.1)	new (full resolution)	excitatory	8991	1691	18.807696585474364	999	688	0.01314017325	3.9244186046511627	88.0813953488372	0.5318168265373131	GSE124952 (1546); GSE181021.2 (145)
+Note 7 as computed (no GSE214244.1)	new (full resolution)	inhibitory	972	46	4.732510288065844	108	15	0.041476563	13.333333333333334	73.33333333333333	0.525853058091197	GSE124952 (41); GSE181021.2 (5)
+Note 7 as computed (no GSE214244.1)	new (full resolution)	neuron (unspecified)	729	184	25.2400548696845	79	58	0.0	29.310344827586203	48.275862068965516	0.5303298836729295	GSE247339.2 (184)
+Note 7 as computed (no GSE214244.1)	new (full resolution)	non-neuronal	26919	674	2.5038077194546604	2990	422	0.0	25.118483412322274	67.29857819905213	0.58557265826905	GSE247339.2 (538); GSE124952 (129); GSE181021.2 (7)
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	excitatory	8991	0	0.0	998	0					
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	inhibitory	972	0	0.0	108	0					
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	neuron (unspecified)	729	0	0.0	79	0					
+Note 7 as computed (no GSE214244.1)	old (collapsed, Note 7)	non-neuronal	24201	146	0.6032808561629684	2613	60	17.5830535	70.0	16.666666666666664	0.4509302090609655	GSE124952 (110); GSE247339.2 (16); GSE199460.2 (13); GSE181021.2 (7)
+Note 7 as stated (with GSE214244.1)	new (full resolution)	excitatory	10224	1800	17.6056338028169	1136	736	0.012960084	6.114130434782608	86.41304347826086	0.5311838910620053	GSE124952 (1546); GSE181021.2 (145); GSE214244.1 (109)
+Note 7 as stated (with GSE214244.1)	new (full resolution)	inhibitory	1224	46	3.758169934640523	136	15	0.041476563	13.333333333333334	73.33333333333333	0.525853058091197	GSE124952 (41); GSE181021.2 (5)
+Note 7 as stated (with GSE214244.1)	new (full resolution)	neuron (unspecified)	729	184	25.2400548696845	79	58	0.0	29.310344827586203	48.275862068965516	0.5303298836729295	GSE247339.2 (184)
+Note 7 as stated (with GSE214244.1)	new (full resolution)	non-neuronal	28134	695	2.470320608516386	3125	443	0.0	25.733634311512414	66.81715575620768	0.5936766052881319	GSE247339.2 (538); GSE124952 (129); GSE214244.1 (21); GSE181021.2 (7)
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	excitatory	10224	0	0.0	1135	0					
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	inhibitory	1224	0	0.0	136	0					
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	neuron (unspecified)	729	0	0.0	79	0					
+Note 7 as stated (with GSE214244.1)	old (collapsed, Note 7)	non-neuronal	25416	149	0.5862448851117407	2748	63	15.802373	69.84126984126983	17.46031746031746	0.44233537485969	GSE124952 (110); GSE247339.2 (16); GSE199460.2 (13); GSE181021.2 (7); GSE214244.1 (3)

@@ -1,0 +1,92 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v3/fig_noise_floor_v3.py",
+ "script_sha256": "dd1e1636a5b53aa9e60cabbf49ec274b51fc1e9701bd47ae399d1ab3baa78ac6",
+ "data_version": "census 2024-07-01; human; scvi_rf; ref_500; cutoff 0; deployed whole_cortex; relabel_2026-11-20 scoring; psychENCODE v2.2.0 DE labels (tables from ../manifest.json)",
+ "palette_sha256": "315178c26a73a506a214452d86f154020c50a4b6601ff2ece9db6e20a92e4eb1",
+ "type_colours": {
+  "L2/3-6 IT": {
+   "hex": "#882255",
+   "source": "palette"
+  },
+  "L5 ET": {
+   "hex": "#4D0D33",
+   "source": "fallback"
+  },
+  "L6 CT": {
+   "hex": "#EE7733",
+   "source": "fallback"
+  },
+  "L6b": {
+   "hex": "#33BBEE",
+   "source": "fallback"
+  },
+  "L5/6 NP": {
+   "hex": "#009988",
+   "source": "fallback"
+  },
+  "SNCG": {
+   "hex": "#8C66BF",
+   "source": "palette"
+  },
+  "PAX6": {
+   "hex": "#E6D9FF",
+   "source": "palette"
+  },
+  "PVALB": {
+   "hex": "#D9A6F2",
+   "source": "palette"
+  },
+  "Chandelier": {
+   "hex": "#734099",
+   "source": "palette"
+  },
+  "LAMP5": {
+   "hex": "#CC80B3",
+   "source": "palette"
+  },
+  "VIP": {
+   "hex": "#A64D8C",
+   "source": "palette"
+  },
+  "SST": {
+   "hex": "#B380D9",
+   "source": "palette"
+  },
+  "Pericyte": {
+   "hex": "#EE3377",
+   "source": "fallback"
+  },
+  "VLMC": {
+   "hex": "#0077BB",
+   "source": "fallback"
+  },
+  "SMC": {
+   "hex": "#CCBB44",
+   "source": "fallback"
+  },
+  "Endothelial": {
+   "hex": "#736640",
+   "source": "fallback"
+  },
+  "Microglia": {
+   "hex": "#998000",
+   "source": "palette"
+  },
+  "T Cell": {
+   "hex": "#B3B366",
+   "source": "fallback"
+  }
+ },
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v2/candidates.tsv": "7868749ff0eebbb62862a5182a3c089115fc7d7ca74387385e99ab4a4cd36b9e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v2/pairs_all.tsv": "747397631f396e53325cb0e96f47addbd851145677b0486e55f08bae2a6e1a47",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v2/percentiles.tsv": "4018c2b29b5648e93d9b1ee4c61a1da2722988e29f198e0675d4c3c65168ff15",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v2/top10_assumed_distinct.tsv": "731220a8498be936ef123d0dafdc7bc63514ec637460d60fd69c8181627a3b74"
+ },
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v3/fig_noise_floor_v3.png": "cc2579a7e48fa50e04ea97a67b0bbb587af7c201fd91eadb2d30799a853a6289",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/merge_rule/noise_floor_cross_only/fig_v3/fig_noise_floor_v3.md": "330bb9887dcb40089be2a75ddf39c054d86c32c63daadcc0bdcdd64f423b4aaf"
+ },
+ "started": "2026-12-10T14:57:53-07:00",
+ "finished": "2026-12-10T14:57:56-07:00"
+}

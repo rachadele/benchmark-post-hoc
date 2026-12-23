@@ -1,0 +1,20 @@
+{
+ "absent_type_assignments": {
+  "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/absent_type_assignments.py",
+  "script_sha256": "78c1d9337d3604b228f4f64b0c896327503dae3dcd9769167f5cea7f185059e3",
+  "command": "run_absent_split.py --ref_size 500 --out_dir /space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/mouse_split_taxonomy/ref500 --threads 16",
+  "timestamp": "2026-11-19T10:52:52-07:00",
+  "data_version": "census 2024-07-01; per-cell predictions ref_500 cutoff_0 from knn-and-ma-et-al (human) and census-map-fixes (mouse); final studies of the evaluation_summary runs",
+  "inputs": {
+   "/cosmos/data/nextflow-eval-pipeline/results/annotation-benchmark-mm-probs-2026-10-28/score_split_allcutoffs/ref_500/cutoff_0 (612 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": {
+    "sha256": "5b82b15cdd32b0e44b0e0b56e22a1f1626ce6eca1ac9c267ad76676aef5a5dbb"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+    "sha256": "665cf6b176678613924b5135deb0453944c6ad99f8310abe7d53563f2fa15634"
+   },
+   "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_split_taxonomy/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": {
+    "sha256": "8dae80c03fe318aced47f4dd2937ad8508121244f9ef77714b8d2661929a8948"
+   }
+  }
+ }
+}

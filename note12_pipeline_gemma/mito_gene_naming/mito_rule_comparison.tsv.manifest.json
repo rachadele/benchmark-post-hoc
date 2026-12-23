@@ -1,0 +1,16 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mito_gene_naming/check_mito_rule.py",
+ "nmads_mito": 20,
+ "data_version": "eval-pipeline unlabeled_queries *_ratio_native h5ad",
+ "generated": "2026-11-03T11:45:19",
+ "inputs": {
+  "GSE157827_527211_GSM4775579.h5ad": "02cdc072cbd685fef4e30b9ad4863c54336ce8e1262bd2a9cae549bf4d64be76",
+  "GSE157827_527213_GSM4775573.h5ad": "9529194bf064e49fb3d4b69f9e013e1a961113e5cb63b0bdf132b30aee37507b",
+  "GSE180670_1036084_GSM5467453.h5ad": "4355298da8fa3a01966a955e25a409622b28278999ba70116bcef5dd4e9dc59c",
+  "Ling-2024_1203163_S15131.h5ad": "f6d5d85a449ca79bb97cc6d5e6d19a35118f4168af7b5ed7d5b89ced72e10535",
+  "GSE124952_483957_GSM3559980.h5ad": "be3767cc211d44374e9d30c7352b6f3f5deb90876d70595df26d44ae14bb80f2",
+  "GSE185454_1010394_GSM5615602.h5ad": "9676d1229e6e94cf918c0a04587a11bfe6043daf8f0caccdf3a6d01f14638cec",
+  "GSE214244.1_1161365_EC.WT.1.h5ad": "1cc6113b5288a2a56e5542dce0c2ad1e1389fd8a5f6aa433606935baaabc936f",
+  "GSE199460.2_1161378_EAE1_CD31.h5ad": "11bc5451a511505aa96398212828c27b2041d71f34170e5efa301316c621912f"
+ }
+}

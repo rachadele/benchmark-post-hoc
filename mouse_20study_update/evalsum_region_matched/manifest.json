@@ -1,0 +1,304 @@
+{
+ "what": "Full evaluation_summary.nf run on the region-split mouse scores with the region rule (FULL_RUN.md)",
+ "repo": "/space/grp/rschwartz/rschwartz/evaluation_summary.nf-region-matched-references",
+ "commit": "b615c66d",
+ "data_version": "mus_musculus_region_split_refs_20studies_cap100_2026-12-18 (census 2024-07-01)",
+ "scores": "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_region_split_refs_20studies_cap100_2026-12-18/score_allcutoffs",
+ "run_started": "2026-12-21T09:37-07:00",
+ "run_finished": "2026-12-21T16:22-07:00",
+ "written": "2026-12-21T16:35:48-07:00",
+ "files": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_region_split/validation/sample_region_assignment.tsv": {
+   "sha256": "4a759e1c38feea37920e9940f0b7ff266f54f4845b66a7863ffa65bc2f3c661f",
+   "mtime": "2026-12-18T12:22:39"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/analyze.log": {
+   "sha256": "d76060e7753051f3732c3cc4ed324c93020ab20dc7214b3dd20073d957b9dd19",
+   "mtime": "2026-12-21T16:35:26"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/celltype_tests.tsv": {
+   "sha256": "595a4107c207f1e00a1f39017658792e67b473d90bad45a629566d40fdb9d7ec",
+   "mtime": "2026-12-21T16:35:25"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/celltype_worst.tsv": {
+   "sha256": "18dc37d0e607ea25c7cdbe4d4776501b597c5fc1d94e91f085261c7bfe3320c2",
+   "mtime": "2026-12-21T16:35:25"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/checks.json": {
+   "sha256": "7311ca7b3cd5c5751a86ad31dc81648bc338eac6605103820a0b1d7b1f4ed3ca",
+   "mtime": "2026-12-21T16:35:24"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/inputs_sha256.json": {
+   "sha256": "46b9a7bd477eb8b65d3a0c069c068b5fdee45d5a3f3650a50358fdd3c22d4f22",
+   "mtime": "2026-12-21T16:35:26"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/method_contrasts.tsv": {
+   "sha256": "6d409638600d56b93b660b690ec79db3f340b17257fad7de56d7310848c78ecb",
+   "mtime": "2026-12-21T16:35:24"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/method_emmeans.tsv": {
+   "sha256": "488392026ab7fbe3b695672dfa29cf3c0e3a299dc1ce675dd66ddb736799c05e",
+   "mtime": "2026-12-21T16:35:24"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/old_reference_method_emmeans.tsv": {
+   "sha256": "cee5dcf734dbd98d273dc11950cb808342dcc83ba7a106373fb6d16662ac3fa9",
+   "mtime": "2026-12-21T16:35:24"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analysis/region_reference.tsv": {
+   "sha256": "0ed493a9f1f9b748974e7eda974411b575debd771bd45551b9078ecce38715ac",
+   "mtime": "2026-12-21T16:35:24"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/analyze.py": {
+   "sha256": "52b11e41b87638a3c4075ae4c255cdd8771e7bf8231512b552b4c8c034632cb1",
+   "mtime": "2026-12-21T11:16:46"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/method_cutoff_effects.tsv": {
+   "sha256": "5343bfc4a3b9ee2db96afcd0cd0627de3a927326666bc2a6b71b219ff5acf363",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/method_emmeans_estimates.tsv": {
+   "sha256": "419f680a30499964363d3aa6429e2174ae3e54f9c6f044416dc18d0c81531463",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/method_emmeans_summary.tsv": {
+   "sha256": "c94be46ebab1a0975b193601e9824b47b8b24374d222953c679ce48e37c7a27c",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/model_coefs.tsv": {
+   "sha256": "e6258d4449d7e1430eba4b4e0713079f2527926e37cdbfb07f59b99349c3ba92",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_method_emmeans_estimates.tsv": {
+   "sha256": "a769e94153a09fdce27df9f9c9a806d910c24b1d14f1e00d419e362caf5ea162",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_method_emmeans_summary.tsv": {
+   "sha256": "732db24232e6394f23595fb8576fe491b597cc151e7107f35a5c824e49f3835a",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_region_emmeans_estimates.tsv": {
+   "sha256": "1081dc6f49b1e33915cc10e5c73ee00c9e64e4f0ce53eb30a8350a9da6bfe637",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_region_emmeans_summary.tsv": {
+   "sha256": "c24ff24afc4822d9356716782cd2280533241e57b503b55ddd7deaeb8fe43975",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/sample_region_emmeans_estimates.tsv": {
+   "sha256": "f51192fe6344b04ad94f6a95cc56708f488e6a9c660510a0d64db86c6bd6c60c",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/sample_region_emmeans_summary.tsv": {
+   "sha256": "7615d70341968f7046ca1d08275c9dc165171c649b00c84ed0297691a588521e",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/subsample_ref_emmeans_estimates.tsv": {
+   "sha256": "9bb5430c34b21d9d04dc5afde0ae8b16d733e3a8173bc2a778a8c5db934b4f63",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/subsample_ref_emmeans_summary.tsv": {
+   "sha256": "adbce52e7bc32c27405139f415b4b1c3941d052b0f8f92dc9ba6bfc0bb7fd2d7",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/summary_emmeans.tsv": {
+   "sha256": "5a02a976be33fd7712f660a69479e6aac0dfb99375689dac81618c24ee851d3c",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/treatment_emmeans_estimates.tsv": {
+   "sha256": "e1d5a80b85b5dbc42fdc41b685d15323a285dee3da39d2c0d0317689dc9f7ac9",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/treatment_emmeans_summary.tsv": {
+   "sha256": "7e1034ef272642cf7b1751ec8572e81d79444f86783de691c91260357f254519",
+   "mtime": "2026-12-21T16:22:41"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/emm100_refit/run.sh": {
+   "sha256": "5451b7f57618600d12a1322921efd17f77c29987d36035d7a2f1523e5732846a",
+   "mtime": "2026-12-21T15:55:31"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/evalsum_full_region_matched_20261221T0936/task_logs/MODEL_EVAL_AGGREGATED/.command.log": {
+   "sha256": "3529ffc239f7eed07fa5f3f04f0f02a7a4f2c5a2baf74c97bd061ac88d6ff577",
+   "mtime": "2026-12-21T16:22:09"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/baseline_comparison/files/baseline_model_coefs.tsv": {
+   "sha256": "e19945ac48b4474b38b7f56824e42530928d1722a39e8cff010e9b5a7c439610",
+   "mtime": "2026-12-21T16:22:15"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/baseline_comparison/files/baseline_reference_region_estimates.tsv": {
+   "sha256": "b041247a99db3b0bbbeec9ca0df57e6fc26ba495bb0887c6137b9662c6dedfa2",
+   "mtime": "2026-12-21T16:22:14"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/baseline_comparison/files/baseline_reference_region_summary.tsv": {
+   "sha256": "4bd978f69bb76a564ac224224e7ae99232d94b8879128f23d2e08412f96424f2",
+   "mtime": "2026-12-21T16:22:14"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/method_cutoff_effects.tsv": {
+   "sha256": "c835b5e8ca50a8d9f602f8bfda8d8d443e36582cb28b3eea29e5364a06d1c830",
+   "mtime": "2026-12-21T16:22:14"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/method_emmeans_estimates.tsv": {
+   "sha256": "419f680a30499964363d3aa6429e2174ae3e54f9c6f044416dc18d0c81531463",
+   "mtime": "2026-12-21T16:22:14"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/method_emmeans_summary.tsv": {
+   "sha256": "85a2035a8f511d4dffd43ccdc31696e0913c8013db1a3de9b73d5404b2f575ed",
+   "mtime": "2026-12-21T16:22:14"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/model_coefs.tsv": {
+   "sha256": "e6258d4449d7e1430eba4b4e0713079f2527926e37cdbfb07f59b99349c3ba92",
+   "mtime": "2026-12-21T16:22:16"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_method_emmeans_estimates.tsv": {
+   "sha256": "a769e94153a09fdce27df9f9c9a806d910c24b1d14f1e00d419e362caf5ea162",
+   "mtime": "2026-12-21T16:22:16"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_method_emmeans_summary.tsv": {
+   "sha256": "6fea8bf0d6068e2b162aa9ddb12705f4ad2a1b7dfa54534ec06f174501adea6d",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_region_emmeans_estimates.tsv": {
+   "sha256": "1081dc6f49b1e33915cc10e5c73ee00c9e64e4f0ce53eb30a8350a9da6bfe637",
+   "mtime": "2026-12-21T16:22:17"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/reference_region_emmeans_summary.tsv": {
+   "sha256": "e0066ef60f5b4072c0e50d84ba38e19ee4c4cc95eb5e1480268182b331f2f13a",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/sample_region_emmeans_estimates.tsv": {
+   "sha256": "f51192fe6344b04ad94f6a95cc56708f488e6a9c660510a0d64db86c6bd6c60c",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/sample_region_emmeans_summary.tsv": {
+   "sha256": "1821e0692eef4820b6c4ab2466a38f323997167238b572f37de0f35df2ba7a15",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/subsample_ref_emmeans_estimates.tsv": {
+   "sha256": "9bb5430c34b21d9d04dc5afde0ae8b16d733e3a8173bc2a778a8c5db934b4f63",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/subsample_ref_emmeans_summary.tsv": {
+   "sha256": "adbce52e7bc32c27405139f415b4b1c3941d052b0f8f92dc9ba6bfc0bb7fd2d7",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/summary_emmeans.tsv": {
+   "sha256": "f9aab99f8557ed9c5f4bc38e59e8c78068e5e8bd2ab0af0cd8b531f74b1da043",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/treatment_emmeans_estimates.tsv": {
+   "sha256": "e1d5a80b85b5dbc42fdc41b685d15323a285dee3da39d2c0d0317689dc9f7ac9",
+   "mtime": "2026-12-21T16:22:18"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_models/macro_f1_~_reference_+_method_+_cutoff_+_subsample_ref_+_treatment_state_+_sample_region_+_method:cutoff_+_reference:method_+_reference:sample_region/files/treatment_emmeans_summary.tsv": {
+   "sha256": "04be7b5d80cec95d82981316ae1b99ad443cb1daf519999429fd2e9a9adc8a90",
+   "mtime": "2026-12-21T16:22:19"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/contamination.tsv": {
+   "sha256": "35df0e759853f518e6d5281f6ac56a506c924d17028e6b2842fafe1ca36923e5",
+   "mtime": "2026-12-21T15:52:52"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/factor_unique_counts.tsv.gz": {
+   "sha256": "cddeb06f18043d3bcf1453d0d3b3560bee1aa7a0ffc52af256b990b96176adb4",
+   "mtime": "2026-12-21T15:52:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/factor_unique_sample_counts.tsv.gz": {
+   "sha256": "e5eaf12e56ab2cb55f9b990bb7138ab738cea0461a866716961870f610c3de09",
+   "mtime": "2026-12-21T15:52:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results.tsv.gz": {
+   "sha256": "fcea52ab0d1926f76283af72b501f407c74bebde78027e093c064dc9b0820ee8",
+   "mtime": "2026-12-21T15:52:32"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results_meta.tsv": {
+   "sha256": "1d50cdbae4f2811ebc7f22bde50d77cfa77eb3cad10d8d634f5a26f06a47da1b",
+   "mtime": "2026-12-21T15:55:50"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/label_results_summary.tsv.gz": {
+   "sha256": "8c27e7509535b395bf3ec832cd1f134e391767c599c1010b5a3b6bfa86783c8d",
+   "mtime": "2026-12-21T15:52:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/region_rule_summary.tsv.gz": {
+   "sha256": "77856a10169859642a2d636062592dc6cb21ad2a937c2431125e3807a155f570",
+   "mtime": "2026-12-21T15:52:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": {
+   "sha256": "b3928b2005a0f17887f58e071f035e84d4fc979ceeb70571739f3163f35fb40e",
+   "mtime": "2026-12-21T15:52:28"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results_meta.tsv": {
+   "sha256": "2cfeaa5b8af318ebbd2765e060e72810e6dea9f165f2f4d7537d64ebad319284",
+   "mtime": "2026-12-21T15:54:54"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results_summary.tsv.gz": {
+   "sha256": "f77712e56aebd8f9b29262733a720b4dc9ad8f9cdb28b5d008a75825f3ed8bb5",
+   "mtime": "2026-12-21T15:52:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/aggregated_results/files/study_factor_summary.tsv.gz": {
+   "sha256": "22978e6f76a18f47633d37f789f9586d8292b80040fe402308d1adae056e9a84",
+   "mtime": "2026-12-21T15:52:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/celltype_metrics/celltype_metrics_per_sample.tsv.gz": {
+   "sha256": "a5b60feafb42acc5144444e70208b4b4529dad3b76a26b21a7f54aa4ed85fd56",
+   "mtime": "2026-12-21T15:55:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/celltype_metrics/celltype_metrics_summary.tsv": {
+   "sha256": "de4a4875c8ec61f3dde48deca33ad3986628ebddfb1662767e5a94019fce3265",
+   "mtime": "2026-12-21T15:55:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/celltype_metrics/manifest_celltype_metrics.json": {
+   "sha256": "361e84dd2154bef1ca5736393e917632e2818d526ad63ded95980ef5334385ff",
+   "mtime": "2026-12-21T15:55:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/class_all_cutoffs/config_factor_effects.tsv": {
+   "sha256": "604f535780832b36da930c6d3a1ef5bd9197051fc388e2b2a11c5427d4a25226",
+   "mtime": "2026-12-21T15:56:32"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/class_all_cutoffs/config_ranking.tsv": {
+   "sha256": "97b6fb4b18e694d6a14e8921d0b558c6373d173c35d9630f58f48caee9053333",
+   "mtime": "2026-12-21T15:56:32"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/class_cutoff_0/config_factor_effects.tsv": {
+   "sha256": "14820e40ec63a22cb90cb8c0056397b34e0e48d1abc224c1b14489629ec1cbd2",
+   "mtime": "2026-12-21T15:56:32"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/class_cutoff_0/config_ranking.tsv": {
+   "sha256": "24c04f034bb7bd138d68a89104ad12f9dd904cc2202f31e74d901cbcbbae3edd",
+   "mtime": "2026-12-21T15:56:33"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/subclass_all_cutoffs/config_factor_effects.tsv": {
+   "sha256": "e0e916090b5b32fb40428b0807fc812b1dd4fa51aafdf94337aef7d02194e13f",
+   "mtime": "2026-12-21T15:56:33"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/subclass_all_cutoffs/config_ranking.tsv": {
+   "sha256": "b263f41f210db0908720a886dff0a7e9b0055ce5a4c0d40883edb692bb4b83ff",
+   "mtime": "2026-12-21T15:56:33"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/subclass_cutoff_0/config_factor_effects.tsv": {
+   "sha256": "ffad40277540788daae5ff6af07605c4735d5d99487b80ab764fe9a8eb05bc74",
+   "mtime": "2026-12-21T15:56:33"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/config_ranking/subclass_cutoff_0/config_ranking.tsv": {
+   "sha256": "7e5ae8662cf76b463e7e9c4c2b86d8ac11a94fd626a2aada40dbb1f1b98ab497",
+   "mtime": "2026-12-21T15:56:33"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/100/dataset_id/SCT/gap_false/study_variance/study_variance_summary.tsv": {
+   "sha256": "a21a4bb6ae57228a3357529d5173696e4c7b981fa0a162afe6ea034432f6fc19",
+   "mtime": "2026-12-21T15:55:25"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/launch/run.sh": {
+   "sha256": "260c0b9716d8102d5d6d10752f684602de9d103cd837f7435dc41a213eaa2449",
+   "mtime": "2026-12-21T09:37:52"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/params.mm.json": {
+   "sha256": "0f10c8738918f663d9f4015703162461ea652d1a777cac2481c7321bd8aba7b7",
+   "mtime": "2026-12-21T09:37:52"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/run.config": {
+   "sha256": "be1c0bb4110fad72a456868396b9b5cd6cff18f7559b28ddd20c7ba73104410a",
+   "mtime": "2026-12-21T09:37:52"
+  },
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/mus_musculus_region_split_refs_20studies_cap100_2026-12-18_region_matched_rule_full/run.log": {
+   "sha256": "526479097331e74e5c93ba089ea1edb3662856877f645d63809a644620b4a4bd",
+   "mtime": "2026-12-21T16:22:19"
+  }
+ }
+}

@@ -1,0 +1,25 @@
+method	stratum	variable	n_control	n_case	mean_control	mean_case	diff	ci_lo	ci_hi	cohens_d	cliffs_delta	p
+scvi_rf	PMI<=median	macro_f1	30	17	0.91404	0.88614	0.027897	-0.013263	0.069056	0.41771	0.21961	0.21887
+scvi_rf	PMI>median	macro_f1	18	29	0.92361	0.85085	0.072767	0.023461	0.12207	0.74669	0.33333	0.058285
+scvi_rf	rho_PMI_case0	macro_f1		48			-0.011492					0.93821
+scvi_rf	rho_PMI_case1	macro_f1		46			-0.24921					0.09489
+scvi_rf	PMI<=median	accuracy	30	17	0.97433	0.95353	0.020804	0.0036767	0.037931	0.84425	0.38824	0.026279
+scvi_rf	PMI>median	accuracy	18	29	0.97444	0.94966	0.024789	0.010798	0.03878	0.87231	0.40996	0.018875
+scvi_rf	rho_PMI_case0	accuracy		48			-0.077526					0.60046
+scvi_rf	rho_PMI_case1	accuracy		46			-0.114					0.45065
+scvi_knn	PMI<=median	macro_f1	30	17	0.92686	0.86658	0.060283	0.014372	0.10619	0.87514	0.41569	0.019431
+scvi_knn	PMI>median	macro_f1	18	29	0.93023	0.85138	0.078845	0.032167	0.12552	0.90217	0.43295	0.013817
+scvi_knn	rho_PMI_case0	macro_f1		48			0.015588					0.91625
+scvi_knn	rho_PMI_case1	macro_f1		46			-0.15999					0.28819
+scvi_knn	PMI<=median	accuracy	30	17	0.97	0.93941	0.030588	0.0079196	0.053257	0.94958	0.42941	0.014868
+scvi_knn	PMI>median	accuracy	18	29	0.97111	0.93966	0.031456	0.012046	0.050866	0.7915	0.44253	0.011052
+scvi_knn	rho_PMI_case0	accuracy		48			-0.066915					0.65135
+scvi_knn	rho_PMI_case1	accuracy		46			-0.121					0.4231
+seurat	PMI<=median	macro_f1	30	17	0.87439	0.84321	0.031179	-0.020222	0.082581	0.37652	0.19216	0.28285
+seurat	PMI>median	macro_f1	18	29	0.87842	0.83502	0.043395	-0.012694	0.099483	0.4189	0.2069	0.24154
+seurat	rho_PMI_case0	macro_f1		48			0.024407					0.86921
+seurat	rho_PMI_case1	macro_f1		46			-0.19381					0.19684
+seurat	PMI<=median	accuracy	30	17	0.96833	0.94647	0.021863	0.00022231	0.043503	0.70558	0.28039	0.11135
+seurat	PMI>median	accuracy	18	29	0.97056	0.94483	0.025728	0.0086071	0.042849	0.7626	0.41379	0.017997
+seurat	rho_PMI_case0	accuracy		48			0.083479					0.57269
+seurat	rho_PMI_case1	accuracy		46			-0.19022					0.20542

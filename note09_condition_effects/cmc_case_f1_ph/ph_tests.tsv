@@ -1,0 +1,6 @@
+variable	ph_values	n_control	n_case	mean_control	sd_control	mean_case	sd_case	diff_case_minus_control	ci_lo	ci_hi	welch_p	wilcoxon_p
+pH	plausible_only	48	41	6.4292	0.33893	6.4073	0.32817	-0.02185	-0.16072	0.11702	0.75854	0.29462
+pH	all_values	49	42	6.3388	0.71613	7.2619	5.5478	0.92313	-0.76667	2.6129	0.29038	0.51388
+PMI	plausible_only	48	46	14.525	15.13	27.824	18.78	13.299	6.3869	20.211	0.00029684	9.9549e-05
+spearman_pH_PMI	plausible_only	47	41					0.035516			0.74252	
+spearman_pH_PMI	all_values	47	41					0.035516			0.74252	

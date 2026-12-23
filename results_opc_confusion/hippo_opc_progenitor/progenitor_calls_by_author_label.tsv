@@ -1,0 +1,250 @@
+method	reference	region	study	author_subclass	n_cells	prop_of_study_progenitor_calls
+scvi_knn	Aggregated	cortex	GSE124952	GABAergic	10	1.0
+scvi_knn	Aggregated	cortex	GSE181021.2	Astrocyte	1	0.143
+scvi_knn	Aggregated	cortex	GSE181021.2	GABAergic	3	0.429
+scvi_knn	Aggregated	cortex	GSE181021.2	OPC	3	0.429
+scvi_knn	Aggregated	cortex	GSE204770.1	GABAergic	7	1.0
+scvi_knn	Aggregated	cortex	GSE218572.1	Astrocyte	1	0.167
+scvi_knn	Aggregated	cortex	GSE218572.1	Cortical glutamatergic	1	0.167
+scvi_knn	Aggregated	cortex	GSE218572.1	GABAergic	3	0.5
+scvi_knn	Aggregated	cortex	GSE218572.1	Oligodendrocyte	1	0.167
+scvi_knn	Aggregated	cortex	GSE247339.2	Astrocyte	1	0.014
+scvi_knn	Aggregated	cortex	GSE247339.2	Neural stem cell	55	0.753
+scvi_knn	Aggregated	cortex	GSE247339.2	Neuron	3	0.041
+scvi_knn	Aggregated	cortex	GSE247339.2	OPC	14	0.192
+scvi_knn	Aggregated	cortex	GSE267545.1	Neuron	2	1.0
+scvi_knn	Aggregated	cortex	GSE269482	L2/3-6 IT	1	1.0
+scvi_knn	Aggregated	hippocampus	GSE162079	Neural stem cell	1	1.0
+scvi_knn	Aggregated	hippocampus	GSE185454	DG	1	1.0
+scvi_knn	Aggregated	hippocampus	GSE216146	Astrocyte	2	0.043
+scvi_knn	Aggregated	hippocampus	GSE216146	Neural stem cell	14	0.298
+scvi_knn	Aggregated	hippocampus	GSE216146	Neuron	8	0.17
+scvi_knn	Aggregated	hippocampus	GSE216146	OPC	2	0.043
+scvi_knn	Aggregated	hippocampus	GSE216146	Vascular	21	0.447
+scvi_knn	Aggregated	hippocampus	GSE247339.1	Astrocyte	2	0.091
+scvi_knn	Aggregated	hippocampus	GSE247339.1	Cajal-Retzius cell	1	0.045
+scvi_knn	Aggregated	hippocampus	GSE247339.1	Neural stem cell	5	0.227
+scvi_knn	Aggregated	hippocampus	GSE247339.1	Neuron	1	0.045
+scvi_knn	Aggregated	hippocampus	GSE247339.1	OPC	12	0.545
+scvi_knn	Aggregated	hippocampus	GSE247339.1	Vascular	1	0.045
+scvi_knn	Aggregated	hippocampus	GSE267545.1	Neuron	4	1.0
+scvi_knn	Aggregated	hippocampus	GSE280524	Astrocyte	9	0.9
+scvi_knn	Aggregated	hippocampus	GSE280524	GABAergic	1	0.1
+scvi_knn	Aggregated	hippocampus	GSE287769	Astrocyte	2	0.024
+scvi_knn	Aggregated	hippocampus	GSE287769	Cajal-Retzius cell	1	0.012
+scvi_knn	Aggregated	hippocampus	GSE287769	Neural stem cell	70	0.843
+scvi_knn	Aggregated	hippocampus	GSE287769	OPC	2	0.024
+scvi_knn	Aggregated	hippocampus	GSE287769	Vascular	8	0.096
+scvi_knn	Motor Cortex Atlas	cortex	GSE124952	Cortical glutamatergic	1	0.077
+scvi_knn	Motor Cortex Atlas	cortex	GSE124952	GABAergic	11	0.846
+scvi_knn	Motor Cortex Atlas	cortex	GSE124952	OPC	1	0.077
+scvi_knn	Motor Cortex Atlas	cortex	GSE181021.2	Astrocyte	1	0.125
+scvi_knn	Motor Cortex Atlas	cortex	GSE181021.2	GABAergic	4	0.5
+scvi_knn	Motor Cortex Atlas	cortex	GSE181021.2	OPC	3	0.375
+scvi_knn	Motor Cortex Atlas	cortex	GSE190012	Cortical glutamatergic	1	1.0
+scvi_knn	Motor Cortex Atlas	cortex	GSE204770.1	GABAergic	10	1.0
+scvi_knn	Motor Cortex Atlas	cortex	GSE204770.2	Cortical glutamatergic	2	0.5
+scvi_knn	Motor Cortex Atlas	cortex	GSE204770.2	Microglia	1	0.25
+scvi_knn	Motor Cortex Atlas	cortex	GSE204770.2	Oligodendrocyte	1	0.25
+scvi_knn	Motor Cortex Atlas	cortex	GSE218572.1	Astrocyte	2	0.286
+scvi_knn	Motor Cortex Atlas	cortex	GSE218572.1	Cortical glutamatergic	1	0.143
+scvi_knn	Motor Cortex Atlas	cortex	GSE218572.1	GABAergic	4	0.571
+scvi_knn	Motor Cortex Atlas	cortex	GSE247339.2	Astrocyte	1	0.01
+scvi_knn	Motor Cortex Atlas	cortex	GSE247339.2	Neural stem cell	69	0.711
+scvi_knn	Motor Cortex Atlas	cortex	GSE247339.2	Neuron	7	0.072
+scvi_knn	Motor Cortex Atlas	cortex	GSE247339.2	OPC	20	0.206
+scvi_knn	Motor Cortex Atlas	cortex	GSE267545.1	Neuron	2	1.0
+scvi_knn	Motor Cortex Atlas	cortex	GSE269482	L2/3-6 IT	1	1.0
+scvi_knn	Motor Cortex Atlas	cortex	GSE272098.2	L2/3-6 IT	1	1.0
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE162079	Neural stem cell	1	1.0
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE185454	DG	2	1.0
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE216146	Astrocyte	2	0.02
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE216146	Neural stem cell	14	0.139
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE216146	Neuron	28	0.277
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE216146	Non-neuron	1	0.01
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE216146	OPC	2	0.02
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE216146	Vascular	54	0.535
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE247339.1	Astrocyte	3	0.052
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE247339.1	Cajal-Retzius cell	9	0.155
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE247339.1	Neural stem cell	13	0.224
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE247339.1	Neuron	13	0.224
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE247339.1	OPC	16	0.276
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE247339.1	Vascular	4	0.069
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE267545.1	Neuron	4	1.0
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE280524	Astrocyte	11	0.688
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE280524	GABAergic	1	0.062
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE280524	Hippocampal glutamatergic	2	0.125
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE280524	Non-neuron	1	0.062
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE280524	Vascular	1	0.062
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Astrocyte	2	0.018
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Cajal-Retzius cell	5	0.045
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Microglia	4	0.036
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Neural stem cell	77	0.7
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Neuron	5	0.045
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Non-neuron	1	0.009
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	OPC	3	0.027
+scvi_knn	Motor Cortex Atlas	hippocampus	GSE287769	Vascular	13	0.118
+scvi_rf	Aggregated	cortex	GSE124952	Astrocyte	1	0.038
+scvi_rf	Aggregated	cortex	GSE124952	GABAergic	21	0.808
+scvi_rf	Aggregated	cortex	GSE124952	OPC	4	0.154
+scvi_rf	Aggregated	cortex	GSE181021.2	Astrocyte	1	0.042
+scvi_rf	Aggregated	cortex	GSE181021.2	GABAergic	4	0.167
+scvi_rf	Aggregated	cortex	GSE181021.2	OPC	18	0.75
+scvi_rf	Aggregated	cortex	GSE181021.2	Oligodendrocyte	1	0.042
+scvi_rf	Aggregated	cortex	GSE204770.1	Astrocyte	1	0.167
+scvi_rf	Aggregated	cortex	GSE204770.1	GABAergic	5	0.833
+scvi_rf	Aggregated	cortex	GSE204770.2	Cortical glutamatergic	1	1.0
+scvi_rf	Aggregated	cortex	GSE218572.1	Astrocyte	2	0.333
+scvi_rf	Aggregated	cortex	GSE218572.1	Cortical glutamatergic	1	0.167
+scvi_rf	Aggregated	cortex	GSE218572.1	GABAergic	1	0.167
+scvi_rf	Aggregated	cortex	GSE218572.1	Oligodendrocyte	1	0.167
+scvi_rf	Aggregated	cortex	GSE218572.1	Vascular	1	0.167
+scvi_rf	Aggregated	cortex	GSE247339.2	Astrocyte	10	0.074
+scvi_rf	Aggregated	cortex	GSE247339.2	Neural stem cell	69	0.507
+scvi_rf	Aggregated	cortex	GSE247339.2	Neuron	6	0.044
+scvi_rf	Aggregated	cortex	GSE247339.2	OPC	51	0.375
+scvi_rf	Aggregated	cortex	GSE267545.1	Neuron	2	0.667
+scvi_rf	Aggregated	cortex	GSE267545.1	OPC	1	0.333
+scvi_rf	Aggregated	cortex	GSE272098.2	Astrocyte	1	0.5
+scvi_rf	Aggregated	cortex	GSE272098.2	Oligodendrocyte	1	0.5
+scvi_rf	Aggregated	hippocampus	GSE162079	Neural stem cell	1	1.0
+scvi_rf	Aggregated	hippocampus	GSE185454	DG	1	1.0
+scvi_rf	Aggregated	hippocampus	GSE216146	Astrocyte	4	0.057
+scvi_rf	Aggregated	hippocampus	GSE216146	Neural stem cell	13	0.186
+scvi_rf	Aggregated	hippocampus	GSE216146	Neuron	12	0.171
+scvi_rf	Aggregated	hippocampus	GSE216146	Non-neuron	3	0.043
+scvi_rf	Aggregated	hippocampus	GSE216146	OPC	4	0.057
+scvi_rf	Aggregated	hippocampus	GSE216146	Vascular	34	0.486
+scvi_rf	Aggregated	hippocampus	GSE247339.1	Astrocyte	5	0.076
+scvi_rf	Aggregated	hippocampus	GSE247339.1	Cajal-Retzius cell	2	0.03
+scvi_rf	Aggregated	hippocampus	GSE247339.1	Neural stem cell	10	0.152
+scvi_rf	Aggregated	hippocampus	GSE247339.1	Neuron	2	0.03
+scvi_rf	Aggregated	hippocampus	GSE247339.1	Non-neuron	1	0.015
+scvi_rf	Aggregated	hippocampus	GSE247339.1	OPC	45	0.682
+scvi_rf	Aggregated	hippocampus	GSE247339.1	Vascular	1	0.015
+scvi_rf	Aggregated	hippocampus	GSE267545.1	Neuron	4	1.0
+scvi_rf	Aggregated	hippocampus	GSE280524	Astrocyte	13	0.765
+scvi_rf	Aggregated	hippocampus	GSE280524	GABAergic	1	0.059
+scvi_rf	Aggregated	hippocampus	GSE280524	Hippocampal glutamatergic	1	0.059
+scvi_rf	Aggregated	hippocampus	GSE280524	Non-neuron	1	0.059
+scvi_rf	Aggregated	hippocampus	GSE280524	Vascular	1	0.059
+scvi_rf	Aggregated	hippocampus	GSE287769	Astrocyte	2	0.022
+scvi_rf	Aggregated	hippocampus	GSE287769	Cajal-Retzius cell	1	0.011
+scvi_rf	Aggregated	hippocampus	GSE287769	Neural stem cell	66	0.725
+scvi_rf	Aggregated	hippocampus	GSE287769	OPC	7	0.077
+scvi_rf	Aggregated	hippocampus	GSE287769	Vascular	15	0.165
+scvi_rf	Motor Cortex Atlas	cortex	GSE124952	Astrocyte	2	0.056
+scvi_rf	Motor Cortex Atlas	cortex	GSE124952	GABAergic	21	0.583
+scvi_rf	Motor Cortex Atlas	cortex	GSE124952	OPC	12	0.333
+scvi_rf	Motor Cortex Atlas	cortex	GSE124952	Oligodendrocyte	1	0.028
+scvi_rf	Motor Cortex Atlas	cortex	GSE181021.2	Astrocyte	1	0.028
+scvi_rf	Motor Cortex Atlas	cortex	GSE181021.2	GABAergic	5	0.139
+scvi_rf	Motor Cortex Atlas	cortex	GSE181021.2	OPC	29	0.806
+scvi_rf	Motor Cortex Atlas	cortex	GSE181021.2	Oligodendrocyte	1	0.028
+scvi_rf	Motor Cortex Atlas	cortex	GSE190012	Cortical glutamatergic	1	1.0
+scvi_rf	Motor Cortex Atlas	cortex	GSE204770.1	Astrocyte	1	0.125
+scvi_rf	Motor Cortex Atlas	cortex	GSE204770.1	GABAergic	7	0.875
+scvi_rf	Motor Cortex Atlas	cortex	GSE204770.2	Astrocyte	3	1.0
+scvi_rf	Motor Cortex Atlas	cortex	GSE218572.1	Astrocyte	3	0.214
+scvi_rf	Motor Cortex Atlas	cortex	GSE218572.1	Cortical glutamatergic	5	0.357
+scvi_rf	Motor Cortex Atlas	cortex	GSE218572.1	GABAergic	3	0.214
+scvi_rf	Motor Cortex Atlas	cortex	GSE218572.1	Microglia	1	0.071
+scvi_rf	Motor Cortex Atlas	cortex	GSE218572.1	Neural stem cell	1	0.071
+scvi_rf	Motor Cortex Atlas	cortex	GSE218572.1	Vascular	1	0.071
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Astrocyte	26	0.135
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Endothelial	1	0.005
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Macrophage	1	0.005
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Neural stem cell	77	0.401
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Neuron	8	0.042
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Non-neuron	3	0.016
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	OPC	73	0.38
+scvi_rf	Motor Cortex Atlas	cortex	GSE247339.2	Vascular	3	0.016
+scvi_rf	Motor Cortex Atlas	cortex	GSE267545.1	Neuron	2	1.0
+scvi_rf	Motor Cortex Atlas	cortex	GSE269482	Astrocyte	3	1.0
+scvi_rf	Motor Cortex Atlas	cortex	GSE272098.2	Astrocyte	1	0.333
+scvi_rf	Motor Cortex Atlas	cortex	GSE272098.2	L2/3-6 IT	1	0.333
+scvi_rf	Motor Cortex Atlas	cortex	GSE272098.2	Oligodendrocyte	1	0.333
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE162079	Astrocyte	1	0.333
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE162079	Neural stem cell	1	0.333
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE162079	Vascular	1	0.333
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE185454	CA3	1	0.5
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE185454	DG	1	0.5
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	Astrocyte	8	0.072
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	Neural stem cell	13	0.117
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	Neuron	18	0.162
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	Non-neuron	7	0.063
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	OPC	6	0.054
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	Oligodendrocyte	1	0.009
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE216146	Vascular	58	0.523
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Astrocyte	22	0.139
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Cajal-Retzius cell	7	0.044
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Endothelial	1	0.006
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Macrophage	2	0.013
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Neural stem cell	13	0.082
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Neuron	10	0.063
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Non-neuron	12	0.076
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	OPC	81	0.513
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE247339.1	Vascular	10	0.063
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE267545.1	Neuron	4	1.0
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	Astrocyte	20	0.526
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	GABAergic	2	0.053
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	Hippocampal glutamatergic	3	0.079
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	Non-neuron	1	0.026
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	OPC	5	0.132
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	Oligodendrocyte	5	0.132
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE280524	Vascular	2	0.053
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	Astrocyte	3	0.025
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	CNS macrophage	2	0.017
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	Cajal-Retzius cell	3	0.025
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	Neural stem cell	75	0.62
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	Neuron	1	0.008
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	Non-neuron	4	0.033
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	OPC	6	0.05
+scvi_rf	Motor Cortex Atlas	hippocampus	GSE287769	Vascular	27	0.223
+seurat	Aggregated	cortex	GSE247339.2	Neural stem cell	9	0.9
+seurat	Aggregated	cortex	GSE247339.2	OPC	1	0.1
+seurat	Aggregated	hippocampus	GSE216146	Astrocyte	1	0.067
+seurat	Aggregated	hippocampus	GSE216146	Neural stem cell	3	0.2
+seurat	Aggregated	hippocampus	GSE216146	Neuron	11	0.733
+seurat	Aggregated	hippocampus	GSE247339.1	Cajal-Retzius cell	1	0.033
+seurat	Aggregated	hippocampus	GSE247339.1	Neural stem cell	5	0.167
+seurat	Aggregated	hippocampus	GSE247339.1	Neuron	18	0.6
+seurat	Aggregated	hippocampus	GSE247339.1	Non-neuron	2	0.067
+seurat	Aggregated	hippocampus	GSE247339.1	OPC	1	0.033
+seurat	Aggregated	hippocampus	GSE247339.1	Oligodendrocyte	1	0.033
+seurat	Aggregated	hippocampus	GSE247339.1	Vascular	2	0.067
+seurat	Aggregated	hippocampus	GSE280524	GABAergic	2	0.125
+seurat	Aggregated	hippocampus	GSE280524	Hippocampal glutamatergic	14	0.875
+seurat	Aggregated	hippocampus	GSE287769	Neuron	1	1.0
+seurat	Motor Cortex Atlas	cortex	GSE204770.1	Astrocyte	1	0.143
+seurat	Motor Cortex Atlas	cortex	GSE204770.1	GABAergic	6	0.857
+seurat	Motor Cortex Atlas	cortex	GSE218572.1	Astrocyte	1	0.333
+seurat	Motor Cortex Atlas	cortex	GSE218572.1	Cortical glutamatergic	1	0.333
+seurat	Motor Cortex Atlas	cortex	GSE218572.1	GABAergic	1	0.333
+seurat	Motor Cortex Atlas	cortex	GSE247339.2	Astrocyte	1	0.014
+seurat	Motor Cortex Atlas	cortex	GSE247339.2	Macrophage	1	0.014
+seurat	Motor Cortex Atlas	cortex	GSE247339.2	Neural stem cell	41	0.554
+seurat	Motor Cortex Atlas	cortex	GSE247339.2	Non-neuron	2	0.027
+seurat	Motor Cortex Atlas	cortex	GSE247339.2	OPC	29	0.392
+seurat	Motor Cortex Atlas	cortex	GSE267545.1	Neuron	1	1.0
+seurat	Motor Cortex Atlas	hippocampus	GSE185454	DG	1	1.0
+seurat	Motor Cortex Atlas	hippocampus	GSE216146	Astrocyte	2	0.061
+seurat	Motor Cortex Atlas	hippocampus	GSE216146	Neural stem cell	11	0.333
+seurat	Motor Cortex Atlas	hippocampus	GSE216146	Non-neuron	1	0.03
+seurat	Motor Cortex Atlas	hippocampus	GSE216146	OPC	2	0.061
+seurat	Motor Cortex Atlas	hippocampus	GSE216146	Vascular	17	0.515
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	Astrocyte	2	0.023
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	Endothelial	3	0.035
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	Macrophage	1	0.012
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	Neural stem cell	5	0.058
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	Non-neuron	6	0.07
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	OPC	42	0.488
+seurat	Motor Cortex Atlas	hippocampus	GSE247339.1	Vascular	27	0.314
+seurat	Motor Cortex Atlas	hippocampus	GSE267545.1	Neuron	2	1.0
+seurat	Motor Cortex Atlas	hippocampus	GSE280524	Astrocyte	12	0.857
+seurat	Motor Cortex Atlas	hippocampus	GSE280524	Vascular	2	0.143
+seurat	Motor Cortex Atlas	hippocampus	GSE287769	CNS macrophage	2	0.023
+seurat	Motor Cortex Atlas	hippocampus	GSE287769	Neural stem cell	73	0.839
+seurat	Motor Cortex Atlas	hippocampus	GSE287769	Non-neuron	1	0.011
+seurat	Motor Cortex Atlas	hippocampus	GSE287769	OPC	3	0.034
+seurat	Motor Cortex Atlas	hippocampus	GSE287769	Vascular	8	0.092

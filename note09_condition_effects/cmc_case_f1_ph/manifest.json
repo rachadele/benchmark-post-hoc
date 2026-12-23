@@ -1,0 +1,69 @@
+{
+ "created": "2026-12-22T15:46:13-07:00",
+ "data_version": "CMC deployed setting from relabel-author-markers-2026-11-20 (via cmc_case_f1); all-configuration means from condition_effects_all_configs",
+ "python": "/home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1/cells.parquet": {
+   "sha256": "ade2cfc9ffe67d88c963402967dec6eb828e1a8baeb76cbdcaa1c85d33634223",
+   "modified": "2026-12-22T11:46:31-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1/per_sample_metrics.tsv": {
+   "sha256": "40d3172aa642715846eae4e6f4b1060f9283339e70fff43dda36b3a1bb9fae09",
+   "modified": "2026-12-22T11:47:02-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/condition_effects_all_configs/c_sample_mean_f1.tsv": {
+   "sha256": "f0baa91248a1f83221bb85dafb8cd105f21ae772ba3bae1b9699e27f15c3c08a",
+   "modified": "2026-12-22T11:37:50-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/gemma/metadata/CMC_sample_meta.tsv": {
+   "sha256": "11d2a20512ac10d137f5d4b5cffa2d88569f9f05b6b59ae75b3d093cccc202c6",
+   "modified": "2025-06-03T18:16:42-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1/linear_models.tsv": {
+   "sha256": "1f20064c0b4dc258c64aca4221f9883bdcbbb3ff64633e1e4f03237f1ea90b32",
+   "modified": "2026-12-22T11:47:01-07:00"
+  }
+ },
+ "outputs": {
+  "availability.tsv": {
+   "sha256": "2a1059ae7103d8f0bd1c7f67aac1339b436f3f90c845555a7e44d6c8fb997c90",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "ph_tests.tsv": {
+   "sha256": "d6a426951d69be0c36519f89d28c7382f4f8c9f770fa2ae129528e1db31d60b7",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "linear_models_ph.tsv": {
+   "sha256": "0cde6d602b3d6ab49fb3af0613b8a719918011a8bd770d531e3341023652ebfb",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "report_numbers.json": {
+   "sha256": "bc29c30c881c6ac15d4abf9681d1c5a8f27fcae0d2f7241291c7b4f4a8a58e23",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "per_sample_model_input.tsv": {
+   "sha256": "6c02e31b369ae0c6dd7019cc4bf5a3f8f72cef9ce961b33923938820c9cead18",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "analyze.py": {
+   "sha256": "398381582158a578ef4b5ca2aad1f1a23be5930ef98062bfa6355d9535ce5bda",
+   "modified": "2026-12-22T15:46:11-07:00"
+  },
+  "run.sh": {
+   "sha256": "424cd57d669a46367f5ab403be0aa3953a203795753d072ce1037b4be510ac88",
+   "modified": "2026-12-22T15:46:11-07:00"
+  },
+  "README.md": {
+   "sha256": "b0be04d59aa129cfbef170710e18405419ecbdf75f690ce96a6504f94b4a8dff",
+   "modified": "2026-12-22T15:46:35-07:00"
+  },
+  ".gitignore": {
+   "sha256": "2c0f030880c9bc28a7ce6d8877f78b4c27df899a34724975360438c0bfe13b8d",
+   "modified": "2026-12-22T15:46:11-07:00"
+  },
+  "run.log": {
+   "sha256": "7796615c717cb78b34e3fe8ee89d29649cfc2f40714f66b1fbb59277e7ad243f",
+   "modified": "2026-12-22T15:46:13-07:00"
+  }
+ }
+}

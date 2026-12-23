@@ -1,0 +1,186 @@
+#!/usr/bin/env python3
+"""v2 (Rachel, 2026-12-10: "stop highlighting stuff we haven't decided"): no row is highlighted or bold.
+Copied from ../fig_merge_rule_mouse.py; only the bold labels and their caption sentence were removed.
+
+Mouse merge-rule figure in the style of ../../merge_rule/noise_floor_cross_only/fig_v4/fig_noise_floor_v4.py.
+
+Reads only the cached tables in .. (candidates.tsv, pairs_all.tsv, percentiles.tsv, top10_assumed_distinct.tsv,
+threshold.tsv). Panel A: confusion of testable same-family pairs (family colours) above the cross-family
+assumed-distinct pairs, one "Noise floor" line. Panel B: deployed F1 per type (cell-type colours) and if merged
+(black bar). All rows use the same plain styling.
+Run: /home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I fig_merge_rule_mouse_v2.py
+"""
+import datetime as dt
+import hashlib
+import json
+import os
+import sys
+
+import numpy as np
+import pandas as pd
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.path.dirname(os.path.dirname(HERE))  # merge_rule_mouse
+ROOT = os.path.dirname(os.path.dirname(SRC))  # benchmark-post-hoc
+sys.path.insert(0, ROOT)
+import figstyle as fs  # noqa: E402
+import matplotlib.pyplot as plt  # noqa: E402
+from matplotlib.lines import Line2D  # noqa: E402
+
+OUT = f"{HERE}/fig_merge_rule_mouse.png"
+CAP = f"{HERE}/fig_merge_rule_mouse.md"
+SHORT = {"Endothelial": "Endo", "Pericyte": "PC", "Oligodendrocyte": "Oligo", "Astrocyte": "Astro",
+         "Microglia": "Micro", "Macrophage": "Macro", "Neural stem cell": "NSC", "Cajal-Retzius cell": "CR",
+         "L2/3-6 IT": "IT"}
+# pipeline family (rename_cells_mus_musculus.tsv family_cell_type) -> (legend label, palette level, palette label)
+FAMCOL = {"glutamatergic neuron": ("Glutamatergic neuron", "global", "Glutamatergic"),
+          "GABAergic interneuron": ("GABAergic interneuron", "global", "GABAergic"),
+          "brain vascular cell": ("Brain vascular cell", "family", "Vascular"),
+          "central nervous system macrophage": ("CNS macrophage", "family", "CNS macrophage")}
+FALLBACK = {"Endothelial": fs.color("Vascular", "class"), "Pericyte": "#EE3377", "VLMC": "#0077BB",
+            "SMC": "#CCBB44"}  # as fig_v4
+LIN_ORDER = tuple(FAMCOL)
+FLOOR, LINE = "#9E9E9E", "#333333"
+
+
+def sha(p):
+    return hashlib.sha256(open(p, "rb").read()).hexdigest()
+
+
+def short(t):
+    return SHORT.get(t, t)
+
+
+def lin_color(l):
+    return fs.color(FAMCOL[l][2], FAMCOL[l][1])
+
+
+def type_color(t):
+    return (FALLBACK[t], "fallback") if t in FALLBACK else (fs.color(t, "class"), "palette")
+
+
+def main():
+    started = dt.datetime.now().astimezone().isoformat(timespec="seconds")
+    ins = {k: f"{SRC}/{k}" for k in ("candidates.tsv", "pairs_all.tsv", "percentiles.tsv",
+                                      "top10_assumed_distinct.tsv", "threshold.tsv")}
+    cand = pd.read_csv(ins["candidates.tsv"], sep="\t")
+    pairs = pd.read_csv(ins["pairs_all.tsv"], sep="\t")
+    pct = pd.read_csv(ins["percentiles.tsv"], sep="\t")
+    top = pd.read_csv(ins["top10_assumed_distinct.tsv"], sep="\t")
+    X = pd.read_csv(ins["threshold.tsv"], sep="\t").X.item()
+    ad = pairs[pairs.assumed_distinct].reset_index(drop=True)
+    allset = pct.floor_set.iloc[0]
+    P = {r.statistic: r.value for r in pct[pct.floor_set == allset].itertuples()}
+    assert abs(P["p99"] - X) < 1e-4
+    X1 = pct.query("floor_set == 'without one-study pairs' and statistic == 'p99'").value.item()
+    t3 = top.head(3)
+    show = cand[cand.testable & (cand.human_match | (cand.s >= 0.5 * X))].sort_values("s").reset_index(drop=True)
+
+    types = []
+    for l in LIN_ORDER:
+        for r in show[show.family_A == l].sort_values("s", ascending=False).itertuples():
+            for t, f in ((r.A, r.f1_A), (r.B, r.f1_B)):
+                if pd.notna(f) and t not in types:
+                    types.append(t)
+    tcol = {t: type_color(t) for t in types}
+    for l in LIN_ORDER:
+        cs = [tcol[t][0] for t in types if t in set(show[show.family_A == l][["A", "B"]].values.ravel())]
+        assert len(cs) == len(set(cs)), f"repeated colour within {l}"
+
+    fig = plt.figure(figsize=(fs.FULL_W, fs.FULL_W * 0.86))
+    gsp = fig.add_gridspec(1, 2, width_ratios=[1.35, 1], left=0.25, right=0.98, bottom=0.37, top=0.95, wspace=0.08)
+    ax, bx = fig.add_subplot(gsp[0]), fig.add_subplot(gsp[1])
+    rng = np.random.default_rng(0)
+    y0 = -1.8
+    v = 100 * ad.s.values
+    ax.boxplot([v], positions=[y0], vert=False, widths=0.9, showfliers=False, medianprops=dict(color="black"),
+               boxprops=dict(color="#555555"), whiskerprops=dict(color="#555555"), capprops=dict(color="#555555"))
+    jit = rng.uniform(-0.35, 0.35, len(v))
+    ax.scatter(v, y0 + jit, s=9, c=FLOOR, alpha=0.7, lw=0, zorder=3)
+    # label the two highest floor pairs on their dots
+    for (va, dy), r in zip((("top", -4), ("bottom", 4)), t3.head(2).itertuples()):
+        i = ad.index[(ad.A == r.A) & (ad.B == r.B)].item()
+        ax.scatter(100 * r.s, y0 + jit[i], s=14, c="black", lw=0, zorder=4)
+        ax.annotate(f"{short(r.A)}–{short(r.B)}", (100 * r.s, y0 + jit[i]), xytext=(4, dy), textcoords="offset points",
+                    ha="left", va=va, zorder=5, bbox=dict(facecolor="white", edgecolor="none", pad=0.5))
+
+    for k, r in enumerate(show.itertuples()):
+        col = lin_color(r.family_A)
+        ax.plot([100 * r.ci_lo, 100 * r.ci_hi], [k, k], color=col, lw=1.6)
+        ax.scatter(100 * r.s, k, s=30, color=col, zorder=4, marker="o" if r.above_floor else "D",
+                   edgecolor="white", lw=0.4)
+    ax.axvline(100 * X, color=LINE, lw=1.2, ls="--", zorder=1)
+    ax.annotate(f"Noise floor {100 * X:.1f}%", (100 * X, len(show) - 0.6), xytext=(-3, 0),
+                textcoords="offset points", color=LINE, va="bottom", ha="right")
+    ax.set_xscale("symlog", linthresh=1)
+    ax.set_xlim(-0.2, 100)
+    ax.set_xticks([0, 1, 3, 10, 30, 100], ["0", "1", "3", "10", "30", "100"])
+    ax.set_yticks(list(range(len(show))) + [y0], [f"{short(r.A)} – {short(r.B)}" for r in show.itertuples()]
+                  + [f"Pairs that should\nbe distinct ({len(ad)})"])
+    ax.set_ylim(y0 - 1.2, len(show) + 0.3)
+    ax.set_xlabel("Confusion, max of both directions (%)")
+
+    for k, r in enumerate(show.itertuples()):
+        fs_ = [(t, f) for t, f in ((r.A, r.f1_A), (r.B, r.f1_B)) if pd.notna(f)]
+        bx.plot([f for _, f in fs_] + [r.f1_merged], [k] * (len(fs_) + 1), color="#BDBDBD", lw=1, zorder=1)
+        for t, f in fs_:
+            bx.scatter(f, k, s=26, facecolor=tcol[t][0], edgecolor="#333333", lw=0.6, zorder=2)
+        bx.scatter(r.f1_merged, k, s=40, color="black", marker="|", zorder=3, lw=2)
+    bx.set_ylim(ax.get_ylim())
+    bx.set_yticks([])
+    bx.spines["left"].set_visible(False)
+    bx.set_xlim(-0.02, 1.02)
+    bx.set_xticks([0, 0.25, 0.5, 0.75, 1.0], ["0", "0.25", "0.5", "0.75", "1"])
+    bx.set_xlabel("Deployed F1")
+
+    seen = [l for l in LIN_ORDER if l in set(show.family_A)]
+    labs = list(dict.fromkeys(FAMCOL[l][0] for l in seen))
+    h = [Line2D([], [], color=lin_color(next(l for l in seen if FAMCOL[l][0] == n)), marker="o", ls="-", lw=1.6,
+                ms=5) for n in labs]
+    h += [Line2D([], [], color=FLOOR, marker="o", ls="", ms=4),
+          Line2D([], [], color="#555555", marker="o", ls="", ms=5),
+          Line2D([], [], color="#555555", marker="D", ls="", ms=5),
+          Line2D([], [], color="black", marker="|", ls="", ms=8, mew=2)]
+    labs += ["Pair that should be distinct", "Above the noise floor in 2 or more studies",
+             "Above the noise floor in fewer than 2 studies", "F1 if merged"]
+    fig.legend(h, labs, loc="lower center", ncol=2, bbox_to_anchor=(0.5, 0.135), handletextpad=0.4,
+               columnspacing=1.0)
+    ht = [Line2D([], [], marker="o", ls="", ms=5.5, mfc=tcol[t][0], mec="#333333", mew=0.6) for t in types]
+    fig.legend(ht, [short(t) for t in types], loc="lower center", ncol=6, bbox_to_anchor=(0.5, 0.0),
+               handletextpad=0.2, columnspacing=0.8, title="F1 of each type (B), coloured by cell type")
+    H = fig.get_size_inches()[1]
+    fs.letter(fig, 0.05, H - 0.05, "A")
+    fs.letter(fig, fs.FULL_W * (0.25 + 0.73 * 1.35 / 2.35 + 0.01), H - 0.05, "B")
+    fs.save(fig, OUT, qa_json=f"{HERE}/fig_merge_rule_mouse_qa.json")
+
+    words = "zero one two three four five six seven eight nine ten".split()
+    up = show[show.above_floor].sort_values("s", ascending=False)
+    t3n = " and ".join(f"{short(r.A)}–{short(r.B)} ({100 * r.s:.0f}%)" for r in t3.head(2).itertuples())
+    desc = "; ".join(f"{short(r.A)} + {short(r.B)} ({int(r.studies_above_floor)} studies, F1 gain {r.f1_gain:+.3f})"
+                     for r in up.itertuples())
+    cap = f"""# fig_merge_rule_mouse.png
+
+![](fig_merge_rule_mouse.png)
+
+**What it is.** Panel A shows, for each pair of mouse subclasses in the same pipeline family with author cells in at least two studies, the confusion between the two types under the deployed aggregated (whole cortex) reference (larger direction, averaged per sample, then per study, then across studies; line: 95% bootstrap interval; colour: family) above the {len(ad)} cross-family pairs that should be distinct (grey), and panel B shows deployed F1 for each type (dots coloured by cell type) and if merged (black bar).
+
+**How to read it.** The dashed line is the noise floor ({100 * X:.1f}%), the 99th percentile of confusion between pairs that should be distinct ({100 * X1:.1f}% without pairs confused in one study only; p95 {100 * P['p95']:.1f}%), set mostly by {t3n}; circles are pairs above the floor in two or more studies, diamonds in fewer, and the x axis of A is linear below 1% and logarithmic above.
+
+**What it shows.** {words[len(up)].capitalize()} {"pair was" if len(up) == 1 else "pairs were"} above the noise floor in two or more studies ({desc}); neuronal pairs (IT layers, Lamp5, Sst, Pvalb), PC–VLMC and SMC–VLMC could not be tested because no mouse study gives author labels for them in two or more studies, and Endo–VLMC and Endo–SMC depend on the Endo direction only.
+
+Source: `fig_merge_rule_mouse_v2.py`; data `../../candidates.tsv`, `../../pairs_all.tsv`, `../../percentiles.tsv`, `../../top10_assumed_distinct.tsv`, `../../threshold.tsv`. Colours: `benchmark-post-hoc/manuscript_palette.tsv`; {", ".join(t for t in types if tcol[t][1] == "fallback")} use the fig_v4 fallback colours.
+"""
+    open(CAP, "w").write(cap)
+    json.dump({"script": os.path.abspath(__file__), "script_sha256": sha(os.path.abspath(__file__)),
+               "data_version": "census 2024-07-01; mouse; scvi_rf; ref_500; cutoff 0; deployed whole_cortex "
+                               "(aggregated); annotation-benchmark-mm-probs-2026-10-28 (tables from ../manifest.json)",
+               "palette_sha256": sha(fs.PALETTE_TSV),
+               "inputs_sha256": {p: sha(p) for p in ins.values()},
+               "outputs_sha256": {p: sha(p) for p in (OUT, CAP)},
+               "started": started, "finished": dt.datetime.now().astimezone().isoformat(timespec="seconds")},
+              open(f"{HERE}/manifest.json", "w"), indent=1)
+    print(cap)
+
+
+if __name__ == "__main__":
+    main()

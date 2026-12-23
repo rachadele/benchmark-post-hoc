@@ -1,0 +1,180 @@
+method	true	pred_old	pred_new	n_cells	n_samples	n_studies
+scvi_knn	Vascular	Cajal-Retzius cell	Neuron	31	14	2
+scvi_knn	Cortical glutamatergic	Hippocampal glutamatergic	Cortical glutamatergic	13	9	2
+scvi_knn	Microglia	Macrophage	Microglia	8	6	4
+scvi_knn	Microglia	Microglia	Macrophage	7	7	3
+scvi_knn	OPC	OPC	Oligodendrocyte	4	4	2
+scvi_knn	Cortical glutamatergic	Cortical glutamatergic	Hippocampal glutamatergic	3	3	1
+scvi_knn	OPC	OPC	Neural stem cell	3	2	2
+scvi_knn	OPC	Oligodendrocyte	OPC	3	3	2
+scvi_knn	Endothelial	PVALB	L4 RSP-ACA	2	2	1
+scvi_knn	Macrophage	Microglia	Macrophage	2	2	2
+scvi_knn	Vascular	Astrocyte	Non-neuron	2	1	1
+scvi_knn	Vascular	Hippocampal glutamatergic	Neuron	2	2	1
+scvi_knn	Astrocyte	Oligodendrocyte	Astrocyte	1	1	1
+scvi_knn	Endothelial	OPC	Oligodendrocyte	1	1	1
+scvi_knn	Endothelial	VLMC	Endothelial	1	1	1
+scvi_knn	Endothelial	VLMC	OPC	1	1	1
+scvi_knn	Neuron	Non-neuron	Neuron	1	1	1
+scvi_knn	OPC	Cortical glutamatergic	Oligodendrocyte	1	1	1
+scvi_knn	OPC	Neural stem cell	OPC	1	1	1
+scvi_knn	OPC	OPC	Cajal-Retzius cell	1	1	1
+scvi_knn	Oligodendrocyte	Oligodendrocyte	OPC	1	1	1
+scvi_knn	Vascular	Vascular	Astrocyte	1	1	1
+scvi_rf	OPC	OPC	Oligodendrocyte	70	32	4
+scvi_rf	Cortical glutamatergic	Hippocampal glutamatergic	Cortical glutamatergic	33	16	3
+scvi_rf	OPC	OPC	Neural stem cell	33	21	4
+scvi_rf	Microglia	Microglia	Macrophage	30	20	6
+scvi_rf	Vascular	Cajal-Retzius cell	Neuron	30	14	2
+scvi_rf	Cortical glutamatergic	Cortical glutamatergic	Hippocampal glutamatergic	26	18	3
+scvi_rf	Microglia	Macrophage	Microglia	13	11	3
+scvi_rf	OPC	Cajal-Retzius cell	Neural stem cell	12	9	2
+scvi_rf	OPC	Oligodendrocyte	Neural stem cell	12	11	4
+scvi_rf	OPC	Cortical glutamatergic	Neural stem cell	10	9	2
+scvi_rf	Vascular	Vascular	Cajal-Retzius cell	9	6	1
+scvi_rf	Astrocyte	Hippocampal glutamatergic	Neural stem cell	8	8	3
+scvi_rf	Astrocyte	Astrocyte	Neural stem cell	7	6	3
+scvi_rf	Neural stem cell	Neuron	Neural stem cell	7	7	2
+scvi_rf	OPC	GABAergic	Neural stem cell	7	7	2
+scvi_rf	OPC	Neural stem cell	Oligodendrocyte	7	6	3
+scvi_rf	Oligodendrocyte	Oligodendrocyte	Cortical glutamatergic	7	6	2
+scvi_rf	OPC	OPC	GABAergic	5	5	2
+scvi_rf	OPC	Oligodendrocyte	OPC	5	5	2
+scvi_rf	Neural stem cell	Neural stem cell	Neuron	4	4	2
+scvi_rf	Vascular	GABAergic	Vascular	4	3	2
+scvi_rf	Astrocyte	Cortical glutamatergic	Astrocyte	3	3	2
+scvi_rf	Astrocyte	Cortical glutamatergic	Hippocampal glutamatergic	3	3	2
+scvi_rf	Astrocyte	Cortical glutamatergic	Neural stem cell	3	3	1
+scvi_rf	CA3	CA3	CA2-IG-FC	3	2	1
+scvi_rf	GABAergic	Neural stem cell	GABAergic	3	2	1
+scvi_rf	Macrophage	Macrophage	Microglia	3	3	2
+scvi_rf	Neuron	Neural stem cell	Neuron	3	3	2
+scvi_rf	OPC	Cortical glutamatergic	Oligodendrocyte	3	2	1
+scvi_rf	OPC	GABAergic	Oligodendrocyte	3	3	2
+scvi_rf	Oligodendrocyte	Cortical glutamatergic	Oligodendrocyte	3	3	2
+scvi_rf	Astrocyte	Neural stem cell	Astrocyte	2	2	1
+scvi_rf	CA1-ProS	CA2-IG-FC	CA1-ProS	2	2	1
+scvi_rf	Cajal-Retzius cell	Neural stem cell	GABAergic	2	2	1
+scvi_rf	DG	DG	CA2-IG-FC	2	2	1
+scvi_rf	Endothelial	CA3	Endothelial	2	2	1
+scvi_rf	Endothelial	Endothelial	CA3	2	2	1
+scvi_rf	Endothelial	Microglia	Endothelial	2	1	1
+scvi_rf	Endothelial	SMC	Endothelial	2	2	2
+scvi_rf	GABAergic	GABAergic	Neural stem cell	2	2	1
+scvi_rf	OPC	Astrocyte	Oligodendrocyte	2	2	2
+scvi_rf	OPC	Cajal-Retzius cell	Astrocyte	2	2	2
+scvi_rf	OPC	Cortical glutamatergic	Cajal-Retzius cell	2	1	1
+scvi_rf	OPC	GABAergic	OPC	2	2	1
+scvi_rf	Vascular	Vascular	Non-neuron	2	2	1
+scvi_rf	Astrocyte	Astrocyte	Oligodendrocyte	1	1	1
+scvi_rf	Astrocyte	Neural stem cell	Cortical glutamatergic	1	1	1
+scvi_rf	CA1-ProS	CA1-ProS	CA3	1	1	1
+scvi_rf	CA1-ProS	CA3	CA1-ProS	1	1	1
+scvi_rf	CA3	CA2-IG-FC	CA3	1	1	1
+scvi_rf	Cajal-Retzius cell	Cortical glutamatergic	Cajal-Retzius cell	1	1	1
+scvi_rf	Cajal-Retzius cell	Cortical glutamatergic	Hippocampal glutamatergic	1	1	1
+scvi_rf	Cajal-Retzius cell	Neural stem cell	Cortical glutamatergic	1	1	1
+scvi_rf	DG	DG	CA3	1	1	1
+scvi_rf	DG	DG	L2/3-6 IT	1	1	1
+scvi_rf	DG	L2/3-6 IT	DG	1	1	1
+scvi_rf	Endothelial	CA2-IG-FC	Macrophage	1	1	1
+scvi_rf	Endothelial	CA3	Cajal-Retzius cell	1	1	1
+scvi_rf	Endothelial	CA3	SMC	1	1	1
+scvi_rf	Endothelial	Cajal-Retzius cell	CA3	1	1	1
+scvi_rf	Endothelial	Endothelial	PVALB	1	1	1
+scvi_rf	Endothelial	Endothelial	SMC	1	1	1
+scvi_rf	Endothelial	L6b	Endothelial	1	1	1
+scvi_rf	Endothelial	Microglia	CT	1	1	1
+scvi_rf	Endothelial	Microglia	L2/3-6 IT	1	1	1
+scvi_rf	Endothelial	NP	Endothelial	1	1	1
+scvi_rf	Endothelial	Oligodendrocyte	Endothelial	1	1	1
+scvi_rf	Endothelial	SMC	Pericyte	1	1	1
+scvi_rf	Endothelial	VLMC	Endothelial	1	1	1
+scvi_rf	GABAergic	Cortical glutamatergic	Hippocampal glutamatergic	1	1	1
+scvi_rf	GABAergic	Cortical glutamatergic	Neural stem cell	1	1	1
+scvi_rf	GABAergic	GABAergic	Hippocampal glutamatergic	1	1	1
+scvi_rf	GABAergic	Hippocampal glutamatergic	Neural stem cell	1	1	1
+scvi_rf	Macrophage	L2/3-6 IT	Microglia	1	1	1
+scvi_rf	Macrophage	Microglia	L2/3-6 IT	1	1	1
+scvi_rf	Macrophage	Microglia	Macrophage	1	1	1
+scvi_rf	Macrophage	Microglia	deep layer non-IT	1	1	1
+scvi_rf	Microglia	Hippocampal neuron	L2/3-6 IT	1	1	1
+scvi_rf	Neural stem cell	Non-neuron	Neuron	1	1	1
+scvi_rf	Neuron	Neuron	Neural stem cell	1	1	1
+scvi_rf	Neuron	Neuron	Non-neuron	1	1	1
+scvi_rf	Neuron	Non-neuron	Neuron	1	1	1
+scvi_rf	OPC	Cajal-Retzius cell	OPC	1	1	1
+scvi_rf	OPC	GABAergic	Astrocyte	1	1	1
+scvi_rf	OPC	GABAergic	Cajal-Retzius cell	1	1	1
+scvi_rf	OPC	Neural stem cell	Astrocyte	1	1	1
+scvi_rf	OPC	Neural stem cell	OPC	1	1	1
+scvi_rf	OPC	OPC	Cajal-Retzius cell	1	1	1
+scvi_rf	OPC	Oligodendrocyte	Astrocyte	1	1	1
+scvi_rf	Oligodendrocyte	Cajal-Retzius cell	Oligodendrocyte	1	1	1
+scvi_rf	Oligodendrocyte	Cortical glutamatergic	Hippocampal glutamatergic	1	1	1
+scvi_rf	Oligodendrocyte	Neural stem cell	Oligodendrocyte	1	1	1
+scvi_rf	Oligodendrocyte	Oligodendrocyte	CNS macrophage	1	1	1
+scvi_rf	Oligodendrocyte	Oligodendrocyte	GABAergic	1	1	1
+scvi_rf	Oligodendrocyte	Oligodendrocyte	Hippocampal glutamatergic	1	1	1
+scvi_rf	Vascular	Cajal-Retzius cell	Non-neuron	1	1	1
+scvi_rf	Vascular	Cajal-Retzius cell	Vascular	1	1	1
+scvi_rf	Vascular	GABAergic	Cajal-Retzius cell	1	1	1
+scvi_rf	Vascular	GABAergic	Neuron	1	1	1
+scvi_rf	Vascular	Hippocampal glutamatergic	Cortical glutamatergic	1	1	1
+scvi_rf	Vascular	Vascular	Cortical glutamatergic	1	1	1
+scvi_rf	Vascular	Vascular	Neural stem cell	1	1	1
+seurat	OPC	OPC	Oligodendrocyte	187	44	4
+seurat	Microglia	Microglia	Macrophage	69	26	5
+seurat	Vascular	Astrocyte	Non-neuron	23	11	2
+seurat	Neural stem cell	Neuron	Neural stem cell	9	6	2
+seurat	Vascular	Vascular	Non-neuron	9	5	2
+seurat	Neuron	Neural stem cell	Neuron	8	4	1
+seurat	Microglia	Macrophage	Microglia	7	4	2
+seurat	Neuron	Neuron	Neural stem cell	7	5	1
+seurat	Neural stem cell	Neuron	Non-neuron	4	3	2
+seurat	Neuron	Neuron	Non-neuron	3	3	2
+seurat	OPC	Vascular	Oligodendrocyte	3	2	2
+seurat	Endothelial	Endothelial	VLMC	2	2	2
+seurat	Neural stem cell	Non-neuron	Neuron	2	2	1
+seurat	Neuron	Non-neuron	Neuron	2	2	2
+seurat	OPC	Hippocampal glutamatergic	Vascular	2	1	1
+seurat	OPC	OPC	Astrocyte	2	2	1
+seurat	OPC	OPC	Vascular	2	2	2
+seurat	Pericyte	Pericyte	SMC	2	1	1
+seurat	Vascular	Vascular	Astrocyte	2	2	1
+seurat	Astrocyte	Astrocyte	Cortical glutamatergic	1	1	1
+seurat	Astrocyte	OPC	Oligodendrocyte	1	1	1
+seurat	CA1-ProS	CA3	CA1-ProS	1	1	1
+seurat	CA1-ProS	L5 ET	CA1-ProS	1	1	1
+seurat	Cajal-Retzius cell	Vascular	Cortical glutamatergic	1	1	1
+seurat	Cortical glutamatergic	Astrocyte	Cortical glutamatergic	1	1	1
+seurat	Cortical glutamatergic	Cortical glutamatergic	Hippocampal glutamatergic	1	1	1
+seurat	Endothelial	Endothelial	Astrocyte	1	1	1
+seurat	Endothelial	Endothelial	Cajal-Retzius cell	1	1	1
+seurat	Endothelial	Endothelial	SMC	1	1	1
+seurat	Endothelial	L2/3-6 IT	Endothelial	1	1	1
+seurat	GABAergic	GABAergic	Astrocyte	1	1	1
+seurat	GABAergic	Neural stem cell	GABAergic	1	1	1
+seurat	Macrophage	Hippocampal neuron	Vascular	1	1	1
+seurat	Macrophage	Microglia	Vascular	1	1	1
+seurat	Macrophage	Vascular	Astrocyte	1	1	1
+seurat	Macrophage	deep layer non-IT	Vascular	1	1	1
+seurat	Microglia	L2/3-6 IT	Hippocampal neuron	1	1	1
+seurat	Microglia	OPC	Hippocampal neuron	1	1	1
+seurat	OPC	Cortical glutamatergic	Hippocampal glutamatergic	1	1	1
+seurat	OPC	Cortical glutamatergic	OPC	1	1	1
+seurat	OPC	Neural stem cell	OPC	1	1	1
+seurat	OPC	Oligodendrocyte	Cortical glutamatergic	1	1	1
+seurat	OPC	Oligodendrocyte	OPC	1	1	1
+seurat	OPC	Vascular	Neural stem cell	1	1	1
+seurat	Oligodendrocyte	Oligodendrocyte	Cortical glutamatergic	1	1	1
+seurat	Oligodendrocyte	Oligodendrocyte	Hippocampal glutamatergic	1	1	1
+seurat	Oligodendrocyte	Vascular	Oligodendrocyte	1	1	1
+seurat	Pericyte	Microglia	SMC	1	1	1
+seurat	Vascular	Cortical glutamatergic	Vascular	1	1	1
+seurat	Vascular	Hippocampal glutamatergic	Neural stem cell	1	1	1
+seurat	Vascular	Hippocampal glutamatergic	Vascular	1	1	1
+seurat	Vascular	OPC	Non-neuron	1	1	1
+seurat	Vascular	OPC	Oligodendrocyte	1	1	1
+seurat	Vascular	Oligodendrocyte	Non-neuron	1	1	1
+seurat	Vascular	Vascular	Hippocampal glutamatergic	1	1	1

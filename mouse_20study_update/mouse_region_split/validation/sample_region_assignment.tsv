@@ -1,0 +1,212 @@
+study	query	sample_id	region	tissue	BioSource	query_region	reason	columns_used	override
+GSE124952	GSE124952_483956_GSM3559988	483956	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483957_GSM3559980	483957	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483958_GSM3559979	483958	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483959_GSM3559982	483959	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483960_GSM3559992	483960	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483961_GSM3559989	483961	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483962_GSM3559987	483962	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483963_GSM3559978	483963	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483964_GSM3559985	483964	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483965_GSM3559990	483965	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483966_GSM3559984	483966	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483967_GSM3559983	483967	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483968_GSM3559986	483968	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483969_GSM3559981	483969	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE124952	GSE124952_483970_GSM3559991	483970	prefrontal cortex		prefrontal cortex	cortex		region,BioSource	False
+GSE162079	GSE162079_1615140_Normoxia2	1615140			Hippocampus	hippocampus		BioSource	False
+GSE162079	GSE162079_1615141_Normoxia1	1615141			Hippocampus	hippocampus		BioSource	False
+GSE162079	GSE162079_1615142_Hypoxia2	1615142			Hippocampus	hippocampus		BioSource	False
+GSE162079	GSE162079_1615143_Hypoxia1	1615143			Hippocampus	hippocampus		BioSource	False
+GSE181021.2	GSE181021.2_1051985_GSM5482103	1051985	prefrontal cortex		PFC	cortex		region,BioSource	False
+GSE181021.2	GSE181021.2_1051986_GSM5482105	1051986	prefrontal cortex		PFC	cortex		region,BioSource	False
+GSE181021.2	GSE181021.2_1051987_GSM5482104	1051987	prefrontal cortex		PFC	cortex		region,BioSource	False
+GSE181021.2	GSE181021.2_1051988_GSM5482102	1051988	prefrontal cortex		PFC	cortex		region,BioSource	False
+GSE185454	GSE185454_1010393_GSM5615603	1010393	hippocampal formation		single nuclei from hippocampus	hippocampus		region,BioSource	False
+GSE185454	GSE185454_1010394_GSM5615602	1010394	hippocampal formation		single nuclei from hippocampus	hippocampus		region,BioSource	False
+GSE185454	GSE185454_1010395_GSM5615604	1010395	hippocampal formation		single nuclei from hippocampus	hippocampus		region,BioSource	False
+GSE185454	GSE185454_1010397_GSM5615605	1010397	hippocampal formation		single nuclei from hippocampus	hippocampus		region,BioSource	False
+GSE190012	GSE190012_1618400_WT1	1618400		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618401_WT3	1618401		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618402_WT2	1618402		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618403_WT4	1618403		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618404_KΔ75_2	1618404		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618405_KΔ75_1	1618405		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618406_KΔ75_4	1618406		cortex	brain	cortex		tissue	False
+GSE190012	GSE190012_1618407_KΔ75_3	1618407		cortex	brain	cortex		tissue	False
+GSE199460.2	GSE199460.2_1161378_EAE1_CD31	1161378	brain		C57BL/6, naive	unassignable	no cortex or hippocampus term		False
+GSE199460.2	GSE199460.2_1161379_CTL2_CD31	1161379	brain		C57BL/6, naive	unassignable	no cortex or hippocampus term		False
+GSE199460.2	GSE199460.2_1161380_EAE2_CD31	1161380	brain		C57BL/6, Experimental autoimmune encephalomyelitis	unassignable	no cortex or hippocampus term		False
+GSE199460.2	GSE199460.2_1161381_CTL3_CD31	1161381	brain		C57BL/6, naive	unassignable	no cortex or hippocampus term		False
+GSE199460.2	GSE199460.2_1161382_CTL1_CD31	1161382	brain		C57BL/6, Experimental autoimmune encephalomyelitis	unassignable	no cortex or hippocampus term		False
+GSE204770.1	GSE204770.1_1641012_cortex_and_corpus_callosum_WT2	1641012	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641013_cortex_and_corpus_callosum_Demye2	1641013	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641014_cortex_and_corpus_callosum_WT1	1641014	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641015_cortex_and_corpus_callosum_Demye1	1641015	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641016_cortex_and_corpus_callosum_Demye3	1641016	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641017_cortex_and_corpus_callosum_Remye2	1641017	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641018_cortex_and_corpus_callosum_Remye1	1641018	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.1	GSE204770.1_1641019_cortex_and_corpus_callosum_Remye3	1641019	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641020_cortex_and_corpus_callosum_Demyelination_Trem2-_-_2	1641020	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641021_cortex_and_corpus_callosum_Normal_Trem2-_-_2	1641021	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641022_cortex_and_corpus_callosum_Demyelination_Trem2-_-_3	1641022	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641023_cortex_and_corpus_callosum_Normal_Trem2-_-_3	1641023	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641024_cortex_and_corpus_callosum_Demyelination_Trem2-_-_1	1641024	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641025_cortex_and_corpus_callosum_Normal_Trem2-_-_1	1641025	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641026_cortex_and_corpus_callosum_Remyelination_Trem2-_-_2	1641026	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641027_cortex_and_corpus_callosum_Remyelination_Trem2-_-_3	1641027	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641028_cortex_and_corpus_callosum_Remyelination_Trem2-_-_1	1641028	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641029_cortex_and_corpus_callosum_Remyelination_WT_3	1641029	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641030_cortex_and_corpus_callosum_Remyelination_WT_2	1641030	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641031_cortex_and_corpus_callosum_Normal_WT_3	1641031	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641032_cortex_and_corpus_callosum_Demyelination_WT_3	1641032	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641033_cortex_and_corpus_callosum_Demyelination_WT_2	1641033	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641034_cortex_and_corpus_callosum_Remyelination_WT_1	1641034	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641035_cortex_and_corpus_callosum_Normal_WT_1	1641035	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641036_cortex_and_corpus_callosum_Demyelination_WT_1	1641036	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE204770.2	GSE204770.2_1641037_cortex_and_corpus_callosum_Normal_WT_2	1641037	cortex and corpus callosum		cortex and corpus callosum	cortex		region,BioSource	False
+GSE214244.1	GSE214244.1_1161364_EC.APP.1	1161364	entorhinal cortex		Entorhinal cortex	hippocampus		region,BioSource	False
+GSE214244.1	GSE214244.1_1161365_EC.WT.1	1161365	entorhinal cortex		Entorhinal cortex	hippocampus		region,BioSource	False
+GSE214244.1	GSE214244.1_1161366_EC.WT.2	1161366	entorhinal cortex		Entorhinal cortex	hippocampus		region,BioSource	False
+GSE216146	GSE216146_1077721_GSM6659285	1077721		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077722_GSM6659283	1077722		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077723_GSM6659289	1077723		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077724_GSM6659290	1077724		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077725_GSM6659291	1077725		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077726_GSM6659280	1077726		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077727_GSM6659288	1077727		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077728_GSM6659282	1077728		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077729_GSM6659284	1077729		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077730_GSM6659286	1077730		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077731_GSM6659287	1077731		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE216146	GSE216146_1077732_GSM6659281	1077732		Hippocampus	Hippocampus	hippocampus		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041787_GSM6752695	1041787		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041788_GSM6752705	1041788		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041789_GSM6752700	1041789		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041790_GSM6752713	1041790		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041791_GSM6752701	1041791		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041792_GSM6752696	1041792		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041793_GSM6752704	1041793		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041794_GSM6752697	1041794		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041795_GSM6752702	1041795		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041796_GSM6752706	1041796		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041797_GSM6752715	1041797		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041798_GSM6752712	1041798		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041799_GSM6752699	1041799		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041800_GSM6752716	1041800		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041801_GSM6752709	1041801		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041802_GSM6752710	1041802		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041803_GSM6752717	1041803		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041804_GSM6752698	1041804		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041805_GSM6752708	1041805		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041806_GSM6752703	1041806		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041807_GSM6752711	1041807		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041808_GSM6752714	1041808		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE218572.1	GSE218572.1_1041809_GSM6752707	1041809		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE247339.1	GSE247339.1_1051941_GSM7887416	1051941	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051942_GSM7887413	1051942	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051943_GSM7887393	1051943	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051944_GSM7887392	1051944	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051945_GSM7887390	1051945	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051946_GSM7887414	1051946	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051948_GSM7887397	1051948	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051949_GSM7887395	1051949	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051950_GSM7887417	1051950	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051951_GSM7887399	1051951	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051952_GSM7887394	1051952	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051953_GSM7887396	1051953	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051954_GSM7887409	1051954	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051955_GSM7887415	1051955	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051956_GSM7887391	1051956	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051957_GSM7887400	1051957	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051958_GSM7887411	1051958	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051959_GSM7887389	1051959	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.1	GSE247339.1_1051960_GSM7887398	1051960	hippocampal formation		hippocampus	hippocampus		region,BioSource	False
+GSE247339.2	GSE247339.2_1051961_GSM7887385	1051961	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051962_GSM7887388	1051962	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051963_GSM7887405	1051963	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051964_GSM7887387	1051964	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051965_GSM7887404	1051965	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051966_GSM7887380	1051966	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051967_GSM7887406	1051967	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051968_GSM7887384	1051968	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051969_GSM7887379	1051969	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051970_GSM7887408	1051970	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051972_GSM7887381	1051972	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051973_GSM7887378	1051973	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051975_GSM7887402	1051975	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051976_GSM7887382	1051976	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051977_GSM7887377	1051977	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051978_GSM7887383	1051978	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051979_GSM7887401	1051979	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE247339.2	GSE247339.2_1051980_GSM7887386	1051980	cerebral cortex		cortex	cortex		region,BioSource	False
+GSE267545.1	GSE267545.1_1699015_cortex_HET_mouse5	1699015	Ammon's horn	cortex	cortex	cortex	override: region column is swapped against sample name, tissue and BioSource; tissue and sample name used	region,tissue,BioSource	True
+GSE267545.1	GSE267545.1_1699016_hippocampus_HET_mouse2	1699016	cerebral cortex	hippocampus	hippocampus	hippocampus	override: region column is swapped against sample name, tissue and BioSource; tissue and sample name used	region,tissue,BioSource	True
+GSE267545.1	GSE267545.1_1699017_cortex_HET_mouse2	1699017	Ammon's horn	cortex	cortex	cortex	override: region column is swapped against sample name, tissue and BioSource; tissue and sample name used	region,tissue,BioSource	True
+GSE267545.1	GSE267545.1_1699018_hippocampus_HET_mouse5	1699018	cerebral cortex	hippocampus	hippocampus	hippocampus	override: region column is swapped against sample name, tissue and BioSource; tissue and sample name used	region,tissue,BioSource	True
+GSE269482	GSE269482_1194208_GSM8316329	1194208	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194209_GSM8316319	1194209	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194210_GSM8316328	1194210	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194211_GSM8316320	1194211	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194212_GSM8316327	1194212	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194213_GSM8316324	1194213	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194214_GSM8316318	1194214	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194215_GSM8316325	1194215	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194216_GSM8316326	1194216	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194217_GSM8316315	1194217	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194218_GSM8316316	1194218	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194219_GSM8316317	1194219	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194220_GSM8316313	1194220	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194221_GSM8316312	1194221	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194222_GSM8316314	1194222	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194223_GSM8316309	1194223	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194224_GSM8316322	1194224	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194225_GSM8316321	1194225	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194226_GSM8316311	1194226	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194227_GSM8316310	1194227	V1		V1	cortex		region,BioSource	False
+GSE269482	GSE269482_1194228_GSM8316323	1194228	V1		V1	cortex		region,BioSource	False
+GSE270951.1	GSE270951.1_1667404_subcortically_projecting_cortical_neurons_S2_P7_2	1667404	secondary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE270951.1	GSE270951.1_1667405_subcortically_projecting_cortical_neurons_S2_P7_1	1667405	secondary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE270951.1	GSE270951.1_1667406_subcortically_projecting_cortical_neurons_S2_P21_1	1667406	secondary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE270951.1	GSE270951.1_1667407_subcortically_projecting_cortical_neurons_S2_P21_2	1667407	secondary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE270951.3	GSE270951.3_1667420_subcortically_projecting_cortical_neurons_S1_P7_2	1667420	primary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE270951.3	GSE270951.3_1667422_subcortically_projecting_cortical_neurons_S1_P21_3	1667422	primary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE270951.3	GSE270951.3_1667424_subcortically_projecting_cortical_neurons_S1_P7_1	1667424	primary somatosensory cortex		subcortically projecting cortical neurons	cortex		region,BioSource	False
+GSE272098.2	GSE272098.2_1529431_12-week_PFC_Akap11_WT_snRNA-seq_Sample_4	1529431		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529432_4-week_PFC_Akap11_-_-_snRNA-seq_Sample_2	1529432		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529433_4-week_PFC_Akap11_-_-_snRNA-seq_Sample_1	1529433		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529434_4-week_PFC_Akap11_-_-_snRNA-seq_Sample_4	1529434		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529435_4-week_PFC_Akap11_-_-_snRNA-seq_Sample_3	1529435		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529436_4-week_PFC_Akap11_+_-_snRNA-seq_Sample_1	1529436		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529437_4-week_PFC_Akap11_+_-_snRNA-seq_Sample_2	1529437		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529438_4-week_PFC_Akap11_WT_snRNA-seq_Sample_4	1529438		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529439_12-week_PFC_Akap11_-_-_snRNA-seq_Sample_4	1529439		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529440_4-week_PFC_Akap11_WT_snRNA-seq_Sample_3	1529440		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529441_4-week_PFC_Akap11_WT_snRNA-seq_Sample_2	1529441		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529442_12-week_PFC_Akap11_-_-_snRNA-seq_Sample_2	1529442		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529443_4-week_PFC_Akap11_WT_snRNA-seq_Sample_1	1529443		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529444_12-week_PFC_Akap11_-_-_snRNA-seq_Sample_3	1529444		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529445_12-week_PFC_Akap11_+_-_snRNA-seq_Sample_2	1529445		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529446_12-week_PFC_Akap11_+_-_snRNA-seq_Sample_3	1529446		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529447_12-week_PFC_Akap11_-_-_snRNA-seq_Sample_1	1529447		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529448_12-week_PFC_Akap11_+_-_snRNA-seq_Sample_1	1529448		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529449_12-week_PFC_Akap11_WT_snRNA-seq_Sample_1	1529449		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529450_12-week_PFC_Akap11_+_-_snRNA-seq_Sample_4	1529450		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529451_4-week_PFC_Akap11_+_-_snRNA-seq_Sample_3	1529451		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529452_12-week_PFC_Akap11_WT_snRNA-seq_Sample_2	1529452		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529453_4-week_PFC_Akap11_+_-_snRNA-seq_Sample_4	1529453		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE272098.2	GSE272098.2_1529454_12-week_PFC_Akap11_WT_snRNA-seq_Sample_3	1529454		Prefrontal Cortex	Prefrontal Cortex	cortex		tissue,BioSource	False
+GSE280524	GSE280524_1505362_CA223_CD1d_KO	1505362	Hippocampus brain		Hippocampus brain	hippocampus		region,BioSource	False
+GSE280524	GSE280524_1505363_CA235_WT	1505363	Hippocampus brain		Hippocampus brain	hippocampus		region,BioSource	False
+GSE280524	GSE280524_1505364_CA207_CD1d_KO	1505364	Hippocampus brain		Hippocampus brain	hippocampus		region,BioSource	False
+GSE280524	GSE280524_1505365_CA218_WT	1505365	Hippocampus brain		Hippocampus brain	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194160_GSM8751062	1194160	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194161_GSM8751064	1194161	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194162_GSM8751067	1194162	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194163_GSM8751068	1194163	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194164_GSM8751060	1194164	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194165_GSM8751069	1194165	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194166_GSM8751061	1194166	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194167_GSM8751063	1194167	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194168_GSM8751066	1194168	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False
+GSE287769	GSE287769_1194169_GSM8751065	1194169	Brain: Hippocampus		Brain: Hippocampus	hippocampus		region,BioSource	False

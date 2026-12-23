@@ -1,0 +1,37 @@
+organism	method	reference	absent_type	n_cells	n_studies	top1	top2	top3	pct_related	median_conf_absent	median_conf_correct	frac_unknown_025_absent	frac_unknown_050_absent	frac_unknown_025_correct	frac_unknown_050_correct
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA1-ProS	78	1	L5 ET (92.3%)	L2/3-6 IT (6.4%)	PVALB (1.3%)	0	0.9354	1	0	0.01282	0	0.0203
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA1-ProS	78	1	L5 ET (48.7%)	L2/3-6 IT (48.7%)	PVALB (2.6%)	0	0.395	0.68	0.07692	0.7692	0.04999	0.2732
+mus_musculus	seurat	AITAEAOMPMCCT	CA1-ProS	78	1	L5 ET (100.0%)			0	1	1	0	0	0	0.04537
+mus_musculus	scvi_knn	AITAEAOMPMCCT	CA3	46	1	L5 ET (37.0%)	L2/3-6 IT (30.4%)	L6b (13.0%)	0	0.567	1	0.02174	0.3261	0	0.0203
+mus_musculus	scvi_rf	AITAEAOMPMCCT	CA3	46	1	L2/3-6 IT (65.2%)	L6b (21.7%)	Cajal-Retzius cell (13.0%)	0	0.25	0.68	0.5435	1	0.04999	0.2732
+mus_musculus	seurat	AITAEAOMPMCCT	CA3	46	1	L2/3-6 IT (52.2%)	L5 ET (26.1%)	L6b (13.0%)	0	0.6489	1	0	0.1957	0	0.04537
+mus_musculus	scvi_knn	AITAEAOMPMCCT	DG	138	1	L2/3-6 IT (98.6%)	Neural stem cell (1.4%)		0	1	1	0	0	0	0.0203
+mus_musculus	scvi_rf	AITAEAOMPMCCT	DG	138	1	L2/3-6 IT (98.6%)	Cajal-Retzius cell (0.7%)	Neural stem cell (0.7%)	0	0.71	0.68	0	0.2101	0.04999	0.2732
+mus_musculus	seurat	AITAEAOMPMCCT	DG	138	1	L2/3-6 IT (82.6%)	SST (15.9%)	Neural stem cell (0.7%)	0	0.9651	1	0	0.007246	0	0.04537
+mus_musculus	scvi_knn	AITAEAOMPMCCT	Hippocampal glutamatergic	10	1	Cortical glutamatergic (90.0%)	GABAergic (10.0%)		0	0.7032	1	0	0.3	0	0.0203
+mus_musculus	scvi_rf	AITAEAOMPMCCT	Hippocampal glutamatergic	10	1	Cortical glutamatergic (80.0%)	GABAergic (10.0%)	Cajal-Retzius cell (10.0%)	0	0.29	0.68	0.4	0.9	0.04999	0.2732
+mus_musculus	seurat	AITAEAOMPMCCT	Hippocampal glutamatergic	10	1	Cortical glutamatergic (100.0%)			0	0.8748	1	0	0.1	0	0.04537
+mus_musculus	scvi_knn	SRFACHR1	Macrophage	67	2	Microglia (83.6%)	L2/3-6 IT (7.5%)	Oligodendrocyte (4.5%)	83.58	1	1	0	0.08955	0.0001938	0.04942
+mus_musculus	scvi_rf	SRFACHR1	Macrophage	67	2	Microglia (92.5%)	L2/3-6 IT (4.5%)	Vascular (1.5%)	92.54	0.71	0.61	0.04478	0.2687	0.05521	0.3793
+mus_musculus	seurat	SRFACHR1	Macrophage	67	2	Microglia (86.6%)	deep layer non-IT (6.0%)	Hippocampal neuron (3.0%)	86.57	1	1	0	0.0597	0	0.01288
+mus_musculus	scvi_knn	SRFACHR1	Neural stem cell	96	2	Neuron (100.0%)			0	0.55	1	0.01042	0.375	0.0001938	0.04942
+mus_musculus	scvi_rf	SRFACHR1	Neural stem cell	96	2	Neuron (100.0%)			0	0.29	0.61	0.4062	0.9375	0.05521	0.3793
+mus_musculus	seurat	SRFACHR1	Neural stem cell	96	2	Neuron (99.0%)	Non-neuron (1.0%)		0	0.4533	1	0.02083	0.5729	0	0.01288
+mus_musculus	scvi_knn	SRFACHR1	OPC	556	6	Oligodendrocyte (79.7%)	Cortical glutamatergic (9.5%)	GABAergic (4.3%)	79.68	1	1	0.001799	0.09892	0.0001938	0.04942
+mus_musculus	scvi_rf	SRFACHR1	OPC	556	6	Oligodendrocyte (78.4%)	Cortical glutamatergic (8.1%)	Cajal-Retzius cell (6.1%)	78.42	0.38	0.61	0.205	0.7014	0.05521	0.3793
+mus_musculus	seurat	SRFACHR1	OPC	556	6	Oligodendrocyte (89.2%)	Cortical glutamatergic (6.7%)	Hippocampal glutamatergic (2.7%)	89.21	1	1	0	0.05755	0	0.01288
+mus_musculus	scvi_knn	SRFACHR1	Pericyte	6	1	SMC (100.0%)			100	1	1	0	0	0.0001938	0.04942
+mus_musculus	scvi_rf	SRFACHR1	Pericyte	6	1	SMC (100.0%)			100	0.56	0.61	0	0.3333	0.05521	0.3793
+mus_musculus	seurat	SRFACHR1	Pericyte	6	1	SMC (100.0%)			100	0.9489	1	0	0	0	0.01288
+mus_musculus	scvi_knn	SRFACHRSV	Macrophage	67	2	Microglia (74.6%)	L2/3-6 IT (7.5%)	deep layer non-IT (7.5%)	74.63	1	1	0	0.1343	0.0008022	0.08022
+mus_musculus	scvi_rf	SRFACHRSV	Macrophage	67	2	Microglia (97.0%)	Vascular (1.5%)	deep layer non-IT (1.5%)	97.01	0.65	0.48	0.02985	0.3134	0.1232	0.5491
+mus_musculus	seurat	SRFACHRSV	Macrophage	67	2	deep layer non-IT (77.6%)	Microglia (20.9%)	Vascular (1.5%)	20.9	0.877	1	0	0.01493	0	0.01992
+mus_musculus	scvi_knn	SRFACHRSV	Neural stem cell	96	2	Neuron (100.0%)			0	0.5969	1	0.03125	0.3958	0.0008022	0.08022
+mus_musculus	scvi_rf	SRFACHRSV	Neural stem cell	96	2	Neuron (100.0%)			0	0.27	0.48	0.4271	1	0.1232	0.5491
+mus_musculus	seurat	SRFACHRSV	Neural stem cell	96	2	Neuron (100.0%)			0	0.7024	1	0	0.1875	0	0.01992
+mus_musculus	scvi_knn	SRFACHRSV	OPC	556	6	Oligodendrocyte (74.6%)	GABAergic (16.7%)	Hippocampal glutamatergic (5.9%)	74.64	0.8054	1	0.005396	0.2572	0.0008022	0.08022
+mus_musculus	scvi_rf	SRFACHRSV	OPC	556	6	Oligodendrocyte (64.7%)	GABAergic (21.6%)	Cortical glutamatergic (10.3%)	64.75	0.29	0.48	0.3903	0.9029	0.1232	0.5491
+mus_musculus	seurat	SRFACHRSV	OPC	556	6	Cortical glutamatergic (61.3%)	Oligodendrocyte (31.3%)	Hippocampal glutamatergic (6.8%)	31.29	0.8887	1	0	0.05216	0	0.01992
+mus_musculus	scvi_knn	SRFACHRSV	Pericyte	6	1	SMC (83.3%)	PVALB (16.7%)		83.33	0.8216	1	0	0	0.0008022	0.08022
+mus_musculus	scvi_rf	SRFACHRSV	Pericyte	6	1	SMC (100.0%)			100	0.435	0.48	0.3333	0.8333	0.1232	0.5491
+mus_musculus	seurat	SRFACHRSV	Pericyte	6	1	SUB-ProS (33.3%)	NP (33.3%)	CA2-IG-FC (16.7%)	0	0.4865	1	0	0.5	0	0.01992

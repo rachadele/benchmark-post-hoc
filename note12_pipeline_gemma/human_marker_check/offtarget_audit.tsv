@@ -1,0 +1,38 @@
+shortname	gene	ratio_MultiomeBrain	ln_off_label_MultiomeBrain	offfam_MultiomeBrain	ratio_CMC	ln_off_label_CMC	offfam_CMC
+Astrocyte	AQP4	0.05	Leukocyte	OTHER	0.02	L5 ET	OTHER
+Astrocyte	GFAP	0.14	Vascular	OTHER	0.1	OPC	OTHER
+Chandelier	PVALB	0.36	PVALB	same	0.46	PVALB	same
+Chandelier	UNC5B	0.35	PAX6	same	0.33	Oligodendrocyte	OTHER
+Chandelier	VIPR2	9.31	OPC	OTHER	25.0	OPC	OTHER
+L2/3-6 IT	CUX2	0.95	PVALB	OTHER	0.91	PVALB	OTHER
+L2/3-6 IT	LHX2	1.72	Astrocyte	OTHER	2.02	Astrocyte	OTHER
+L2/3-6 IT	RORB	1.24	Astrocyte	OTHER	0.81	Astrocyte	OTHER
+L5 ET	BCL11B	1.34	LAMP5	OTHER	0.85	LAMP5	OTHER
+L5 ET	BCL6	5.52	Astrocyte	OTHER	4.25	Astrocyte	OTHER
+L5 ET	ETV1	2.64	L5/6 NP	same	2.6	L5/6 NP	same
+L5 ET	FEZF2	2.02	L5/6 NP	same	1.04	L5/6 NP	same
+L5 ET	POU3F1	0.53	Astrocyte	OTHER	0.12	Astrocyte	OTHER
+L5/6 NP	FOXP2	1.13	L6 CT	same	1.15	L6 CT	same
+L5/6 NP	SLC17A8	7.5	PAX6	OTHER	4.44	PAX6	OTHER
+L5/6 NP	TLE4	1.02	L6b	same	1.01	L6b	same
+L6 CT	FOXP2	0.88	L5/6 NP	same	0.87	L5/6 NP	same
+L6 CT	SEMA3E	0.74	L5/6 NP	same	0.71	L5/6 NP	same
+L6 CT	TLE4	1.16	L6b	same	1.19	L6b	same
+L6b	CCN2	1.99	Vascular	OTHER	1.02	Vascular	OTHER
+L6b	CPLX3	5.47	PAX6	OTHER	4.24	LAMP5	OTHER
+L6b	NXPH4	0.5	VIP	OTHER	0.38	VIP	OTHER
+LAMP5	LAMP5	0.1	OPC	OTHER	0.16	L2/3-6 IT	OTHER
+Leukocyte	CD163	0.4	Microglia	OTHER	0.5	Microglia	OTHER
+Leukocyte	ITK	0.3	SNCG	OTHER	0.22	SNCG	OTHER
+Leukocyte	SKAP1	0.17	Vascular	OTHER	0.37	L5 ET	OTHER
+Microglia	P2RY12	0.53	Leukocyte	OTHER	0.3	Leukocyte	OTHER
+Microglia	TMEM119	0.43	Leukocyte	OTHER	0.51	Leukocyte	OTHER
+OPC	PDGFRA	0.25	LAMP5	OTHER	0.26	LAMP5	OTHER
+Oligodendrocyte	MOG	0.05	Leukocyte	OTHER	0.04	OPC	OTHER
+PAX6	PAX6	1.83	Astrocyte	OTHER	1.29	Astrocyte	OTHER
+PVALB	PVALB	2.77	Chandelier	same	2.16	Chandelier	same
+SNCG	SNCG	9.71	Vascular	OTHER	21.45	L5 ET	OTHER
+SST	SST	0.15	SNCG	same	0.25	SNCG	same
+VIP	VIP	0.14	PAX6	same	0.16	PAX6	same
+Vascular	CLDN5	0.07	Leukocyte	OTHER	0.02	Leukocyte	OTHER
+Vascular	PDGFRB	0.42	Astrocyte	OTHER	0.42	Astrocyte	OTHER

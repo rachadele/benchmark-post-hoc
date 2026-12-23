@@ -1,0 +1,34 @@
+{
+ "created": "2026-12-18T09:38:55",
+ "data_version": "mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17; census map e18b729; cutoff 0; ref_500",
+ "outputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t1_author_to_relabel_counts_per_sample_full.tsv": "ae8b0ef0892212190e0fbee599cfa91ee967ae3513c96de36812a3ecfffc509f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t1_relabel_coverage_per_sample_full.tsv": "0e50d567e5c03982090e5d7d7111ef1eb41308d293b28ef731a9efe747a75b8d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t2_query_compatibility.tsv": "a2fbddda355a3d230f5ce697544f4f86609d8d2d6b801f330349789d135a7e2f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t3_confusion_per_sample.tsv": "1ebb81854174d56b0c0e56430fa80433d93099a82cd4f48af9c073e59b530a9d",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t3_confusion_study_mean_whole_cortex.tsv": "5f468634b2f64bb1e02da2664c11804d7b6465d160ef81fa17b294519f7b7801",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t3_l5et_to_subpros_per_study.tsv": "2749e1fd787669c07cd1d779de55876cfcd3f6634cc4441be762a7ba9571b10e",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t3_per_sample_f1_all_studies.tsv": "3a94359f91db81c751dd334958bbaaa2087327f41b882b2bf89a2bbca5d3aa08",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t3_per_study_mean_whole_cortex.tsv": "4eb4a038ae569b793f593127c90a7d5c583ed0ae88ecd4116281eeda5e38fd34",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/t4_ref500_counts.tsv": "a2e5662887e6400f8f54e93f8a1de5ece2dbfc14ab93b7a43608f63e76bbea26",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/diagnose_gse270951.py": "014323730f1dc2b262cab651064f4f8ae41871abc4821ef3f780c0373bba7242",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/gse270951_low_f1/README.md": "e09d37625fb102ba3d1660ebf09fc76b3292dc6c4eb37295dbac4eb0384773e6"
+ },
+ "inputs_sha256": {
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/refs_split/sub_500/An_integrated_transcriptomic_and_epigenomic_atlas_of_mouse_primary_motor_cortex_cell_types.ref_counts.tsv": "ca3453dae1e0bc80d31636ce4eaa5dd67ae77c23af29a7e1658643f40811b557",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/refs_split/sub_500/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_10x.ref_counts.tsv": "7d8375b6d663c9f414677087455d97f7bedc2134b0f29b3e090413c3479ff5ad",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/refs_split/sub_500/Single-cell_RNA-seq_for_all_cortical__hippocampal_regions_SMART-Seq_v4.ref_counts.tsv": "eb629c832c7ae42e2c96058922b321fe7bcd611c08b8e6bc8a693555b3d66123",
+  "/cosmos/data/nextflow-eval-pipeline/results/mus_musculus_l4rspaca_refs_20studies_cap100_2026-12-17/refs_split/sub_500/whole_cortex.ref_counts.tsv": "4aa5c82a784137ec7d05d84d2dc2e6b5ff5b45e39b8c262d0412614a82497d56",
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_rebuild_refs_and_rerun_20261217T1947/meta_e18b729/meta/census_map_mouse_author.tsv": "cf9d7ebffe3c85f50f8c8b5657ab060db98c2d1ca0e081c33bd76e5bf457ee61",
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_rebuild_refs_and_rerun_20261217T1947/meta_e18b729/meta/relabel_mus_musculus/GSE270951.1_relabel.tsv": "34e49e3e14b1fb8c1ef6d0a13d48d7dd84d9513e715d8b791f76dcf6c8ab3bff",
+  "/space/grp/rschwartz/rschwartz/benchmark-tracking/unattended/runs/mouse_rebuild_refs_and_rerun_20261217T1947/meta_e18b729/meta/relabel_mus_musculus/GSE270951.3_relabel.tsv": "e71166ec9856c892b32e1525ff57800117473d47b955d3b1dabb8d8e0b58f6c4",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.1/GSE270951.1_1667404_subcortically_projecting_cortical_neurons_S2_P7_2.h5ad": "36063e94f8bbcdea3c0ccfbc41b79ce416fa9a2a4d22bfc30e181382a703c0eb",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.1/GSE270951.1_1667405_subcortically_projecting_cortical_neurons_S2_P7_1.h5ad": "9922e401e3d6b618ef233b57cc2bcee617c291af4d66389f9e29ec9b0d5f4090",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.1/GSE270951.1_1667406_subcortically_projecting_cortical_neurons_S2_P21_1.h5ad": "7f452d8cfc49379a7ad7b0fa3e06733e80da8dcd850e2fce98b46772c1acdee4",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.1/GSE270951.1_1667407_subcortically_projecting_cortical_neurons_S2_P21_2.h5ad": "b10b398a05b8853b3515702c4803cecbe9b6ad72d354029bc60eb84ee785fa04",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.3/GSE270951.3_1667420_subcortically_projecting_cortical_neurons_S1_P7_2.h5ad": "733cb637d67a2de6a276cb339c5fe3ef7639c479865b959abcaa22003f56d0a7",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.3/GSE270951.3_1667422_subcortically_projecting_cortical_neurons_S1_P21_3.h5ad": "3ce8b179f1bb630dddc296ec66f51d410b605fe7bbf08e8ef14a45dfc87d3e3f",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/mouse_extra_studies_2026-12-17_author_true_process_samples_true/h5ad/GSE270951.3/GSE270951.3_1667424_subcortically_projecting_cortical_neurons_S1_P7_1.h5ad": "de27879e86eb9af903a8b9e88c6768df0e20c857778e1c5c599dff1e59bddfad"
+ },
+ "n_prediction_files": 2532
+}

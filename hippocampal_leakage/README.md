@@ -1,3 +1,0 @@
-# Hippocampal leakage (superseded)
-
-We counted hippocampal predictions in non-hippocampal mouse tissue from the census-map-fixes run (100 reference cells per type, cutoff 0). Its predicted_meta files collapsed predictions to the author label level, so hippocampal calls on cells labelled only "Glutamatergic" were invisible, and the 0.39% result (hippocampal_leakage_summary.tsv) undercounted them. The analysis also left out GSE214244.1. It is superseded by /space/grp/rschwartz/rschwartz/benchmark-post-hoc/hippocampal_leakage_probs/, which read full-resolution predictions and found 8.8% (note7_recheck_summary.tsv). We kept the files here for the record.

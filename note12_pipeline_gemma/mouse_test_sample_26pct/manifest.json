@@ -1,0 +1,39 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/mouse_test_sample_26pct/mouse_test_sample_26pct.py",
+ "script_sha256": "94e1f442ee894a436483c16a6f367e4f7f078ddc15c972460064a8dcb6ae1134",
+ "created": "2026-12-18T17:47:03",
+ "data_version": "get_gemma_data.nf h5ad and mex as on disk; audit cell_distances rerun_ling_na_2026-12-07",
+ "pipeline_repo": "/space/grp/rschwartz/rschwartz/release_prep/pipeline_mads/repo",
+ "pipeline_commit": "2157b15b4965542abc13c07449f4898b065ca80c",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/h5ad/GSE185454/GSE185454_1010394_GSM5615602.h5ad": "a7aa89b59ae1f7f68a7e51ea2f3118ea69c757c515980274f2dbaf20d24a2c35",
+  "/space/grp/rschwartz/rschwartz/release_prep/pipeline_mads/repo/assets/gemma_genes.tsv": "e1d48c2d9537138999fc4903b337e70fd5a112e17e3b87dd679f9a3184b2bed9",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010394_GSM5615602/matrix.mtx.gz": "27ec1524c7590f2d2af92cbff4731fa42bb93a254f0335f972b230038fc95608",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010394_GSM5615602/features.tsv.gz": "4c2adb024996c045dd3b50f0f91215137e1a198e6743a40bf42382f2c7a1093c",
+  "/space/grp/rschwartz/rschwartz/get_gemma_data.nf/study_names_mouse.txt_author_true_process_samples_true/mex/GSE185454/1010394_GSM5615602/barcodes.tsv.gz": "6bdb7a617d560a77082c366b27b9dada229f7987344275dfabf5b36df0070128",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/mad_sweep_full/cell_distances.tsv.gz": "3edd7bddf72ac6bb468df011eeba65964a894f5167eaa0c7585ebd43ac06d498",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE124952_cell_flags.tsv.gz": "6e94554d7e6889083974f7822f9faafc8e3f0e8e2a9a39c5b262f63df748f3d5",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE181021.2_cell_flags.tsv.gz": "02b00a0f8c007a0297da99f7ddb8272bfcb8b6acf5857d6a44a25d7546578442",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE185454_cell_flags.tsv.gz": "c4da04f7b1ccab244c2eec197c1b0678ba03a0339d1ebb5392daf734a6306bc3",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE199460.2_cell_flags.tsv.gz": "e5f8a814e23f957047be01ac7ad7a54650fca7a96a28084436a7841c11488f3c",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE214244.1_cell_flags.tsv.gz": "55881a025bdf6787b8b2e1a0e0498f44191a37e57491b3a95fc4490f450caa6f",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE247339.1_cell_flags.tsv.gz": "51bd9fb5ece565f18daff107054f35922810b3c4a306c592404e3198860d02f3",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/unlabeled_cells/rerun_ling_na_2026-12-07/qc_mask_overlap/results/mus_musculus/qc_counts/GSE247339.2_cell_flags.tsv.gz": "ffabc90c920be2e99235a1eb892b7d00b29c83a0a9048d2b7a127ab48f40b85d"
+ },
+ "outputs_sha256": {
+  "audit_distribution.tsv": "340d353831f22237a1b297496372b961c5d5270a9a3b6e09d087aecf06489b28",
+  "audit_per_sample.tsv": "8cf329817196910b642912f0b898a7ff1af3a6c206347005aa704a89dcf42eac",
+  "audit_sample_1010394.tsv": "7f9b4c370ef59c846c9da03764f605443bb4f30f8601b597206c59251de7005e",
+  "mad_stats.tsv": "bbe8b41f441f8a3d3fee5deb526f3877eb8d71b1d3c8ff79fe4c0d6ff83a4f06",
+  "per_metric.tsv": "1bebc1b6bb2d82c321c70583d3ebb0cab3e9ef14c4a0392259c94b6a65fe43c6",
+  "thresholds.tsv": "1d5db1a76ca383a9e300d1e44c0ce29799dfd1c63fa9ca0d1d508e79d46991af"
+ },
+ "checks": {
+  "h5ad_cells": 3217,
+  "mex_barcodes": 4147,
+  "labeled_in_mex": 3217,
+  "h5ad_cell_type_na": 0,
+  "total_umi_A": 21423130.0,
+  "total_umi_C": 21423130.0
+ }
+}

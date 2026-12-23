@@ -1,0 +1,8 @@
+run	n_ref	n_missing_author_label	shared_with_old_stored	shared_with_seed1	n_subclasses
+new_l4rspaca	12880	0	10779	2264	27
+old_stored	12380	0	12380	2235	26
+seed1	12880	0	2235	12880	27
+seed2	12880	0	2268	2314	27
+seed3	12880	0	2270	2303	27
+seed4	12880	0	2269	2315	27
+seed5	12880	0	2279	2289	27

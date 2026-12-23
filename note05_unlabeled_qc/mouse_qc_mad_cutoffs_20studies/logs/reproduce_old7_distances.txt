@@ -1,0 +1,5 @@
+444921 444921 {'both': 444921, 'left_only': 0, 'right_only': 0} label diffs 0
+d_umi 0.0 0
+d_genes 0.0 0
+d_mito 0.0 0
+d_resid 0.0 0

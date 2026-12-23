@@ -1,0 +1,81 @@
+{
+ "created": "2026-12-22T15:59:43-07:00",
+ "data_version": "Gemma CMC author-label pseudobulk (Gemma 1.32.6-SNAPSHOT, exported 2026-01-11); axis weights v2 (2026-10-22); F1 tables from cmc_case_f1_ph (relabel-author-markers-2026-11-20 deployed setting; condition_effects_all_configs means)",
+ "python": "/home/rschwartz/anaconda3/envs/scanpyenv/bin/python -I",
+ "inputs": {
+  "/space/grp/rschwartz/rschwartz/psychENCODE-reanalysis/results/author_submitted_true/class/experiment_pseudobulks/gemma/CMC/CMC_aggregated_gemma.tsv.gz": {
+   "sha256": "e912a5a7c0c8eb7beef93b3835eeb3771ef6c7a6be16086eb7b600a46f074b03",
+   "modified": "2026-01-10T17:38:23-08:00"
+  },
+  "/space/grp/rschwartz/rschwartz/unfiltered-nuclei-celltype-loss/data/axes/axis_weights_pooled.tsv": {
+   "sha256": "e80c7ff4c4e9b53204c7e1f1b1feb91bbbd611d38141d02bbcec0e035dfd44e8",
+   "modified": "2026-10-22T10:22:45-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1_ph/per_sample_model_input.tsv": {
+   "sha256": "6c02e31b369ae0c6dd7019cc4bf5a3f8f72cef9ce961b33923938820c9cead18",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1_ph/ph_tests.tsv": {
+   "sha256": "d6a426951d69be0c36519f89d28c7382f4f8c9f770fa2ae129528e1db31d60b7",
+   "modified": "2026-12-22T15:46:13-07:00"
+  },
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/cmc_case_f1_ph/linear_models_ph.tsv": {
+   "sha256": "0cde6d602b3d6ab49fb3af0613b8a719918011a8bd770d531e3341023652ebfb",
+   "modified": "2026-12-22T15:46:13-07:00"
+  }
+ },
+ "outputs": {
+  "gene_sets.tsv": {
+   "sha256": "face5b9e6c10123f7a17a32b930b06a00d62f946d35858c8e21353e8148be14f",
+   "modified": "2026-12-22T15:59:35-07:00"
+  },
+  "signature_tests.tsv": {
+   "sha256": "3a7b99fe98fdffe3f53bb5bdf46c397037af57993abd23a84e84463527687155",
+   "modified": "2026-12-22T15:59:36-07:00"
+  },
+  "ph_power.tsv": {
+   "sha256": "0147e0bb8e7fdfea8bb6666f4a3558a1fc49f8741f869300635da17be49c5aab",
+   "modified": "2026-12-22T15:59:36-07:00"
+  },
+  "linear_models_signature.tsv": {
+   "sha256": "311f5ebf485f111c79ac3ddc4957944a68862b9b7b8802a48dbb40ee411864de",
+   "modified": "2026-12-22T15:59:40-07:00"
+  },
+  "report_numbers.json": {
+   "sha256": "32513f92be6ab1b450977b7ad4f106e5ffe40ecac1aefc0be649088190e04b52",
+   "modified": "2026-12-22T15:59:40-07:00"
+  },
+  "per_sample_signature.tsv": {
+   "sha256": "289f23044da2e5a04830b773d6e64b77a30d1320a182d180d8f4038dfdf1616d",
+   "modified": "2026-12-22T15:59:35-07:00"
+  },
+  "cmc_case_f1_ph_genes.png": {
+   "sha256": "6fc5f3af8c1b6e8457dde21dd94b2f32c28fc4f723e90057b1fc9de34792789c",
+   "modified": "2026-12-22T15:59:42-07:00"
+  },
+  "analyze.py": {
+   "sha256": "883bc0f0ceed84ad9a32da3f81b92a228c74d117520d289d332858b20a3e7dfd",
+   "modified": "2026-12-22T15:57:53-07:00"
+  },
+  "fig.py": {
+   "sha256": "404cb21a6a00bf774abc368b0573fd1887aeba3e429cfb4e90b9ec08d915a674",
+   "modified": "2026-12-22T15:57:16-07:00"
+  },
+  "manifest.py": {
+   "sha256": "236a80fb4eb475cd49208675b63cdab428ddcbfe806d1b2df86b94a231e2fd46",
+   "modified": "2026-12-22T15:57:32-07:00"
+  },
+  "run.sh": {
+   "sha256": "93f11c53de43b7476ac4bea3b692e1bce2585f978b09f549694d58f24879dc9d",
+   "modified": "2026-12-22T15:55:01-07:00"
+  },
+  "README.md": {
+   "sha256": "3d9a70c6532eed14f059234b69f3ee900cc2427ca66cb5f36049d7e3060e7b00",
+   "modified": "2026-12-22T15:59:22-07:00"
+  },
+  ".gitignore": {
+   "sha256": "96f3e68f4accd5bc4342c748e70110a0955537d8b8c9f3427928f8f7fbc3ab66",
+   "modified": "2026-12-22T15:57:32-07:00"
+  }
+ }
+}

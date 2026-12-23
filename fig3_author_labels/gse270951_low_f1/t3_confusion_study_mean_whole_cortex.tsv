@@ -1,0 +1,406 @@
+key	method	study	true	predicted	mean_frac_over_samples	n_samples_with_pair
+class	scvi_knn	GSE270951.1	Astrocyte	Cortical glutamatergic	1.0	1
+class	scvi_knn	GSE270951.1	Astrocyte	Hippocampal glutamatergic	1.0	1
+class	scvi_knn	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+class	scvi_knn	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	0.5	1
+class	scvi_knn	GSE270951.1	Cajal-Retzius cell	Hippocampal glutamatergic	0.5	1
+class	scvi_knn	GSE270951.1	Hippocampal neuron	Hippocampal neuron	0.8333333333333334	3
+class	scvi_knn	GSE270951.1	Hippocampal neuron	deep layer non-IT	0.5	1
+class	scvi_knn	GSE270951.1	L2/3-6 IT	Hippocampal neuron	0.7868175287356322	4
+class	scvi_knn	GSE270951.1	L2/3-6 IT	L2/3-6 IT	0.27274904214559387	3
+class	scvi_knn	GSE270951.1	L2/3-6 IT	deep layer non-IT	0.034482758620689655	1
+class	scvi_knn	GSE270951.1	LAMP5	Hippocampal neuron	1.0	1
+class	scvi_knn	GSE270951.1	Microglia	Hippocampal neuron	1.0	2
+class	scvi_knn	GSE270951.1	Oligodendrocyte	Hippocampal glutamatergic	0.6666666666666666	3
+class	scvi_knn	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	0.5	2
+class	scvi_knn	GSE270951.1	PVALB	PVALB	1.0	1
+class	scvi_knn	GSE270951.1	VIP	Hippocampal neuron	1.0	1
+class	scvi_knn	GSE270951.1	Vascular	Hippocampal glutamatergic	1.0	1
+class	scvi_knn	GSE270951.1	deep layer non-IT	Hippocampal neuron	0.8521148410189506	4
+class	scvi_knn	GSE270951.1	deep layer non-IT	L2/3-6 IT	0.09237794169301018	3
+class	scvi_knn	GSE270951.1	deep layer non-IT	deep layer non-IT	0.07310719721678625	4
+class	scvi_knn	GSE270951.1	deep layer non-IT	PVALB	0.02197802197802198	1
+class	scvi_knn	GSE270951.3	Astrocyte	Hippocampal glutamatergic	1.0	1
+class	scvi_knn	GSE270951.3	Cajal-Retzius cell	Hippocampal glutamatergic	1.0	2
+class	scvi_knn	GSE270951.3	Hippocampal neuron	Hippocampal neuron	0.9333333333333332	3
+class	scvi_knn	GSE270951.3	Hippocampal neuron	deep layer non-IT	0.2	1
+class	scvi_knn	GSE270951.3	L2/3-6 IT	Hippocampal neuron	0.8715686274509804	3
+class	scvi_knn	GSE270951.3	L2/3-6 IT	L2/3-6 IT	0.1926470588235294	2
+class	scvi_knn	GSE270951.3	Microglia	Hippocampal neuron	1.0	2
+class	scvi_knn	GSE270951.3	Oligodendrocyte	Cortical glutamatergic	1.0	1
+class	scvi_knn	GSE270951.3	Oligodendrocyte	Hippocampal glutamatergic	1.0	1
+class	scvi_knn	GSE270951.3	SNCG	Hippocampal neuron	1.0	1
+class	scvi_knn	GSE270951.3	Vascular	Hippocampal glutamatergic	1.0	1
+class	scvi_knn	GSE270951.3	deep layer non-IT	Hippocampal neuron	0.8546050572440492	3
+class	scvi_knn	GSE270951.3	deep layer non-IT	L2/3-6 IT	0.10854460093896715	2
+class	scvi_knn	GSE270951.3	deep layer non-IT	deep layer non-IT	0.06858743101886171	3
+class	scvi_knn	GSE270951.3	deep layer non-IT	PVALB	0.013333333333333334	1
+class	scvi_rf	GSE270951.1	Astrocyte	Hippocampal glutamatergic	1.0	2
+class	scvi_rf	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+class	scvi_rf	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	0.5	1
+class	scvi_rf	GSE270951.1	Cajal-Retzius cell	Hippocampal glutamatergic	0.5	1
+class	scvi_rf	GSE270951.1	Hippocampal neuron	Hippocampal neuron	0.8333333333333334	3
+class	scvi_rf	GSE270951.1	Hippocampal neuron	deep layer non-IT	0.5	1
+class	scvi_rf	GSE270951.1	L2/3-6 IT	Hippocampal neuron	0.69683908045977	4
+class	scvi_rf	GSE270951.1	L2/3-6 IT	L2/3-6 IT	0.2957375478927203	3
+class	scvi_rf	GSE270951.1	L2/3-6 IT	deep layer non-IT	0.11422413793103448	2
+class	scvi_rf	GSE270951.1	L2/3-6 IT	SST	0.0625	1
+class	scvi_rf	GSE270951.1	L2/3-6 IT	PVALB	0.034482758620689655	1
+class	scvi_rf	GSE270951.1	LAMP5	Hippocampal neuron	1.0	1
+class	scvi_rf	GSE270951.1	Microglia	Hippocampal neuron	1.0	2
+class	scvi_rf	GSE270951.1	Oligodendrocyte	Hippocampal glutamatergic	0.8333333333333334	3
+class	scvi_rf	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	0.5	1
+class	scvi_rf	GSE270951.1	PVALB	PVALB	1.0	1
+class	scvi_rf	GSE270951.1	VIP	Hippocampal neuron	1.0	1
+class	scvi_rf	GSE270951.1	Vascular	Hippocampal glutamatergic	1.0	1
+class	scvi_rf	GSE270951.1	deep layer non-IT	Hippocampal neuron	0.7333737267298911	4
+class	scvi_rf	GSE270951.1	deep layer non-IT	deep layer non-IT	0.14123220767056383	4
+class	scvi_rf	GSE270951.1	deep layer non-IT	L2/3-6 IT	0.11989956010503955	4
+class	scvi_rf	GSE270951.1	deep layer non-IT	PVALB	0.02197802197802198	1
+class	scvi_rf	GSE270951.3	Astrocyte	Hippocampal glutamatergic	1.0	1
+class	scvi_rf	GSE270951.3	Cajal-Retzius cell	Hippocampal glutamatergic	1.0	2
+class	scvi_rf	GSE270951.3	Hippocampal neuron	Hippocampal neuron	0.7999999999999999	3
+class	scvi_rf	GSE270951.3	Hippocampal neuron	L2/3-6 IT	0.4	1
+class	scvi_rf	GSE270951.3	Hippocampal neuron	deep layer non-IT	0.2	1
+class	scvi_rf	GSE270951.3	L2/3-6 IT	Hippocampal neuron	0.5297385620915033	3
+class	scvi_rf	GSE270951.3	L2/3-6 IT	L2/3-6 IT	0.4173202614379085	3
+class	scvi_rf	GSE270951.3	L2/3-6 IT	deep layer non-IT	0.054411764705882354	2
+class	scvi_rf	GSE270951.3	L2/3-6 IT	Cajal-Retzius cell	0.05	1
+class	scvi_rf	GSE270951.3	Microglia	Hippocampal neuron	1.0	2
+class	scvi_rf	GSE270951.3	Oligodendrocyte	Hippocampal glutamatergic	1.0	2
+class	scvi_rf	GSE270951.3	SNCG	Hippocampal neuron	1.0	1
+class	scvi_rf	GSE270951.3	Vascular	Hippocampal glutamatergic	1.0	1
+class	scvi_rf	GSE270951.3	deep layer non-IT	Hippocampal neuron	0.7056025039123631	3
+class	scvi_rf	GSE270951.3	deep layer non-IT	L2/3-6 IT	0.1852582159624413	2
+class	scvi_rf	GSE270951.3	deep layer non-IT	deep layer non-IT	0.15730829420970266	3
+class	scvi_rf	GSE270951.3	deep layer non-IT	SST	0.013708920187793428	2
+class	scvi_rf	GSE270951.3	deep layer non-IT	PVALB	0.013333333333333334	1
+class	seurat	GSE270951.1	Astrocyte	Cortical glutamatergic	1.0	2
+class	seurat	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	1.0	1
+class	seurat	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+class	seurat	GSE270951.1	Hippocampal neuron	L2/3-6 IT	1.0	1
+class	seurat	GSE270951.1	Hippocampal neuron	deep layer non-IT	1.0	2
+class	seurat	GSE270951.1	L2/3-6 IT	deep layer non-IT	0.6463721264367817	4
+class	seurat	GSE270951.1	L2/3-6 IT	L2/3-6 IT	0.40684865900383144	3
+class	seurat	GSE270951.1	L2/3-6 IT	Hippocampal neuron	0.0625	1
+class	seurat	GSE270951.1	L2/3-6 IT	VIP	0.0625	1
+class	seurat	GSE270951.1	L2/3-6 IT	SST	0.034482758620689655	1
+class	seurat	GSE270951.1	L2/3-6 IT	Vascular	0.034482758620689655	1
+class	seurat	GSE270951.1	LAMP5	deep layer non-IT	1.0	1
+class	seurat	GSE270951.1	Microglia	deep layer non-IT	0.8333333333333333	2
+class	seurat	GSE270951.1	Microglia	L2/3-6 IT	0.3333333333333333	1
+class	seurat	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	1.0	3
+class	seurat	GSE270951.1	PVALB	PVALB	1.0	1
+class	seurat	GSE270951.1	VIP	deep layer non-IT	1.0	1
+class	seurat	GSE270951.1	Vascular	Cortical glutamatergic	1.0	1
+class	seurat	GSE270951.1	deep layer non-IT	deep layer non-IT	0.9664308294445281	4
+class	seurat	GSE270951.1	deep layer non-IT	L2/3-6 IT	0.1232876712328767	1
+class	seurat	GSE270951.1	deep layer non-IT	SST	0.01098901098901099	1
+class	seurat	GSE270951.3	Astrocyte	Cortical glutamatergic	1.0	1
+class	seurat	GSE270951.3	Cajal-Retzius cell	Cortical glutamatergic	1.0	2
+class	seurat	GSE270951.3	Hippocampal neuron	deep layer non-IT	0.7666666666666666	3
+class	seurat	GSE270951.3	Hippocampal neuron	L2/3-6 IT	0.35	2
+class	seurat	GSE270951.3	L2/3-6 IT	deep layer non-IT	0.7741830065359476	3
+class	seurat	GSE270951.3	L2/3-6 IT	L2/3-6 IT	0.2258169934640523	3
+class	seurat	GSE270951.3	Microglia	deep layer non-IT	1.0	2
+class	seurat	GSE270951.3	Oligodendrocyte	Cortical glutamatergic	1.0	2
+class	seurat	GSE270951.3	SNCG	deep layer non-IT	1.0	1
+class	seurat	GSE270951.3	Vascular	Cortical glutamatergic	1.0	1
+class	seurat	GSE270951.3	deep layer non-IT	deep layer non-IT	0.9681377151799687	3
+class	seurat	GSE270951.3	deep layer non-IT	L2/3-6 IT	0.04779342723004695	2
+family	scvi_knn	GSE270951.1	Astrocyte	Cortical glutamatergic	1.0	1
+family	scvi_knn	GSE270951.1	Astrocyte	Hippocampal glutamatergic	1.0	1
+family	scvi_knn	GSE270951.1	CNS macrophage	Hippocampal glutamatergic	1.0	2
+family	scvi_knn	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+family	scvi_knn	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	0.5	1
+family	scvi_knn	GSE270951.1	Cajal-Retzius cell	Hippocampal glutamatergic	0.5	1
+family	scvi_knn	GSE270951.1	Cortical glutamatergic	Hippocampal glutamatergic	0.8397623770064315	4
+family	scvi_knn	GSE270951.1	Cortical glutamatergic	Cortical glutamatergic	0.15491847405739834	4
+family	scvi_knn	GSE270951.1	Cortical glutamatergic	GABAergic	0.02127659574468085	1
+family	scvi_knn	GSE270951.1	GABAergic	GABAergic	1.0	1
+family	scvi_knn	GSE270951.1	GABAergic	Hippocampal glutamatergic	1.0	1
+family	scvi_knn	GSE270951.1	Hippocampal glutamatergic	Hippocampal glutamatergic	0.8333333333333334	3
+family	scvi_knn	GSE270951.1	Hippocampal glutamatergic	Cortical glutamatergic	0.5	1
+family	scvi_knn	GSE270951.1	Oligodendrocyte	Hippocampal glutamatergic	0.6666666666666666	3
+family	scvi_knn	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	0.5	2
+family	scvi_knn	GSE270951.1	Vascular	Hippocampal glutamatergic	1.0	1
+family	scvi_knn	GSE270951.3	Astrocyte	Hippocampal glutamatergic	1.0	1
+family	scvi_knn	GSE270951.3	CNS macrophage	Hippocampal glutamatergic	1.0	2
+family	scvi_knn	GSE270951.3	Cajal-Retzius cell	Hippocampal glutamatergic	1.0	2
+family	scvi_knn	GSE270951.3	Cortical glutamatergic	Hippocampal glutamatergic	0.8506786446636071	3
+family	scvi_knn	GSE270951.3	Cortical glutamatergic	Cortical glutamatergic	0.14581258340656836	3
+family	scvi_knn	GSE270951.3	Cortical glutamatergic	GABAergic	0.010526315789473684	1
+family	scvi_knn	GSE270951.3	GABAergic	Hippocampal glutamatergic	1.0	1
+family	scvi_knn	GSE270951.3	Hippocampal glutamatergic	Hippocampal glutamatergic	0.9333333333333332	3
+family	scvi_knn	GSE270951.3	Hippocampal glutamatergic	Cortical glutamatergic	0.2	1
+family	scvi_knn	GSE270951.3	Oligodendrocyte	Cortical glutamatergic	1.0	1
+family	scvi_knn	GSE270951.3	Oligodendrocyte	Hippocampal glutamatergic	1.0	1
+family	scvi_knn	GSE270951.3	Vascular	Hippocampal glutamatergic	1.0	1
+family	scvi_rf	GSE270951.1	Astrocyte	Hippocampal glutamatergic	1.0	2
+family	scvi_rf	GSE270951.1	CNS macrophage	Hippocampal glutamatergic	1.0	2
+family	scvi_rf	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+family	scvi_rf	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	0.5	1
+family	scvi_rf	GSE270951.1	Cajal-Retzius cell	Hippocampal glutamatergic	0.5	1
+family	scvi_rf	GSE270951.1	Cortical glutamatergic	Hippocampal glutamatergic	0.7173875084859168	4
+family	scvi_rf	GSE270951.1	Cortical glutamatergic	Cortical glutamatergic	0.27176696250952026	4
+family	scvi_rf	GSE270951.1	Cortical glutamatergic	GABAergic	0.01446070533941731	3
+family	scvi_rf	GSE270951.1	GABAergic	GABAergic	1.0	1
+family	scvi_rf	GSE270951.1	GABAergic	Hippocampal glutamatergic	1.0	1
+family	scvi_rf	GSE270951.1	Hippocampal glutamatergic	Hippocampal glutamatergic	0.8333333333333334	3
+family	scvi_rf	GSE270951.1	Hippocampal glutamatergic	Cortical glutamatergic	0.5	1
+family	scvi_rf	GSE270951.1	Oligodendrocyte	Hippocampal glutamatergic	0.8333333333333334	3
+family	scvi_rf	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	0.5	1
+family	scvi_rf	GSE270951.1	Vascular	Hippocampal glutamatergic	1.0	1
+family	scvi_rf	GSE270951.3	Astrocyte	Hippocampal glutamatergic	1.0	1
+family	scvi_rf	GSE270951.3	CNS macrophage	Hippocampal glutamatergic	1.0	2
+family	scvi_rf	GSE270951.3	Cajal-Retzius cell	Hippocampal glutamatergic	1.0	2
+family	scvi_rf	GSE270951.3	Cortical glutamatergic	Hippocampal glutamatergic	0.6964741398951926	3
+family	scvi_rf	GSE270951.3	Cortical glutamatergic	Cortical glutamatergic	0.289211665527455	3
+family	scvi_rf	GSE270951.3	Cortical glutamatergic	GABAergic	0.016208133971291866	2
+family	scvi_rf	GSE270951.3	Cortical glutamatergic	Cajal-Retzius cell	0.010526315789473684	1
+family	scvi_rf	GSE270951.3	GABAergic	Hippocampal glutamatergic	1.0	1
+family	scvi_rf	GSE270951.3	Hippocampal glutamatergic	Hippocampal glutamatergic	0.7999999999999999	3
+family	scvi_rf	GSE270951.3	Hippocampal glutamatergic	Cortical glutamatergic	0.6	1
+family	scvi_rf	GSE270951.3	Oligodendrocyte	Hippocampal glutamatergic	1.0	2
+family	scvi_rf	GSE270951.3	Vascular	Hippocampal glutamatergic	1.0	1
+family	seurat	GSE270951.1	Astrocyte	Cortical glutamatergic	1.0	2
+family	seurat	GSE270951.1	CNS macrophage	Cortical glutamatergic	1.0	2
+family	seurat	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	1.0	1
+family	seurat	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+family	seurat	GSE270951.1	Cortical glutamatergic	Cortical glutamatergic	0.9862876653951294	4
+family	seurat	GSE270951.1	Cortical glutamatergic	Hippocampal glutamatergic	0.011235955056179775	1
+family	seurat	GSE270951.1	Cortical glutamatergic	GABAergic	0.01091460604863717	3
+family	seurat	GSE270951.1	Cortical glutamatergic	Vascular	0.010869565217391304	1
+family	seurat	GSE270951.1	GABAergic	Cortical glutamatergic	1.0	1
+family	seurat	GSE270951.1	GABAergic	GABAergic	1.0	1
+family	seurat	GSE270951.1	Hippocampal glutamatergic	Cortical glutamatergic	1.0	3
+family	seurat	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	1.0	3
+family	seurat	GSE270951.1	Vascular	Cortical glutamatergic	1.0	1
+family	seurat	GSE270951.3	Astrocyte	Cortical glutamatergic	1.0	1
+family	seurat	GSE270951.3	CNS macrophage	Cortical glutamatergic	1.0	2
+family	seurat	GSE270951.3	Cajal-Retzius cell	Cortical glutamatergic	1.0	2
+family	seurat	GSE270951.3	Cortical glutamatergic	Cortical glutamatergic	1.0	3
+family	seurat	GSE270951.3	GABAergic	Cortical glutamatergic	1.0	1
+family	seurat	GSE270951.3	Hippocampal glutamatergic	Cortical glutamatergic	1.0	3
+family	seurat	GSE270951.3	Oligodendrocyte	Cortical glutamatergic	1.0	2
+family	seurat	GSE270951.3	Vascular	Cortical glutamatergic	1.0	1
+global	scvi_knn	GSE270951.1	Neuron	Neuron	1.0	4
+global	scvi_knn	GSE270951.1	Non-neuron	Neuron	1.0	3
+global	scvi_knn	GSE270951.3	Neuron	Neuron	1.0	3
+global	scvi_knn	GSE270951.3	Non-neuron	Neuron	1.0	3
+global	scvi_rf	GSE270951.1	Neuron	Neuron	1.0	4
+global	scvi_rf	GSE270951.1	Non-neuron	Neuron	1.0	3
+global	scvi_rf	GSE270951.3	Neuron	Neuron	1.0	3
+global	scvi_rf	GSE270951.3	Non-neuron	Neuron	1.0	3
+global	seurat	GSE270951.1	Neuron	Neuron	0.9973404255319149	4
+global	seurat	GSE270951.1	Neuron	Non-neuron	0.010638297872340425	1
+global	seurat	GSE270951.1	Non-neuron	Neuron	1.0	3
+global	seurat	GSE270951.3	Neuron	Neuron	1.0	3
+global	seurat	GSE270951.3	Non-neuron	Neuron	1.0	3
+subclass	scvi_knn	GSE270951.1	Astrocyte	Cortical glutamatergic	1.0	1
+subclass	scvi_knn	GSE270951.1	Astrocyte	Hippocampal glutamatergic	1.0	1
+subclass	scvi_knn	GSE270951.1	CA1-ProS	CA3	1.0	1
+subclass	scvi_knn	GSE270951.1	CA3	CA3	1.0	1
+subclass	scvi_knn	GSE270951.1	CT	CA3	1.0	1
+subclass	scvi_knn	GSE270951.1	CT	L2/3-6 IT	1.0	1
+subclass	scvi_knn	GSE270951.1	CT	CA2-IG-FC	0.5	1
+subclass	scvi_knn	GSE270951.1	CT	L6b	0.5	1
+subclass	scvi_knn	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+subclass	scvi_knn	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	0.5	1
+subclass	scvi_knn	GSE270951.1	Cajal-Retzius cell	Hippocampal glutamatergic	0.5	1
+subclass	scvi_knn	GSE270951.1	Endothelial	CA3	0.5	1
+subclass	scvi_knn	GSE270951.1	Endothelial	SUB-ProS	0.5	1
+subclass	scvi_knn	GSE270951.1	L2/3-6 IT	Hippocampal neuron	0.7451508620689655	4
+subclass	scvi_knn	GSE270951.1	L2/3-6 IT	L2/3-6 IT	0.32830459770114945	3
+subclass	scvi_knn	GSE270951.1	L2/3-6 IT	deep layer non-IT	0.034482758620689655	1
+subclass	scvi_knn	GSE270951.1	L4 RSP-ACA	CA3	1.0	1
+subclass	scvi_knn	GSE270951.1	L5 ET	SUB-ProS	0.7075071893600379	4
+subclass	scvi_knn	GSE270951.1	L5 ET	CA3	0.11156589931697446	3
+subclass	scvi_knn	GSE270951.1	L5 ET	L5 ET	0.10597701149425287	2
+subclass	scvi_knn	GSE270951.1	L5 ET	L2/3-6 IT	0.07887990400617213	3
+subclass	scvi_knn	GSE270951.1	L5 ET	CA2-IG-FC	0.06542917595928405	3
+subclass	scvi_knn	GSE270951.1	L5 ET	CA1-ProS	0.0430605592726025	2
+subclass	scvi_knn	GSE270951.1	L5 ET	PVALB	0.022988505747126436	1
+subclass	scvi_knn	GSE270951.1	L5 ET	L6b	0.018287677141275892	3
+subclass	scvi_knn	GSE270951.1	L5 ET	L4 RSP-ACA	0.014925373134328358	1
+subclass	scvi_knn	GSE270951.1	L5 ET	NP	0.011494252873563218	1
+subclass	scvi_knn	GSE270951.1	L6b	SUB-ProS	0.6666666666666666	1
+subclass	scvi_knn	GSE270951.1	L6b	L2/3-6 IT	0.5	1
+subclass	scvi_knn	GSE270951.1	L6b	CA2-IG-FC	0.41666666666666663	2
+subclass	scvi_knn	GSE270951.1	LAMP5	Hippocampal neuron	1.0	1
+subclass	scvi_knn	GSE270951.1	Microglia	Hippocampal neuron	1.0	2
+subclass	scvi_knn	GSE270951.1	NP	CA3	1.0	1
+subclass	scvi_knn	GSE270951.1	NP	CA2-IG-FC	0.5	1
+subclass	scvi_knn	GSE270951.1	NP	L2/3-6 IT	0.5	1
+subclass	scvi_knn	GSE270951.1	Oligodendrocyte	Hippocampal glutamatergic	0.6666666666666666	3
+subclass	scvi_knn	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	0.5	2
+subclass	scvi_knn	GSE270951.1	PVALB	PVALB	1.0	1
+subclass	scvi_knn	GSE270951.1	SMC	SUB-ProS	1.0	1
+subclass	scvi_knn	GSE270951.1	SUB-ProS	CA1-ProS	1.0	1
+subclass	scvi_knn	GSE270951.1	SUB-ProS	L5 ET	1.0	1
+subclass	scvi_knn	GSE270951.1	SUB-ProS	SUB-ProS	1.0	1
+subclass	scvi_knn	GSE270951.1	VIP	Hippocampal neuron	1.0	1
+subclass	scvi_knn	GSE270951.3	Astrocyte	Hippocampal glutamatergic	1.0	1
+subclass	scvi_knn	GSE270951.3	CA1-ProS	CA2-IG-FC	1.0	1
+subclass	scvi_knn	GSE270951.3	CA2-IG-FC	CA2-IG-FC	1.0	1
+subclass	scvi_knn	GSE270951.3	CA2-IG-FC	SUB-ProS	1.0	1
+subclass	scvi_knn	GSE270951.3	CT	SUB-ProS	0.6666666666666666	2
+subclass	scvi_knn	GSE270951.3	CT	L2/3-6 IT	0.5	2
+subclass	scvi_knn	GSE270951.3	CT	CA3	0.3333333333333333	1
+subclass	scvi_knn	GSE270951.3	CT	L4 RSP-ACA	0.3333333333333333	1
+subclass	scvi_knn	GSE270951.3	Cajal-Retzius cell	Hippocampal glutamatergic	1.0	2
+subclass	scvi_knn	GSE270951.3	L2/3-6 IT	Hippocampal neuron	0.8715686274509804	3
+subclass	scvi_knn	GSE270951.3	L2/3-6 IT	L2/3-6 IT	0.1926470588235294	2
+subclass	scvi_knn	GSE270951.3	L5 ET	SUB-ProS	0.8013645701060512	3
+subclass	scvi_knn	GSE270951.3	L5 ET	L2/3-6 IT	0.08645720476706392	2
+subclass	scvi_knn	GSE270951.3	L5 ET	L5 ET	0.07990074441687345	2
+subclass	scvi_knn	GSE270951.3	L5 ET	CA3	0.06023835319609968	2
+subclass	scvi_knn	GSE270951.3	L5 ET	CA2-IG-FC	0.027925146689344784	3
+subclass	scvi_knn	GSE270951.3	L5 ET	CA1-ProS	0.015384615384615385	1
+subclass	scvi_knn	GSE270951.3	L5 ET	L6b	0.015384615384615385	1
+subclass	scvi_knn	GSE270951.3	L5 ET	CT	0.014084507042253521	1
+subclass	scvi_knn	GSE270951.3	L5 ET	PVALB	0.014084507042253521	1
+subclass	scvi_knn	GSE270951.3	L6b	SUB-ProS	1.0	1
+subclass	scvi_knn	GSE270951.3	Microglia	Hippocampal neuron	1.0	2
+subclass	scvi_knn	GSE270951.3	NP	NP	1.0	2
+subclass	scvi_knn	GSE270951.3	NP	CA3	0.5	1
+subclass	scvi_knn	GSE270951.3	NP	SUB-ProS	0.5	1
+subclass	scvi_knn	GSE270951.3	Oligodendrocyte	Cortical glutamatergic	1.0	1
+subclass	scvi_knn	GSE270951.3	Oligodendrocyte	Hippocampal glutamatergic	1.0	1
+subclass	scvi_knn	GSE270951.3	SMC	SUB-ProS	1.0	1
+subclass	scvi_knn	GSE270951.3	SNCG	Hippocampal neuron	1.0	1
+subclass	scvi_knn	GSE270951.3	SUB-ProS	SUB-ProS	0.7777777777777777	3
+subclass	scvi_knn	GSE270951.3	SUB-ProS	CA3	0.3333333333333333	1
+subclass	scvi_knn	GSE270951.3	SUB-ProS	L5 ET	0.3333333333333333	1
+subclass	scvi_rf	GSE270951.1	Astrocyte	Hippocampal glutamatergic	1.0	2
+subclass	scvi_rf	GSE270951.1	CA1-ProS	CA3	1.0	1
+subclass	scvi_rf	GSE270951.1	CA3	L6b	1.0	1
+subclass	scvi_rf	GSE270951.1	CT	L2/3-6 IT	1.0	1
+subclass	scvi_rf	GSE270951.1	CT	CA3	0.625	2
+subclass	scvi_rf	GSE270951.1	CT	L6b	0.5	1
+subclass	scvi_rf	GSE270951.1	CT	CA2-IG-FC	0.25	1
+subclass	scvi_rf	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+subclass	scvi_rf	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	0.5	1
+subclass	scvi_rf	GSE270951.1	Cajal-Retzius cell	Hippocampal glutamatergic	0.5	1
+subclass	scvi_rf	GSE270951.1	Endothelial	CA3	0.5	1
+subclass	scvi_rf	GSE270951.1	Endothelial	SUB-ProS	0.5	1
+subclass	scvi_rf	GSE270951.1	L2/3-6 IT	Hippocampal neuron	0.6551724137931034	4
+subclass	scvi_rf	GSE270951.1	L2/3-6 IT	L2/3-6 IT	0.35129310344827586	3
+subclass	scvi_rf	GSE270951.1	L2/3-6 IT	deep layer non-IT	0.11422413793103448	2
+subclass	scvi_rf	GSE270951.1	L2/3-6 IT	SST	0.0625	1
+subclass	scvi_rf	GSE270951.1	L2/3-6 IT	PVALB	0.034482758620689655	1
+subclass	scvi_rf	GSE270951.1	L4 RSP-ACA	CA3	1.0	1
+subclass	scvi_rf	GSE270951.1	L5 ET	SUB-ProS	0.6347625984629744	4
+subclass	scvi_rf	GSE270951.1	L5 ET	L5 ET	0.12708882530654733	4
+subclass	scvi_rf	GSE270951.1	L5 ET	L2/3-6 IT	0.10617297789253614	4
+subclass	scvi_rf	GSE270951.1	L5 ET	CA3	0.062136148596584576	4
+subclass	scvi_rf	GSE270951.1	L5 ET	CA1-ProS	0.06030193858294733	2
+subclass	scvi_rf	GSE270951.1	L5 ET	PVALB	0.022988505747126436	1
+subclass	scvi_rf	GSE270951.1	L5 ET	CA2-IG-FC	0.018287677141275892	3
+subclass	scvi_rf	GSE270951.1	L5 ET	L6b	0.01574712643678161	2
+subclass	scvi_rf	GSE270951.1	L5 ET	L4 RSP-ACA	0.013209813003945789	2
+subclass	scvi_rf	GSE270951.1	L5 ET	CT	0.011494252873563218	1
+subclass	scvi_rf	GSE270951.1	L5 ET	NP	0.011494252873563218	1
+subclass	scvi_rf	GSE270951.1	L6b	L2/3-6 IT	0.41666666666666663	2
+subclass	scvi_rf	GSE270951.1	L6b	SUB-ProS	0.41666666666666663	2
+subclass	scvi_rf	GSE270951.1	L6b	CA3	0.3333333333333333	1
+subclass	scvi_rf	GSE270951.1	LAMP5	Hippocampal neuron	1.0	1
+subclass	scvi_rf	GSE270951.1	Microglia	Hippocampal neuron	1.0	2
+subclass	scvi_rf	GSE270951.1	NP	CA3	1.0	1
+subclass	scvi_rf	GSE270951.1	NP	CA2-IG-FC	0.5	1
+subclass	scvi_rf	GSE270951.1	NP	L2/3-6 IT	0.5	1
+subclass	scvi_rf	GSE270951.1	Oligodendrocyte	Hippocampal glutamatergic	0.8333333333333334	3
+subclass	scvi_rf	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	0.5	1
+subclass	scvi_rf	GSE270951.1	PVALB	PVALB	1.0	1
+subclass	scvi_rf	GSE270951.1	SMC	SUB-ProS	1.0	1
+subclass	scvi_rf	GSE270951.1	SUB-ProS	CA1-ProS	1.0	1
+subclass	scvi_rf	GSE270951.1	SUB-ProS	SUB-ProS	1.0	2
+subclass	scvi_rf	GSE270951.1	VIP	Hippocampal neuron	1.0	1
+subclass	scvi_rf	GSE270951.3	Astrocyte	Hippocampal glutamatergic	1.0	1
+subclass	scvi_rf	GSE270951.3	CA1-ProS	L2/3-6 IT	1.0	1
+subclass	scvi_rf	GSE270951.3	CA2-IG-FC	L2/3-6 IT	1.0	1
+subclass	scvi_rf	GSE270951.3	CA2-IG-FC	SUB-ProS	1.0	1
+subclass	scvi_rf	GSE270951.3	CT	L2/3-6 IT	0.6666666666666666	2
+subclass	scvi_rf	GSE270951.3	CT	SUB-ProS	0.6666666666666666	2
+subclass	scvi_rf	GSE270951.3	CT	CA3	0.3333333333333333	1
+subclass	scvi_rf	GSE270951.3	Cajal-Retzius cell	Hippocampal glutamatergic	1.0	2
+subclass	scvi_rf	GSE270951.3	L2/3-6 IT	Hippocampal neuron	0.5297385620915033	3
+subclass	scvi_rf	GSE270951.3	L2/3-6 IT	L2/3-6 IT	0.4173202614379085	3
+subclass	scvi_rf	GSE270951.3	L2/3-6 IT	deep layer non-IT	0.054411764705882354	2
+subclass	scvi_rf	GSE270951.3	L2/3-6 IT	Cajal-Retzius cell	0.05	1
+subclass	scvi_rf	GSE270951.3	L5 ET	SUB-ProS	0.679778034071537	3
+subclass	scvi_rf	GSE270951.3	L5 ET	L2/3-6 IT	0.16208017334777897	2
+subclass	scvi_rf	GSE270951.3	L5 ET	L5 ET	0.13710551148079544	3
+subclass	scvi_rf	GSE270951.3	L5 ET	CA3	0.035770842313323004	3
+subclass	scvi_rf	GSE270951.3	L5 ET	CA2-IG-FC	0.03076923076923077	1
+subclass	scvi_rf	GSE270951.3	L5 ET	L6b	0.014734561213434454	2
+subclass	scvi_rf	GSE270951.3	L5 ET	SST	0.014734561213434454	2
+subclass	scvi_rf	GSE270951.3	L5 ET	CT	0.014084507042253521	1
+subclass	scvi_rf	GSE270951.3	L5 ET	PVALB	0.014084507042253521	1
+subclass	scvi_rf	GSE270951.3	L6b	SUB-ProS	1.0	1
+subclass	scvi_rf	GSE270951.3	Microglia	Hippocampal neuron	1.0	2
+subclass	scvi_rf	GSE270951.3	NP	CT	1.0	1
+subclass	scvi_rf	GSE270951.3	NP	NP	1.0	1
+subclass	scvi_rf	GSE270951.3	NP	L2/3-6 IT	0.5	1
+subclass	scvi_rf	GSE270951.3	NP	L5 ET	0.5	1
+subclass	scvi_rf	GSE270951.3	Oligodendrocyte	Hippocampal glutamatergic	1.0	2
+subclass	scvi_rf	GSE270951.3	SMC	SUB-ProS	1.0	1
+subclass	scvi_rf	GSE270951.3	SNCG	Hippocampal neuron	1.0	1
+subclass	scvi_rf	GSE270951.3	SUB-ProS	SUB-ProS	0.8888888888888888	3
+subclass	scvi_rf	GSE270951.3	SUB-ProS	L6b	0.3333333333333333	1
+subclass	seurat	GSE270951.1	Astrocyte	Cortical glutamatergic	1.0	2
+subclass	seurat	GSE270951.1	CA1-ProS	L5 ET	1.0	1
+subclass	seurat	GSE270951.1	CA3	L5 ET	1.0	1
+subclass	seurat	GSE270951.1	CT	L6b	1.0	1
+subclass	seurat	GSE270951.1	CT	CT	0.75	1
+subclass	seurat	GSE270951.1	CT	L5 ET	0.625	2
+subclass	seurat	GSE270951.1	Cajal-Retzius cell	Cortical glutamatergic	1.0	1
+subclass	seurat	GSE270951.1	Cajal-Retzius cell	GABAergic	1.0	1
+subclass	seurat	GSE270951.1	Endothelial	L5 ET	1.0	1
+subclass	seurat	GSE270951.1	L2/3-6 IT	deep layer non-IT	0.6880387931034483	4
+subclass	seurat	GSE270951.1	L2/3-6 IT	L2/3-6 IT	0.35129310344827586	3
+subclass	seurat	GSE270951.1	L2/3-6 IT	Hippocampal neuron	0.0625	1
+subclass	seurat	GSE270951.1	L2/3-6 IT	VIP	0.0625	1
+subclass	seurat	GSE270951.1	L2/3-6 IT	SST	0.034482758620689655	1
+subclass	seurat	GSE270951.1	L2/3-6 IT	Vascular	0.034482758620689655	1
+subclass	seurat	GSE270951.1	L4 RSP-ACA	L2/3-6 IT	1.0	1
+subclass	seurat	GSE270951.1	L5 ET	L5 ET	0.9601648391589684	4
+subclass	seurat	GSE270951.1	L5 ET	L2/3-6 IT	0.1044776119402985	1
+subclass	seurat	GSE270951.1	L5 ET	L6b	0.01694915254237288	1
+subclass	seurat	GSE270951.1	L5 ET	CT	0.014925373134328358	1
+subclass	seurat	GSE270951.1	L5 ET	NP	0.011494252873563218	1
+subclass	seurat	GSE270951.1	L5 ET	SST	0.011494252873563218	1
+subclass	seurat	GSE270951.1	L6b	L5 ET	0.8333333333333333	2
+subclass	seurat	GSE270951.1	L6b	L2/3-6 IT	0.3333333333333333	1
+subclass	seurat	GSE270951.1	LAMP5	deep layer non-IT	1.0	1
+subclass	seurat	GSE270951.1	Microglia	deep layer non-IT	0.8333333333333333	2
+subclass	seurat	GSE270951.1	Microglia	L2/3-6 IT	0.3333333333333333	1
+subclass	seurat	GSE270951.1	NP	L5 ET	0.75	2
+subclass	seurat	GSE270951.1	NP	L2/3-6 IT	0.5	1
+subclass	seurat	GSE270951.1	Oligodendrocyte	Cortical glutamatergic	1.0	3
+subclass	seurat	GSE270951.1	PVALB	PVALB	1.0	1
+subclass	seurat	GSE270951.1	SMC	L5 ET	1.0	1
+subclass	seurat	GSE270951.1	SUB-ProS	L2/3-6 IT	1.0	1
+subclass	seurat	GSE270951.1	SUB-ProS	L5 ET	1.0	2
+subclass	seurat	GSE270951.1	VIP	deep layer non-IT	1.0	1
+subclass	seurat	GSE270951.3	Astrocyte	Cortical glutamatergic	1.0	1
+subclass	seurat	GSE270951.3	CA1-ProS	L5 ET	1.0	1
+subclass	seurat	GSE270951.3	CA2-IG-FC	L2/3-6 IT	1.0	1
+subclass	seurat	GSE270951.3	CA2-IG-FC	L5 ET	1.0	1
+subclass	seurat	GSE270951.3	CT	L5 ET	0.8888888888888888	3
+subclass	seurat	GSE270951.3	CT	CT	0.3333333333333333	1
+subclass	seurat	GSE270951.3	Cajal-Retzius cell	Cortical glutamatergic	1.0	2
+subclass	seurat	GSE270951.3	L2/3-6 IT	deep layer non-IT	0.7741830065359476	3
+subclass	seurat	GSE270951.3	L2/3-6 IT	L2/3-6 IT	0.2258169934640523	3
+subclass	seurat	GSE270951.3	L5 ET	L5 ET	0.9564463705308777	3
+subclass	seurat	GSE270951.3	L5 ET	L2/3-6 IT	0.051245937161430125	2
+subclass	seurat	GSE270951.3	L5 ET	CT	0.028169014084507043	1
+subclass	seurat	GSE270951.3	L6b	L5 ET	1.0	1
+subclass	seurat	GSE270951.3	Microglia	deep layer non-IT	1.0	2
+subclass	seurat	GSE270951.3	NP	L5 ET	1.0	1
+subclass	seurat	GSE270951.3	NP	NP	1.0	2
+subclass	seurat	GSE270951.3	Oligodendrocyte	Cortical glutamatergic	1.0	2
+subclass	seurat	GSE270951.3	SMC	L5 ET	1.0	1
+subclass	seurat	GSE270951.3	SNCG	deep layer non-IT	1.0	1
+subclass	seurat	GSE270951.3	SUB-ProS	L2/3-6 IT	1.0	1
+subclass	seurat	GSE270951.3	SUB-ProS	L5 ET	1.0	2

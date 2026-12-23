@@ -1,0 +1,16 @@
+{
+ "script": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/relabel_2026-11-20/run_destinations_relabel.py",
+ "script_sha256": "256029f8510499d280d925bbef9381a99d07b4adc42bd99d28b422c36a7b0151",
+ "uses": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/absent_type_destinations/absent_type_destinations.py",
+ "uses_sha256": "cf95ec72dc6ca871840dca1b1301b87a2ea4368df7929240dd937058f3fc582b",
+ "timestamp": "2026-11-24T10:59:15-07:00",
+ "data_version": "census 2024-07-01; ref_500, cutoff 0, subclass; human homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20",
+ "inputs_sha256": {
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/aggregated_results/files/sample_results.tsv.gz": "39985418ef62a45bb75f2df5989ee79463189838ca1699dfac0ddacb3102365f",
+  "/space/grp/rschwartz/rschwartz/evaluation_summary.nf/2024-07-01/homo_sapiens_three_classifier_cmc_only_relabel_2026-11-20/100/dataset_id/SCT/gap_false/params_added/ref_500_cutoff_0_f1_results.tsv.gz": "6ac99ae251bc9ad5f5c48da1c9ec453f59cd0654537eb319a014db61ebc336ed",
+  "/cosmos/data/nextflow-eval-pipeline/results/relabel-author-markers-2026-11-20/merged_input/100/dataset_id/SCT/gap_false/ref_500/cutoff_0 (6579 predictions.0.0.tsv.gz files; sha256 of their concatenated sha256s)": "9614111ca053755a804b8a98a7c0b37220594776dfb51cf1534db8579b54d742",
+  "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/reference_coverage/ref500/absent_type_assignments.tsv": "13fe7b43d3ba20cd4a3aa0b2e5291d68e1a514c39e5a27c8a168fe8f27756480"
+ },
+ "output": "/space/grp/rschwartz/rschwartz/benchmark-post-hoc/bootstrap_rank_summaries/relabel_2026-11-20/destinations.tsv",
+ "output_sha256": "31e8176c30da2a7b295fac1105fa171d8e48426a110783a4909e075fb36410e5"
+}
